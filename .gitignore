@@ -1,5 +1,4 @@
-# CurseForge pack tree: only manifest + overrides ship.
-# Local tooling (tools/, docs/, .cursor/) stays on disk but is not committed.
+# CurseForge pack tree + tracked scripts. Jars and local tooling stay off git.
 
 # ---------------------------------------------------------------------------
 # Minecraft / CurseForge runtime (never pack content)
@@ -33,8 +32,9 @@ launcher_profiles.json
 minecraftinstance.json
 installer.log
 
-# Never commit jars (CurseForge downloads CF mods; first-party jars stay local)
+# Never commit jars (CF downloads + local-mods/ on this machine only)
 *.jar
+local-mods/
 
 # ---------------------------------------------------------------------------
 # Aside / backup / scratch
@@ -71,7 +71,7 @@ Thumbs.db
 *.iml
 
 # ---------------------------------------------------------------------------
-# Local-only (keep on disk, never commit)
+# Local-only agent / archive trees (keep on disk, never commit)
 # ---------------------------------------------------------------------------
 .cursor/
 .hermes/
