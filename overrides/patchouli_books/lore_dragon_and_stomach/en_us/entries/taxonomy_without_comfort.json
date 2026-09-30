@@ -1,0 +1,15 @@
+{
+  "name": "Taxonomy Without Comfort",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_dragon_and_stomach",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I catalogue parasites and gods with the same pencil because Atmos insists they share a ledger. The Earth Spirit - what older texts call a dragon - keeps bringing crews back. The farm restocks meat and ore and patience. Infection by Immortuos Calyx is an accident of handling, scratches, and carcasses, not a mandatory ending path. Carry cures before you need them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That sentence has saved more cadets than any hymn. These notes veil what the Crossroads will ask. Stance is not a checklist. Checklists still matter for the doors that open the room."
+    }
+  ]
+}

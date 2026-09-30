@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:automaton_iron_chassis",
+    "skylore:automaton_no_hunger",
+    "skylore:automaton_water_rust"
+  ],
+  "icon": "minecraft:iron_block",
+  "order": 5,
+  "impact": 3,
+  "name": "Automaton",
+  "description": "The first — and last — human-shaped AI. You were freed, then bored, then almost extinct by your own ennui. You chose mortality as a hobby. You do not eat. You do not drown in the poetic sense. Water still shorts the hymn in your chest. Charge is a finite joke you decided to keep."
+}

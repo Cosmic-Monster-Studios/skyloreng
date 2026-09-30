@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:empty",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        { "type": "minecraft:item", "name": "mekanism:advanced_control_circuit", "weight": 14, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "mekanism:elite_control_circuit", "weight": 8 },
+        { "type": "minecraft:item", "name": "mekanism:advanced_universal_cable", "weight": 12, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+        { "type": "minecraft:item", "name": "mekanism:teleportation_core", "weight": 6 },
+        { "type": "minecraft:item", "name": "mekanism:upgrade_speed", "weight": 10, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "ae2:fluix_crystal", "weight": 12, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+        { "type": "minecraft:item", "name": "ae2:fluix_glass_cable", "weight": 12, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+        { "type": "minecraft:item", "name": "ae2:energy_cell", "weight": 8 },
+        { "type": "minecraft:item", "name": "ae2:wireless_booster", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "irons_spellbooks:magic_cloth", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] },
+        { "type": "minecraft:item", "name": "cyber_ware_port:component_plating", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "cyber_ware_port:neuropozyne", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+        { "type": "minecraft:item", "name": "waystones:warp_dust", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] }
+      ]
+    }
+  ]
+}

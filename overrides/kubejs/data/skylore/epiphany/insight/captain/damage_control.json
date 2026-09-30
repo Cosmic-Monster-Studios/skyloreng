@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Damage Control"
+  },
+  "description": {
+    "text": "Patch, pump, repeat. +1 max health."
+  },
+  "item_icon": "minecraft:bucket",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 max health"
+  },
+  "weight": 100
+}

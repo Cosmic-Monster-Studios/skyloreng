@@ -1,0 +1,23 @@
+{
+  "name": "Why Magic",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Spectrum colour in stone is xenomineralogy with a hammer. Church ink and inscription tables are Beryl work. Colour spells are a fox's homework. Blood altar rules are their own wet chapter. Enoki walk through all of it the way they walk through a kitchen: tasting for poison, inviting for dinner. Why trust magic?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Because magic on their terms stayed plural after Hearthmoss nearly died of sameness. Fortis brought diversity like gospel. Enoki heard dinner. Teknari brought machines and deadlines; Enoki heard Main Asset's crash and demanded fuel you grow. Laevis brought berry ledgers and crossed-out potluck lines; Enoki heard respect and roasted something else."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Spell work that heals, roots, lights, and feeds a square will always outrank spell work that scorches a kitchen. Fire is weakness. Stoves are compromise. Blaze rods are storage problems. Lift cells are wool problems. Keep the problems in different boxes. Plural magic is not softer damage. It is damage that remembers who else is standing in the square."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Scorch that forgets the kitchen is how Module footnotes and Enoki pamphlets become the same ash. Aim away. Or better: cook instead. Plural magic remembers the square. Scorch that forgets kitchens becomes ash with footnotes."
+    }
+  ]
+}

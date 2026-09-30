@@ -1,0 +1,23 @@
+{
+  "name": "Extended Field Notes",
+  "icon": "minecraft:shield",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Defence drills fail when crews treat the first quiet night as graduation. Scaling difficulty does not graduate. Moons do not graduate. Read the SecurityCraft manual again after you think you are clever. Pair the lasers. Write the code. Carry the radar. Mark the mines. Reinforce a hundred blocks when you mean the walls to outlast a mood rather than a single raid story."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After ten hostiles, camp holds and the gun smith table becomes legal. Ammunition remains behind the armorer's license. Sidearms and thirty-two Academy rounds are arrival kit, not an armoury doctrine. Bows and sixteen arrows still matter when licenses lag. Iron chestplates still matter when bravado arrives early. Sentries ignore who you teach them to ignore. Teach carefully."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cage traps catch specimens Amanita would rather see broken. Inventory scanners see lies approaching chests. Projectors lie back. Portable radar in a hand is intelligence; in a chest it is a rumour that gets people killed on stairs bandits forgot to mark. Fence the edge. Sleep in the bed. Torch the ring. Shield up. Then enrich the perimeter with reinforced honesty."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Boring consistency is the only doctrine the Annex endorses without a flinch."
+    }
+  ]
+}

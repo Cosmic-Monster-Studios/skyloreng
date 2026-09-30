@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "skydock_scout"
+display_name = "Scout Dock"
+description = "First airship. An iron frame, a compass, and a hopeful engine."
+icon = "skydock:scout_dock_controller"
+dependencies = ["academy_airframe"]
+dependency_mode = "all"
+dependency_count = 1
+category = "Flight"
+color = "#c8a06a"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

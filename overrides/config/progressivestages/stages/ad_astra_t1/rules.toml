@@ -1,0 +1,8 @@
+[items]
+locked = [
+	"ad_astra:steel_engine",
+	"ad_astra:steel_tank",
+	"ad_astra:rocket_fin",
+	"ad_astra:rocket_nose_cone"
+]
+always_unlocked = []

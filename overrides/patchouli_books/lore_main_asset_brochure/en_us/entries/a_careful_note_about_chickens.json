@@ -1,0 +1,27 @@
+{
+  "name": "A Careful Note About Chickens",
+  "icon": "minecraft:egg",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "After the diversification bombardment - chickens and horses launched at the homeworld in the name of portfolio health, biodiversity, and a board that had just discovered Fortis pamphlets - Main Asset developed what Marketing calls $(italic)vertical poultry culture$(). Chickens live on rooftops. Chickens live on ledges above signage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chickens have formed societies with pecking orders more complex than some regional sales teams and with quieter meetings. Do not feed them from balconies without a permit. Do not assume a rooftop flock is feral; many flocks have clerks, schedules, and opinions about crumbs. Eggs are abundant. Feathers are a renewable resource."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Bureau does not endorse building a civilization out of poultry, but we do endorse collecting feathers if you later need a paraglider on some colder rock, and we do endorse cooking eggs in a skillet like a person with standards instead of eating them raw on a ledge like a dare. If a chicken society elects a mayor, do not photograph the inauguration without consent."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Consent forms are available at the front desk in cyan ink. If the mayor pecks the form, the form still counts. Legal confirmed this after Incident 4419, which is closed, sealed, and not discussed at mixers. This paragraph exists because Legal insisted, Marketing resisted, and the chickens won by being photogenic. The chickens are real. The joke writes itself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The invoice still clears. Please do not ask the Tourism Bureau to \"do something about the roosters at dawn.\" Dawn is a feature."
+    }
+  ]
+}

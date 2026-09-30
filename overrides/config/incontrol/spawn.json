@@ -1,0 +1,80 @@
+[
+	{
+		"dimension": "minecraft:overworld",
+		"maxheight": 56,
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"minheight": 286,
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"hostile": true,
+		"blockoffset": {
+			"y": -1
+		},
+		"block": [
+			"minecraft:air",
+			"minecraft:cave_air",
+			"minecraft:void_air"
+		],
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"hostile": true,
+		"blockoffset": {
+			"y": 1
+		},
+		"block": "tag:minecraft:leaves",
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"hostile": true,
+		"mincount": {
+			"amount": 55,
+			"hostile": true,
+			"perplayer": true
+		},
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"passive": true,
+		"mincount": {
+			"amount": 30,
+			"passive": true,
+			"perplayer": true
+		},
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:the_nether",
+		"hostile": true,
+		"blockoffset": {
+			"y": -1
+		},
+		"block": [
+			"minecraft:air",
+			"minecraft:cave_air",
+			"minecraft:void_air"
+		],
+		"result": "deny"
+	},
+	{
+		"dimension": "minecraft:the_nether",
+		"hostile": true,
+		"mincount": {
+			"amount": 40,
+			"hostile": true,
+			"perplayer": true
+		},
+		"result": "deny"
+	},
+	{
+		"result": "default"
+	}
+]

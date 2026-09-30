@@ -1,0 +1,287 @@
+{
+  "id": "skylore:the_spark",
+  "title": "First Heat and Spin",
+  "order": 3,
+  "icon": {
+    "item": "create:blaze_burner"
+  },
+  "theme": "ember_forge",
+  "grid_width": 6,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "start_the_factory",
+      "title": "Start the Factory",
+ "description": "Camp is up. Open Noven's factory chapters next - gear-shaped GATE quests unlock recipes in JEI.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "craft_a_blaze_burner",
+      "title": "Craft a Blaze Burner",
+      "description": "Catch a blaze and put the Blaze Burner under a basin. Superheat it with a blaze cake when a mixer recipe needs it.",
+      "icon": {
+        "item": "create:blaze_burner"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:blaze_burner",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "craft_a_wrench",
+      "title": "Craft a Wrench",
+      "description": "Craft a Create wrench. It rotates casings, sets filters, and fixes belts.",
+      "icon": {
+        "item": "create:wrench"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:wrench",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "craft_andesite_alloy",
+      "title": "Craft Andesite Alloy",
+      "description": "Craft eight Andesite Alloy. Noven's engineering chapter uses this for every early machine.",
+      "icon": {
+        "item": "create:andesite_alloy"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:andesite_alloy",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:andesite_alloy",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "place_a_water_wheel",
+      "title": "Place a Water Wheel",
+      "description": "Place a Water Wheel in flowing water and wear the goggles. Green SU means you have power.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "place_a_water_wheel_or_water_wheel",
+      "title": "Water Wheel",
+ "description": "Drop a water wheel into flowing water and the shaft turns. That is the whole of Create, honestly - everything after this is gearing.\n\nSmall wheel for shallow water. Large wheel if you want the machines to stop complaining.",
+      "icon": {
+        "item": "create:water_wheel"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:water_wheel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "place_a_water_wheel_or_large_water_wheel",
+      "title": "Large Water Wheel",
+      "description": "A large water wheel is four times the wood and considerably more smug about it.\n\nWorth it. Torque is the difference between a factory and a decoration.",
+      "icon": {
+        "item": "create:large_water_wheel"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:large_water_wheel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_hand_crank",
+      "title": "Craft a Hand Crank",
+      "description": "Craft a Hand Crank and turn it by hand when you have no waterfall yet.",
+      "icon": {
+        "item": "create:hand_crank"
+      },
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:hand_crank",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_press",
+      "title": "Craft a Mechanical Press",
+      "description": "Place a Mechanical Press on a basin. When it works, open Noven's engineering chapter for the rest of the factory.",
+      "icon": {
+        "item": "create:mechanical_press"
+      },
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_press",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "start_the_factory",
+      "to": "craft_a_blaze_burner",
+      "gate": "and"
+    },
+    {
+      "from": "start_the_factory",
+      "to": "craft_a_wrench",
+      "gate": "and"
+    },
+    {
+      "from": "start_the_factory",
+      "to": "craft_andesite_alloy",
+      "gate": "and"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "place_a_water_wheel_or_water_wheel",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel_or_water_wheel",
+      "to": "place_a_water_wheel",
+      "gate": "or"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "place_a_water_wheel_or_large_water_wheel",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel_or_large_water_wheel",
+      "to": "place_a_water_wheel",
+      "gate": "or"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "craft_a_hand_crank",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_blaze_burner",
+      "to": "craft_a_mechanical_press",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel",
+      "to": "craft_a_mechanical_press",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "tacz_authorized"
+      }
+    ]
+  }
+}

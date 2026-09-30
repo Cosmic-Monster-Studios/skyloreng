@@ -1,0 +1,30 @@
+{
+  "id": "skylore:geologist_31",
+  "title": "Regulator",
+  "positionX": 64,
+  "positionY": -200,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/nautilus_shell.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_31/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_21",
+    "skylore:geologist_32",
+    "skylore:geologist_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

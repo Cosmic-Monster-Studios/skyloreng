@@ -1,0 +1,17 @@
+[general]
+team_mode = "solo"
+debug_logging = false
+linear_progression = false
+starting_stages = []
+reapply_starting_stages_on_login = false
+
+[client]
+show_inventory_button = true
+
+[enforcement]
+show_creative_bypass_popup = false
+
+# JEI plugin reloads on every stage sync and can loop the render thread
+# (147 staged items + 114 fluids added forever). Stages still enforce in-world.
+[jei]
+enabled = false

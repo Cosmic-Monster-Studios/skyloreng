@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "All Hands"
+  },
+  "description": {
+    "text": "If you can hear it, you are working. +1 max health, +2% movement speed."
+  },
+  "item_icon": "minecraft:oak_boat",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.02,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 max health, +2% movement speed"
+  },
+  "weight": 100
+}

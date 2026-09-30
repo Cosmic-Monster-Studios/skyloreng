@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Chief Medical"
+  },
+  "description": {
+    "text": "The roster lives. Bandages, pills, and the bag stay free. +2 max health, Unlocks crafting Morphine Syringe."
+  },
+  "item_icon": "marbledsfirstaid:morphine_syringe",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "doctor_morphine_injector",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 max health, Unlocks crafting Morphine Syringe"
+  },
+  "weight": 100
+}

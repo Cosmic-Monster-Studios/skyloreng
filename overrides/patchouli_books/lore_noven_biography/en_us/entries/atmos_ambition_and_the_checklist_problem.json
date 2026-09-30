@@ -1,0 +1,23 @@
+{
+  "name": "Atmos, Ambition, and the Checklist Problem",
+  "icon": "minecraft:compass",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When you finish your life's work at twenty, you need a harder problem. Noven went looking for Atmos: the mass of atmosphere nobody can detect, the treasure rumor, the black-hole rumor, the place missionaries find by accident and famous explorers fail to find on purpose. He found it. He stayed. Fame was never the point."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The point was a frontier that could not be scheduled into a mixer. On Atmos he remains what he was on Main Asset: impatient, exacting, fond of advancements, allergic to being unrecognized. He will ask if you know who he is. You should. He will reject orange juice. Bring tangerine. This is not a metaphor. This is beverage compliance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "His gift to visitors who prove they can carry inconvenience is the Block of Massive Mass. It slows you. That is the joke and the lesson. If you cannot walk into a meeting while burdened, you are not ready for the meeting. Public Relations did not invent that lesson. We only print it on cards."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After the gift comes access: engineers' goggles that show when a machine is actually working, a metallurgic infuser that turns coal and iron into the beginning of steel, and a floor of spinning and humming things that look like hobbies until they look like rent."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "origins:action_over_time",
+  "interval": 80,
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:apply_effect",
+        "effect": {
+          "effect": "minecraft:regeneration",
+          "duration": 60,
+          "amplifier": 0,
+          "is_ambient": true,
+          "show_particles": false,
+          "show_icon": false
+        }
+      },
+      {
+        "type": "origins:area_of_effect",
+        "radius": 5,
+        "bientity_action": {
+          "type": "origins:target_action",
+          "action": {
+            "type": "origins:apply_effect",
+            "effect": {
+              "effect": "minecraft:regeneration",
+              "duration": 50,
+              "amplifier": 0,
+              "is_ambient": true,
+              "show_particles": false,
+              "show_icon": false
+            }
+          }
+        }
+      }
+    ]
+  },
+  "name": "Spore Chorus",
+  "description": "A pale weather follows you. Nearby living things knit faster. This is not charity. This is how Enoki stay a we instead of a me."
+}

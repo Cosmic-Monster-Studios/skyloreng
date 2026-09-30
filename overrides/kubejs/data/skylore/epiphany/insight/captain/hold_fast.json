@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Hold Fast"
+  },
+  "description": {
+    "text": "Do not give ground. +1 max health."
+  },
+  "item_icon": "minecraft:chain",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 max health"
+  },
+  "weight": 100
+}

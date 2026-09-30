@@ -1,0 +1,36 @@
+{
+  "id": "skylore:geologist_28",
+  "title": "Strike Plate",
+  "positionX": 450,
+  "positionY": 200,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/iron_ore.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_28/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.06,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_28/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_27",
+    "skylore:geologist_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Wind Reading"
+  },
+  "description": {
+    "text": "The column holds you. -8% gravity."
+  },
+  "item_icon": "minecraft:feather",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "amount": -0.08,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "-8% gravity"
+  },
+  "weight": 100
+}

@@ -1,0 +1,14 @@
+{
+  "id": "skylore:act_i",
+  "title": "Act I: Stranded on Atmos",
+  "order": 0,
+  "icon": {
+    "item": "minecraft:compass",
+    "glyph": "rocket"
+  },
+  "theme": "paper_scroll",
+  "intro": {
+    "image": "skylore:textures/gui/intro/placeholder.png",
+ "body": "# Act I: Stranded on Atmos\n## Crash record\n{#C4A35A}You hit Atmos.{/#}\n\nCamp, eat, then fly a Tier 1 rocket to Ignis - the Nether. Portals stay locked."
+  }
+}

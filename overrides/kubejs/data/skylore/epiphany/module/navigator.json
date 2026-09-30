@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Navigator"
+  },
+  "description": {
+    "text": "Charts and routes. Night eyes, water miles, and a quiet camp."
+  },
+  "item_icon": "minecraft:compass",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "minecraft:compass",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft a compass."
+  },
+  "insights": [
+    {
+      "id": "skylore:navigator/charted_route",
+      "depth": 0
+    },
+    {
+      "id": "skylore:navigator/bearing_fix",
+      "depth": 1
+    },
+    {
+      "id": "skylore:navigator/pace_count",
+      "depth": 2
+    },
+    {
+      "id": "skylore:navigator/waypoint_instinct",
+      "depth": 3
+    },
+    {
+      "id": "skylore:navigator/pathfinder",
+      "depth": 4
+    },
+    {
+      "id": "skylore:navigator/mile_marker",
+      "depth": 5
+    },
+    {
+      "id": "skylore:navigator/cartographer",
+      "depth": 6
+    },
+    {
+      "id": "skylore:navigator/cache_mark",
+      "depth": 1
+    },
+    {
+      "id": "skylore:navigator/salvager",
+      "depth": 2
+    },
+    {
+      "id": "skylore:navigator/lucky_find",
+      "depth": 3
+    },
+    {
+      "id": "skylore:navigator/treasure_nose",
+      "depth": 4
+    },
+    {
+      "id": "skylore:navigator/double_cache",
+      "depth": 5
+    },
+    {
+      "id": "skylore:navigator/explorer",
+      "depth": 6
+    },
+    {
+      "id": "skylore:navigator/silent_camp",
+      "depth": 1
+    },
+    {
+      "id": "skylore:navigator/quiet_step",
+      "depth": 2
+    },
+    {
+      "id": "skylore:navigator/ghost_path",
+      "depth": 3
+    },
+    {
+      "id": "skylore:navigator/night_march",
+      "depth": 4
+    },
+    {
+      "id": "skylore:navigator/low_profile",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

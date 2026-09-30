@@ -1,0 +1,30 @@
+{
+  "id": "skylore:botanist_11",
+  "title": "Spore Jar",
+  "positionX": -476,
+  "positionY": -423,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/brown_mushroom.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_11/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_9",
+    "skylore:botanist_12",
+    "skylore:botanist_34"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Gazetteer of Atmos",
+  "landing_text": "Atmos: a wad of weather pretending to be a world. Undetectable. Fast. Full of cattle that think they are people. You are the newest cow. Try to enjoy the view.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_green.png",
+  "model": "patchouli:book_green",
+  "show_progress": false
+}

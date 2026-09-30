@@ -1,0 +1,19 @@
+{
+  "name": "Protein Line",
+  "icon": "butchery:butchers_apron_chestplate",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hang, drain, cut, then cook. Skinning knife. Cleaver. Butcher table. Meat grinder. Sausages. Blood grates. Apron. Sponge and rag. Wear the apron. Protein stains do not wash out of Academy coats. Clean station, faster station. The next carcass does not care that you were tired. Chef Aurelio: Tastes like yesterday's cow if you skip the cook. The farm restocks the joke. Cook."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We will taste again tomorrow. Skin carefully. Infection from carcasses is an accident waiting for bare hands. We are not interested in that signature on anyone's tongue. Saturation is the quiet half of hunger. Build meals that leave you ready to fence an edge, not just full enough to nap into night spawns. Night gets meaner over time. Moons invent events. Feed the watch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hand them a torch with the bowl. That is not mixed messaging. That is Atmos. Hopper chests are employees that do not ask for tangerine juice. Promote them."
+    }
+  ]
+}

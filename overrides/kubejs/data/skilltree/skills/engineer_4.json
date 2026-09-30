@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_4",
+  "title": "Spare Bolt",
+  "positionX": 0,
+  "positionY": -149,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_nugget.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.06,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_3",
+    "skylore:engineer_5"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

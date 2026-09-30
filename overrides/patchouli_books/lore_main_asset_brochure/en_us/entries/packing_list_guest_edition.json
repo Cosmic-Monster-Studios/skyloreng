@@ -1,0 +1,27 @@
+{
+  "name": "Packing List - Guest Edition",
+  "icon": "minecraft:leather_chestplate",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bring linen. Bring patience. Bring a swimsuit that photographs well in cyan light and does not argue with chrome. Mandatory suggestions from the Tourism Bureau, laminated and slipped into every welcome folder: - Dye leather armor cyan before you claim to represent the brand."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cyan leather is the uniform of people who know whose office they are walking into and who intend to walk out with a deal. - Seeds, a crusher access plan, and a working path to bio-fuel. Paradise runs on grown fuel now. Your suitcase should admit that fact. - Soft shoes for sand."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hard boots for the foundry wing tours, which are bookable separately and include ear protection that still lets you hear the sales pitch. - A lead, if you insist on befriending horses near the mixers. Fences help too. Atmosphere is not the same as a free rodeo, and Security is tired of explaining the difference."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "- Tangerine juice if you expect to impress executives who reject orange juice on principle and will say so out loud. Leave your fossil habits at immigration. Leave your pale factory complexion if you can afford the tan package."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Leave room in your luggage for a postcard stack: one day someone you love will hold Main Asset in their hands and wonder when they get to see the real thing. We wonder with them. We also sell the stamps."
+    }
+  ]
+}

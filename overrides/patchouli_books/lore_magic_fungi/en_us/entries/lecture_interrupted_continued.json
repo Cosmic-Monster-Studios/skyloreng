@@ -1,0 +1,15 @@
+{
+  "name": "Lecture Interrupted, Continued",
+  "icon": "minecraft:lectern",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I tried again to finish the lecture on why Enoki trust magic. A Fortis arrived with a list. An Enoki arrived with a bowl. A Teknari arrived with a memo about crop yields for clean fuel. A Beryl arrived with a holy misquote. An Automaton asked for the driest room. A Laevis crossed out my glow-berry slide. A Tenebris laughed once from the unlit back row and left."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The lecture became dinner again. Dinner remains the correct pedagogical technology on a farm that restocks everything except your decision to be plural. Magic that feeds a square outranks magic that empties one. Stoves outrank open flame for mycelium peoples. Beds outrank beacons. Gloves outrank bravado in mines and temples alike."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "What I Will Not Print",
+  "icon": "minecraft:dragon_egg",
+  "category": "patchouli:lore_dragon_and_stomach",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I will not print the ending mechanics as a walkthrough. I will print the doors: eye of ender, nether star from the Wither, dragon egg from the Spirit. Machines and a way off the island before you claim you are ready to choose. Waystones for islands you actually use. Tempads for rooms you named on blocks you trust - not for Ignis. The Crossroads is a stance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stances have costs that outlive the fight animation."
+    }
+  ]
+}

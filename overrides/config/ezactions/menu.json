@@ -1,0 +1,421 @@
+[
+  {
+    "id": "skylore_map",
+    "title": "Map",
+    "note": "FTB Chunks map",
+    "icon": "minecraft:filled_map",
+    "locked": true,
+    "action": {
+      "type": "KEY",
+      "name": "key.ftbchunks.map",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "skylore_skill_tree",
+    "title": "Skill Tree",
+    "note": "Passive Skill Tree",
+    "icon": "minecraft:experience_bottle",
+    "locked": true,
+    "action": {
+      "type": "KEY",
+      "name": "key.display_skill_tree",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "skylore_gear",
+    "title": "Gear",
+    "note": "Tools and terminals",
+    "icon": "minecraft:chest",
+    "hideFromMainRadial": false,
+    "bundleKeybindEnabled": false,
+    "locked": true,
+    "children": [
+      {
+        "id": "skylore_tempad",
+        "title": "Tempad",
+        "note": "Saved locations",
+        "icon": "tempad:tempad",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.tempad.shortcut",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_mek_tweaker",
+        "title": "Mek Tweaker",
+        "note": "Mekanism module tweaker",
+        "icon": "mekanism:configurator",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.mekanism.module_tweaker",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_cyber_eyes",
+        "title": "Cyber Eyes",
+        "note": "Cyberware HUD / implant menu",
+        "icon": "cyber_ware_port:cybereyes",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.cyber_ware_port.menu",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_radio",
+        "title": "Radio",
+        "note": "Ad Astra radio",
+        "icon": "minecraft:note_block",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ad_astra.open_radio",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_ae2_wireless",
+        "title": "AE2 Wireless",
+        "note": "Wireless terminal",
+        "icon": "ae2:wireless_terminal",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ae2.wireless_terminal",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_guideme",
+        "title": "GuideME",
+        "note": "AE2 guide",
+        "icon": "ae2:guide",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.guideme.guide",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      }
+    ]
+  },
+  {
+    "id": "skylore_world",
+    "title": "World",
+    "note": "Teams and claims",
+    "icon": "minecraft:compass",
+    "hideFromMainRadial": false,
+    "bundleKeybindEnabled": false,
+    "locked": true,
+    "children": [
+      {
+        "id": "skylore_teams",
+        "title": "Teams",
+        "note": "FTB Teams",
+        "icon": "minecraft:player_head",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ftbteams.open_gui",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_claims",
+        "title": "Claims",
+        "note": "Chunk claim manager",
+        "icon": "minecraft:oak_fence",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ftbchunks.claim_manager",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_waypoints",
+        "title": "Waypoints",
+        "note": "FTB waypoints",
+        "icon": "minecraft:lodestone",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ftbchunks.waypoint_manager",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      }
+    ]
+  },
+  {
+    "id": "skylore_quests",
+    "title": "Quests",
+    "note": "QuestQueen book",
+    "icon": "minecraft:book",
+    "locked": true,
+    "action": {
+      "type": "KEY",
+      "name": "key.questqueen.open",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  },
+  {
+    "id": "skylore_settings",
+    "title": "Settings",
+    "note": "Client tools and admin",
+    "icon": "minecraft:writable_book",
+    "hideFromMainRadial": false,
+    "bundleKeybindEnabled": false,
+    "locked": true,
+    "children": [
+      {
+        "id": "skylore_muffler",
+        "title": "Sound Muffler",
+        "note": "Extreme Sound Muffler",
+        "icon": "minecraft:note_block",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.open_muffler_gui",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_jade",
+        "title": "Jade Config",
+        "note": "Jade overlay settings",
+        "icon": "minecraft:spyglass",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.jade.config",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_shaders",
+        "title": "Reload Shaders",
+        "note": "Iris shader reload",
+        "icon": "minecraft:glass",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.iris.keybind.reload",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_shader_packs",
+        "title": "Shader Packs",
+        "note": "Iris shader pack list",
+        "icon": "minecraft:spyglass",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.iris.keybind.shaderPackSelection",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_admin",
+        "title": "Admin",
+        "note": "Op helpers and dynamic wheel",
+        "icon": "minecraft:command_block",
+        "hideFromMainRadial": false,
+        "bundleKeybindEnabled": false,
+        "locked": true,
+        "children": [
+          {
+            "id": "skylore_admin_wheel",
+            "title": "Admin Wheel",
+            "note": "Temporary runtime radial (not saved)",
+            "icon": "minecraft:nether_star",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "skylore_admin_radial",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_creative",
+            "title": "Creative",
+            "note": "Requires permission",
+            "icon": "minecraft:grass_block",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "gamemode creative",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_survival",
+            "title": "Survival",
+            "note": "Requires permission",
+            "icon": "minecraft:iron_sword",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "gamemode survival",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_flight_fast",
+            "title": "Flight x5",
+            "note": "Pehkui creative flight scale",
+            "icon": "minecraft:feather",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "scale set pehkui:flight 5 @s",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_flight_reset",
+            "title": "Flight Reset",
+            "note": "Reset pehkui:flight",
+            "icon": "minecraft:barrier",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "scale reset pehkui:flight @s",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_heal",
+            "title": "Clear Effects",
+            "note": "effect clear @s",
+            "icon": "minecraft:milk_bucket",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "effect clear @s",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "skylore_character",
+    "title": "Character",
+    "note": "Origin, profession skills, curios, paraglider",
+    "icon": "origins:orb_of_origin",
+    "hideFromMainRadial": false,
+    "bundleKeybindEnabled": false,
+    "locked": true,
+    "children": [
+      {
+        "id": "skylore_crew_build",
+        "title": "Profession Skills",
+        "note": "Epiphany profession trees",
+        "icon": "minecraft:experience_bottle",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.epiphany.open_ui",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_origin",
+        "title": "Origin",
+        "note": "View origin",
+        "icon": "origins:orb_of_origin",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.origins.view_origin",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_curios",
+        "title": "Curios",
+        "note": "Curios inventory",
+        "icon": "minecraft:golden_apple",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.curios.open.desc",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_advancements",
+        "title": "Advancements",
+        "note": "Vanilla advancements",
+        "icon": "minecraft:grass_block",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.advancements",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_paraglider",
+        "title": "Paraglider",
+        "note": "Paraglider settings",
+        "icon": "minecraft:feather",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.paraglider.paragliderSettings",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      }
+    ]
+  },
+  {
+    "id": "skylore_backpack",
+    "title": "Backpack",
+    "note": "Sophisticated Backpacks",
+    "icon": "sophisticatedbackpacks:backpack",
+    "locked": true,
+    "action": {
+      "type": "KEY",
+      "name": "key.sophisticatedbackpacks.open_backpack",
+      "toggle": false,
+      "mode": "AUTO"
+    }
+  }
+]

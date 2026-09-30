@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"create:encased_fan"
+]
+always_unlocked = []

@@ -1,0 +1,23 @@
+{
+  "enhancedcelestials2defaultlunarevents.notification.blood_moon.rise": "Crimson Mars rises... Distant sounds of the undead can be heard...",
+  "enhancedcelestials2defaultlunarevents.notification.blood_moon.set": "Crimson Mars sets... The undead begin to burn...",
+  "enhancedcelestials2defaultlunarevents.notification.blue_moon.rise": "Azure Glacio rises... You feel lucky!",
+  "enhancedcelestials2defaultlunarevents.notification.blue_moon.set": "Azure Glacio sets... You don't feel lucky anymore...",
+  "enhancedcelestials2defaultlunarevents.notification.harvest_moon.rise": "Harvest Venus rises... Your crops provide a better harvest.",
+  "enhancedcelestials2defaultlunarevents.notification.harvest_moon.set": "Harvest Venus sets...",
+  "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.rise": "Super Crimson Mars rises... Distant sounds of the undead can be heard...",
+  "enhancedcelestials2defaultlunarevents.notification.super_blood_moon.set": "Super Crimson Mars sets... The undead begin to burn...",
+  "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.rise": "Super Azure Glacio rises... You feel very lucky!",
+  "enhancedcelestials2defaultlunarevents.notification.super_blue_moon.set": "Super Azure Glacio sets... You don't feel very lucky anymore...",
+  "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.rise": "Super Harvest Venus rises... Your crops provide an exceptional harvest.",
+  "enhancedcelestials2defaultlunarevents.notification.super_harvest_moon.set": "Super Harvest Venus sets...",
+  "enhancedcelestials2defaultlunarevents.notification.super_moon.rise": "Super Mercury rises... Spawns stir nearby.",
+  "enhancedcelestials2defaultlunarevents.notification.super_moon.set": "Super Mercury sets...",
+  "lunar.event.enhancedcelestials2defaultlunarevents.blood_moon": "Crimson Mars",
+  "lunar.event.enhancedcelestials2defaultlunarevents.blue_moon": "Azure Glacio",
+  "lunar.event.enhancedcelestials2defaultlunarevents.harvest_moon": "Harvest Venus",
+  "lunar.event.enhancedcelestials2defaultlunarevents.super_blood_moon": "Super Crimson Mars",
+  "lunar.event.enhancedcelestials2defaultlunarevents.super_blue_moon": "Super Azure Glacio",
+  "lunar.event.enhancedcelestials2defaultlunarevents.super_harvest_moon": "Super Harvest Venus",
+  "lunar.event.enhancedcelestials2defaultlunarevents.super_moon": "Super Mercury"
+}

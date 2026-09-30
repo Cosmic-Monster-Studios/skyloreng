@@ -1,0 +1,35 @@
+{
+  "id": "skylore:doctor_39",
+  "title": "Field Plate",
+  "positionX": 360,
+  "positionY": -400,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_chestplate.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_39/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_39/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_24"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

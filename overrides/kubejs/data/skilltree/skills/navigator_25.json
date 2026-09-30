@@ -1,0 +1,44 @@
+{
+  "id": "skylore:navigator_25",
+  "title": "Shadow Pathfinder",
+  "positionX": 0,
+  "positionY": 700,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/echo_shard.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "navigator_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.2,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_25/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_25/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.06,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_25/2"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

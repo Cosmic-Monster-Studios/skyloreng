@@ -1,0 +1,15 @@
+{
+  "name": "Ignis",
+  "icon": "ad_astra:mars_ostrum_ore",
+  "category": "patchouli:place",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ignis is the Nether — floating hell-islands, no bedrock ceiling, void between the lava bowls. Vanilla portals do not open. A Tier 1 Ad Astra rocket is the rite of passage. You do not need a space suit.$(br2)Mine ostrum from netherrack on the islands. Do not confuse this world with Cataclysm's Ignis boss in nether fortresses: same name, different apocalypse."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Oil through a fuel refinery is the efficient launch. Camp slurry (coal blocks, lava buckets, and iron) also makes a fuel bucket, but it costs more than a well. Tempad timedoors cannot skip the rocket gate. Blazeborn do not spawn here on first death."
+    }
+  ]
+}

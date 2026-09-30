@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_2",
+  "title": "Socket Fit",
+  "positionX": 0,
+  "positionY": 82,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/hopper.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.06,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_2/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_1",
+    "skylore:engineer_3"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

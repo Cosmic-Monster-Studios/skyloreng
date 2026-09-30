@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_31",
+  "title": "Jig Plate",
+  "positionX": 340,
+  "positionY": 150,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.08,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_30",
+    "skylore:engineer_32"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

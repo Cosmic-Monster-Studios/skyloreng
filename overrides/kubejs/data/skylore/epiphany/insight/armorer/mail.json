@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Mail"
+  },
+  "description": {
+    "text": "Quiet metal. +0.05 knockback resistance."
+  },
+  "item_icon": "minecraft:chain",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.05,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.05 knockback resistance"
+  },
+  "weight": 100
+}

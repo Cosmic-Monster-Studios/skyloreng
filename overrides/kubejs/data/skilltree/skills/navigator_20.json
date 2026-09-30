@@ -1,0 +1,36 @@
+{
+  "id": "skylore:navigator_20",
+  "title": "Low Profile",
+  "positionX": -99,
+  "positionY": 99,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/phantom_membrane.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.12,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_20/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": -0.02,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_20/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_1",
+    "skylore:navigator_21"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

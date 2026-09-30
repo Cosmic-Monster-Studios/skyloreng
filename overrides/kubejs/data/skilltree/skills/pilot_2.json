@@ -1,0 +1,31 @@
+{
+  "id": "skylore:pilot_2",
+  "title": "Soft Landing",
+  "positionX": 0,
+  "positionY": 240,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/feather.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_2/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_1",
+    "skylore:pilot_4",
+    "skylore:pilot_3",
+    "skylore:pilot_14"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

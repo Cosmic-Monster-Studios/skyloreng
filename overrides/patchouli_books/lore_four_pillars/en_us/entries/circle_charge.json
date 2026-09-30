@@ -1,0 +1,11 @@
+{
+  "name": "Circle Charge",
+  "icon": "minecraft:golden_apple",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Repeat: Fire passion, Earth diversity, Water exploration, Wind fellowship. Gene-forged, nearly lost, still inviting the stranger to sit. About two metres. Heavy. Clumsy. Kind on purpose. If this book is overdue, return it anyway. The Circle prefers late readers to lonely ones."
+    }
+  ]
+}

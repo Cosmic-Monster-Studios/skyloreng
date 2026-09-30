@@ -1,0 +1,10 @@
+[items]
+locked = [
+	"immersive_aircraft:hull",
+	"immersive_aircraft:hull_reinforcement",
+	"immersive_aircraft:enhanced_propeller",
+	"immersive_aircraft:steel_boiler",
+	"immersive_aircraft:eco_engine",
+	"immersive_aircraft:nether_engine"
+]
+always_unlocked = []

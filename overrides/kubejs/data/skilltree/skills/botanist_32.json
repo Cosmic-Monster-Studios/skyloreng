@@ -1,0 +1,35 @@
+{
+  "id": "skylore:botanist_32",
+  "title": "Myco Thread",
+  "positionX": -335,
+  "positionY": -189,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/brown_mushroom.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_32/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_32/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_9"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "skylore:navigator_30",
+  "title": "Whisper Trail",
+  "positionX": 425,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/black_dye.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.1,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_30/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

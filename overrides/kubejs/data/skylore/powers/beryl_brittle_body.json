@@ -1,0 +1,9 @@
+{
+  "type": "origins:modify_damage_taken",
+  "modifier": {
+    "operation": "multiply_total",
+    "value": 0.2
+  },
+  "name": "Brittle Lattice",
+  "description": "Crystal remembers every insult. You take more of every hit. The missionaries called this 'a test.' The missionaries were not crystal."
+}

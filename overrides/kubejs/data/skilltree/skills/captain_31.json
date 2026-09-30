@@ -1,0 +1,28 @@
+{
+  "id": "skylore:captain_31",
+  "title": "Prize Law",
+  "positionX": -1000,
+  "positionY": -180,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/writable_book.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.4,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_31/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

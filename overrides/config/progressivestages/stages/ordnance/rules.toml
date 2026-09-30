@@ -1,0 +1,8 @@
+[items]
+locked = [
+	"createbigcannons:autocannon_cartridge",
+	"createbigcannons:ap_autocannon_round",
+	"createbigcannons:bronze_ingot",
+	"createbigcannons:cannon_crafting_wand"
+]
+always_unlocked = []

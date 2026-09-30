@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Weight Belt"
+  },
+  "description": {
+    "text": "Weight where it belongs. +1 armor."
+  },
+  "item_icon": "minecraft:iron_leggings",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 armor"
+  },
+  "weight": 100
+}

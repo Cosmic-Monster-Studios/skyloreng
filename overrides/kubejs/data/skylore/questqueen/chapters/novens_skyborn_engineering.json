@@ -1,0 +1,1061 @@
+{
+  "id": "skylore:novens_skyborn_engineering",
+  "title": "Noven's Engineering",
+  "order": 102,
+  "icon": {
+    "item": "create:large_cogwheel"
+  },
+  "theme": "ember_forge",
+  "grid_width": 15,
+  "grid_height": 7,
+  "tiles": [
+    {
+      "id": "meet_noven",
+      "title": "Meet Noven",
+      "description": "Noven is the Teknari executive who runs Create and Mekanism on this island. Take the wrench and goggles - goggles show when a machine is actually working.",
+      "icon": {
+        "item": "create:wrench"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:wrench",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "create:goggles",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_andesite_alloy",
+      "title": "Craft Andesite Alloy",
+      "description": "Craft Andesite Alloy from andesite and iron nuggets. Every spinning machine in this chapter starts with it.",
+      "icon": {
+        "item": "create:andesite_alloy"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:andesite_alloy",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:andesite_alloy",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "place_a_water_wheel",
+      "title": "Place a Water Wheel",
+      "description": "Place a Water Wheel against flowing water. Wear the goggles - green SU means you have power.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:shaft",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "create:cogwheel",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "place_a_water_wheel_or_water_wheel",
+      "title": "Water Wheel",
+      "description": "A water wheel is the humblest engine in Create and the one you will miss when the river freezes.\n\nSmall wheel for shallow water, large wheel for a proper drop. Either is fine - what matters is that the shaft spins.",
+      "icon": {
+        "item": "create:water_wheel"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:water_wheel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "place_a_water_wheel_or_large_water_wheel",
+      "title": "Large Water Wheel",
+      "description": "The large wheel is the same idea with more torque and considerably more wood.\n\nIf your machines stall under load, you do not need a better machine. You need a bigger wheel.",
+      "icon": {
+        "item": "create:large_water_wheel"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:large_water_wheel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "build_a_windmill",
+      "title": "Build a Windmill",
+      "description": "Craft a Windmill Bearing and at least eight sails, then point the bearing into the wind. Atmos has plenty of it.",
+      "icon": {
+        "item": "create:windmill_bearing"
+      },
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:windmill_bearing",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "create:white_sail",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:white_sail",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_shafts_and_cogs",
+      "title": "Craft Shafts and Cogs",
+      "description": "Craft shafts, cogs, large cogs, and gearboxes, then connect them to your wheel. Shafts carry spin; cogs change speed and torque.",
+      "icon": {
+        "item": "create:shaft"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:shaft",
+          "count": 16
+        },
+        {
+          "type": "obtain",
+          "item": "create:cogwheel",
+          "count": 8
+        },
+        {
+          "type": "obtain",
+          "item": "create:large_cogwheel",
+          "count": 4
+        },
+        {
+          "type": "obtain",
+          "item": "create:gearbox",
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "gate_encased_fan",
+      "title": "GATE - Encased Fan",
+      "description": "Now craftable: Encased Fan.\n\nThe Encased Fan uses shaft power to blow air. Bulk smelting, bulk washing, bulk haunting - every processing chain in Create starts with one of these pointed the right way.\n\nPoint it at a campfire to cook, at water to wash, at soul fire if you want to be interesting.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:encased_fan",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "create_kinetic"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Encased Fan"
+        }
+      ]
+    },
+    {
+      "id": "craft_an_encased_fan",
+      "title": "Craft an Encased Fan",
+      "description": "Put the Encased Fan on a spinning shaft. Use it to wash items, speed up smelting, or dry wet stacks.",
+      "icon": {
+        "item": "create:encased_fan"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:encased_fan",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "gate_kinetic_processing",
+      "title": "GATE - Kinetic Processing",
+      "description": "Now craftable: Millstone, Mechanical Press, Mechanical Mixer, Mechanical Saw, Mechanical Drill.\n\nFive machines, one job: turn raw material into usable parts without you standing there. The Press makes sheets, the Mixer makes alloys, the Saw cuts wood into planks faster than any axe.\n\nBuild the Press first. Most of Noven's catalogue assumes you have one.",
+      "icon": {
+        "item": "mekanism:industrial_alarm"
+      },
+      "pos": {
+        "x": 6,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:millstone",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "create_process"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Kinetic Processing"
+        }
+      ],
+      "scrolls": [
+        "skylore:novens_skyborn_engineering_gate_kinetic_processing"
+      ]
+    },
+    {
+      "id": "craft_a_millstone",
+      "title": "Craft a Millstone",
+      "description": "Place a Millstone on a shaft and drop wheat, ore, or bones in the top. Flour, crushed ore, or bonemeal come out the bottom.",
+      "icon": {
+        "item": "create:millstone"
+      },
+      "pos": {
+        "x": 7,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:millstone",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_press",
+      "title": "Craft a Mechanical Press",
+      "description": "Park a Mechanical Press above a Depot or Basin and press ingots into sheets. Iron sheets replace a lot of early wood parts.",
+      "icon": {
+        "item": "create:mechanical_press"
+      },
+      "pos": {
+        "x": 7,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_press",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "create:iron_sheet",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:iron_sheet",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_mixer",
+      "title": "Craft a Mechanical Mixer",
+      "description": "Put a Basin on the ground, a Mixer above it, and a Blaze Burner underneath when the recipe needs heat. Copper and zinc become brass, which Noven uses for every smart machine.",
+      "icon": {
+        "item": "create:mechanical_mixer"
+      },
+      "pos": {
+        "x": 7,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_mixer",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "create:basin",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "create:blaze_burner",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_saw",
+      "title": "Craft a Mechanical Saw",
+      "description": "Put a Mechanical Saw on a shaft and feed it logs. It cuts faster than an axe - replant if you want more trees.",
+      "icon": {
+        "item": "create:mechanical_saw"
+      },
+      "pos": {
+        "x": 7,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_saw",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_drill",
+      "title": "Craft a Mechanical Drill",
+      "description": "Put a Mechanical Drill on a shaft and point it at stone. Do not drill through the underside of your only island.",
+      "icon": {
+        "item": "create:mechanical_drill"
+      },
+      "pos": {
+        "x": 7,
+        "y": 6
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_drill",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "gate_kinetic_logistics",
+      "title": "GATE - Kinetic Logistics",
+      "description": "Now craftable: Belt, Depot, Funnels, Chutes, Tunnels.\n\nBelts and funnels move items between machines so you stop carrying every stack by hand. A factory only you can feed is not a factory.\n\nThe Academy calls this logistics. Noven calls it delegation.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:belt_connector",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "create_logistics"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Kinetic Logistics"
+        }
+      ]
+    },
+    {
+      "id": "craft_belt_connectors",
+      "title": "Craft Belt Connectors",
+      "description": "Craft Belt Connectors from Andesite Alloy and dried kelp, then right-click two shafts. Items ride the belt.",
+      "icon": {
+        "item": "create:belt_connector"
+      },
+      "pos": {
+        "x": 9,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:belt_connector",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:belt_connector",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "craft_a_depot",
+      "title": "Craft a Depot",
+      "description": "A Depot holds one item for a press, saw, or arm. Keep it level or the item slides off.",
+      "icon": {
+        "item": "create:depot"
+      },
+      "pos": {
+        "x": 9,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:depot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "craft_an_andesite_funnel",
+      "title": "Craft an Andesite Funnel",
+      "description": "Put an Andesite Funnel on a chest or belt. Add a filter if cobble keeps touring the factory.",
+      "icon": {
+        "item": "create:andesite_funnel"
+      },
+      "pos": {
+        "x": 9,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:andesite_funnel",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "gate_assembly",
+      "title": "GATE - Assembly",
+      "description": "Now craftable: Mechanical Crafter, Mechanical Arm, Rotation Speed Controller, Deployer, Sequenced Gearshift.\n\nThe Mechanical Crafter is a crafting table that runs on rotation. The Arm and Deployer let a machine place and use items for you.\n\nThis is where the factory stops needing you in the room.",
+      "icon": {
+        "glyph": "book"
+      },
+      "pos": {
+        "x": 10,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_crafter",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "create_assemble"
+        },
+        {
+          "type": "stage",
+          "stage": "teknari_engineering"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Assembly"
+        }
+      ],
+      "scrolls": [
+        "skylore:novens_skyborn_engineering_gate_assembly"
+      ]
+    },
+    {
+      "id": "craft_electron_tubes_and_brass_casin",
+      "title": "Craft Electron Tubes and Brass Casing",
+      "description": "Craft Electron Tubes from rose quartz and iron sheets, and Brass Casing from brass and stripped logs. Smart Create machines need both.",
+      "icon": {
+        "item": "create:electron_tube"
+      },
+      "pos": {
+        "x": 11,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:electron_tube",
+          "count": 8
+        },
+        {
+          "type": "obtain",
+          "item": "create:brass_casing",
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "id": "craft_mechanical_crafters",
+      "title": "Craft Mechanical Crafters",
+      "description": "Arrange Mechanical Crafters in the same grid as the recipe and feed them from a belt. They craft while you are away.",
+      "icon": {
+        "item": "create:mechanical_crafter"
+      },
+      "pos": {
+        "x": 12,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_crafter",
+          "count": 5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_a_mechanical_arm",
+      "title": "Craft a Mechanical Arm",
+      "description": "Set a Mechanical Arm with an input depot and an output depot. It moves items between them.",
+      "icon": {
+        "item": "create:mechanical_arm"
+      },
+      "pos": {
+        "x": 12,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:mechanical_arm",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_a_rotation_speed_controller",
+      "title": "Craft a Rotation Speed Controller",
+      "description": "Place a Rotation Speed Controller on brass casing and scroll the speed. If the stress bar goes red, add more power.",
+      "icon": {
+        "item": "create:rotation_speed_controller"
+      },
+      "pos": {
+        "x": 12,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:rotation_speed_controller",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:speedometer",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "create:stressometer",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "id": "gate_sky_rails",
+      "title": "GATE - Sky Rails",
+      "description": "Now craftable: Train Station, Train Controls, Schedule, Signals.\n\nTrain track, stations and controls let you haul cargo between islands instead of shuttling it by hand. Signals stop two trains from sharing a line the hard way.\n\nLay the track before you need it. Retro-fitting a rail line through a working factory is a special kind of misery.",
+      "icon": {
+        "item": "create:track_station"
+      },
+      "pos": {
+        "x": 13,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:track_station",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "create_transit"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Sky Rails"
+        }
+      ]
+    },
+    {
+      "id": "build_a_train",
+      "title": "Build a Train",
+      "description": "Place a Train Station on track, put Controls on a glued contraption, and keep a Schedule in your pocket. That is how you ride between islands.",
+      "icon": {
+        "glyph": "chest"
+      },
+      "pos": {
+        "x": 14,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:track_station",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "create:track",
+          "count": 32
+        },
+        {
+          "type": "obtain",
+          "item": "create:controls",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "create:track",
+          "count": 64
+        },
+        {
+          "type": "item",
+          "item": "create:schedule",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    },
+    {
+      "id": "craft_a_fluid_hatch",
+      "title": "Craft a Fluid Hatch",
+      "description": "Create: Dragons Plus adds a hatch that opens tanks to pipes and hoses. Useful once water starts moving.",
+      "icon": {
+        "item": "create_dragons_plus:fluid_hatch"
+      },
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create_dragons_plus:fluid_hatch",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_a_fragile_fluid_tank",
+      "title": "Craft a Fragile Fluid Tank",
+      "description": "A lighter tank that breaks when it should. Good for cheap early storage.",
+      "icon": {
+        "item": "create_dragons_plus:fragile_fluid_tank"
+      },
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create_dragons_plus:fragile_fluid_tank",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "meet_noven",
+      "to": "craft_andesite_alloy",
+      "gate": "and"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "place_a_water_wheel_or_water_wheel",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel_or_water_wheel",
+      "to": "place_a_water_wheel",
+      "gate": "or"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "place_a_water_wheel_or_large_water_wheel",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel_or_large_water_wheel",
+      "to": "place_a_water_wheel",
+      "gate": "or"
+    },
+    {
+      "from": "craft_andesite_alloy",
+      "to": "build_a_windmill",
+      "gate": "and"
+    },
+    {
+      "from": "place_a_water_wheel",
+      "to": "craft_shafts_and_cogs",
+      "gate": "and"
+    },
+    {
+      "from": "build_a_windmill",
+      "to": "craft_shafts_and_cogs",
+      "gate": "and"
+    },
+    {
+      "from": "craft_shafts_and_cogs",
+      "to": "gate_encased_fan",
+      "gate": "and"
+    },
+    {
+      "from": "gate_encased_fan",
+      "to": "craft_an_encased_fan",
+      "gate": "and"
+    },
+    {
+      "from": "craft_shafts_and_cogs",
+      "to": "gate_kinetic_processing",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_processing",
+      "to": "craft_a_millstone",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_processing",
+      "to": "craft_a_mechanical_press",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_processing",
+      "to": "craft_a_mechanical_mixer",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_processing",
+      "to": "craft_a_mechanical_saw",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_processing",
+      "to": "craft_a_mechanical_drill",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_millstone",
+      "to": "gate_kinetic_logistics",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_mechanical_press",
+      "to": "gate_kinetic_logistics",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_mechanical_mixer",
+      "to": "gate_kinetic_logistics",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_logistics",
+      "to": "craft_belt_connectors",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_logistics",
+      "to": "craft_a_depot",
+      "gate": "and"
+    },
+    {
+      "from": "gate_kinetic_logistics",
+      "to": "craft_an_andesite_funnel",
+      "gate": "and"
+    },
+    {
+      "from": "craft_belt_connectors",
+      "to": "gate_assembly",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_depot",
+      "to": "gate_assembly",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_andesite_funnel",
+      "to": "gate_assembly",
+      "gate": "and"
+    },
+    {
+      "from": "gate_assembly",
+      "to": "craft_electron_tubes_and_brass_casin",
+      "gate": "and"
+    },
+    {
+      "from": "craft_electron_tubes_and_brass_casin",
+      "to": "craft_mechanical_crafters",
+      "gate": "and"
+    },
+    {
+      "from": "craft_electron_tubes_and_brass_casin",
+      "to": "craft_a_mechanical_arm",
+      "gate": "and"
+    },
+    {
+      "from": "craft_electron_tubes_and_brass_casin",
+      "to": "craft_a_rotation_speed_controller",
+      "gate": "and"
+    },
+    {
+      "from": "craft_mechanical_crafters",
+      "to": "gate_sky_rails",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_mechanical_arm",
+      "to": "gate_sky_rails",
+      "gate": "and"
+    },
+    {
+      "from": "gate_sky_rails",
+      "to": "build_a_train",
+      "gate": "and"
+    },
+    {
+      "from": "craft_shafts_and_cogs",
+      "to": "craft_a_fluid_hatch",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_fluid_hatch",
+      "to": "craft_a_fragile_fluid_tank",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_ii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "create_kinetic"
+      }
+    ]
+  }
+}

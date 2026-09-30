@@ -1,0 +1,19 @@
+{
+  "name": "Closing Note from an Unsigned Desk",
+  "icon": "minecraft:paper",
+  "category": "patchouli:lore_create_primer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Noven did not sign this annex. Legal advised against a signature that implies warranty. QA advised against shipping without tangerine juice. Marketing advised against admitting hand cranks exist."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The machines still want a hand crank, a water wheel in flowing water with green stress in the goggles, andesite alloy, a wrench, a blaze burner under a basin, a mechanical press, placards on chests, a clipboard that survives falls, and nixie tubes that tell the truth. If the drones never come, at least the shaft can turn. Green is good. Crank until the waterfall arrives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then crank once more out of spite, stop, and let the wheel work while you sleep in a bed you set, fences on the rim, because nights get meaner and factories without labels become graves with gears. Unsigned. Unapologetic. Still spinning."
+    }
+  ]
+}

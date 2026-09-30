@@ -1,0 +1,15 @@
+{
+  "name": "Path Spoken Softly - Crop",
+  "icon": "minecraft:glow_berries",
+  "category": "patchouli:lore_dragon_and_stomach",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "With the crop: the berries look like endless light, and the story you tell yourself gets edited. Collect glow berries before you choose - sixteen to hear the fork, sixty-four if you walk the berry road. They grow in dark places, light their corners, fill hunger, and take to pots. Laevis live on them. That is not an advertisement. That is ecology with a ledger."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Archaic Earth Spirit on that road wears an aura that drains you. Eating berries only slows the drain. Do not confuse slowing with winning. Do not confuse winning with understanding."
+    }
+  ]
+}

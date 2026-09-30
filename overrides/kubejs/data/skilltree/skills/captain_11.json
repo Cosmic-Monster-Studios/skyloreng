@@ -1,0 +1,37 @@
+{
+  "id": "skylore:captain_11",
+  "title": "Ironclad Deck",
+  "positionX": -310,
+  "positionY": -160,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/iron_block.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.5,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_11/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_11/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_10",
+    "skylore:captain_20",
+    "skylore:captain_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

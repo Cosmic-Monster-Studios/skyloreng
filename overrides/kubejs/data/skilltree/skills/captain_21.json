@@ -1,0 +1,38 @@
+{
+  "id": "skylore:captain_21",
+  "title": "Crew Rally",
+  "positionX": 620,
+  "positionY": -160,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/block/beacon.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_21/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/captain_21/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_20",
+    "skylore:captain_19",
+    "skylore:captain_24",
+    "skylore:captain_38"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

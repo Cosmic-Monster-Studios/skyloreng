@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_19",
+  "title": "Survey Span",
+  "positionX": -160,
+  "positionY": -128,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/compass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_19/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_18",
+    "skylore:engineer_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Guest FAQ - Briefly",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Is the water safe? Yes. Is the sun intentional? Yes. Are the chickens unionized? Do not ask at the front desk. Can I buy a timeshare? Dale Cromwell Jr. will find you before you finish the question. Read the fine print. The fine print has fine print. Can I visit the Enoki colony without a reservation? You can try."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They will feed you anyway and then gently suggest you book next time, because \"we\" prefer schedules the way gardens prefer rain. Is Main Asset the future? The Tourism Bureau is not authorized to discuss sequel worlds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We are authorized to say that if you ever stand on this sand, you will understand why engineers invent excuses to return, and why pale foundry workers send postcards that never quite dry. Pack cyan. Pack seeds. Pack the patience to crush crops into fuel. We will be here, equator-bound, when you arrive."
+    }
+  ]
+}

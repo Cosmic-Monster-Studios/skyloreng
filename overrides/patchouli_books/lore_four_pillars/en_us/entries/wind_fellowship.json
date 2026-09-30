@@ -1,0 +1,15 @@
+{
+  "name": "Wind - Fellowship",
+  "icon": "minecraft:white_banner",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fellowship is the pillar that turns a crash into a village. Sleep in a bed so camp holds. Fence the edge so wind does not erase a night's work. Share soup even when the Enoki did the cooking and you only brought the awkward gratitude of someone who breaks teacups. Wind fellowship means Local 88 sitting beside Academy cadets beside coin miners whose drones never came."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It means writing the keypad code down so the next person does not invent a siege. We are about two metres and heavy. We still make room on the bench. That is Wind."
+    }
+  ]
+}

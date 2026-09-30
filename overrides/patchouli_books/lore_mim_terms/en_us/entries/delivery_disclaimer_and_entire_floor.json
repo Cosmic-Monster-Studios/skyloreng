@@ -1,0 +1,23 @@
+{
+  "name": "Delivery Disclaimer and Entire Floor",
+  "icon": "minecraft:paper",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nothing in these terms guarantees that a drone will locate Atmos, that childhood coins will convert to bronze, that the implant will stop humming when the warehouse gives up, or that tangerine juice will arrive when orange was poured."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The floor still wants, in order of fewer excuses: a forge hammer, bronze plates, a coke oven, a bronze boiler and steam through hatches, a bronze macerator or compressor, copper cable rather than the other cables, an LV steam turbine or diesel generator, an electric macerator, and an assembler. Sign below if you like ceremonies. Or do not."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The implant already knows where you are to the millimeter. The drones still cannot find the room. Dig anyway. Hammer anyway. Cable anyway. Continuity of Employment is not a joke Local 88 tells for free - it is a clause you will live whether you initial it or not."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Meta Industries Legal thanks you for your attention and declines responsibility for hunger, moon events, scaling nights, and any artist who paints the empty sky as romance. The empty sky is logistics. The floor is what remains."
+    }
+  ]
+}

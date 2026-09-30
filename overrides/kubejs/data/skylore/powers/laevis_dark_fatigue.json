@@ -1,0 +1,56 @@
+{
+  "type": "origins:multiple",
+  "small": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 3,
+    "duration_per_stack": 40,
+    "tick_rate": 20,
+    "effect": {
+      "effect": "minecraft:slowness",
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": true
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:and",
+          "inverted": true,
+          "conditions": [
+            { "type": "origins:daytime" }
+          ]
+        },
+        {
+          "type": "origins:brightness",
+          "comparison": "<=",
+          "compare_to": 0.2
+        }
+      ]
+    }
+  },
+  "frail": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.25
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:daytime",
+          "inverted": true
+        },
+        {
+          "type": "origins:brightness",
+          "comparison": "<=",
+          "compare_to": 0.25
+        }
+      ]
+    }
+  },
+  "name": "Nocturnal Ebb",
+  "description": "Night folds you. You do not vanish; you become a quieter argument. Eat glow berries if you must. Remember who planted the recipe."
+}

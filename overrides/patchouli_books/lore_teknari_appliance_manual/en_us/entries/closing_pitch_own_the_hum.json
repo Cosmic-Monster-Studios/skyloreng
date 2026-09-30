@@ -1,0 +1,19 @@
+{
+  "name": "Closing Pitch - Own the Hum",
+  "icon": "minecraft:glowstone",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Teknari Heavy Industry does not sell noise. We sell the hum of a life that intends to continue. Infuse. Case. Enrich. Crush. Smelt. Compress. Factory your repetitions. Mine with filters. Power with heat, solar, and high wind. Cable with intention. Charge on the pad like someone who plans to see tomorrow's advancement list."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If this binder washed up on a strange sky-island beside a pale engineer who asks for tangerine juice, you are in the right mythology. Build the floor. Wear cyan if you want the brand to recognize you. Grow crops for bio-fuel if Enoki eyes are watching. Keep an energy cube for the miner nights. Modern miracles. Mid-century manners."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For the Good of all Teknari - and for any stranded astronaut clever enough to read a manual before inventing a superstition."
+    }
+  ]
+}

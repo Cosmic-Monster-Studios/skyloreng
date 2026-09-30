@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_30",
+  "title": "Caliper Set",
+  "positionX": 250,
+  "positionY": 100,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/spyglass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.4,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_30/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_17",
+    "skylore:engineer_31"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

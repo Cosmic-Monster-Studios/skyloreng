@@ -1,0 +1,19 @@
+{
+  "name": "Pots Over Chests",
+  "icon": "botanypots:terracotta_botany_pot",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Terracotta botany pot: soil and seed in, harvest the top. Hopper pots over a chest dump crops so you stop harvesting by hand. The chest is the employee that does not ask for tangerine juice. Rich soil from compost speeds pots and fields when island dirt runs thin. Grow oak in a hopper pot until you have sixty-four logs. The pot is not finite. The island trees are."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Finite canopy is a soft problem with a quiet solution. Glow berries grow in the dark and in pots. They light their corner. They fill hunger. File trust and appetite on separate lines, then eat carefully in company. Laevis keep ledgers of the crop. Potluck sheets may cross the line out. Respect the cross-out. Substitute shade berries if you must shine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not start theology at three in the morning with a berry that edits solitude. Chef Aurelio: Crush leftover crops later for bio-fuel if the Teknari ask. We asked first on Main Asset. Fuel you can grow instead of dig. One day you will see that summer. Until then, Atmos. Grow. Crush. Cook. Share. Feast stacks eaten whole invent indigestion and forms. Slice. Name the missing."
+    }
+  ]
+}

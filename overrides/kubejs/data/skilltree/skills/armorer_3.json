@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_3",
+  "title": "Buckle Drill",
+  "positionX": 0,
+  "positionY": -235,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/chain.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_3/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_2",
+    "skylore:armorer_4"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

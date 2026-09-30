@@ -1,0 +1,28 @@
+{
+  "id": "skylore:armorer_30",
+  "title": "Breach Cap",
+  "positionX": 425,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/arrow.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/armorer_30/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

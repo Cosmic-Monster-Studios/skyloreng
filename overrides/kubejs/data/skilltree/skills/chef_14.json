@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_14",
+  "title": "Ration Math",
+  "positionX": 99,
+  "positionY": 99,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/paper.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/chef_14/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_1",
+    "skylore:chef_15"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

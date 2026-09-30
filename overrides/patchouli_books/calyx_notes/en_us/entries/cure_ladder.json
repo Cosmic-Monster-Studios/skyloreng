@@ -1,0 +1,15 @@
+{
+  "name": "The Cure Ladder",
+  "icon": "minecraft:honey_bottle",
+  "category": "patchouli:hunger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "What the farm gives, medicine takes back - if it is asked early.$(br2)$(bold)First rung.$() anti_parasitic. Cheap, early, craftable from what Act I already feeds you. It works. It is not subtle and it is not clean, but it works."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)The clean cure.$() calyxanide - the disease's own off-switch, and the rung every field hand should learn to reach.$(br2)A doctor's version is better: faster, steadier, cheaper to repeat. Better is all it is. No rung of this ladder sits behind a door, and none of it depends on which road you walked."
+    }
+  ]
+}

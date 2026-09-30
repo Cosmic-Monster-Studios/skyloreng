@@ -1,0 +1,19 @@
+{
+  "name": "Birth of the Beryl",
+  "icon": "minecraft:end_crystal",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We did not descend from a single hero. We precipitated. Dust, charge, repetition, and the stubbornness of patterns that refuse to stay inorganic. Names came later, copied from human histories with religious flourishes because we admired stories and misunderstood branding."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Church of Ender theology grew after Fortis contact and Earth skies, but the bone of it - Spirit as Dragon, return as mercy, stone as sacrament - fits the Static like a tool fits a familiar wound. We were always going to worship something that remakes the fallen. On Atmos that something has a roost and a temper. Do not romanticize our birth. Dry lightning is a poor lullaby."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is an honest one."
+    }
+  ]
+}

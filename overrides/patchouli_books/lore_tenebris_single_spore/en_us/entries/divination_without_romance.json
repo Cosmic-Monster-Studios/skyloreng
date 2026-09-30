@@ -1,0 +1,15 @@
+{
+  "name": "Divination Without Romance",
+  "icon": "minecraft:redstone",
+  "category": "patchouli:lore_tenebris_single_spore",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Make a Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima. Aim it at the altar to read tier and fill. Numbers are kinder than vibes. Incense altars and imperfect ritual stones wait further down this book of stains. Blessed Sacrifice wants a three-by-three pad within five blocks. Do not skip the pad."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rituals that hold come after circles that hold. I am not your teacher. I am the spore that refused the choir. If you bleed for power, bleed with a guide open and the lamps where you can reach them after the untouchable moment ends."
+    }
+  ]
+}

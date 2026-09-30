@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Close Ranks"
+  },
+  "description": {
+    "text": "Shoulder to shoulder. Discipline, not plate. permanent Resistance I."
+  },
+  "item_icon": "minecraft:iron_bars",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:effect",
+      "effect": "minecraft:resistance",
+      "duration": -1,
+      "amplifier": 0
+    }
+  ],
+  "reward_description": {
+    "text": "permanent Resistance I"
+  },
+  "weight": 100
+}

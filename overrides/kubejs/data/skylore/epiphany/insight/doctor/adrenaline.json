@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Adrenaline"
+  },
+  "description": {
+    "text": "Move now, shake later. permanent Speed I, Unlocks crafting Adrenaline Syringe."
+  },
+  "item_icon": "marbledsfirstaid:adrenaline_syringe",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:effect",
+      "effect": "minecraft:speed",
+      "duration": -1,
+      "amplifier": 0
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "doctor_adrenaline_injector",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "permanent Speed I, Unlocks crafting Adrenaline Syringe"
+  },
+  "weight": 100
+}

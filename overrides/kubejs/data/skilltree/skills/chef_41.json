@@ -1,0 +1,45 @@
+{
+  "id": "skylore:chef_41",
+  "title": "Pass Sync",
+  "positionX": -368,
+  "positionY": -368,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/cake.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.08,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_41/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.06,
+      "operation": 1,
+      "id": "skilltree:skylore/chef_41/1"
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.03,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_40"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

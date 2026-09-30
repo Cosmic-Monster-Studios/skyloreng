@@ -1,0 +1,6 @@
+{
+  "type": "enhancedcelestials2core:moon_texture",
+  "settings": {
+    "texture_location": "skylore:textures/environment/venus_phases.png"
+  }
+}

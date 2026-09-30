@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Kitchen Range"
+  },
+  "description": {
+    "text": "Dinner can fight back. +0.5 attack damage."
+  },
+  "item_icon": "minecraft:iron_sword",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.5 attack damage"
+  },
+  "weight": 100
+}

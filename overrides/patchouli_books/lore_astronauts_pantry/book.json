@@ -1,0 +1,10 @@
+{
+  "name": "Astronaut's Pantry - Field Nutrition",
+  "landing_text": "Authorised kitchen ladder for stranded crews. Margin notes attributed to Chef Aurelio Lichen (Enoki) are retained against regulation and against hunger.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_green.png",
+  "model": "patchouli:book_green",
+  "show_progress": false,
+  "i18n": false
+}

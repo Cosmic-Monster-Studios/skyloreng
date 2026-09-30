@@ -1,0 +1,36 @@
+{
+  "id": "skylore:chef_28",
+  "title": "Heat Control",
+  "positionX": 301,
+  "positionY": -301,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/blaze_powder.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.burning_time",
+      "amount": -0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/chef_28/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_28/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_9",
+    "skylore:chef_29"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

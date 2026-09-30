@@ -1,0 +1,164 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Solace, Days 41-300",
+              "author": "Cadet Imre Solace",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Day 41. Eight feathers. Eight string. The paraglider looks like a bad idea stitched into a good one. I sprinted off the ledge because walking off felt too honest. The cloud sea held me the way a rumor holds a crowd.",
+                "Bridging will not cross that. Gliding will. Day 58. Found a stamina vessel in a chest that should not have been restocked and a heart container after a long glide that left my ears ringing.",
+                "The body on Atmos keeps score differently. I am not complaining. Day 90. First waystone on a neighbor island. One per island I actually use, or the map in my head starts lying. Warp scroll in the pocket for emergencies.",
+                "I named the stone §ohome-adjacent§r because I am a poet when I am scared. Day 112. Hit level five the hard way. Pressed O. The skill lattice opened like a filing cabinet that finally admits you work here. Spent a point.",
+                "Felt less like a passenger. Day 180. Met Enoki on a moss shelf between ice and jungle. They said §owe§r for everything, including the soup they handed me. Exhausted cheer. White vest over a coat that had opinions about gold buttons.",
+                "They asked if I cooked alone. I lied. They knew. Day 220. Shipwreck ribs stick out of a cloud bank like a jaw. Somebody else came looking.",
+                "Somebody else left a ledger with names I do not recognize and a death tally that resets in the margins. Fortis handwriting. Warm. Earnest. Gone. Day 260. Glide training with Safety Officer Teel's forms in my pack, unread.",
+                "The forms are correct. The sky is not. I still fence every new edge. The void still keeps what you drop. Day 300. Three hundred days and the bed is still the same bed. The Enoki invite me to potluck.",
+                "I bring charcoal and an apology. They bring spores that smell like rain on wood. I am starting to answer the door."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_academy_module_7"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Crew of the Wanderlight",
+              "author": "Captain Ysolde Marr",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Ship: §oWanderlight§r. Fortis hull, mixed-species crew, one job: find Atmos and prove the rumors wrong or right. We came looking. Treasure charts, black-hole sermons, a Beryl pamphlet that called it Eden and meant it.",
+                "Instruments found nothing. We found cloud and stone by accident, the way missionaries do when the map is a prayer. Roster, abbreviated. Marr, Ysolde - Fortis - captain - alive (for values of alive that include the same bed)",
+                "Teel, Brannoch - Academy attaché - void-fall forms - alive, annoying Lichen, Aurelio - Enoki - cook - alive, feeds everyone whether they ask",
+                "Keel, Sera - Teknari - engineer - death tally: 4 (retrieval each time; left a cyan scarf in the void once; void kept it) Moss-Who-Speaks - Enoki - deck - death tally: 1 (crowd regen failed when alone on a spar)",
+                "Venn, Pilar - cadet - signals - alive; writes home into static Ninety-Nine Percent - Automaton - archive - offline by choice, three percent still filing",
+                "Umbra (no surname given) - Tenebris - night watch - alive; refused daylight drills Death tallies reset in the margins because Atmos does not keep death the way other skies do. I still write the numbers.",
+                "Leadership is bookkeeping with grief attached. We were not treasure hunters. We were a crew that wanted a place the instruments could not bully. Atmos moves. No clean trajectory. Beacons do not answer.",
+                "If you find this roster in wreckage, the ship came looking for Atmos. Atmos kept what it wanted. Fence your edges. Sleep in a bed you trust. Cook for the living."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Void-Fall Reports, Vol. 3",
+              "author": "Safety Officer Brannoch Teel",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "FORM VF-3 / CONTINUATION LOG Incident 3-01. Cadet walked off rim while counting saplings. Y approximately -40 crossed. Subject reported \"a pull like a hand that does not ask\". Returned to stone. Gear not returned.",
+                "Annotation: the void keeps what you drop. Issue fencing memo again. Incident 3-08. Glide training, Aviary shelf. Subject sprinted with paraglider (eight feathers, eight string - verify recipe on requisition).",
+                "Completed one hundred metres. Stamina vessel recovered from chest marked RESTOCKED in handwriting that is not ours. No injuries. Recommend heart-container briefing remain optional to avoid theology. Incident 3-14.",
+                "Below Y -40 during cargo transfer. Ballast argument. Subject retrieved. Sandbag left-click procedure followed after balloon ascent. Sandbag left-click descends. Balloon fuel left-click rises.",
+                "Subjects who invent other gestures invent other problems. Incident 3-22. Rope bridge failure mid-gap. Fall arrested by retrieval. Bridge builder reissued. Note: bridging will not cross cloud sea. Glider will.",
+                "Do not file poetry in this field. Incident 3-31. Enoki trainee refused solo glide. Completed training in pair. Crowd regeneration noted as out-of-scope for VF forms. Cross-ref kitchen fire incidents separately.",
+                "Fire is their weakness. Do not combine chapters. SUMMARY. Falling far below the islands is not death. Something pulls you back onto stone. Academy calls it retrieval. Cadets call it embarrassing. Both correct. Fence edges.",
+                "Light camps. Sleep before night scaling difficulty invents new forms."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Letter Home",
+              "author": "Cadet Pilar Venn",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Mama - I am writing this into a bottle that will never find a current, because Atmos does not have currents the way home does. It has islands and a cloud sea and a silence where the beacon should answer.",
+                "We lit every protocol beacon. Academy codes. Emergency colours. The long pulse that means §oalive, stranded, send the map§r. No responses. Not delayed. Not garbled. Zero.",
+                "Operator Senn keeps a log that looks like a graveyard of timestamps. Atmos cannot be found. Outside, people still argue about treasure and holes in the sky. Inside, we argue about fences. I sleep in a bed.",
+                "When I die I wake in the same bed. They call it the nightmare clause like a joke that learned manners. Water from ice and rain in cauldrons. I fenced the edge after I dropped a letter I meant for you. The void kept it.",
+                "Retrieval brought me back without the paper. There are Enoki here who say §owe§r for soup and for grief. There is a fox who speaks in seven-word colours. There is a village older than anyone's memory of crashing.",
+                "I am learning to cook rice because rice simply works. If this ever reaches you, do not come looking with beacons. Beacons do not work. Come looking the way the missionaries did: by accident, with a bed, and someone to eat with.",
+                "I love you. I am still on the sheet you packed. - Pilar P.S. There is a chef here named Aurelio who says soup is a social contract. There is a captain's roster from a ship that came looking and found cloud.",
+                "There is a safety officer who files void-fall forms with the personality of a brick. I am learning their names because names are how you refuse to become a rumour. P.P.S.",
+                "If Meta Industries still tracks my implant to the millimetre, tell them the drones will never arrive. Atmos cannot be found. That is not poetry. That is the log. Operator Senn has zero responses and a handshake like winter.",
+                "P.P.P.S. I fenced the edge twice. The second time was after I dropped your photograph. The void kept it. I wake in the same bed anyway. Love is stubborn like that."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Beacon Log: 0 Responses",
+              "author": "Operator Senn",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "BEACON WATCH - ATMOS FIELD 00:00:01 - boot. sky clear of answers. 00:14:22 - pulse A (alive). no echo. 01:02:07 - pulse B (coordinates). no echo. instruments disagree with eyes.",
+                "03:18:44 - pulse C (treasure rumor bait, unverified). no echo. not funny. 04:55:12 - island drift noted. Atmos moves. no clean trajectory. plotting is superstition with numbers. 06:11:09 - mine shelf beacon.",
+                "ore vein restocked overnight. logged as weather. 08:40:00 - wreck of §oWanderlight§r ribs. salvage pulse. no reply from anyone who should still have a radio. 11:07:33 - Meta Industries implant ping. drones do not arrive.",
+                "Atmos cannot be found. galactic law is a joke told into cloud. 14:22:18 - attempted triangulation against fixed stars. stars are fine. we are not on their map. 18:00:00 - night scaling. hostiles meaner. torches still true.",
+                "fence still true. 21:45:01 - final pulse. 0 responses. closing log. if you are reading a printed copy, the paper outran the signal. sleep. the bed answers when beacons do not. ADDENDUM - OPERATOR SENN",
+                "22:10:44 - attempted directional array using wrecked §oWanderlight§r ribs as mast. structurally clever. spiritually stupid. 0 responses. 23:01:12 - Enoki offered soup during watch. accepted. signal unchanged. morale improved.",
+                "file under off-protocol success. 23:45:00 - night event on the moon chart. hostiles meaner. torches held. fence held. bed holds when neither does. 00:00:00 - new day stamp.",
+                "Atmos still moving without a trajectory I can sell to Flight Office. instruments find vacuum where the island sits. eyes find stone. believe eyes. fence eyes' work.",
+                "00:30:18 - note for next operator: do not waste charcoal on beacon heat. charcoal is for campfires, balloon fuel, and the dignity of cooked food. beacons do not hunger. we do. 01:11:11 - closing addendum.",
+                "0 responses remains the only clean number in this log. sleep is the only clean answer. the sheet does not need a pulse code."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

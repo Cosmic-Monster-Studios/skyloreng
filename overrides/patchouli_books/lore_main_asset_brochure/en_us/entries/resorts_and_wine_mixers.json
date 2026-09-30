@@ -1,0 +1,31 @@
+{
+  "name": "Resorts and Wine Mixers",
+  "icon": "minecraft:glass_bottle",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Catalina wine mixers are not a marketing slogan. They are a weekly event on every licensed beachfront: citrus, chilled wine, and a string quartet that plays only songs from broadcasts old enough to be public domain. Guests wear linen. Hosts wear cyan. The drinks arrive before you finish asking for them, which is the definition of service we print on every napkin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cabanas rent by the week or by the decade. The difference is mostly interest rates and how many chrome fittings you insist on naming after yourself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each cabana includes a climate vane that never points anywhere but warm, a private dock with rope that never frays on camera, and a complimentary tray of fruit that replenishes because the local ecology was rebuilt to be generous after the crash. Please note: horses may approach during mixers. This is not a bug."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "This is diversification, filed under Q3 and celebrated in quarterly reports with stock footage of manes against sunset. If a horse knocks over your piña colada, smile for the souvenir photograph and file Form 19-B with Resort Security. Do not chase the horse into the surf. The surf is for swimming. The horse is for atmosphere. Atmosphere is a line item."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chrome fittings are polished nightly by staff who clock in earlier than the sun. Sand is raked at dawn into patterns that look accidental and cost overtime. The Tourism Bureau recommends arriving with soft luggage and a soft attitude. Hard edges belong in foundries."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soft edges belong in photographs you will send home with the caption $(italic)wish you were here$(), which is both courtesy and recruitment."
+    }
+  ]
+}

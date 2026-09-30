@@ -1,0 +1,23 @@
+{
+  "name": "After the Kitchen Gate",
+  "icon": "croptopia:tomato",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Once stove, pot, and skillet stand, the long crop counter opens. Tomato, lettuce, corn, seeds that assume you meant to stay. Mixed salad. Vegetable soup. Feast blocks later. Meaning to stay is the first spice and the only spice Nutrition Office cannot requisition for you. Shepherd's pie and honey glazed ham are feast blocks. Place them. Slice them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not eat the whole ham as a stack. The Academy has seen the paperwork and the indigestion. Roast chicken for crews that earned ceremony. Corn bread for cliff lunches. Grilled cheese that burns the second side faster than pride admits. Coffee for watch. Wine as a personality you must not fly with. There is a form. The form has a box. Check the box. Then sleep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chef Aurelio: Soup is a social contract. We are right. We will also ask for a second bowl. Feasts are nations with gravy. Slice them like you mean the word share. Empty chairs count as inventory of love. Set them anyway. Butchery apron before carcass work. Skin carefully. Infection rides scratches and bare-handed handling of infected carcasses. Cook meat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Carry cures before you need them. Anti-parasitics early. Calyxanide when you can afford clean. Syringes faster than swallowed cures. Quarantine itching guests at the door without turning hospitality into theatre. Spectacle meals wait. Rice does not. Hand rice to shaking hands first."
+    }
+  ]
+}

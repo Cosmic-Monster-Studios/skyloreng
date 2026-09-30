@@ -1,0 +1,31 @@
+{
+  "id": "skylore:captain_3",
+  "title": "Watch Bill",
+  "positionX": -280,
+  "positionY": 280,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/clock.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_3/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_4",
+    "skylore:captain_2",
+    "skylore:captain_5",
+    "skylore:captain_27"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,37 @@
+{
+  "id": "skylore:doctor_33",
+  "title": "Plate Soft",
+  "positionX": 220,
+  "positionY": -580,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/armor.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.25,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_33/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_33/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_32",
+    "skylore:doctor_40",
+    "skylore:doctor_37"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Biomass - Fuel You Can Grow",
+  "icon": "minecraft:wheat",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fossil fuels are a closed chapter on Main Asset. The Enoki deal required a non-fossil power source, and Teknari delivered with the same pride we once reserved for chrome bumpers: biomass energy pressed from surplus crops. Crush leftover stalks, greens, harvest waste, and anything the kitchen boards declare unusable for plating. Feed the crushers. Draw bio-fuel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Run the lights that keep the wine mixers honest after sunset and the desalination pumps polite at dawn. Packing tip from the Bureau, printed in cyan for a reason: if you intend to settle, or even to linger past a long weekend, bring seeds and a plan for crushing crops into bio-fuel. Heat generators help when you have fuel to burn. Solar generators help when the sky cooperates."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wind helps more at altitude and does not punch out when the sun clocks off. Biomass keeps the grid polite when clouds argue with the panels and executives argue with the weather. Do not confuse biomass with nostalgia for coal. Coal still has industrial uses off-world, in foundries that smell like deadlines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On Main Asset, the brochure prefers the story where the lawn feeds the lamp. Guests who grow their own fuel receive a ten-percent discount on cabana deposits and a pin shaped like a wheat stalk that nobody wears unironically except Marketing. Guests who do not still pay full price and still smile for the camera, because the camera is included in the resort fee. Waste nothing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The planet remembers scarcity even when the menus do not. The Enoki remember scarcity better. Tip your colony guides in spare seeds if you have them. Tip them in courtesy if you do not."
+    }
+  ]
+}

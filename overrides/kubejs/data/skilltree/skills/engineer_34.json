@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_34",
+  "title": "Steam Valve",
+  "positionX": -80,
+  "positionY": -340,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/hopper.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_34/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_8",
+    "skylore:engineer_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

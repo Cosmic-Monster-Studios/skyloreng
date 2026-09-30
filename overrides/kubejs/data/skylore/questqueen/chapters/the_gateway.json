@@ -1,0 +1,190 @@
+{
+  "id": "skylore:the_gateway",
+  "title": "The Void Gateways and Dimensional Anchors",
+  "order": 402,
+  "icon": {
+    "item": "waystones:warp_stone"
+  },
+  "theme": "end_chorus",
+  "locked_style": "outline",
+  "grid_width": 4,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "quantum_waystone_anchoring",
+      "title": "Quantum Waystone Anchoring",
+ "description": "[POCKET WARP: WAYSTONE ANCHORING]\n\nThe gate does not take you anywhere new. It makes somewhere old reachable again - one Waystone per island you actually use, and the walk between them stops being the journey.\n\nThe trap: an anchor you never named is a return trip you have to swim.",
+      "icon": {
+        "item": "waystones:waystone"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "waystones:waystone",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "waystones:warp_stone",
+          "count": 1
+        },
+        {
+          "type": "stage",
+          "stage": "void_gateway"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_quantum_waystone_anchoring"
+      ],
+      "hidden_until": {
+        "type": "quest_complete",
+        "id": "skylore:modular_expression/unlock_gate_controller"
+      }
+    },
+    {
+      "id": "emergency_recall_scrolls",
+      "title": "Emergency Recall Scrolls",
+      "description": "[POCKET WARP: WARP DUST AND SCROLLS]\n\nA Recall Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
+      "icon": {
+        "item": "waystones:warp_scroll"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "waystones:warp_scroll",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_emergency_recall_scrolls"
+      ]
+    },
+    {
+      "id": "point_to_point_warp_plates",
+      "title": "Point-to-Point Warp Plates",
+ "description": "[INTERSTELLAR COMMUNION: WARP PLATES]\n\nWarp Plates link two fixed points. Not a network, not a map - a door with a door on the other end.\n\nAttune the shard before you place the plate, or you have built a very expensive tile.",
+      "icon": {
+        "item": "waystones:warp_plate"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "waystones:warp_plate",
+          "count": 2
+        },
+        {
+          "type": "obtain",
+          "item": "waystones:attuned_shard",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "waystones:attuned_shard",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_point_to_point_warp_plates"
+      ]
+    },
+    {
+      "id": "the_eyes_of_ender_dimensional_rift",
+      "title": "The Eyes of Ender Dimensional Rift",
+      "description": "[INTERSTELLAR CONVERGENCE: THE END PORTAL]\n\nTwelve Eyes of Ender. The Earth Spirit is behind that door, and the Earth Spirit has been waiting for you specifically.\n\nTake a totem. Take two. The Academy’s survival rate on this step is described in the primer as “noted”.",
+      "icon": {
+        "item": "minecraft:ender_eye"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:ender_eye",
+          "count": 12
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_the_eyes_of_ender_dimensional_rift"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "quantum_waystone_anchoring",
+      "to": "emergency_recall_scrolls",
+      "gate": "and"
+    },
+    {
+      "from": "quantum_waystone_anchoring",
+      "to": "point_to_point_warp_plates",
+      "gate": "and"
+    },
+    {
+      "from": "emergency_recall_scrolls",
+      "to": "the_eyes_of_ender_dimensional_rift",
+      "gate": "and"
+    },
+    {
+      "from": "point_to_point_warp_plates",
+      "to": "the_eyes_of_ender_dimensional_rift",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_v",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "automaton_network"
+      }
+    ]
+  }
+}

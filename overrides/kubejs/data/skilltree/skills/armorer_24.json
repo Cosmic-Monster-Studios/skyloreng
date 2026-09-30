@@ -1,0 +1,36 @@
+{
+  "id": "skylore:armorer_24",
+  "title": "Overpressure",
+  "positionX": -235,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/fire_charge.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/armorer_24/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_24/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_23",
+    "skylore:armorer_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

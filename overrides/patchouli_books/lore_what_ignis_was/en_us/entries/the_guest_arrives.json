@@ -1,0 +1,23 @@
+{
+  "name": "The Guest Arrives",
+  "icon": "minecraft:blaze_rod",
+  "category": "patchouli:lore_what_ignis_was",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Academy draft: An anomalous warming trend preceded the Terraform. Darwin: Call it what they called it. A Guest. Warmth in the soil. No face. No ship manifest. Comfort that thickened every century until the world was comfortable, but not for them. If your sentence ends in \"anomaly,\" you have not read the soot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If your sentence invents a face, you have written fiction on top of eviction. The Pyrrhim did not lose a war in the way Fortis modules describe wars. They lost a climate that had been a partner. Hands slowed. Rings failed to finish. Kiln-halls grew kind. Kindness without consent is a heat death with manners. Tablet twelve says it cleaner than this paragraph."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Quote tablet twelve. Then sit with it until your committee stops asking for diagrams. Students ask if the Guest was the Calyx. Students love tidy arrows. I love readable tablets. The Terraform made Ignis a working room. The Guest is the sentence that starts that paragraph. Do not reverse them to impress a binder. Binders are not evidence. Warmth in the soil is evidence."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Failed rings are evidence. Empty name rotas two centuries later are evidence that hurts to catalog and still must be cataloged. Field note: fire resistance helps you read longer in the vaults where the Guest's comfort still lingers as ambient insult. Edges of bowls lie. Carry blocks. The Guest did not leave a visitor badge. You will not leave a better one by pretending."
+    }
+  ]
+}

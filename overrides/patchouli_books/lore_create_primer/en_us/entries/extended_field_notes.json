@@ -1,0 +1,27 @@
+{
+  "name": "Extended Field Notes",
+  "icon": "minecraft:oak_sign",
+  "category": "patchouli:lore_create_primer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The gear floor fails most often from boredom, not from physics. Crews build one beautiful shaft and then wander to another island before the press has stamped anything that matters. Stay for the first clean cycle. Watch the goggles. Listen for the belt that chatters because a filter faces the wrong kingdom of items. Hand cranks are not humiliations. They are bridges."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Water wheels are not decorations. They are arguments with gravity that gravity loses if you aim the flow. Large wheels win louder arguments. Small wheels win early ones. Both want flowing water, not a still mirror you admire. Andesite alloy shortages are usually inventory lies. Check the chest with the wrong placard. Check the void story someone told about a fall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Check Bess's ledger. Wrench rotations fix more \"broken\" machines than rebuilding ever will. Rebuilding is how Fortis clumsy hands invent overtime. Blaze burners under basins want cakes when recipes demand superheat. Without heat, mixers become bowls with opinions. With heat stored beside lift cells, airframes become apologies. Separate the chapters with distance and a door."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mechanical presses punish skulls and reward patience. Millstones, mixers, saws, and drills wait behind the proof. Do not unlock your ambition before your stress budget. Nixie tubes will not save a room that refuses labels. Placards will. Clipboards will. Sleep will, in a bed, behind a fence, because the gear floor still exists on a planet where nights get meaner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If Noven walks through whistling, do not ask for a signature. Ask whether the shaft faces the machine. If it does not, rotate it. If it does, stamp something. Unsigned work that spins still counts."
+    }
+  ]
+}

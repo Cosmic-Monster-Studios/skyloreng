@@ -1,0 +1,15 @@
+{
+  "name": "Earth - Diversity",
+  "icon": "minecraft:oak_sapling",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Diversity is the pillar that made other peoples call us liberal and then borrow our spare beds. We took in outcasts because sameness nearly ended us once - the near-genocide is not a metaphor we soften for children. Gene-forging without a chorus of difference becomes a blade that only cuts inward. Earth means planting saplings on islands with finite trees."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Earth means tilling near water. Earth means a Laevis ledger beside an Enoki potluck beside a Teknari invoice you politely ignore until morning. If your hands are clumsy, let someone steadier tie the knot. Strength that cannot ask for help is just weight."
+    }
+  ]
+}

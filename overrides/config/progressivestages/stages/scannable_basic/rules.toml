@@ -1,0 +1,12 @@
+[items]
+locked = [
+	"scannable:entity_module",
+	"scannable:range_module",
+	"scannable:block_module",
+	"scannable:chest_module",
+	"scannable:common_ores_module",
+	"scannable:rare_ores_module",
+	"scannable:fluid_module",
+	"scannable:friendly_entity_module"
+]
+always_unlocked = []

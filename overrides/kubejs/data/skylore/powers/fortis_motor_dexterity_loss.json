@@ -1,0 +1,21 @@
+{
+  "type": "origins:multiple",
+  "hands": {
+    "type": "origins:attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.attack_speed",
+      "operation": "multiply_total",
+      "value": -0.18,
+      "name": "Fortis clumsy-hands"
+    }
+  },
+  "tools": {
+    "type": "origins:modify_break_speed",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.2
+    }
+  },
+  "name": "Clumsy Hands",
+  "description": "Too many edits in the genome. Needles, lockpicks, and delicate machines hate you. You swing a hammer like a hymn. You thread a needle like a disaster."
+}

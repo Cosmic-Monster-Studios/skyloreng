@@ -1,0 +1,19 @@
+{
+  "type": "origins:multiple",
+  "feather": {
+    "type": "origins:action_over_time",
+    "interval": 10,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:slow_falling",
+        "duration": 30,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    }
+  },
+  "name": "Spirit Drift",
+  "description": "You fall like a sermon: slowly, and convinced it means something. Atmos has no shortage of edges. This is not a glider. This is a prayer with physics."
+}

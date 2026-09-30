@@ -1,0 +1,15 @@
+{
+  "name": "After the Last Slice",
+  "icon": "minecraft:bowl",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "After the last slice, wash. Hang the apron. Check the fence by torchlight. Check the bed by hand. Press O if someone leveled into the lattice and needs a witness. Dry the paraglider. Name the waystone without saying beacon. Beacons do not answer Pilar's mother. Beds answer Imre when the ancient cities pull too hard. We end as we begin: with we. Spores for the crowd."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soup for the contract. Salt before tools. Stove before apology-flame. Rods away from wool. Berries in company. One day Main Asset's endless summer. Tonight Atmos, floating, farmed, feeding us back to ourselves. Sit. Eat. Stay."
+    }
+  ]
+}

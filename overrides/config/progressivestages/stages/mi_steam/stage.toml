@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "mi_steam"
+display_name = "MI steam"
+description = "Bronze steam age — boilers and steam machines on Noven's floor."
+icon = "modern_industrialization:bronze_boiler"
+dependencies = ["create_process", "water_secured"]
+dependency_mode = "all"
+dependency_count = 2
+category = "Progression"
+color = "#c4a35a"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

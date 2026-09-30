@@ -1,0 +1,15 @@
+{
+  "name": "Infinite Light, Infinite Leash",
+  "icon": "minecraft:glow_berries",
+  "category": "patchouli:hunger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Laevis have been eating the glow for centuries. Strength. Light. The feeling that you have outsmarted a billion-year-old farm.$(br2)The bargain was this: strength and light, in exchange for something the records stopped naming. Nobody tends the fields. They restock themselves. That is the exchange, seen from the field side.$(br2)The Calyx does not improve cognition. It edits the story you tell yourself until you volunteer to carry the crop off-world."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you side with the berries, you will kill a dragon for being old-fashioned. Then the universe gets a free power source that is also a mouth. Skylore 2 will not thank you."
+    }
+  ]
+}

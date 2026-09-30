@@ -1,0 +1,40 @@
+{
+  "id": "skylore:doctor_28",
+  "title": "Vitals Hub",
+  "positionX": -220,
+  "positionY": -225,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/clock.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.05,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_28/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_27",
+    "skylore:doctor_40",
+    "skylore:doctor_29"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

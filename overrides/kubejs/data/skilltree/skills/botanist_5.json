@@ -1,0 +1,29 @@
+{
+  "id": "skylore:botanist_5",
+  "title": "Root Trace",
+  "positionX": -240,
+  "positionY": -134,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/root.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_5/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_3",
+    "skylore:botanist_7"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

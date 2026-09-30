@@ -1,0 +1,24 @@
+{
+  "id": "skylore:act_ii",
+  "title": "Act II: Teknari Industry",
+  "order": 100,
+  "icon": {
+    "item": "minecraft:iron_ingot",
+    "glyph": "hammer"
+  },
+  "theme": "ember_forge",
+  "intro": {
+    "image": "skylore:textures/gui/intro/placeholder.png",
+    "body": "# Act II: Teknari Industry\n## Noven's floor\n{#C4A35A}Kinetics, steel, assembly lines, implants, and a power grid.{/#}"
+  },
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "tacz_authorized"
+      }
+    ]
+  }
+}

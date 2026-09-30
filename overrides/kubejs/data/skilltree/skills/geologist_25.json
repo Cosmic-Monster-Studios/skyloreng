@@ -1,0 +1,46 @@
+{
+  "id": "skylore:geologist_25",
+  "title": "Abyssal Surveyor",
+  "positionX": -41,
+  "positionY": -420,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/heart_of_the_sea.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "geologist_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 3,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_25/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.submerged_mining_speed",
+      "amount": 0.3,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_25/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_25/2"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_24",
+    "skylore:geologist_34",
+    "skylore:geologist_21"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:beryl_spell_affinity",
+    "skylore:beryl_void_float",
+    "skylore:beryl_brittle_body"
+  ],
+  "icon": "minecraft:end_stone",
+  "order": 4,
+  "impact": 2,
+  "name": "Beryl",
+  "description": "Dust that learned to pray. Science laughed the Earth Spirit off the stage; you kept the hymn anyway. Your bones are crystal. Your faith is End stone. Near the Dragon's geology you blaze. Away from it you are a beautiful, brittle rumor."
+}

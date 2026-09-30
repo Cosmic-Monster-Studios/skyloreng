@@ -1,0 +1,31 @@
+{
+  "id": "skylore:captain_7",
+  "title": "Convoy Mind",
+  "positionX": -520,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_chestplate.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_7/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_8",
+    "skylore:captain_5",
+    "skylore:captain_10",
+    "skylore:captain_29"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

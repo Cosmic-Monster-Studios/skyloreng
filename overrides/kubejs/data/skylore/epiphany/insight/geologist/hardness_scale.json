@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Hardness Scale"
+  },
+  "description": {
+    "text": "You already knew it was a 9. +2 mining efficiency."
+  },
+  "item_icon": "minecraft:obsidian",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 mining efficiency"
+  },
+  "weight": 100
+}

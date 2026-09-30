@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:teknari_cyber_chassis",
+    "skylore:teknari_overclocked",
+    "skylore:teknari_shock_vulnerability"
+  ],
+  "icon": "minecraft:clock",
+  "order": 3,
+  "impact": 2,
+  "name": "Teknari",
+  "description": "Chrome-and-picket-fence cyborgs who fell in love with 1950s Earth broadcasts and never recovered. You did not become a machine to be stronger. You did it to live longer beside the things you own. You learn fast. You bruise easy. Profit is a love language."
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Hide-and-Seek Rumors",
+  "icon": "minecraft:orange_wool",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The village board prints lost-fox posters. Seven fox blocks and a hide-and-seek are rumors and games, not quest facts. I write that twice because crews love turning games into obligations. Viridis loves games turning into friendships. Those are different machines. Still, if you find red wool, bring it. If you find the rest of the rainbow, bring those too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The fox inspects each bolt like a customs officer of joy. \"Rainbow of yellow green bolts invites violet,\" they said again when a child arrived with mismatched dyes and a proud face. Mismatched dyes still count if the heart is sequential. I do not manage the fox's calendar. I manage my notes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Notes say: geode first, notebook second, pedestal third, CMY fourth, ink fifth, fusion when ready, spell colors and source jars when Viridis opens that road, seven blocks when the countryside can bear looking like a prayer."
+    }
+  ]
+}

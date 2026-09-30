@@ -1,0 +1,37 @@
+{
+  "id": "skylore:geologist_6",
+  "title": "Shaft Ladder",
+  "positionX": -450,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/ladder.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_6/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_6/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_7",
+    "skylore:geologist_3",
+    "skylore:geologist_10"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

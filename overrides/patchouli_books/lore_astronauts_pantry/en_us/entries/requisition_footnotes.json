@@ -1,0 +1,23 @@
+{
+  "name": "Requisition Footnotes",
+  "icon": "minecraft:map",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nutrition Office footnotes are where truth hides after the neat chapters end. Footnote one: islands with no sheep still owe you wool somehow, which means salvage chests, trading, or a glide you did not want. Footnote two: rain cauldrons are legal water even when instruments insist Atmos should be dry vacuum."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Footnote three: sweet berries on shaded faces are not a dessert course; they are the first proof the island wants you mildly alive. Footnote four: when Enoki arrive mid-inventory, stop counting and start plating. Counts resume after bowls. Footnote five: saturation readouts feel like cheating until the night invents teeth and you realise maths was mercy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Footnote six: bio-fuel crushed from leftover crops is a debt payment lesson from Main Asset wearing Atmos clothes. Grow what you burn when you can. Dig later if you must. Digging first is how Teknari booked a planet as profit loss. Cadets who skip footnotes invent philosophies. Philosophies do not grill. Charcoal does. Stoves do. Crowds do. Sleep does."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "File this under edible regulations and keep blaze rods in a sentence that does not contain wool."
+    }
+  ]
+}

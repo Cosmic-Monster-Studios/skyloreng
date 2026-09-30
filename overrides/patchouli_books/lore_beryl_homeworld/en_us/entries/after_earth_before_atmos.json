@@ -1,0 +1,19 @@
+{
+  "name": "After Earth, Before Atmos",
+  "icon": "minecraft:compass",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Fortis rescue placed Beryl on a wet world already crowded with species calling themselves Earth. We learned rain, markets, and the embarrassment of Bii. We learned Arcanus as repentance. We learned co-op bylaws as immune response. Some of us left again as missionaries and found Atmos by scraping it with a hull - Eden by accident, farm by later honesty."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Historian Glass does not pretend the Static still exists as a place you can ticket toward. The Static exists as End stone hum, as dry-lightning dreams, as names that sound like jewelry, as priests who flinch and still teach. When pilgrims say power gathers near the pale block, believe the field note."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When they say the Earth Spirit is the Dragon, believe the theology even if you arrived looking for treasure, black holes, or time travel. Copying humans badly kept us alive in conversation. Casting well keeps us alive in practice. The homeworld ground itself into charged dust. We refused to stay dust. That is the whole history, with better sentences."
+    }
+  ]
+}

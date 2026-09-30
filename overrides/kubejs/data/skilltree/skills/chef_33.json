@@ -1,0 +1,36 @@
+{
+  "id": "skylore:chef_33",
+  "title": "Line Tempo",
+  "positionX": 0,
+  "positionY": 520,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/stew.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/chef_33/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_33/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_32",
+    "skylore:chef_25"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

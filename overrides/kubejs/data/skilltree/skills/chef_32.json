@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_32",
+  "title": "Wok Toss",
+  "positionX": 0,
+  "positionY": 425,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.07,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_32/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_19",
+    "skylore:chef_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

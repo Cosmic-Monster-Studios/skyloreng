@@ -1,0 +1,15 @@
+{
+  "name": "Anti-Parasitic First",
+  "icon": "minecraft:glass_bottle",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Anti-parasitic is crude, early, common, and it works. Make it. Carry two. Self-treated patients are still patients; they are simply patients who did not wait for my handwriting. The Academy likes doctorates. Atmos likes people who act while the itch is still an itch. This is the first rung of the cure ladder, not the last. Crude medicine leaves debts in the body."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Debts are preferable to blooms. Do not skip the rung because you heard a cleaner name whispered by someone who had time to brew. Post the village notice: infected drifters and spore mites are occupational hazards of damp paths, not proof that the world is ending this afternoon. Accidents love afternoon light. So do false sermons."
+    }
+  ]
+}

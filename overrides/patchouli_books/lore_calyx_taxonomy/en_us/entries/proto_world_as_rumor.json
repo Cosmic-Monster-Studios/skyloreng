@@ -1,0 +1,19 @@
+{
+  "name": "Proto-World as Rumor",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Proto-World is where mixing failed and learning began. Soft prophecy wants you there early. Taxonomy wants you stocked, cured, and uninterested in blender worlds until you have exhausted every boring virtue: fences, beds, labeled chests, syringes, and the humility to cook meat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If a Tempad ever learns a last route that smells like a bad idea, treat the rumor as a door with no brochure. Do not print walkthroughs in my book. I have enough corpses in my filing without adding tourists. The Mother is a name soft crews use for a center with arms. Hints exist elsewhere. Here I say only: farms have queens the way ledgers have totals."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Totals are not invitations."
+    }
+  ]
+}

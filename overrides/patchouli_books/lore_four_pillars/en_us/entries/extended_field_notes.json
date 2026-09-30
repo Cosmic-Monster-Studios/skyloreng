@@ -1,0 +1,27 @@
+{
+  "name": "Extended Field Notes",
+  "icon": "minecraft:golden_apple",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Say the pillars again when you are angry enough to break a delicate tool: Fire passion, Earth diversity, Water exploration, Wind fellowship. Gene-forging made us about two metres and heavy, hair over most of the body, resilient to disease, clumsy with pins and threads. That clumsiness is rent paid for strength. Pay it without shame."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ask for help without inventing a theology of solitude. The near-genocide is taught without softening because softened history returns as policy. We took in outcasts because sameness became a blade."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enoki potlucks, Teknari invoices, Automaton timestamps, Beryl barter, Laevis ledgers, even Tenebris silences at the edge of the lamp - Earth diversity means the bench gets longer, not that everyone becomes Fortis. Passion puts torches in the ring and a shield on the arm when nights scale."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Exploration walks the rim, melts ice, fills buckets, later trusts pumps, glides before bridging, and at level 5 presses O to open the skill lattice. Fellowship fences the edge so wind cannot erase a night's work, writes keypad codes down, and leaves water by the bed for unpaid overtime jokes that Local 88 tells kindly."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clumsy hands should not thread AE2 channels alone if an Automaton friend offers. Clumsy hands can still hold a forge hammer and a line of fence. Press O. Spend the point. Become harder to kill without becoming harder to live with. Return this book even if overdue. The Circle prefers late readers to lonely ones standing unfenced on a rim."
+    }
+  ]
+}

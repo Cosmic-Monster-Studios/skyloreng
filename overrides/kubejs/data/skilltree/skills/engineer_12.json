@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_12",
+  "title": "Prime Mover",
+  "positionX": 0,
+  "positionY": -353,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/diamond_pickaxe.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.15,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_12/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_11",
+    "skylore:engineer_13"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

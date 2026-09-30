@@ -1,0 +1,10 @@
+{
+  "name": "Noven the Third - Authorized Biography (Abridged)",
+  "landing_text": "Born on Main Asset. CEO at ten. Finished at twenty. Invented the axe, the laser, the armor, the implants, and accidentally a species. Bring him mass. Do not bring him orange juice.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_cyan.png",
+  "model": "patchouli:book_cyan",
+  "show_progress": false,
+  "i18n": false
+}

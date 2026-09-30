@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_27",
+  "title": "Relay Click",
+  "positionX": -280,
+  "positionY": 90,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/comparator.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.08,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_27/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_26",
+    "skylore:engineer_28"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

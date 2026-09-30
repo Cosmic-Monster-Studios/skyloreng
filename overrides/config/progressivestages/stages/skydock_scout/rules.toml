@@ -1,0 +1,9 @@
+[items]
+locked = [
+	"skydock:scout_dock_controller",
+	"skydock:helm",
+	"skydock:engine",
+	"skydock:lift_cell",
+	"skydock:ballast"
+]
+always_unlocked = []

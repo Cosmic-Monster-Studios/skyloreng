@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Soft Landing"
+  },
+  "description": {
+    "text": "Cushion the last meters. -10% fall damage, Unlocks crafting Wooden Jetpack."
+  },
+  "item_icon": "woodenjetpack:wooden_jetpack_chestplate",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.fall_damage_multiplier",
+      "amount": -0.1,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "pilot_wooden_jetpack",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "-10% fall damage, Unlocks crafting Wooden Jetpack"
+  },
+  "weight": 100
+}

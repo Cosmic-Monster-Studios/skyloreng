@@ -1,0 +1,15 @@
+{
+  "name": "The Failure Called Bii",
+  "icon": "minecraft:barrier",
+  "category": "patchouli:lore_arcanus_history",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Before Arcanus, there was Bii: an entertainment system designed by people who believed commerce was a frequency you could chant into existence. Robotic actors. Ten minutes of \"Buy now.\" Focus groups that were also the marketing department. The product did not fail quietly. It failed as a theological event - proof that crystal beings copy human sales badly and should stop."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Out of that ash we kept the wand habit and discarded the invoice habit. Arcanus is the Church of Ender tradition wearing the scar of a commercial as a reminder. We barter. We co-op. We do not ask the universe to buy now. If you find a Bii pamphlet, archive it beside the catechism. Shame is a teacher. Teachers should be labeled."
+    }
+  ]
+}

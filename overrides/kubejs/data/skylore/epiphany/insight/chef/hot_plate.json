@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Hot Plate"
+  },
+  "description": {
+    "text": "Do not grab that. permanent Fire Resistance I."
+  },
+  "item_icon": "minecraft:magma_cream",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:effect",
+      "effect": "minecraft:fire_resistance",
+      "duration": -1,
+      "amplifier": 0
+    }
+  ],
+  "reward_description": {
+    "text": "permanent Fire Resistance I"
+  },
+  "weight": 100
+}

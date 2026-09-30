@@ -1,0 +1,43 @@
+{
+  "type": "origins:multiple",
+  "sun_hit": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "addition",
+      "value": 4,
+      "name": "Laevis solar-engine"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:daytime" },
+        { "type": "origins:exposed_to_sun" }
+      ]
+    }
+  },
+  "sun_knit": {
+    "type": "origins:action_over_time",
+    "interval": 60,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:regeneration",
+        "duration": 50,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:daytime" },
+        { "type": "origins:exposed_to_sun" }
+      ]
+    }
+  },
+  "name": "Solar Engine",
+  "description": "Daylight plus sky: you hit like a rumor of a giant. The berries taught your cells a trick. The Calyx is very proud of that trick."
+}

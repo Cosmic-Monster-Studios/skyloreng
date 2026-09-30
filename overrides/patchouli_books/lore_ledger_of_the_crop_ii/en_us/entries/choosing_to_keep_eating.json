@@ -1,0 +1,19 @@
+{
+  "name": "Choosing to Keep Eating",
+  "icon": "minecraft:bowl",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We know what the crop can do to a mind. Volume I said it: it does not make you smarter. It edits the story you tell yourself about why you are doing this. By the time the story reads well, the crop is already in your hands. Volume II adds the part soft readers hate: we kept eating after we knew. Why?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Because hunger is not optional, and rice, while it simply works, does not light a dark kitchen or make a shrinking child brave enough to cross a yard. Because refusing the berry entirely is also a story, and stories can be edited from the outside by pride as easily as by sweetness. Because we are not the ending."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Infection is an accident of scratches and spores, not the path we named for ourselves. Carry anti-parasitic and calyxanide anyway. Accidents do not respect ledgers. Syringes are faster than swallowed pride."
+    }
+  ]
+}

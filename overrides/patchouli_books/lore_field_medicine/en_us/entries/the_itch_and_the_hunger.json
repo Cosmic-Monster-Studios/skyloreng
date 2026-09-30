@@ -1,0 +1,19 @@
+{
+  "name": "The Itch and the Hunger",
+  "icon": "minecraft:ender_eye",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "It starts small: an itch behind the eyes, a hunger that is not yours. Patients describe it as wanting a meal they can see through. Some laugh. Laughing patients still need treatment. The Calyx does not kill fast; it kills eventually, and it spreads to those who stand too close while being noble about it. Do not wait for a dramatic stage to believe the early one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Early is when medicine is cheap and pride is expensive. Late is when diaries start sounding like vines. I have read those diaries in places soft crews call ancient cities. They are medical documents wearing poetry. File them as warnings, not as scripture. If a patient insists the sweetness is \"clarity,\" nod, quarantine, and treat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clarity that arrives with itch is not a scholarship. It is an edit."
+    }
+  ]
+}

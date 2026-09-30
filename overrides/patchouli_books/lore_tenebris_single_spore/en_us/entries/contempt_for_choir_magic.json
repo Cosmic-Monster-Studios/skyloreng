@@ -1,0 +1,15 @@
+{
+  "name": "Contempt for Choir Magic",
+  "icon": "minecraft:red_mushroom",
+  "category": "patchouli:lore_tenebris_single_spore",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Enoki magic heals crowds and wilts near fire. Ours does not ask permission from a table. We study what the Academy files under polite names and what the Church of Ender pretends is only ink. I will not teach you to love the dark. I will tell you it has rules. Rules are how rare power stops being an accident. Fire remains a family argument. They fear it. We use whatever works."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not confuse that with friendship."
+    }
+  ]
+}

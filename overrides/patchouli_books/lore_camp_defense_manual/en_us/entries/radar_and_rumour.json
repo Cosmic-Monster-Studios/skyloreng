@@ -1,0 +1,11 @@
+{
+  "name": "Radar and Rumour",
+  "icon": "minecraft:compass",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Carry a portable radar. See them before they see the camp. A radar left in a chest is a rumour. Rumours do not ping. Cage traps catch without killing. Live specimens are worth more than corpses to everyone except Amanita. Inventory scanners see what approaches are carrying before they reach the chest. Projectors pretend to be blocks until someone walks into a lie."
+    }
+  ]
+}

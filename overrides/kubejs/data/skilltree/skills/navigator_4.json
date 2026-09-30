@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_4",
+  "title": "Dead Reckon",
+  "positionX": 0,
+  "positionY": -330,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/clock.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_4/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_3",
+    "skylore:navigator_5"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

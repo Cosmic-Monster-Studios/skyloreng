@@ -1,0 +1,39 @@
+{
+  "id": "skylore:botanist_27",
+  "title": "Sap Flow",
+  "positionX": 300,
+  "positionY": 660,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/honeycomb.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.03,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_27/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_17",
+    "skylore:botanist_29"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

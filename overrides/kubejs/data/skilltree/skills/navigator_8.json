@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_8",
+  "title": "Landmark",
+  "positionX": 166,
+  "positionY": -166,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/compass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.4,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_8/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_7",
+    "skylore:navigator_9"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

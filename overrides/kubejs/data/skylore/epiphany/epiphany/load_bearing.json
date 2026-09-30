@@ -1,0 +1,29 @@
+{
+  "name": {
+    "text": "Load Bearing"
+  },
+  "description": {
+    "text": "The weight is the point. +2 armor, +2 max health."
+  },
+  "item_icon": "minecraft:iron_leggings",
+  "path": "skylore:crew",
+  "initial_state": "selectable",
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 2,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 armor, +2 max health"
+  },
+  "weight": 100
+}

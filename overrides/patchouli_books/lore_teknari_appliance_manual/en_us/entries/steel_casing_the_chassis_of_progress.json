@@ -1,0 +1,19 @@
+{
+  "name": "Steel Casing - The Chassis of Progress",
+  "icon": "mekanism:steel_casing",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every loud miracle wants a skeleton. Steel casing is that skeleton: steel and glass in honest proportions, ready to become enrichment chambers, crushers, smelters, compressors, and the factories that make single-machine life look quaint. Craft more casings than you think you need. Future-you is a customer too."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Future-you will open a crate at midnight and whisper thank you to past-you in cyan. Do not use casing as furniture unless you are making a point at a mixer. Do not throw casing into the void to test retrieval. Retrieval returns people. It does not always return your shopping list. Showroom script: \"Feel the heft. Feel the future."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Feel how the island suddenly has a place to put the expensive noises.\""
+    }
+  ]
+}

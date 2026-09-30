@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "ars_nouveau_colors"
+display_name = "Ars nouveau colors"
+description = "Skylore stage ars_nouveau_colors"
+icon = "minecraft:book"
+dependencies = ["ars_nouveau_t1"]
+dependency_mode = "all"
+dependency_count = 1
+category = "Progression"
+color = "#7ec8e3"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

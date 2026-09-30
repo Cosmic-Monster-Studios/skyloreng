@@ -1,0 +1,19 @@
+{
+  "name": "Factories and the Digital Miner",
+  "icon": "mekanism:digital_miner",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A basic factory is the same honest job with more slots. Smelting factory, enriching factory, crushing factory: choose the vice you repeat most, then stop babysitting stacks like a medieval clerk. The digital miner is the appliance that makes neighbors invent new envy. Set filters. Feed it energy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Let it work the chunk while you attend to mixers, memos, or the Block of Massive Mass currently destroying your posture. Remember the island restocks. Remember you still need the energy. Remember brownouts are how miners invent personality disorders in your lighting plan. Install an energy cube before you boast. Boast after the cube. The manual insists."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Showroom wink: \"Why mine with a pick when you can mine with a policy?\""
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "skylore:captain_41",
+  "title": "Flag Cross",
+  "positionX": 1040,
+  "positionY": -420,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/shield.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_41/0"
+    },
+    {
+      "type": "skilltree:damage_taken",
+      "amount": -0.035,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "attacker_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:none"
+      },
+      "attacker_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.3,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_41/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

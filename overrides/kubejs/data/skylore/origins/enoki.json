@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:enoki_mycelial_regen",
+    "skylore:enoki_small_size",
+    "skylore:enoki_flammable"
+  ],
+  "icon": "minecraft:brown_mushroom",
+  "order": 2,
+  "impact": 2,
+  "name": "Enoki",
+  "description": "A choir of spores wearing ancient wood. You were born when selfish spores died and cooperative ones became someone. You cook, you share, you heal the people standing next to you. Violence makes you wilt. Fire remembers that you are still a forest."
+}

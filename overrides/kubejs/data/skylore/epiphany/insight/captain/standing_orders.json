@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Standing Orders"
+  },
+  "description": {
+    "text": "They already know. +8% sneak speed, Unlocks crafting Notice Board."
+  },
+  "item_icon": "supplementaries:notice_board",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.08,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "captain_notice_board",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "+8% sneak speed, Unlocks crafting Notice Board"
+  },
+  "weight": 100
+}

@@ -1,0 +1,23 @@
+{
+  "name": "A Word From the Showroom Floor",
+  "icon": "minecraft:glow_item_frame",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Imagine, friend, a kitchen that also smelts. Imagine a parlor that also enriches ore until your guests stop asking where the ingots come from and start asking where you bought the hum. That is the Teknari promise distilled: appliances that earn their chrome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Demonstration script, still used: open the infuser, flash the coal, wink at the iron, promise steel before the coffee cools. Wheel out a steel casing like a wedding gift. Click enrichment beside crushing beside smelting until the audience forgets picks exist. Mention factories only when someone looks busy. Mention the digital miner only when someone looks rich."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mention wind last, with a gesture upward, because Atmos itself is the sales prop - height free with every island. We are not ashamed of mid-century manners. We stole them from broadcasts and improved the connectors. Your grandparents wanted a refrigerator that hummed like optimism. You want a chargepad that hums like a raise. Same religion. Better liturgy. Keep this binder dry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep the configurator closer than your pride. Keep bio-fuel in the story you tell Enoki visitors. Keep QA slips as spice, not as supper. The Good of all Teknari includes the Good of the person who has to restart the miner at 3 a.m. because someone called an energy cube optional."
+    }
+  ]
+}

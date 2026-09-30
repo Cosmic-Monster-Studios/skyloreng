@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "spectrum_ink"
+display_name = "Spectrum ink"
+description = "Skylore stage spectrum_ink"
+icon = "spectrum:ink_flask"
+dependencies = ["spectrum_pedestal"]
+dependency_mode = "all"
+dependency_count = 1
+category = "Progression"
+color = "#c77dff"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

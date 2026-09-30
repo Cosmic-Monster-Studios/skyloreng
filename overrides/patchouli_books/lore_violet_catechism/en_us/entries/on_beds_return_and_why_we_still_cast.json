@@ -1,0 +1,19 @@
+{
+  "name": "On Beds, Return, and Why We Still Cast",
+  "icon": "minecraft:red_bed",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Atmos will not let you stay dead. The Earth Spirit - the Dragon - pulls breath back into the last bed you trusted. Locals invent nicknames for the mercy: nightmare clause, same bed, the Return. The Church does not treat mercy as permission to be careless with ink. If death is a revolving door, then bad habits become architecture."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is why we insist on tables, cauldrons, forges, and iron books before vanity. That is why End stone belongs under prayers. That is why eyes of ender are counted, not juggled. A pilgrim who respawns without learning will respawn into the same mistake with better confidence. Confidence is not light. Light is practice."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "John will tell you about smaller government while you slot a scroll. Let him. The Dragon is larger than any bureaucracy we could invent here. Walk in that light. Build the grammar. Cast as if the next Return is watching."
+    }
+  ]
+}

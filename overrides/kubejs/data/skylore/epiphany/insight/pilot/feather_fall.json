@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Feather Fall"
+  },
+  "description": {
+    "text": "Step off like it was planned. +0.04 jump strength, +1 safe fall distance."
+  },
+  "item_icon": "minecraft:feather",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.04,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.04 jump strength, +1 safe fall distance"
+  },
+  "weight": 100
+}

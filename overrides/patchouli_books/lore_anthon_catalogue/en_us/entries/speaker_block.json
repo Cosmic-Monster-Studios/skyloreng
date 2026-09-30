@@ -1,0 +1,23 @@
+{
+  "name": "Speaker Block",
+  "icon": "minecraft:note_block",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a speaker block for redstone announcements and for grumbling at passersby. Grumble grumble, this machine makes my belly rumble. That line is not a bit I workshopped for tourists. That line is a weather report from a chest that used to be a dock boy's pride and is now a hermit's loud furniture. I aim the speaker at the path so I do not have to aim my face."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Faces are expensive. Announcements are cheap. If you use a speaker to lie, I will know. Lonely people become experts at hearing lies bounce off wood and stone and the kind of quiet that follows a bad joke. Do not test me with a joke about fame. I have heard it. I invented half of it. It still stings. Wire it simply."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Complicated wiring is how Teknari miss deadlines and ship machines without QA because a calendar blinked. I am not Teknari. I am a hermit with opinions about dumb. Keep the wiring readable so future you does not curse past you while standing on a ladder. Future you lives in this tower too. Be kind to the ladder person."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When the speaker says something cruel, check whether I meant it. Sometimes I did. Sometimes the machine makes my belly rumble and the words come out sideways. Sideways words still count. Apologize with stew if needed. Stew is a dialect."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:laevis_solar_vigor",
+    "skylore:laevis_glider_affinity",
+    "skylore:laevis_dark_fatigue"
+  ],
+  "icon": "minecraft:glow_berries",
+  "order": 7,
+  "impact": 2,
+  "name": "Laevis",
+  "description": "Teknari who walked away from the corporation and found Atmos instead. You put glow berries in your blood until the night had to negotiate. Sunlight makes you a giant. Darkness folds you small. The Calyx would like you to believe the berries are a gift. They are a leash with excellent flavor."
+}

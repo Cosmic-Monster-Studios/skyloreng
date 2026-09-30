@@ -1,0 +1,42 @@
+{
+  "id": "skylore:botanist_24",
+  "title": "Verdant Pulse",
+  "positionX": 560,
+  "positionY": -520,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/leaf.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/botanist_24/0"
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.04,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_23",
+    "skylore:botanist_25",
+    "skylore:botanist_37",
+    "skylore:botanist_39",
+    "skylore:botanist_41"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

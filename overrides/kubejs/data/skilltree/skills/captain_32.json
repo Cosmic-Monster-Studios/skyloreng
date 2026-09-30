@@ -1,0 +1,35 @@
+{
+  "id": "skylore:captain_32",
+  "title": "Cutlass Drill",
+  "positionX": -1020,
+  "positionY": -300,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/golden_sword.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/captain_32/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_32/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_8"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

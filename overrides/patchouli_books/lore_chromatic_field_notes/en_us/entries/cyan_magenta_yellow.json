@@ -1,0 +1,19 @@
+{
+  "name": "Cyan Magenta Yellow",
+  "icon": "minecraft:cyan_dye",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "CMY is the set the pedestal wants later. Spectrum keeps darker and moonlit bands until the notebook unlocks them. Do not force black early because your aesthetic is dramatic. Drama is cheap. Unlocking is earned. Viridis arranged three little piles and declared, \"Raw ochre yarns grow boldly into violet.\" Ochre was doing more work than geology in that sentence. I let it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Field notes that flatten fox metaphors into pure chemistry lose the reason crews keep reading at night. Mill shards to powder when the work wants dust. Dust is humility. Chunks are pride. Both have uses. Log both. Carry a color picker before you commit a whole wall to a mistake you will have to live with every morning. Walls remember. Foxes remember harder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If an Enoki chef wanders through and asks whether pigment is edible, say no with warmth. Warmth prevents lectures. Lectures prevent dinner. Dinner is how expeditions survive color theory."
+    }
+  ]
+}

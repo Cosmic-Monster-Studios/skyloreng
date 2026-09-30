@@ -1,0 +1,35 @@
+{
+  "id": "skylore:captain_39",
+  "title": "Line Officer",
+  "positionX": 1000,
+  "positionY": -180,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/diamond_helmet.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.4,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_39/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_39/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_24"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

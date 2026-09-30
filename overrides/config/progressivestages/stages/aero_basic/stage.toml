@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "aero_basic"
+display_name = "Aeronautics Frame"
+description = "Physicised blocks, propellers, and something to hold the sky up."
+icon = "aeronautics:andesite_propeller"
+dependencies = ["skydock_scout"]
+dependency_mode = "all"
+dependency_count = 1
+category = "Flight"
+color = "#8fb8d4"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

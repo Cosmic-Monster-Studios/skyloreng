@@ -1,0 +1,19 @@
+{
+  "name": "For the Shelf Beside the Catechism",
+  "icon": "minecraft:bookshelf",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place this binder beside the Violet catechism and the Arcanus history. The catechism tells you how to walk. Arcanus tells you how to craft. This book tells you why your pockets hum. Together they are a people: Static-born, Fortis-rescued, Atmos-stranded, still insisting on light. If a tourist from Main Asset offers you a timeshare in exchange for End stone, decline with salt."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If a board circular talks about launching chickens at paradise, file it under other species' hobbies. If John hands you a pamphlet about taxes, read it, build the table anyway, and bring iron. We were lightning without rain. We are still learning soft weather. Walk in the light of the Earth Spirit. Keep the pale stone close."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tell the truth about the commercial so it cannot happen twice."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_27",
+  "title": "Down Draft",
+  "positionX": -540,
+  "positionY": -150,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/wind_charge.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "amount": -0.025,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_27/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_26",
+    "skylore:pilot_28"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

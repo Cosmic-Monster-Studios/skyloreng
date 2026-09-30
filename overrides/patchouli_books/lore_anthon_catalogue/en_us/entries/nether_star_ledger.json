@@ -1,0 +1,23 @@
+{
+  "name": "Nether Star Ledger",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I want a nether star. The Wither drops one if you finish what you start. I am not writing a walkthrough. Walkthroughs are for people who think loneliness can be solved like a puzzle with a neat last page. I am writing a price. Loneliness uses strange currency. Bring the star."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I trade tower things and pretend it is commerce because pretending is how dock boys survive becoming hermits without dissolving into pure grumble. Until then, the catalogue still holds: brewing stand first, jar, faucet, cannon pointed away from camp, speaker for grumbling, wind vane on top. Finish the band. Then knock. Knock softer than a cannon."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Leave the star on the mat if you are shy. I will still know it is there. Stars are bad at hiding in towers. Towers are bad at pretending they do not want company. Cheers to life. With all due respect, I am against dumb. Vroom vroom, but not at the cannon. Grumble as required. If you cannot bring a star yet, bring stew and a finished brewing stand story."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stories are interim payments. Interim payments keep the door from rusting shut. The door works. I checked. I check too often. Checking is another gadget, invisible, heavy."
+    }
+  ]
+}

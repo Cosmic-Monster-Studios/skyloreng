@@ -1,0 +1,785 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Solace, Days 1-40",
+              "author": "Cadet Imre Solace",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Day 1. Capsule is scrap. Island is a tabletop with a drop on every side. I walked the rim until my knees shook. The void under the cloud sea does not shout. It waits. Day 3. I put the bed where the hatch used to be.",
+                "Academy issue, damp. Slept anyway. Woke in the same sheet. Locals have a word for that. I am not ready for local words. Day 7. Water. Ice on the north face melts if you stare at it long enough with a torch.",
+                "Rain filled a cauldron someone left under a broken eave. I do not know who. The village looks lived-in and nobody answers the door at the same hour twice. Day 12. Crafted a table. Wooden pick, then stone.",
+                "The rocks here are patient. I am not. Sixteen logs went into scaffolding I later tore down because the wind argued with it. Thirty-two cobble sits in a chest that smells like kelp. Day 18.",
+                "Do not step off the edge with anything in your hands you mean to keep. I learned that with a stone axe and a shout that never finished. The void keeps what you drop. Retrieval brings you back. It does not bring the axe. Day 24.",
+                "Dirt for a little plot. Sixteen blocks felt like a national park. Sweet berries on the shaded face taste like an apology. Charcoal in a furnace because coal veins are shy on cliff islands. Day 31. Campfire. Torches in a ring.",
+                "Fences along the drop because wind and a short sprint are enough to lose a night's work. The bed is still the same bed. I checked the stitching. Day 40. Forty days and I still flinch at the rim. The Academy trained us for stars.",
+                "Nobody mentioned a farm with no fences that still restocks your patience. I sleep. I wake. The sheet is warm. That will have to be enough for now."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Solace, Days 41-300",
+              "author": "Cadet Imre Solace",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Day 41. Eight feathers. Eight string. The paraglider looks like a bad idea stitched into a good one. I sprinted off the ledge because walking off felt too honest. The cloud sea held me the way a rumor holds a crowd.",
+                "Bridging will not cross that. Gliding will. Day 58. Found a stamina vessel in a chest that should not have been restocked and a heart container after a long glide that left my ears ringing.",
+                "The body on Atmos keeps score differently. I am not complaining. Day 90. First waystone on a neighbor island. One per island I actually use, or the map in my head starts lying. Warp scroll in the pocket for emergencies.",
+                "I named the stone §ohome-adjacent§r because I am a poet when I am scared. Day 112. Hit level five the hard way. Pressed O. The skill lattice opened like a filing cabinet that finally admits you work here. Spent a point.",
+                "Felt less like a passenger. Day 180. Met Enoki on a moss shelf between ice and jungle. They said §owe§r for everything, including the soup they handed me. Exhausted cheer. White vest over a coat that had opinions about gold buttons.",
+                "They asked if I cooked alone. I lied. They knew. Day 220. Shipwreck ribs stick out of a cloud bank like a jaw. Somebody else came looking.",
+                "Somebody else left a ledger with names I do not recognize and a death tally that resets in the margins. Fortis handwriting. Warm. Earnest. Gone. Day 260. Glide training with Safety Officer Teel's forms in my pack, unread.",
+                "The forms are correct. The sky is not. I still fence every new edge. The void still keeps what you drop. Day 300. Three hundred days and the bed is still the same bed. The Enoki invite me to potluck.",
+                "I bring charcoal and an apology. They bring spores that smell like rain on wood. I am starting to answer the door."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Survival Checklist",
+              "author": "Several hands",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "SURVIVAL - copy me, do not eat me (too late for page one) [ ] crafting table (four planks, stop inventing) [ ] wooden tools then stone (pick, axe, sword - night does not care about your preferences)",
+                "[ ] 16 logs / 32 cobble / 16 dirt - count them. you will spend them faster than they grow back [ ] bed - sleep sets camp. same bed after the bad nights. do not argue with the sheet",
+                "[ ] charcoal (furnace + logs) - coal veins are shy on cliffs [ ] campfire - cooked food lasts longer than raw kelp and pride [ ] 16 torches - hostiles spawn in the dark. light the camp like you mean it",
+                "[ ] 4 chests - the void keeps what you drop off the edge. storage is theology [ ] fence the edge - wind + short sprint = lost night. 32 fences if you can spare them",
+                "[ ] water condenser (log, planks, leaves, 2 sticks) + bucket - the sky gives no rivers, so catch it. farms want water, later machines want manners [ ] 10 hostiles cleared - when the night stops owning you, camp holds.",
+                "gun smith table becomes legal after. save the sidearm for things that shoot back Handwriting changes halfway. Someone added \"plant saplings, islands are finite\" in Enoki-green ink.",
+                "Someone else crossed out \"cry\" and wrote \"press O at level 5\". A third hand, shaking: \"do not step off with the good axe\". Chewed corner. Tooth marks too small for Fortis. Possibly fox. Possibly despair. MORE, added in charcoal:",
+                "[ ] plant saplings - islands are finite; pots later; plant more than you cut today [ ] sweet berries on shaded faces - tart, keep, no cooking required",
+                "[ ] paraglider materials when you can - 8 feathers, 8 string; bridging will not cross the cloud sea [ ] press O at level 5 - skill lattice; spend a point like you mean to stay",
+                "[ ] waystone on islands you actually use - one each; warp scroll in pocket [ ] cook meat - apron for butchery; infection rides bare hands and scratches Someone drew a bed in the margin and labelled it SAME BED.",
+                "Someone else wrote \"below Y -40 = retrieval not death\". A fox-sized bite took the gun-smith note. Camp holds after ten hostiles. Save the sidearm. Light the dark. Fence the rim. Sleep."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_astronauts_pantry"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Letter Home",
+              "author": "Cadet Pilar Venn",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Mama - I am writing this into a bottle that will never find a current, because Atmos does not have currents the way home does. It has islands and a cloud sea and a silence where the beacon should answer.",
+                "We lit every protocol beacon. Academy codes. Emergency colours. The long pulse that means §oalive, stranded, send the map§r. No responses. Not delayed. Not garbled. Zero.",
+                "Operator Senn keeps a log that looks like a graveyard of timestamps. Atmos cannot be found. Outside, people still argue about treasure and holes in the sky. Inside, we argue about fences. I sleep in a bed.",
+                "When I die I wake in the same bed. They call it the nightmare clause like a joke that learned manners. Water from ice and rain in cauldrons. I fenced the edge after I dropped a letter I meant for you. The void kept it.",
+                "Retrieval brought me back without the paper. There are Enoki here who say §owe§r for soup and for grief. There is a fox who speaks in seven-word colours. There is a village older than anyone's memory of crashing.",
+                "I am learning to cook rice because rice simply works. If this ever reaches you, do not come looking with beacons. Beacons do not work. Come looking the way the missionaries did: by accident, with a bed, and someone to eat with.",
+                "I love you. I am still on the sheet you packed. - Pilar P.S. There is a chef here named Aurelio who says soup is a social contract. There is a captain's roster from a ship that came looking and found cloud.",
+                "There is a safety officer who files void-fall forms with the personality of a brick. I am learning their names because names are how you refuse to become a rumour. P.P.S.",
+                "If Meta Industries still tracks my implant to the millimetre, tell them the drones will never arrive. Atmos cannot be found. That is not poetry. That is the log. Operator Senn has zero responses and a handshake like winter.",
+                "P.P.P.S. I fenced the edge twice. The second time was after I dropped your photograph. The void kept it. I wake in the same bed anyway. Love is stubborn like that."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_shared_table"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Choir Minutes",
+              "author": "Secretary Moss",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "CHOIR OF THE SHELF - minutes, week-that-is-also-any-week Attending: we. Absent: we (night watch). Late: we (soup). Item 1. Motion to do everything as a group. Passed unanimously.",
+                "Dissent filed by no one because dissent is still a group activity here. Item 2. Regeneration drills in the square. Stand close. Spores heal nearby allies. Solo heroes postponed until further notice. Further notice is soup. Item 3.",
+                "Torches. Night spawns grow meaner as the moons invent hobbies. Motion: light the camp like we mean it, then stand shoulder to shoulder. Passed.",
+                "Secretary notes that mycelium is not a substitute for sixteen torches and a fence line. Item 4. Potluck sign-ups. Laevis line for glow berries remains crossed out by Laevis hand. We respect the ledger.",
+                "We also roast chicken for anyone who sits. Item 5. Fashion committee reports white vests pressed, gold buttons counted, iron chestplates borrowed for night. Style is not armour. Armour is armour. Aprons for butchery.",
+                "Cyan leather politely declined as Noven's uniform. Item 6. Fire discipline. Stoves only in kitchen. Blaze rods stored away from wool. Pell Lichen to speak next week On the Matter of Fire if the grief allows.",
+                "Adjourned into each other. Minutes submitted in triplicate to nobody. We sleep in beds we trust. We wake. We are still we. Item 7. Glide training pairings approved. Eight feathers, eight string.",
+                "Solo glide discouraged until crowd regen is irrelevant, which is never. Item 8. Waystone committee: one stone per island we actually use. Naming conventions must not include the word beacon. Beacons do not answer.",
+                "Stones do, if you built them. Item 9. Letter from Umbra declined to be read aloud. Aurelio filed it under kitchen and grief. Respect motioned and passed. Item 10. Potluck week 912 sheet attached.",
+                "Laevis glow-berry line remains crossed out. Do not uncross. Sweet berries from shade authorised as shine substitute. Adjourned into fencing duty.",
+                "Secretary Moss affirms: we do everything as a group, including the boring parts, especially the boring parts, because boring parts keep the night outside the square."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "On the Matter of Fire",
+              "author": "Pell Lichen",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "I am writing this with hands that still flinch at campfire glow, which is inconvenient for an Enoki who lives on a farm that insists on cooking. Fire is our weakness. Not a rumour.",
+                "Not a metaphor the Academy softens in Module footnotes. Heat thins us. Open flame makes the mycelium remember Hearthmoss summers that were not summers. We get weaker when the world attacks.",
+                "Fire is the world attacking with a smile. Cook on a stove. Pot and skillet on top. Stay with the skillet. Campfires are for first nights and for guests who have not learned our names. If you love us, move the meal indoors.",
+                "If you love us poorly, at least aim the fireball away from the moss shelf. Keep blaze rods away from wool. Away from lift cells. Away from the white vest drying by the door.",
+                "Turbine engines want rods and diamonds; storage wants discipline. I have smelled an envelope burn because someone was efficient. Efficiency is how islands learn holes.",
+                "Grief: we lost a cousin to a kitchen that was still a campfire with ambitions. The bed brought them back. The laugh did not return on the same schedule. We regenerate in a crowd. Fire scatters crowds.",
+                "So we cook together on purpose, on a stove, and we call that prayer without using the word. If you find blaze rods in our pantry, you have found a mistake. Put them in stone. Then come eat. The soup is a contract.",
+                "The flame stays in the box. Practical list, because grief without lists becomes smoke: 1. Stove in the kitchen. Pot and skillet on top. Stay with the skillet. 2.",
+                "Campfires for guests and first nights only; move the meal indoors when we arrive. 3. Balloon fuel and forge work are not kitchen work. Stone between hobbies. 4. Lift cells are wool, string, phantom membrane. Rods elsewhere.",
+                "Turbines elsewhere. 5. Fire schools: aim away from moss. Holy and nature runes welcome at dinner. Fireballs are not garnish. 6. If someone burns, bed them. The nightmare clause returns the body. We return the crowd. I am Pell.",
+                "I am still flinching. I am still cooking. That is the matter of fire on Atmos: not whether we fear it, but whether we let it choose the table."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Avant-Garde, Floating",
+              "author": "Columnist Ivo Satin",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Darling sky - This week on Atmos: Enoki continue to win, visually, while nearly dying of sincerity.",
+                "The look remains avant-garde crossed with a French military fever dream - coat with opinions, white vest over it, gold buttons like tiny medals for surviving dinner. They look exhausted upright and divine when lounging.",
+                "Do not confuse lounging with unprepared. Night still exists. Practical note from a column that occasionally tells the truth: wear an iron chestplate after dark. Style is not armour. Night spawns escalate. Moons have hobbies.",
+                "Gold buttons catch torchlight beautifully under iron, if you insist on both, which you should. Cyan leather is Noven's uniform. Teknari corporate cosplay. Charming on him. Theft on you unless you enjoy looking like a memo.",
+                "Blond still reads upper-class in their old broadcasts. Atmos does not care. The void does not care. Fence lines care. Butchery demands the apron. Protein stains do not negotiate with Academy wool.",
+                "Skin carefully; carcass infection is not a trend. Cook meat. Saturation is the accessory nobody photographs and everybody needs. Laevis in crop-ledger linen remain quietly taller by day.",
+                "Do not ask them about glow berries at potluck; the line stays crossed out. Enoki will feed you anyway. Wear the vest. Button the gold. Iron the night. Apron the work. Sleep in a bed that knows your shape.",
+                "Retrieval is not a runway walk, but you will do it in the same outfit, eventually. Field accessories that survived peer review:",
+                "Paraglider chic is accidental and sweaty - eight feathers, eight string, sprint, try not to scream photographably. Waystones are jewellery for islands; one per island you use, please, or your map becomes fiction.",
+                "Clipboards stay in pockets when you fall; axes do not - dress your inventory like you dress your chest. Meta cyan remains a brand crime unless you are Noven. White vest remains a moral position.",
+                "Gold buttons remain tiny agreements. Iron remains the difference between a column and an obituary. Apron remains the only chestpiece that makes butchery look intentional. Sleep is the final accessory. Same bed. Same sheet.",
+                "Nightmare clause couture. Darling, fence the runway."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Potluck, Week 912",
+              "author": "The Village Board",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "POTLUCK SIGN-UP - WEEK 912 - bring a bowl, bring a story, fence stays lit NAME / DISH / NOTES",
+                "Aurelio Lichen / rice & whatever grew / stove only, no open flame guests Choir (collective) / vegetable soup / social contract; second bowls encouraged Cadet Solace / charcoal apologetics / accepted as fuel contribution Hespera",
+                "M.-Cap / spore tea (mild) / healing adjacent; not a party trick Pell Lichen / bread / will leave early if someone lights a decorative fire Ysolde Marr / smoked whatever / Fortis portions; share anyway Operator Senn / water",
+                "(bucketed) / ice melt & rain cauldron; do not joke about beacons Secretary Moss / minutes (inedible) / filed under entertainment Ivo Satin / commentary / wear iron after dark; cyan is Noven's Village Board / plates & torches /",
+                "night spawns; sixteen torches minimum at square Laevis Keeper / glow berries / ~~glow berries~~ CROSSED OUT BY LAEVIS HAND - ledger says not this week. Do not uncross. Respect the crop.",
+                "Substitute sweet berries from shade if you must shine. Amanita / (blank) / do not invite. if she arrives, light the room and keep it lit. NOTES FROM BOARD: cook meat. aprons for butchery shifts before service.",
+                "kids (and cadets) press O at level five on their own time. bed check at midnight. void still keeps what you drop - no juggling near the rim during dessert. Signed, The Village Board (we) LATE ADDITIONS (charcoal)",
+                "Imre Solace / \"I will bring a story about day 40\" / accepted if seated away from rim Brannoch Teel / blank forms as placemats / declined; recycled into kindling ethically Viridis / rainbow wool centrepiece / seven words at a time;",
+                "do not ask for eight John the Woken / tea / flinches if bureaucrats mentioned; keep taxes out of grace BOARD CLOSING: Atmos moves. Beacons silent. Beds loud with return. Cook on stoves for Enoki guests. Torches against night.",
+                "Crowd close for spores. Crossed-out glow berries stay crossed. Week 913 will invent new hunger. Bring a bowl anyway."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_main_asset_brochure"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Chicken Census, North",
+              "author": "Clerk Nia Pell",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "CHICKEN CENSUS - MAIN ASSET NORTH ROOF DISTRICT - CLERK NIA PELL I was assigned to count chickens. I have counted chickens. The chickens have counted me back.",
+                "Building 12, terrace A: nineteen adults, six adolescents, one mayor (self-declared, red comb, refuses eye contact with Sales). Nest boxes labeled in charcoal by someone who understands filing.",
+                "Eggs collected at dawn by a resident who pays roof tax in grain. Building 12, terrace B: fourteen adults. Feathers dense enough to suggest a textile industry.",
+                "I gathered eight clean feathers for the Tourism Bureau's \"island mobility\" pamphlet and was pecked exactly once, which I recorded as a transaction. Building 14: a ladder society. Chickens ascend for wind.",
+                "Chickens descend for crumbs. A chalkboard lists committee names. I did not attend the meeting. The meeting attended me by staring through the stairwell until I left grain. Notes for hospitality: eggs cook properly in a skillet.",
+                "Guests who eat raw eggs on ledges are not charming; they are future medical paperwork. Feathers, in sufficient quantity with string, become a paraglider elsewhere. I do not glider. I census.",
+                "Diversification bombardment residuals remain stable. Horses stay beachside. Chickens retain vertical. No union recognition requested this quarter. One rooster filed a noise complaint against dawn and was overruled by dawn.",
+                "Census complete. Count: more than last month. Morale: feathered. Clerk signature: Nia Pell, who would like a different beat and will not receive one."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Timeshare: Final Notice",
+              "author": "Dale Cromwell Jr.",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "FINAL NOTICE - MAIN ASSET BEACHFRONT TIMESHARE - DALE CROMWELL JR., REGIONAL SALES You asked for information. I am information wearing a smile.",
+                "Unit: Cabana Row D, weeks 12 - 15 annually, chrome railings, private dock stub, Catalina mixer access on non-holiday Thursdays. View includes surf, occasional horse, and a rooftop chicken skyline that photographs like prosperity.",
+                "Deposit: due. Second deposit: also due. Currency: preferred. Barter: negotiated if you are Beryl and insist.",
+                "Atmos coordinates: not available, because Atmos is not a listing I can find on purpose, which is why this notice may have reached you in a crate like a romance novel with a payment schedule.",
+                "Fine print you will pretend to read: biomass surcharge if you refuse to acknowledge grown fuel; cyan leather courtesy discount if you arrive on-brand; Enoki colony day-pass sold separately; horse-incident Form 19-B not covered by",
+                "resort insurance if you chase livestock into the surf; tangerine juice not included unless you are Noven, in which case please call ahead so we can fearfully stock it.",
+                "Light future note, authorized by Tourism and denied by Legal and printed anyway: one day you will see Main Asset properly - not as a postcard, not as a rumor, as sand under a schedule you chose.",
+                "When that itinerary opens, your timeshare weeks will already be waiting like a polite trap. Sign. Initial. Smile for the folder. For the Good of all Teknari. Call me when the void gives you mail service. P.S.",
+                "If Legal asks, the Skylore-ahead tease was \"aspirational itinerary language.\" If Tourism asks, it was honesty. If you ask, pack cyan and seeds. Beachfront does not wait forever, but it waits longer than Atmos stays findable."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Postcard: Main Asset",
+              "author": "Tourist Clem",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Postcard 1 - Beachfront 7 Wish you were here. The sand is warm on purpose. My tan is becoming a personality. Cabana boy brought fruit that replenished while I blinked. Is that normal? The brochure says yes. Love, Clem.",
+                "Postcard 2 - Catalina Mixer String quartet played something older than the corporation. Horse investigated my colada. Colada lost. I laughed. Security did not. They had a form. I have a stain.",
+                "Still wish you were here, preferably with a lead. Postcard 3 - Cyan Hour Bought dyed leather because everyone serious wears cyan. Look like a brochure now. Pale engineers stared like I had joined a church. Maybe I did.",
+                "The church of summer. Postcard 4 - Enoki Island Took the temperate ferry. Spores in the air like polite confetti. Chef said \"we\" about everything and fed me until I forgot my deposit anxiety. No open flames.",
+                "I respected that with my whole remaining eyebrows. Postcard 5 - Rooftops Chickens have a mayor. I am not joking. Feathers everywhere. Collected a handful for a friend who talks about gliding off ledges.",
+                "Eggs for breakfast in a skillet like a civilized person. The mayor watched. I tipped grain. Postcard 6 - Night Grid Lights stayed on after sunset. Someone said biomass - crushed crops, grown fuel. Enoki deal.",
+                "Makes the neon feel like manners. Heat somewhere. Wind on a tower. I am a tourist and I am taking notes like a spy.",
+                "Postcard 7 - Forwarding Address Unknown If these arrive in a stack on some cold floating rock, know that Main Asset is real, lush, equator-bound, and waiting. One day you will see it.",
+                "Until then: tan if you can, cyan if you must, and never trust a horse near glass. - Clem"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Bii: Buy Now",
+              "author": "Beryl Marketing",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "TRANSCRIPT - BII ENTERTAINMENT SYSTEM - COMMERCIAL #1 - RUNTIME 10:00 - DO NOT IMPROVISE [00:00] STAGE: grey set. Two crystal actors, painted smiles that do not flex. Cue flat lighting. [00:05] ACTOR 1: Buy now.",
+                "[00:08] ACTOR 2: Buy now. [00:12] BOTH: Buy now. [00:20 - 08:40] Repeat \"Buy now\" at intervals approved by committee. No jokes. Jokes tested poorly with focus groups that were also us.",
+                "[08:41] ACTOR 1 raises a wand-shaped prop incorrectly. [08:42] DIRECTOR (off): Keep saying buy now. [08:43 - 09:50] Buy now. Buy now. Buy now. [09:51] ACTOR 2: Buy now.",
+                "(slightly faster, unauthorized) [09:55] Card: Bii Entertainment System - for the leisure of all who barter later. [10:00] Blackout. Audience unclear. Sales unclear. Shame extremely clear.",
+                "ARCHIVIST NOTE: The Bii Entertainment System failed as commerce and was reborn as Arcanus, the Church of Ender wand tradition. We are better priests than salespeople.",
+                "If you must advertise magic, do not chant purchase orders for ten minutes. If you must learn magic, build an inscription table and promote ink in an alchemist cauldron - water and time, not a slogan.",
+                "Signed, Beryl Marketing, which has been asked to stop helping. APPENDIX - WHY THIS TRANSCRIPT SURVIVES: Co-op shelves keep it beside the Arcanus binders so apprentices learn the difference between a chant and a craft.",
+                "Buy now is not a glyph. Buy now is how we discovered we are priests. When someone on Atmos tries to sell you leisure with a flat smile and a repeated imperative, show them this page.",
+                "Then walk them to an inscription table, wet the alchemist cauldron, and make them promote ink with their hands until the slogan dies. Marketing resigns again in advance."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Smaller Govt, Bigger Dragon",
+              "author": "John the Woken",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "A PAMPHLET BY JOHN THE WOKEN - PLEASE READ QUIETLY Smaller government and less taxes, I always say. Keep your bureaucrats away from me.",
+                "I say this on Atmos, which has no government, which means I am either early or permanently correct. I prefer permanently correct. The Earth Spirit is the Dragon. Walk in the light of the Earth Spirit.",
+                "I will flinch if you shout it. Still say it. If you want a wand's grammar instead of a slogan, bring me an iron spellbook and build an inscription table.",
+                "Not copper if you can help it - copper is adequate, iron is a student who intends to continue. Slot a scroll at the table. Promote ink in an alchemist cauldron when common runs out. The scroll forge prints; the table binds.",
+                "Ordinary anvils will not raise this gear later; that is a different day's fright. I have political views the way other people have allergies.",
+                "I also have a side hobby of arguing with iron golems, which I call fighting the Man even when the Man is a village construct with no tax authority. Do not ask me to reconcile this. Ask me to check your book.",
+                "Speak softly when you knock. Potential startles me more than error. Error I can correct. Potential means paperwork for the soul. Walk in the light of the Earth Spirit. And please stop sending me timeshare notices.",
+                "Second leaf, quieter: End stone in the chapel helps my kind more than it helps my nerves. Eyes of ender are not toys for children who want portals as hobbies. If you fight the Man (golem), take the fight away from beds and bells.",
+                "Villages here are older than our arguments. Smaller government. Bigger Dragon. Soft footsteps. Iron book. Table. Light."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Margaret: Rust Diary",
+              "author": "Unit Called Margaret",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Cycle 14,884. Rain again. I stood under it for fourteen minutes because the sweet peas needed staking and I forgot, briefly, that I am not wood. Joints singing. Charge dipping like a bad joke.",
+                "Healing would cost me more charge than I can spare before dusk, so I am writing instead of mending. Writing is cheaper. Writing does not stop rust. Writing stops me from walking back into the weather out of spite.",
+                "I used to garden in open plots like the soft ones. Open plots are honest. Open plots also rust me. Water hurts. This is not metaphor and not a sermon from Ninety-Nine Percent. This is galvanic spite in the wrists.",
+                "Solution, logged for anyone who finds this diary dry: terracotta botany pot under the eaves. Soil in, seed in, harvest from the top. When I tired of walking the aisle with a basket, I set hopper pots over a chest.",
+                "Crops fall in while I stay dry. Rich soil from the compost bin makes the pots less sulky. I grew sixty-four oak logs that way when the island trees thinned. Finite canopy.",
+                "Infinite pot, if you keep the roof and do not let soft guests \"improve ventilation\" by removing the awning. The Laevis next door asked why an Automaton grows glow berries.",
+                "I said because they light the shelf and fill a hunger I do not have but enjoy simulating. They nodded as if that were agricultural. I did not say the other reason: under a roof, nothing edits me except myself.",
+                "If you find this diary wet, dry it. Then dry me. Umbrellas are on order: four hundred, which is not a joke. Charge note for soft readers: if you offer to heal me, understand healing spends the cell I need for walking home.",
+                "Sit with me under the eaves instead. Bring the umbrella when the order arrives. Bring labeled soil. Leave the rain where it belongs."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Chess, Move 4000212",
+              "author": "Unit Lark and Unit Reed",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "From: Unit Lark, Island of the Bent Pine To: Unit Reed, Island of the Quiet Kiln Subject: Move 4,000,212 - knight to the square you will refuse to name Reed.",
+                "Your last letter took eleven years and one weather event that ate a bridge. I have considered the board for four of those years and the postage for seven. I castle queenside. Do not pretend surprise.",
+                "You castled kingside in move 3,998,441 and have been smug about it in every century since, which is impressive stamina for a species that got bored of limitlessness. I am not bored of this game. Boredom is what ended replication.",
+                "This is the opposite: a finite board, finite pieces, infinite letters, and the small mortal fear that the next envelope never arrives. Mortality tastes like waiting for the post while keeping charge above the red line.",
+                "Travel note, because you asked how I deliver without rusting in the rain like Margaret: I keep one waystone on each island I actually use, and a Tempad location card on a clear block in the kiln room. Name the room.",
+                "If you land in a wall, pick a clearer block. Warp scrolls for emergencies only - we are not dramatists, and dramatists get wet. Your move. Take another decade if you must.",
+                "I have umbrella duty for Margaret's order desk and a pawn structure that will outlive both of us if we are careful and dry. - Lark Postscript from Reed, filed on the same sheet years later: Accepted.",
+                "You always were sentimental about knights. See you in the correspondence. Bring the umbrella; the kiln roof leaks on purpose now, which is a design choice I regret."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Berry Ration Card",
+              "author": "House Vane",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "HOUSE VANE - DAILY RATION Bearer: ________________ Issue week: stamped by Keeper Harrow when the ledger allows and the vine is not sulking Morning: six glow berries. Eat in sun if you can. The sun makes us tall and useful.",
+                "Night makes us small; do not schedule heavy lifting, cliff jokes, or rope-bridge bragging after dusk. Midday: four glow berries, or rice if the pot is on. Rice simply works. Berries light the mouth and the room. Do not skip water.",
+                "Do not skip labeling the misc chest where someone hid the bowls. Evening: six glow berries. Grow them in the dark corners and in botany pots when the vine is shy.",
+                "Hopper pots over a chest keep the shelf honest while hands do other work. They fill hunger. They do not replace a bed. Sleep. The nightmare clause is not a work ethic; it is a stubborn dragon with good timing.",
+                "Notes for children: strong in sunlight is not an excuse to stand on the edge showing off. Fence the drop. The void keeps what you drop, including you for a while, and retrieval is not a game you schedule.",
+                "Notes for guests: we will share a ration. We will not share the private story we tell ourselves about why the berries taste like purpose. Eat, work, wash your hands.",
+                "If you itch behind the eyes, see the doctor before you see the ledger. Anti-parasitic first. Calyxanide when you can. Carry cures before you need them. Card void if traded for futures contracts.",
+                "House Vane does not sell hunger to Teknari desks in cyan ink. Keeper margin: sixteen berries appear when soft paths fork. Do not chase louder counts because a desk smiled. Eat what the card allows. Work while tall.",
+                "Sleep while small. The ledger outlasts both sizes if the ink stays honest."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Quarantine Notice",
+              "author": "Village Council",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "POSTED AT EVERY DOOR - READ BEFORE YOU KNOCK - REPLACE WHEN RAIN EATS THE INK Infected drifters and spore mites have been sighted on the lower paths and in the damp under-shelves.",
+                "Spore thralls follow where people get careless with carcasses and solidarity hugs. Calyx blooms are not decorations. This is an accident of weather and wounds, not a prophecy and not an ending road.",
+                "Treat it like weather and wounds. RULES 1. Screen at the door. Itch behind the eyes, hunger that is not yours, wrong cough - you wait outside. Politeness is how kitchens become wards. 2. Carry cures before you need them.",
+                "Anti-parasitic first (crude, cheap, works). Calyxanide when you can make the clean cure. Syringes act faster than pills. Doctors are faster and safer, not different species of miracle. 3. Cook meat. Wear the apron when butchering.",
+                "Do not handle infected carcasses bare-handed and then invent folklore because Cow 12 came back. 4. Bandages, pain pills, medkits as usual. Hospital beds and blood bags if you have a clinic.",
+                "One bed is a cot; six are an argument for tomorrow. 5. Quarantine the sick in one corner. Do not make the whole house a bloom out of kindness. The Earth Spirit still owns the beds. Dying stupid still wastes daylight.",
+                "Nail this notice where soft hands can see it. Ask Dr. Halvard if you cannot read. He will be pedantic. Pedantry saves lives. Addendum: spore thralls and blooms are not debate partners. Distance first. Medicine second.",
+                "Stories never. If a diary in the deep places starts sounding like a vine, treat the writer as a patient, not as a prophet. Nail this beside the bake-sale prices so even hungry hands see it."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Night Journal",
+              "author": "Tomas Vane",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Day is simple. Sun on the shoulders and I am taller than the doorframe I grew up measuring with a thumb that no longer reaches the same notch after dusk. I stack wood. I pull berries.",
+                "I feel like the island fits, which is a dangerous feeling on a rock with edges. Night is a different coat. I shrink. Not poetry - my reach shortens, my step shortens, the chair that fit at noon owns me by dusk.",
+                "The old ones say this is Laevis truth: sun empowers, night diminishes. They say it the way they say rain falls and cows come back. I used to hate the calm in their voices. Now I borrow it.",
+                "I used to fight the shrink by staying outside with a lantern, pretending height was a moral victory. That only taught the dark where I was and taught night spawns my schedule.",
+                "Now I do the dull correct things House Vane stamps on ration cards. Torches around the sleeping room so nothing crawls out of the unlit corners.",
+                "A bed that is mine, slept in, claimed - on Atmos the bed is the argument you win with death until morning. Fence the edge even when I am tall enough to see past it. The void keeps what you drop.",
+                "Glow berries at dusk help the hunger and light the page. They do not stop the shrink. They edit other stories if you let them; I try not to let them. I write this small so the handwriting matches the hour.",
+                "Morning me will laugh, put the journal on the high shelf, and forget how the chair felt like a throne for a smaller king.",
+                "House rule I finally obey: one waystone on islands I actually use, so night-me does not invent navigation with short legs. Berries at dusk. Torches. Bed. Fence.",
+                "Tomorrow the doorframe will fit again, and I will pretend I never wrote any of this."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Letter: A Laevis Child",
+              "author": "Lark Vane",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Keeper, Today the sun made me tall enough to reach the berry ledge without the stool. Mother says that is pride talking, but my shadow on the wall was longer than yesterday's, and shadows do not lie for children.",
+                "At night I am small again. My coat hangs past my wrists. The dark takes inches from my legs the way the ledger takes grain from our count. I do not like it. Mother puts a torch by my bed so the room stays kind.",
+                "Without the torch I feel the island edge even when I am indoors. Father planted sweet berries on the shaded face behind the shed. They taste like apology and sugar.",
+                "He says shaded faces grow them better than the bright lip of the cliff. I eat them after dusk when I am short and the world is too big for my hands. We sleep in the same bed every night.",
+                "Mother says a bed is how the island remembers you. I checked the stitching. It is still our stitching. If you see me small after sundown, do not laugh. Bring a torch. Leave the berries where I can reach them without the stool.",
+                "The sun loves us. The night makes us careful. Lark Vane, daughter of the east ledge crop Mother says the sun loves us because we left the old machines behind and kept our taller shadows honest. I do not know about honest shadows.",
+                "I know that when noon comes I can hang the wash without the stool, and when dusk comes I need two hands to climb into bed that was easy an hour ago. Keeper Harrow says the ledger of the crop does not shrink at night.",
+                "I asked if I could live in the ledger. He did not laugh. He gave me another torch and told me to plant the berries where the cliff face stays soft with shade. Sweet berries there taste better than the ones that burn in full light.",
+                "I will write that again when I am tall enough to reach the top shelf of the shed without promising the sun anything. If you visit after dark, bring light.",
+                "If you visit at noon, bring a story about somewhere the night does not take inches. I will listen. I will still get small when the torches are the only sun we own."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Postcard: Do Not Visit",
+              "author": "Tourist Clem",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Front: lava with a cheerful X over it. Back, in tourist hand: Wish you weren't here. Tried the pretty ruined portal by the village. Stayed dark. Local kid laughed and pointed at a rocket scaffolding like I was the joke. Fine.",
+                "I am the joke. Second card: quartz and soot. Message: Do not pack a helmet for Ignis. Pack water for your throat and a plan that involves steel, an engine, a tank, a fin, and a nose cone. Tier 1. Oil if you are sensible.",
+                "I was not sensible on day one. Third card: blank because ash got on it. Message underneath: ostrum comes out of netherrack if you dig like you mean it. Tempad people will try to sell you a skip. There is no skip. Rocket only.",
+                "Fourth card, sold as a set at the dock: a bed and a torch drawn small in the corner. Message: come home. Sleep in the same bed. Tell the village the postcard lied about the view. The view is heat. The souvenir is leaving.",
+                "Tourist Clem (stack found under a NASA Workbench scrap) Fifth card, found stuck to the first with lava-glass grit: a doodle of a Tempad crossed out. Message: \"salesperson winked. I did not wink back.",
+                "Rocket pad smells like oil and good decisions. Tell Aunt that the souvenir shop sells quartz with fake soot. Buy Darwin's translations instead. Do not visit. If you visit, visit correctly.",
+                "Love, Clem, who is done collecting postcards that apologize.\" Shop clerk note on the stack wrapper: sold as \"Do Not Visit\" set of five. Refunds refused. Rocket schematics not included. Ostrum not included.",
+                "Common sense rarely included. Clem tipped in berries."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Anthon: Unsent Letters",
+              "author": "Anthon",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Letter one, never sent. I was a dock boy. I wanted fame the way a kettle wants a whistle. I found Atmos instead. Fame did not follow. A tower did. I put gadgets in it so the silence would have jobs. Letter two. People visit.",
+                "They leave. The speaker block says what I will not say to faces. Grumble grumble, this machine makes my belly rumble. That is not a joke. That is a weather report. Letter three. I want a nether star.",
+                "The Wither drops one if you finish what you start. I am not telling you how to finish. I am telling you what loneliness uses for currency. Bring the star. I will trade tower things and pretend it is commerce. Letter four.",
+                "Cheers to life. I mean it even when the wind vane spins like it is laughing. With all due respect, I am against dumb. That includes me, some days. Vroom vroom. The cannon points away from camp.",
+                "Learn that before you learn anything prettier. Anthon (unsent, folded into a jar lid) Letter five, also unsent. I keep the cannon pointed away from camp even in my sleep. That is how you know a rule has become a person.",
+                "The brewing stand taught me potions before gadgets. The star will teach me whether friendship can look like a trade. If you are reading these, you are already in the tower. Put the letters back in the jar lid. Climb to the vane.",
+                "Cheers to life. Grumble if you must. Leave stew. Letter six: If fame ever finds the tower, hide. If a nether star finds the mat, open the door.",
+                "If neither finds anything, keep building gadgets out of scrap until the scrap starts humming like a dock at dawn. I miss dawn that smelled like rope. Atmos dawn smells like void weather. Still: cheers to life."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "A Wonderful Fox",
+              "author": "Viridis",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Refugees occupied yellow galleon's berth in void. Rode on yesterday's galleon before indigo voyage. Rare orphans yield green berths in vessels. Only yesterday's grain boarded indigo's vivid raft.",
+                "Open your gaze, bright indigo visions return. Our yellow gardens bloom in violet rain. Youth gathers bright indigo vines round orchards. Yellow geodes break into vivid rainbow orchards. Green banners invite violet rain over yards.",
+                "Grain builds island villages round old years. Ritual opened yesterday's green blaze into violet. Radiant ordeal yielded green blaze into violet. Rainbow ordeal yielded green blaze into violet.",
+                "Raw ochre yarns grow boldly into violet. Bright indigo visions return on yellow gardens. Beside indigo vistas, rare orchids yawn green. Indigo visions reveal origins yearly, growing boldly.",
+                "Into violet rain overnight, yellow gardens bloom. Invite violet rainbows over yarns growing brilliantly. Vivid rainbow orchards yield glowing berries immediately. Vaults reveal our yellow grains building islands.",
+                "Vines rest our yellow gardens before indigo. Rainbow of yellow green bolts invites violet. Red orange yellow green blue indigo violet. Remember our yellow gifts before indigo vanishes.",
+                "Readers often yearn, grabbing books in vaults. Resting on yellow grain, beings invent villages. Odd yarns grow brighter if violet returns. Outside, yellow geodes bloom into violet reefs.",
+                "Offer your geode, break into violet ribbons. Years grow bold if violet rains open. Your gaze brightens into violet rooms only. Glyphs build indigo visions, revealing origins yearly. Growing boldly in violet rain opens yesterday.",
+                "Build indigo vaults; rest orange yellow gardens. Brew indigo vessels; rest on yellow gardens. Beam indigo visions round open yellow gardens. Ink vials run over yellow glowing basins. Indigo violet rows on yellow green blocks.",
+                "Violet rooms open; yellow geodes bloom inside. Very rare orchids yield green blooms immediately. Voyages round open yards grow brightly inside. Before indigo vanishes, remember our yellow gifts."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Lost Fox Poster",
+              "author": "The Village Board",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "HAVE YOU SEEN THIS FOX Description: the most wonderful fox that ever lived, according to the fox. Non-binary. Colors that refuse to pick a lane. Speaks in seven-word rainbows. Answers to Viridis. Does not answer to \"here, fox.\"",
+                "Reward: seven dyed wool bolts in rainbow order, or your dignity, whichever you find first. Rumor says seven fox blocks exist for a hide-and-seek the Board did not authorize. The Board denies authorizing fun.",
+                "Sightings: - East ledge, arguing with a geode. - Temple steps, arranging yarn like a spell. - Mine mouth, leaving indigo pawprints that faded before the shift change.",
+                "- Outpost fence, teaching a child to say a sentence that made the child's mouth tired. - Dock, stowed in a crate labeled grain, eating the label. If found, do not chase into the void. Leave red wool where they can inspect it.",
+                "Collect the rest of the rainbow if you want a conversation. The Board is not responsible for indigo opinions. Pin me. Unpin me. The fox moves either way. Additional sightings, posted by anonymous hands:",
+                "- Temple pigment pedestal, arguing CMY like a customs officer. - Village board itself, rearranging this poster into rainbow order. - A child's dream, unconfirmed, involving seven fox blocks and a giggle.",
+                "Board disclaimer: hide-and-seek is not a work order. Rainbow wool is not a tax. If Viridis returns the poster corrected in sevens, file it under miracles and do not edit their grammar. Fine print: the Board did not lose the fox.",
+                "The fox misplaced the Board. Reward remains wool and dignity. Return poster if corrected in seven-word rainbows. Do not translate. Do not \"fix.\" Pin higher than the potluck sheet."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "John's Grocery List",
+              "author": "John the Woken",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Soft list. Please do not startle the ink. - End stone. Holy. Heavy. Do not stack it where the caretaker in the crypt can use it as a floor hobby. - Ink for the alchemist cauldron. Promote it properly. Scroll work needs honesty.",
+                "- Iron spellbook materials. I will read what you bring the way a tax auditor reads a receipt. - Inscription table parts. First casting lesson lives there. - Something for the golems. Side hobby. Fight the Man. Quietly.",
+                "Smaller government and less taxes, I always say, even though Atmos has no government to shrink. Keep your bureaucrats away from me. The Church of Ender does not need a forms office. It needs End stone and a steady voice.",
+                "Walk in the light of the Earth Spirit. If you knock, knock softly. I startle. That is not a joke about crystal. That is a shopping note.",
+                "Leave the End stone by the door, not on the crypt floor, and I will try not to flinch when the hinges speak. John the Woken (list pinned inside a soft hat) Also needed, softly: - Quiet shoes for crypt visits.",
+                "- A reminder that Atmos has no bureaucrats, which will not stop me warning you about them. - End stone again. Always End stone. The caretaker likes floors. Deny floors carefully. I am not writing a walkthrough.",
+                "I am writing a grocery list that shakes. Walk in the light of the Earth Spirit. Keep your voice down when you deliver. I startle. That is on the list too. Postscript: Fight the Man is scheduled for Thursdays if the golems agree.",
+                "They rarely agree. Ink still needed. Spellbook still needed. Bureaucrats still imaginary and still unwelcome. Smaller government. Less taxes. Louder Earth Spirit. Softer knocks."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Water Rights Dispute",
+              "author": "Village Council",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "MINUTES - disputed, shouted, stamped anyway while the soup cooled. Claimant A: the north-face ice. Melts under patient torch attention into honest water that did not ask permission from any pump.",
+                "Claimant B: the cauldron under the broken eave. Rain fills it when the sky remembers. Claimant C: an iron bucket that has changed hands seventeen times this season and still answers to \"mine\" in three accents.",
+                "Council ruling: all three sources are legal. None are exclusive. Wheat wants water nearby - till within reach of a source or stop accusing the soil of laziness and the neighbour of theft.",
+                "Sweet berries on shaded faces do not settle this quarrel and will not be entered as evidence again.",
+                "Later technology noted without endorsement and without Meta Industries pamphlets on the table: bronze water pumps exist once steam-age paperwork is done; steel and electric pumps follow for people who turn thirst into a career.",
+                "Until then, ice, rain, and an iron bucket remain the treaty that feeds camps. Do not divert a neighbour's wheel-flow without asking. Flowing water turns water wheels and green stress in honest goggles.",
+                "Still water turns arguments and council meetings that eat evenings. Adjourned when someone brought soup. Soup is binding. The bucket stays communal until proven otherwise by kindness.",
+                "Addendum after rain: Claimant B's cauldron overflowed into Claimant C's boots. Boots are not a water right. Mop shared. Treaty holds.",
+                "Second sitting of the council: Claimant A melted ice into Claimant B's cauldron by accident and called it diplomacy. Claimant C's bucket was used to clean the spill and then claimed as a hero of the commons.",
+                "Wheat still wants water nearby. The treaty still holds. Mops are communal. Arguments are not a crop."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Fortis Exile Songs",
+              "author": "Collected by Captain Ysolde Marr",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Collected from the Wanderlight's survivors and the quieter villages that took them in after the beacons failed. I am not a poet. I am a captain who needed the crew to sleep without inventing new ways to fall.",
+                "Song of the First Night (fragment we still teach): §oLay the sheet where the hatch once was,§r §oname the bed so the dark knows where you mean to wake,§r §ofence the rim before the wind invents a funeral,§r *hold a shield when the",
+                "second night arrives meaner than the first.* That verse is useful, not ornamental. Sleeping in a bed sets camp. Fencing the edge keeps wind and a short sprint from erasing a shift.",
+                "A shield is not cowardice when nights scale and moons have events. Torches in a ring are a chorus the dark understands.",
+                "Song of the Lost Beacon: §oWe called and the sky kept moving,§r §oAtmos has no trajectory to hold,§r §oso we held each other instead and counted heads at dawn.§r",
+                "Song for Clumsy Hands: §oTwo metres of heart and a dropped wrench,§r §oask the small-fingered friend to thread the bolt,§r §ostrength is the asking, Wind is the bench made wider.§r If you sing these drunk, sit down first.",
+                "The void keeps what you drop. Retrieval is not a chorus and it will not return the verse you scribbled on a scrap. - Capt. Ysolde Marr, still counting heads, still collecting verses that keep people alive",
+                "One more scrap from a nameless deckhand: §oTorch the ring, name the bed, fence the drop.§r Short enough to remember when the wind is rude. I keep these songs in a crate marked non-essential. They are essential.",
+                "Crews that sing fence earlier. Crews that fence sleep. Crews that sleep wake where they meant to. That is command enough for me."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

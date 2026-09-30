@@ -1,0 +1,35 @@
+{
+  "id": "skylore:captain_28",
+  "title": "Watch Hub",
+  "positionX": -940,
+  "positionY": 180,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/clock.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_28/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_28/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_5"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

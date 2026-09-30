@@ -1,0 +1,15 @@
+{
+  "name": "Crystal Collapse and the Long Grind",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When the crystal architectures fell, they did not merely break. They ground themselves against themselves until the air was a library of grit. Every breath was an archive. Every dune remembered being a cathedral. Survivors - if that word applies to dust learning personhood - organized around charge gradients the way other peoples organize around rivers. You did not farm soil."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You farmed voltage with your body. You learned which ridges sang and which ridges stung. Children of later Earth soft-worlds ask if we miss it. We miss it the way a scar misses the knife: accurately, without requesting a reunion."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "skylore:geologist_38",
+  "title": "Sump Pump",
+  "positionX": 368,
+  "positionY": -420,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/hopper.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.submerged_mining_speed",
+      "amount": 0.12,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_38/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_38/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_37",
+    "skylore:geologist_39"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

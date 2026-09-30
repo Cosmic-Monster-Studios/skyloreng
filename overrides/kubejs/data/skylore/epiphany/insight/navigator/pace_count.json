@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Pace Count"
+  },
+  "description": {
+    "text": "Steps become miles. +0.15 water movement."
+  },
+  "item_icon": "minecraft:clock",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.water_movement_efficiency",
+      "amount": 0.15,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.15 water movement"
+  },
+  "weight": 100
+}

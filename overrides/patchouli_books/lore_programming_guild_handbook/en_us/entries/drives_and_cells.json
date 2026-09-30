@@ -1,0 +1,19 @@
+{
+  "name": "Drives and Cells",
+  "icon": "minecraft:chest",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A drive holds cells. Cells hold the useful fiction that a stack of cobble is a number you can trust across a nap and a storm. Start small. A modest cell teaches you the shape of the promise before you drown in capacity and lose the ability to find anything without a terminal sermon. Insert the cell. Watch the network learn the item. Pull the item back out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That round trip is the catechism. Everything else - buses, patterns, wireless terminals, crafting CPUs - is commentary written by people who passed the catechism and then got ambitious. When soft ones ask where their diamonds \"went,\" point at the drive and then at their own habits of dumping unmarked chests into voids while paragliding with open packs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The void keeps what you drop. The drive keeps what you insert. Only one of those is a feature the Guild endorses. Village chests are per soul; do not file a ticket because another stranded astronaut looted \"your\" barrel. Lootr is theology with hinges."
+    }
+  ]
+}

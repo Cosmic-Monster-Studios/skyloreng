@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "spectrum:blackslag_coal_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_copper_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_iron_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_gold_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_diamond_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_redstone_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_lapis_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_emerald_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_shimmerstone_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_malachite_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_amethyst_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_citrine_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_topaz_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_onyx_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_moonstone_ore",
+      "required": false
+    },
+    {
+      "id": "spectrum:blackslag_azurite_ore",
+      "required": false
+    }
+  ]
+}

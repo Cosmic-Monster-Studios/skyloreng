@@ -1,0 +1,19 @@
+{
+  "name": "Scanners and Quarantine",
+  "icon": "minecraft:spyglass",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A health scanner tells you what the body admits. An infection scanner tells you what the body is trying not to admit. Use both when pride is loud. Pride is a wonderful way to share spores with a kitchen. Quarantine at the door. Screen. Itch, wrong hunger, wrong cough - outside until cleared."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The third oath in the medical chapter is not poetry: keep the sick in one corner so the house does not become a bloom. Village councils that post notices save more lives than heroes who hug infected strangers for solidarity. Spore mites, drifters, thralls, blooms - names for shapes the farm uses when soft bodies become tools. Tools can be stopped."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stopping starts with distance, then medicine, then cooking your meat like a person who wants tomorrow."
+    }
+  ]
+}

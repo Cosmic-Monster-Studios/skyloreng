@@ -1,0 +1,10 @@
+{
+  "name": "Chromatic Field Notes",
+  "landing_text": "Tidied notes from a fox who speaks in rainbows. My prose. Their sentences, quoted whole. Color is fieldwork, not a carnival.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_green.png",
+  "model": "patchouli:book_green",
+  "show_progress": false,
+  "i18n": false
+}

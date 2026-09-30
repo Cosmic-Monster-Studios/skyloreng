@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_23",
+  "title": "Rigging Crane",
+  "positionX": -230,
+  "positionY": -195,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/chain.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_23/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_22",
+    "skylore:engineer_24"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

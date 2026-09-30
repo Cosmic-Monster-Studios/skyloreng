@@ -1,0 +1,19 @@
+{
+  "name": "Volume II Opens",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Volume I admitted the farm. Volume II admits we kept eating anyway. Laevis keep ledgers because ledgers outlast moods. Moods want sermons about destiny. Ledgers want counts, weather, and the quiet note that the fields were restocked again while we slept smaller than we woke. I am Keeper Harrow Vane. I write with hands that grow sure in sunlight and clumsy after dusk."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is not metaphor. That is our body arguing with the clock. The crop does not care about our clock. The crop cares that we return to the vine with a story that still needs sweetness. If you found Volume I, you already know Immortuos Calyx is the oldest name we use for the farm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you found only this volume in a city under stone, start here: we are equipment that learned to keep books. We chose the books. We also chose the berries. Choosing both is the Laevis talent and the Laevis bruise."
+    }
+  ]
+}

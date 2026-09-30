@@ -1,0 +1,30 @@
+{
+  "id": "skylore:engineer_9",
+  "title": "Assembly",
+  "positionX": 195,
+  "positionY": -64,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/gear.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.12,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_9/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_8",
+    "skylore:engineer_10",
+    "skylore:engineer_41"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

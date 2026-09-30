@@ -1,0 +1,31 @@
+{
+  "id": "skylore:captain_17",
+  "title": "Commodore",
+  "positionX": 400,
+  "positionY": 140,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/item/golden_sword.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/captain_17/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_16",
+    "skylore:captain_15",
+    "skylore:captain_19",
+    "skylore:captain_36"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

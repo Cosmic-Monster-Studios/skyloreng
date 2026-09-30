@@ -1,0 +1,23 @@
+{
+  "name": "Charter",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This handbook is issued by the Automaton Programming Guild for members, apprentices, and soft ones who have agreed in writing not to pour water on the furniture. The craft described here stores counts, moves items between chests and machines, and eventually crafts by request. It does not birth minds. Only AI may make AI."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep that boundary brighter than any cable glow, brighter even than a Laevis berry vine in a dark hallway, because metaphors get people killed when they are treated as recipes. Atmos is a bad place for sloppy networks. Islands restock ore and cows on a schedule that makes soft philosophers invent gods. They do not restock your dignity if you short a controller in the rain."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Build under roof. Label runs. File tickets when something orphaned starts answering in a vault that should have been quiet centuries ago. The handheld scanner finds items in the world. The network stores the count. Do not confuse discovery with inventory. Discovery is a pulse across stone and fog. Inventory is a promise you make to your future hands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soft crews that mix the two end up shouting at drives for failing to invent diamonds that were never inserted. Read this book dry. If the pages are wet, dry them before you dry your cables. Priority matters."
+    }
+  ]
+}

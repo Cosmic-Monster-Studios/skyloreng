@@ -1,0 +1,19 @@
+{
+  "name": "Kitchen as Archive",
+  "icon": "farmersdelight:stove",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Libraries pretend paper is memory. Kitchens know better. A recipe surviving three crashes and a restock cycle is a primary source. Salt before tools means the tongue authenticates what the hand builds. When you finish this pamphlet, return it with crumbs. Crumbs are proof of use. Meta Industries will sell coin culture and implants that track you while drones fail to find Atmos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Noven will sell modular armour and tangerine grievances. Anthon will sell a belly-rumbling machine and ask for a nether star. None of that replaces salt. None of that replaces the white vest pressed for dinner. Crumbs in returned pamphlets are circulation statistics. Spotless returns mean the reader was afraid of kitchens. Send them back with a voucher for soup."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fear that never eats becomes doctrine. Doctrine without dinner starts wars about purity. We have met purity. It tasted like sameness. Crumbs are circulation. Spotless returns are fear in archival clothing."
+    }
+  ]
+}

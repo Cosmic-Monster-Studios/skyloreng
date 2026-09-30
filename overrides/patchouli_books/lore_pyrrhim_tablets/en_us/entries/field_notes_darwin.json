@@ -1,0 +1,23 @@
+{
+  "name": "Field Notes, Darwin",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I am Dragon-breath Darwin. The name is a Beryl flourish and a burden. I translate because the dead deserve syntax. I correct Academy xenology when it turns livestock into destiny. Blazes are not Pyrrhim. They wear a shape. Coats wear shoulders."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That sentence has paid for three arguments and one broken mug in the faculty lounge, which is not a lounge so much as a room where unbroken mugs go to die. If you publish from these notes, keep the cooling-rings. Keep the Guest without a face. Keep the rocket. Discard any paragraph that promises a working portal into Ignis."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Discard any paragraph that puts a suit on a crew as if vacuum were the enemy. Heat is the enemy. Inventory is the afterlife. Ostrum is the souvenir that is also a truth you can put in a furnace. I will return to the east vault when the next expedition pads a rocket that does not smell like panic. Until then, read the soot. It is still warmer than the paperwork."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is still kinder than a committee. It is still waiting for someone to count the next ring that will not come."
+    }
+  ]
+}

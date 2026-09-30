@@ -1,0 +1,29 @@
+{
+  "name": {
+    "text": "Seed Vault"
+  },
+  "description": {
+    "text": "You will plant this again. +0.75 luck, +2 max health."
+  },
+  "item_icon": "minecraft:wheat_seeds",
+  "path": "skylore:crew",
+  "initial_state": "selectable",
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.75,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.75 luck, +2 max health"
+  },
+  "weight": 100
+}

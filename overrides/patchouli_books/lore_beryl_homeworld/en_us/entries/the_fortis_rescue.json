@@ -1,0 +1,19 @@
+{
+  "name": "The Fortis Rescue",
+  "icon": "minecraft:oak_boat",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fortis ships found a people made of storm-grit and refused the easy story where we were specimens. They pulled Beryl to Earth under the banner of diversity - Earth Revolution propaganda, and propaganda is not always a slur. They are warm, earnest, clumsy with delicate tools, and serious about lists. We arrived like museum pieces that insisted on walking out. Earth was wet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Earth was soft. Earth taught us rain as kindness instead of rumor. It also taught us that copying human markets produces ten-minute commercials and spiritual migraines. We kept the Fortis debt. We discarded Bii. We built Arcanus and co-ops and baptismal registers full of names that make priests smile with their mouths and wince with their filing systems."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rescue is not the end of a people. Rescue is a change of weather."
+    }
+  ]
+}

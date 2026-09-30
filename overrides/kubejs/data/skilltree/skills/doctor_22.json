@@ -1,0 +1,37 @@
+{
+  "id": "skylore:doctor_22",
+  "title": "Hard Case",
+  "positionX": 220,
+  "positionY": -240,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_chestplate.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_22/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_22/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_21",
+    "skylore:doctor_40",
+    "skylore:doctor_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

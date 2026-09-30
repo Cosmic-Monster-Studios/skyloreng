@@ -1,0 +1,23 @@
+{
+  "name": "Forge Hammer and Bronze Plates",
+  "icon": "minecraft:iron_ingot",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The assembly floor begins with a forge hammer. Craft it. Right-click ingots against it to punch plates, rods, rings, and bolts. This is the paperwork for every machine that follows, and paperwork is how Meta Industries still insists a human hand is cheaper than an apology. Tin and copper make bronze."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hammer bronze into plates until you have sixteen sitting in a chest you will swear you labelled. Almost Unify will keep metal names honest if another loud brand also claims them; honesty is not optional when boilers are involved. Do not skip the hammer because a flyer promised dust from a prettier machine. Noven calls this stage manual QA."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gretchen Voss calls it accepted practice with insufficient scream testing. Your palms will call it Tuesday. Plates feed boilers, hatches, and the quiet pride of a floor that finally looks like work instead of salvage. Rods, rings, and bolts are not decorative. They are how later recipes stop being rumours. Keep a spare hammer head's worth of metal in reserve."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The void keeps what you drop. Retrieval returns you, not the hammer, and Legal will not reimburse nostalgia."
+    }
+  ]
+}

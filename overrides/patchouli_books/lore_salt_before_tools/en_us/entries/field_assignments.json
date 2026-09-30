@@ -1,0 +1,23 @@
+{
+  "name": "Field Assignments",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Assignment one: cook for someone who is not you. Note whether you said I or we when you handed the bowl. Assignment two: stand in a lit square during a mean night; add torches if regeneration fails. Assignment three: read a Tenebris letter without answering it as a conversion brochure."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Assignment four: press a white vest, count gold buttons, wear iron after dark, apron for butchery, refuse cyan unless you enjoy looking like Noven's footnote. Assignment five: visit a temperate-band story about Main Asset; spores healed a planet; biomass fuel paid the debt; one day you may see it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When a cadet asks for the ending twist of Atmos, hand them more soup and change the subject. Endings are not library property. File this pamphlet under beginnings and arguments. Both true. Salt first. Then tools. Then the Fortis list. Then the family quarrel with the dark. Then dinner. If Module 7 cites colour and armour in British ink, allow it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Academy consistency is rare enough to archive. Hunger remains untranslated. Salt remains first. Tools remain second. Arguments remain seated. That is the filing order. Break it and the shelf collapses into efficiency. British ink may keep colour. Universal hunger keeps the queue at the stove."
+    }
+  ]
+}

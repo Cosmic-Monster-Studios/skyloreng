@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"mekanism:steel_casing"
+]
+always_unlocked = []

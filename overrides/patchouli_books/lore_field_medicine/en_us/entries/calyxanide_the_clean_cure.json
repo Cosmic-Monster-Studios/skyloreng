@@ -1,0 +1,15 @@
+{
+  "name": "Calyxanide, the Clean Cure",
+  "icon": "minecraft:ghast_tear",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Calyxanide is the clean cure. It ends the infection without the hangover of the crude ladder's lower steps. Brew it when you can. Stock it where panicked hands can find it without opening seven unlabeled misc chests. Labeling is medicine. Misc is how nether stars and syringes both vanish. Taken early, calyxanide is a door closing politely."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Taken late, it is still a door, but the room behind you may already be rearranged. I will not dramatize. Drama sells berries to desks. I sell outcomes. If you find an unsigned diary that talks about sweetness until the pronouns slip, know that an early dose would have ended that story. That is not cruelty toward the writer. That is the job."
+    }
+  ]
+}

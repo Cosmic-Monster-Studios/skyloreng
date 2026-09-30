@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_15",
+  "title": "Ladder Builder",
+  "positionX": 232,
+  "positionY": 238,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/ladder.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_15/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_14",
+    "skylore:pilot_16"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

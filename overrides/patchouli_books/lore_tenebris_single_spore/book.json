@@ -1,0 +1,10 @@
+{
+  "name": "Notes from a Single Spore",
+  "landing_text": "The choir wanted cooperation. One spore refused and won by rare, raw power. These notes are not an invitation to dinner magic. They are a map of the dark and a warning about altars.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "model": "patchouli:book_purple",
+  "show_progress": false,
+  "i18n": false
+}

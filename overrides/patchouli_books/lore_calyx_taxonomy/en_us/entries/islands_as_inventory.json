@@ -1,0 +1,19 @@
+{
+  "name": "Islands as Inventory",
+  "icon": "minecraft:grass_block",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Think of the islands as drawers. Drawers restock. Ore veins return. Cows return. Villages remain older than founding stories because founding stories would require a time when the drawer was empty. Soft astronauts crash and call this Eden or miracle or paperwork error. Laevis call it the farm and keep ledgers. Automaton call it inventory and look tired."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Beryl call it Eden and argue about ownership. I call it a system with outputs. You are not the point of the system. You are labor that arrived late and learned to craft beds. Beds matter because something else insists you keep using them. That something else is not the Calyx. When you dig, you are withdrawing. When the vein returns, you are being restocked around."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Digital miners and soft picks do not offend the farm. They bill your energy. The farm can afford the rock. You still pay the power."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# TACZ registers every gun and every round as ONE item carrying a data component, so there is no
+# `tacz:m67` item to lock - the old entry named nothing and gated nothing. `tacz:ammo` is the real
+# item every TACZ weapon loads, so the armorer license now holds the ammunition instead.
+# Verified with `give @s tacz:ammo 1` on Skylore Dev 1.21; see tools/check-stage-locks.mjs.
+[items]
+locked = [
+	"tacz:ammo"
+]
+always_unlocked = []

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Trauma Drill"
+  },
+  "description": {
+    "text": "You have done this. +4% attack speed."
+  },
+  "item_icon": "minecraft:iron_axe",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.04,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+4% attack speed"
+  },
+  "weight": 100
+}

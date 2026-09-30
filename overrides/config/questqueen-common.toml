@@ -1,0 +1,40 @@
+# Skylore QuestQueen settings.
+#
+# The book theme lives HERE rather than in a pack data\questqueen\questqueen\book.json.
+# That namespace is QuestQueen's own demo namespace: overriding book.json there replaced the
+# mod's default book with a title-only file and made its bundled blank/nether/showcase/starter/
+# test chapters shadow the real ones, which logged a parse error per file on every boot.
+# Setting the chrome in config keeps the mod's book.json intact and loads its clean chapters.
+# Titles come from pack\kubejs\data\skylore\questqueen\chapters\*.json (id "skylore:<name>").
+
+# If set, the book shows a report button that opens this issues/new URL with chapter and tile ids.
+githubIssuesUrl = ""
+
+[sidebarTitleChrome]
+	# Override the book sidebar title. Empty uses the mod's own book.json ("CHAPTERS").
+	sidebarTitle = "Skylore"
+	# Skylore title colour as hex ARGB. Previously book.json titleColor = -1509981 = #E8F5A3.
+	sidebarTitleColor = "FFE8F5A3"
+	# Override title scale (0.5-2.0). -1 uses the mod's value.
+	# Default: -1.0
+	# Range: -1.0 ~ 2.0
+	sidebarTitleScale = -1.0
+	# Override title shadow: -1 mod default, 0 off, 1 on. Pack book.json had titleShadow = true.
+	# Default: -1
+	# Range: -1 ~ 1
+	sidebarTitleShadow = 1
+
+[demo]
+	# Built-in Feature Showcase: auto (hide when a pack has chapters), always, or never.
+	demoChapters = "auto"
+	# Load the mod's Test Range / blank / starter / nether chapters. Leave false for distribution.
+	includeDevChapters = false
+
+[effects]
+	# Book motion: travelling path arrows, completion flares, gate pips, modal shimmer,
+	# breathing CLAIM, sidebar slide. Turn off for a completely static book.
+	animations = true
+	# Type chapter-intro body text in on first open of a chapter.
+	introTypewriter = true
+	# Per-theme ambient board particles (midnight stars, nether embers, ocean caustics).
+	ambientThemeEffects = true

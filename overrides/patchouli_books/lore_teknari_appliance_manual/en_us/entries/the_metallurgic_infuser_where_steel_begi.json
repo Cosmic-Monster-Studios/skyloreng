@@ -1,0 +1,19 @@
+{
+  "name": "The Metallurgic Infuser - Where Steel Begins",
+  "icon": "mekanism:metallurgic_infuser",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Friends, gather round the sparkling heart of the modern workshop: the metallurgic infuser. Place coal or charcoal in the secondary slot and iron in the primary path. Watch carbon court metal. Repeat as the recipes demand until steel dust learns to be steel and your island learns to stop apologizing for soft tools. Need infused alloy? Redstone takes the secondary seat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The infuser does not judge your aesthetic choices. The infuser judges your ratios. This is not a campfire with opinions. This is industrial courtship under glass and steel. Keep it powered. Keep it fed. Keep your fingers out of the business end unless you have already budgeted for implants and Neuropozyne."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sales note from the 1950s broadcast lineage we refuse to abandon: nothing says $(italic)provider$() like a humming infuser in the corner of a clean shop. Pair it with a tan if you have Main Asset weekends. Pair it with pale focus if you do not. Either way, steel starts here."
+    }
+  ]
+}

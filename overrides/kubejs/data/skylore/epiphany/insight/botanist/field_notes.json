@@ -1,0 +1,15 @@
+{
+  "name": {
+    "text": "Field Notes"
+  },
+  "description": {
+    "text": "Soil and seed. No bonus."
+  },
+  "item_icon": "botanypots:terracotta_botany_pot",
+  "cost": 0,
+  "reward": [],
+  "reward_description": {
+    "text": "No bonus"
+  },
+  "weight": 100
+}

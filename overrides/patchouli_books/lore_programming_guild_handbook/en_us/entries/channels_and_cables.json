@@ -1,0 +1,19 @@
+{
+  "name": "Channels and Cables",
+  "icon": "minecraft:string",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Channels are the guild's quiet tyranny, and tyranny is useful when democracy would plug thirty devices into one face and call it optimism. Too many devices on one face and the craft starts lying by omission. Split networks thoughtfully. Prefer short, labeled runs over heroic spaghetti that impressed nobody at the Demise and will impress nobody at your funeral bed either."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cables are not decoration. They are arguments about distance dressed in glow. Keep them off the floor where Automaton gardeners walk with wet footprints and unpaid umbrella invoices. Keep them away from lift cells if some soft genius brings blaze rods into the room for unrelated airship drama. Wool burns. Arguments follow. The Academy has a form; we have a glare."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you must cross a damp corridor, elevate the run and post a sign. Signs are cheaper than apologies to rusted chassis. Signs are also cheaper than replacing a controller because someone \"temporarily\" left a cauldron overflowing under a leak."
+    }
+  ]
+}

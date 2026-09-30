@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:tenebris_shadow_cloak",
+    "skylore:tenebris_void_affinity",
+    "skylore:tenebris_photophobia"
+  ],
+  "icon": "minecraft:wither_skeleton_skull",
+  "order": 6,
+  "impact": 3,
+  "name": "Tenebris",
+  "description": "The spore that refused to share. Where Enoki became a choir, you became a solo. Dark arts are not a hobby; they are your original language. Press your primary ability to step sideways out of the world for a breath — untouchable, and unable to touch. Light is an argument you are currently losing."
+}

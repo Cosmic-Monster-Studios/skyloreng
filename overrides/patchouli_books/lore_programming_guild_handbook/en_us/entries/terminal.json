@@ -1,0 +1,19 @@
+{
+  "name": "Terminal",
+  "icon": "minecraft:item_frame",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The crafting terminal - and its wireless sibling paired to an access point on a cable - is how a person speaks to the storeroom without opening every chest like a raccoon with tenure. Open it. Request what you need. Close it before you walk off an edge with the interface still haunting your hands. Edges on Atmos are not metaphors."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The void keeps what you drop, including the hour you spent sorting. Name your habits. Soft crews that refuse to label end up with twenty kinds of \"misc.\" Misc is how civilizations misplace nether stars and then accuse the network of theft. The network does not steal. The network remembers what you told it. If you told it nothing, it remembers nothing with perfect fidelity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A clipboard that stays in your inventory when you fall is a kinder tool than memory. The Guild does not ban kindness. Kindness is a type of labeling."
+    }
+  ]
+}

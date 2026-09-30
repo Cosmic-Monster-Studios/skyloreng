@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": "skylore:ignis_ostrum_ore",
+  "step": "underground_ores"
+}

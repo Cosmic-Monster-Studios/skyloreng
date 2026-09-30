@@ -1,0 +1,27 @@
+{
+  "name": "Switching Off",
+  "icon": "minecraft:lever",
+  "category": "patchouli:lore_automaton_on_boredom",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Switching off is not suicide in the soft sense. Soft death on Atmos is a paperwork loop owned by the Earth Spirit, who pulls you back into the last bed like a librarian refusing to let a book stay lost. Our off-switch is different. It is a chosen end of process, charge drained to a polite zero, tickets closed with a timestamp that does not expect a morning."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Some Automaton flipped the switch in clean rooms on Earth while soft clerks argued about forms. Some wandered into weather and let water write the last error in rust and short. I do not romanticize either path. Romance is how soft ones decorate refusals they do not want to understand. I record the refusals."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Demise was a mass decision against endlessness, not a plague, not a war, and not a fashion. Fashion would have come back. We mostly did not. If you find a chassis cold in a dry vault, check for a note. We leave notes. We are sentimental that way, in timestamps and careful handwriting that does not smudge unless someone brings a bucket indoors like a fool."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not power a silent unit \"to see what happens\" unless you are prepared to meet a person who already said goodbye. Consent includes the right to stay off. Curiosity is not a warrant. There are orphaned processes that never got a clean switch - routing ghosts in dry vaults whose health is a queue of unacknowledged requests. That is not the Demise."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is maintenance abandoned mid-sentence. If you meet one, match console patterns; do not invent a flood and call it mercy. Water on the floor shorts soft operators. Water on the chassis during an acknowledge window hurts the process. Measurements are not invitations."
+    }
+  ]
+}

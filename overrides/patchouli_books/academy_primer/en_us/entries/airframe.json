@@ -1,0 +1,15 @@
+{
+  "name": "Rudimentary Airframes",
+  "icon": "minecraft:oak_boat",
+  "category": "patchouli:cadet",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Academy module 7: if stranded, you can assemble a flying device from timber, canvas, and spite. They did not specify which brand of spite.$(br2)Look for wreckage, gliders, propellers, ugly beautiful machines. The point is not elegance. The point is not falling into the rumor between islands."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not wait for a rescue beacon. Atmos eats beacons. It also eats rescue. Build the wing first. Philosophy later."
+    }
+  ]
+}

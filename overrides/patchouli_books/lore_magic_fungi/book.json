@@ -1,0 +1,10 @@
+{
+  "name": "Magical Fungi of Atmos",
+  "landing_text": "Field notes on mushrooms that survived by being useful, glow berries in dark and in pots, and why Enoki trust magic over machines.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "model": "patchouli:book_purple",
+  "show_progress": false,
+  "i18n": false
+}

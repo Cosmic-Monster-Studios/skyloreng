@@ -1,0 +1,15 @@
+{
+  "name": "The World That Outran Time",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beryl call the homeworld the Static. Academy files prefer longer names and still fail to catch the weather. Once the planet was so superheated it \"outran time\" - a phrase elders use when physics words run out and poetry still has charge. Giant crystal structures rose, ruled the skyline, and then did what pride always does under impossible heat: they collapsed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Collapse was not an evening event. It was an era. Towers became gravel. Gravel became dust. Dust learned to hold a grudge in the form of charge. Historians who want clean dates will be disappointed. The Static does not file quarterly. It files storms."
+    }
+  ]
+}

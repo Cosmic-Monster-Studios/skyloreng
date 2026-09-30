@@ -1,0 +1,35 @@
+{
+  "id": "skylore:engineer_29",
+  "title": "Load Cell",
+  "positionX": -280,
+  "positionY": -20,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/copper_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.1,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_29/0"
+    },
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.06,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_28"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,320 @@
+{
+  "main": {
+    "0": {
+      "title": "Map",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:filled_map\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ftbchunks.map",
+          "toggle": false
+        }
+      }
+    },
+    "1": {
+      "title": "Quests",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:book\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.questqueen.open",
+          "toggle": false
+        }
+      }
+    },
+    "2": {
+      "title": "Advancements",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:writable_book\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.advancements",
+          "toggle": false
+        }
+      }
+    },
+    "3": {
+      "title": "Curios",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:golden_apple\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.curios.open.desc",
+          "toggle": false
+        }
+      }
+    },
+    "4": {
+      "title": "Origin",
+      "icon": {
+        "stack": "{Count:1b,id:\"origins:orb_of_origin\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.origins.view_origin",
+          "toggle": false
+        }
+      }
+    },
+    "5": {
+      "title": "Gear",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:chest\"}"
+      },
+      "action": {
+        "category": "gear"
+      }
+    },
+    "6": {
+      "title": "Admin",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:writable_book\"}"
+      },
+      "action": {
+        "category": "admin"
+      }
+    }
+  },
+  "gear": {
+    "0": {
+      "title": "Back",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:arrow\"}"
+      },
+      "action": {
+        "category": "main"
+      }
+    },
+    "1": {
+      "title": "Backpack",
+      "icon": {
+        "stack": "{Count:1b,id:\"sophisticatedbackpacks:backpack\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.sophisticatedbackpacks.open_backpack",
+          "toggle": false
+        }
+      }
+    },
+    "2": {
+      "title": "Tempad",
+      "icon": {
+        "stack": "{Count:1b,id:\"tempad:tempad\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.tempad.shortcut",
+          "toggle": false
+        }
+      }
+    },
+    "3": {
+      "title": "Mek Tweaker",
+      "icon": {
+        "stack": "{Count:1b,id:\"mekanism:configurator\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.mekanism.module_tweaker",
+          "toggle": false
+        }
+      }
+    },
+    "4": {
+      "title": "Cyberware",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:redstone\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.cyberwareplus.customizationmenu",
+          "toggle": false
+        }
+      }
+    },
+    "5": {
+      "title": "Radio",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:note_block\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ad_astra.open_radio",
+          "toggle": false
+        }
+      }
+    },
+    "6": {
+      "title": "AE2 Wireless",
+      "icon": {
+        "stack": "{Count:1b,id:\"ae2:wireless_terminal\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ae2.wireless_terminal",
+          "toggle": false
+        }
+      }
+    },
+    "7": {
+      "title": "GuideME",
+      "icon": {
+        "stack": "{Count:1b,id:\"ae2:guide\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.guideme.guide",
+          "toggle": false
+        }
+      }
+    },
+    "8": {
+      "title": "Health",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:apple\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.health_and_disease.statesllkey",
+          "toggle": false
+        }
+      }
+    },
+    "9": {
+      "title": "Paraglider",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:feather\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.paraglider.paragliderSettings",
+          "toggle": false
+        }
+      }
+    }
+  },
+  "admin": {
+    "0": {
+      "title": "Back",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:arrow\"}"
+      },
+      "action": {
+        "category": "main"
+      }
+    },
+    "1": {
+      "title": "Teams",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:player_head\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ftbteams.open_gui",
+          "toggle": false
+        }
+      }
+    },
+    "2": {
+      "title": "Claims",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:oak_fence\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ftbchunks.claim_manager",
+          "toggle": false
+        }
+      }
+    },
+    "3": {
+      "title": "Waypoints",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:compass\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.ftbchunks.waypoint_manager",
+          "toggle": false
+        }
+      }
+    },
+    "4": {
+      "title": "Sound Muffler",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:note_block\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.open_muffler_gui",
+          "toggle": false
+        }
+      }
+    },
+    "5": {
+      "title": "Jade Config",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:spyglass\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.jade.config",
+          "toggle": false
+        }
+      }
+    },
+    "6": {
+      "title": "Shaders",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:glass\"}"
+      },
+      "action": {
+        "key": {
+          "key": "iris.keybind.shaderPackSelection",
+          "toggle": false
+        }
+      }
+    },
+    "7": {
+      "title": "Build Gadgets",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:piston\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.buildinggadgets2.settings_menu",
+          "toggle": false
+        }
+      }
+    },
+    "8": {
+      "title": "VMod",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:iron_pickaxe\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.vmod.gui_open_or_close",
+          "toggle": false
+        }
+      }
+    },
+    "9": {
+      "title": "Kontraption",
+      "icon": {
+        "stack": "{Count:1b,id:\"minecraft:lever\"}"
+      },
+      "action": {
+        "key": {
+          "key": "key.kontraption.interfaceopen",
+          "toggle": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Banner High"
+  },
+  "description": {
+    "text": "They can see you from the fog. +2 max health, +0.2 luck."
+  },
+  "item_icon": "minecraft:white_banner",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 max health, +0.2 luck"
+  },
+  "weight": 100
+}

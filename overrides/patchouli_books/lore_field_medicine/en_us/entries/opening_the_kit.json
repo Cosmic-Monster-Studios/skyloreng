@@ -1,0 +1,19 @@
+{
+  "name": "Opening the Kit",
+  "icon": "minecraft:honey_bottle",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I am Oren Halvard, Academy xenobiology, currently practicing medicine on floating rock because the capsule did not ask my preference. This book is for soft hands and stubborn ones alike. It assumes you can read, wrap a wound, and resist the urge to call every spore a prophecy. Atmos kills in ordinary ways and extraordinary ones. Ordinary: edges, night, bad meat, pride."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Extraordinary: Immortuos Calyx, which spreads through spores, scratches, and handling infected carcasses bare-handed. Infection is an accident of the world, not the ending path, not a personality, not a vocation. Treat it like weather that learned biology. Carry cures before you need them. That sentence is the whole profession wearing work boots."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything else is commentary, dosing, and the politics of quarantine signs on village doors."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Closing Charge",
+  "icon": "minecraft:iron_chestplate",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Shield. Iron chestplate. Bow and sixteen arrows. Fence the edge. Ten hostiles and camp holds. Gun smith table after that, ammo behind the armorer. SecurityCraft manual, block reinforcer, motion lights, cameras, paired lasers, keypads with written codes, sentries, portable radar on your person, mines marked for the next shift. Defence is boring consistency."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Boring is how islands stay inhabited."
+    }
+  ]
+}

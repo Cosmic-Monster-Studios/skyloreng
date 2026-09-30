@@ -1,0 +1,23 @@
+{
+  "name": "Hearthmoss",
+  "icon": "minecraft:mushroom_stem",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "They call the homeworld Hearthmoss: mushrooms to the horizon, dying of sameness until biodiversity arrived on Fortis terms. Diversity is Fortis gospel and Enoki medicine. The planet learned to disagree with itself and lived. Hearthmoss to the horizon was a mirror world: beautiful, identical, starving for disagreement. Biodiversity arrived like weather and like Fortis sermons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enoki learned to cook for strangers as a survival technology. Atmos is their circulating copy of that lesson, annotated with cloud seas and restocked cows and villages that forget how old they are. Archivists file Hearthmoss under extinction narrowly refused. Enoki file it under why we cook for strangers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Overdue notices from a century ago remain accurate because Atmos villages are older than memory of founding. Restocking makes time slippery. Salt makes time taste like itself again. Sameness killed softly. That is the archival horror of Hearthmoss. Not a single catastrophe with a date, but a horizon that agreed with itself until nothing could argue into life."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fortis lists were loud medicine. Enoki still prefer medicine that can be eaten warm. Sameness is the quiet extinction. Disagreement is the medicine that tastes like pepper."
+    }
+  ]
+}

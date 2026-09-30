@@ -1,0 +1,23 @@
+{
+  "name": "The Family Argument",
+  "icon": "minecraft:sculk_vein",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tenebris are the anti-Enoki story: a single spore that fought for itself and won by rare, raw power. They reject Enoki culture and magic. Masters of dark arts. Strong in darkness, weak in light. They can become briefly untouchable and unable to touch. Few in number. Terse. Contemptuous. Poetic about the dark. Enoki call them the family argument that learned to walk."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Do not light a Tenebris wrong and call it help. Do not darken an Enoki kitchen and call it mood. Both lessons are true. Archivists keep both on the same shelf and do not pretend the shelf is peace. Aurelio writes letters to Umbra. The letters smell like soup and anger. File under living quarrel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Assignment for readers: cook for a Fortis list-maker and a Tenebris refuser on the same night if you can. Fail gracefully. File the failure under friendship. Hearthmoss did not survive by winning every argument. It survived by becoming many arguments that could still share rain. Strong in darkness is not a recruitment poster for our kitchens. It is Umbra's weather report."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Weather can be loved without being invited to remodel the house. Leave the bowl at the threshold. Do not drag the dark to the stove and call it ambiance. Darkness as weather can be loved from a doorway. Darkness as remodel cannot."
+    }
+  ]
+}

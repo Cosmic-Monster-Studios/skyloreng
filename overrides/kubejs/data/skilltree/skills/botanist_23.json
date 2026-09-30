@@ -1,0 +1,37 @@
+{
+  "id": "skylore:botanist_23",
+  "title": "Elder Grove",
+  "positionX": 476,
+  "positionY": -423,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/dark_oak_sapling.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_23/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_23/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_22",
+    "skylore:botanist_24",
+    "skylore:botanist_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

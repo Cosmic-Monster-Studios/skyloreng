@@ -1,0 +1,19 @@
+{
+  "name": "Deep Time",
+  "icon": "minecraft:bedrock",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Immortuos Calyx is older than your institutions and most of your metaphors. Billions of years is not a poetic number; it is a complaint about how long a farm can run when nothing successfully audits it. Before Atmos as you see it, there was a first draft: the Proto-World, a blender where the parasite tried mixing everything before learning that things need separating."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soft crews speak of it as rumor. Keep it rumor until you have a reason not to. Rumors are safer than maps. Atmos is the successful draft. Islands parked at every height, biomes butted against each other like bad neighbors who still share a well, beasts and cities held in a gravity well strong enough to hold air and too weak to finish the collapse. That balance is not kindness."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That balance is storage technique. I write taxonomy because naming reduces panic. Panic invents destinies. Destinies sell poorly to patients and excellently to desks."
+    }
+  ]
+}

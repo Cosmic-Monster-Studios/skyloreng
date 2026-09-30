@@ -1,0 +1,55 @@
+# Skylore Islands -- pack-shipped server config.
+#
+# Schema is GENERATED from the installed jar (com.skylore.islands.config.SkyloreConfig),
+# not hand-written. If Islands changes its schema, regenerate with:
+#   node tools/fix-config-drift.mjs --apply
+# Values are the pack's tuning; comments describe the mod's own defaults.
+[general]
+	#Island spacing in blocks (cell grid). Larger = more void between islands. Default 384 (~150-700 blocks between islands).
+	# Default: 384
+	# Range: 256 ~ 16384
+	cellSize = 512
+	#Lowest island surface Y. Default is 20 so undersides can reach vanilla deep ores.
+	# Default: 20
+	# Range: -16 ~ 200
+	minIslandAltitude = 60
+	#Highest island elevation Y level. Default is 260.
+	# Default: 260
+	# Range: 100 ~ 320
+	maxIslandAltitude = 260
+	#Minimum island base radius in blocks. Default is 45.
+	# Default: 45
+	# Range: 20 ~ 512
+	minIslandRadius = 65
+	#Maximum standard island base radius in blocks. Default is 170.
+	# Default: 170
+	# Range: 50 ~ 1024
+	maxIslandRadius = 230
+	#How often cells get islands, 0-100. 0 = spawn island only. 50 = isolated islands. 70 = denser with some clumps (default).
+	# Default: 70
+	# Range: 0 ~ 100
+	islandDensity = 70
+
+[crash_islands]
+	#Give each player a unique crash island on first Overworld join.
+	enabled = true
+	#Structure resource location pasted on the assigned cell (data/<ns>/structures/<path>.nbt).
+	structureId = "skylore:islandspawn"
+	#Void clearance around the crash schematic, in blocks. Cells that already have generated islands are skipped.
+	# Default: 40
+	# Range: 10 ~ 512
+	minBaseRadius = 40
+	#Never assign cell (0,0); that stays the world hub.
+	skipOriginCell = true
+	#Fallback player Y above island altitude when no stand block is found.
+	# Default: 1
+	# Range: 0 ~ 16
+	spawnYOffset = 1
+
+[gameplay]
+	#Whether falling into the void below islands automatically rescues the player.
+	voidFallProtection = true
+	#The Y level threshold in the Overworld where void fall rescue triggers.
+	# Default: -40
+	# Range: -64 ~ 0
+	voidFallRescueY = -40

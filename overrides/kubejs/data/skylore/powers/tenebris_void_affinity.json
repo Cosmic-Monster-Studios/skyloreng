@@ -1,0 +1,40 @@
+{
+  "type": "origins:multiple",
+  "sight": {
+    "type": "origins:night_vision",
+    "min_light": 0.0
+  },
+  "fang": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.35
+    },
+    "condition": {
+      "type": "origins:brightness",
+      "comparison": "<=",
+      "compare_to": 0.4
+    }
+  },
+  "larder": {
+    "type": "origins:action_over_time",
+    "interval": 40,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:saturation",
+        "duration": 40,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    },
+    "condition": {
+      "type": "origins:brightness",
+      "comparison": "<=",
+      "compare_to": 0.4
+    }
+  },
+  "name": "Night's Own",
+  "description": "Darkness feeds you, arms you, and lets you see. The Calyx did not teach you this. You arrived already fluent."
+}

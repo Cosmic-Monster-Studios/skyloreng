@@ -1,0 +1,33 @@
+{
+  "type": "origins:multiple",
+  "lift": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_base",
+      "value": 0.12,
+      "name": "Laevis sky-habit"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        { "type": "origins:daytime" },
+        { "type": "origins:fall_flying" }
+      ]
+    }
+  },
+  "soft_land": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.4
+    },
+    "damage_condition": {
+      "type": "origins:in_tag",
+      "tag": "minecraft:is_fall"
+    }
+  },
+  "name": "Sky Habit",
+  "description": "You left the corporation and kept the sky. Elytra, gliders, ugly home-made wings: falling hurts less. Flying in daylight feels like the body you were supposed to have."
+}

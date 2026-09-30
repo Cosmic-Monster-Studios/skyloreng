@@ -1,0 +1,35 @@
+{
+  "id": "skylore:doctor_12",
+  "title": "Miracle Line",
+  "positionX": 0,
+  "positionY": -300,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/golden_apple.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.06,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_10",
+    "skylore:doctor_40",
+    "skylore:doctor_27",
+    "skylore:doctor_20",
+    "skylore:doctor_41"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

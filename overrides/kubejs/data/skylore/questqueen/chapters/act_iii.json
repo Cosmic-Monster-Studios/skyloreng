@@ -1,0 +1,24 @@
+{
+  "id": "skylore:act_iii",
+  "title": "Act III: Church of Ender",
+  "order": 200,
+  "icon": {
+    "item": "minecraft:ender_eye",
+    "glyph": "flame"
+  },
+  "theme": "end_chorus",
+  "intro": {
+    "image": "skylore:textures/gui/intro/placeholder.png",
+    "body": "# Act III: Church of Ender\n## The altar that drinks\n{#C4A35A}Viridis, John's books, and Vitae's stone.{/#}\n\nColor, ink, and blood. The Earth Spirit is a sermon, not a portal."
+  },
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "create_kinetic"
+      }
+    ]
+  }
+}

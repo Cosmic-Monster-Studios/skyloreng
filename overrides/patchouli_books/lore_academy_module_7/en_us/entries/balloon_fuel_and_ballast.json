@@ -1,0 +1,23 @@
+{
+  "name": "Balloon Fuel and Ballast",
+  "icon": "minecraft:coal",
+  "category": "patchouli:lore_academy_module_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Balloon fuel is leather plus coal or charcoal. In the basket, left-click to rise. Sandbags are leather and sand. Left-click to descend. Dump ballast when you need the sky; keep some for the landing you promised yourself and the crew that may be watching with soup. The Academy prefers calm language for this procedure. Cadets prefer swearing. Both are logged."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Collect ten sand before you craft the first bag. You will spend ballast faster than dignity allows, especially the first time a crosswind invents a new direction and names it after you. Cadet Solace: $(italic)Left-click up, left-click down. I wrote it on my wrist. Wrist got cold. Ink still works. Do not invent a third gesture and call it improvisation.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A white hot air balloon is the earliest legal flyer in this module. Super early flight. Engines wait behind a gate you earn by proving the basket. Do not fly after wine. There is a form. The form has a box. The box has ruined more careers than the void, which at least returns you to stone below about Y minus forty and calls the embarrassment retrieval."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pair balloon work with camp discipline. Sleep in a bed you trust before night scaling difficulty invents hobbies. Torches keep spawns out of the pad. Charcoal feeds both furnace and fuel recipes when coal veins sulk on cliff faces. Sweet berries on shaded faces will not lift a basket. They will keep you alive long enough to cut wool."
+    }
+  ]
+}

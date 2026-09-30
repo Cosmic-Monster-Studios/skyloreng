@@ -1,0 +1,15 @@
+{
+  "name": "Sealed Beyond Milestones",
+  "icon": "minecraft:nether_star",
+  "category": "patchouli:lore_dragon_and_stomach",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Before anyone speaks of roads, gather the sealed-beyond scars the Academy still counts. Defeat the Wither in the Nether and take a nether star. Claim netherite prestige after fortress work. An optional Harbinger exists for crews who want its loot; it is not required for the Crossroads. A heart of the sea from an ocean monument replaces older sea-beast paperwork."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Defeat the Earth Spirit and take the dragon egg. That fight opens the Crossroads. Twelve eyes of ender still speak to the old door. The Spirit has been waiting with the specific patience of something that already knows your respawn bed."
+    }
+  ]
+}

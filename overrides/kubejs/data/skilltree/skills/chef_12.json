@@ -1,0 +1,39 @@
+{
+  "id": "skylore:chef_12",
+  "title": "Master Stock",
+  "positionX": 330,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/mushroom_stew.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 3,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_12/0"
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.04,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_11",
+    "skylore:chef_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

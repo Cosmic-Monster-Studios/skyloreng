@@ -1,0 +1,29 @@
+{
+  "id": "skylore:botanist_17",
+  "title": "Petal Step",
+  "positionX": 220,
+  "positionY": 570,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/item/pink_petals.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/botanist_17/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_15",
+    "skylore:botanist_27"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

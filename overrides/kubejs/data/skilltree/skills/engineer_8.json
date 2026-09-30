@@ -1,0 +1,30 @@
+{
+  "id": "skylore:engineer_8",
+  "title": "Kinetic Sense",
+  "positionX": 0,
+  "positionY": -251,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/piston.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.1,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_8/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_7",
+    "skylore:engineer_9",
+    "skylore:engineer_34"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

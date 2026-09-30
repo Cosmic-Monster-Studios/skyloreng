@@ -1,0 +1,23 @@
+{
+  "name": "The Controller",
+  "icon": "minecraft:redstone_block",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place the controller where you can see all its faces without climbing into a puddle or standing on a chair that Margaret would call a slip hazard. Fluix cables leave those faces like polite arguments."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Each face carries a disciplined number of channels; treat channels like favors at a Church of Ender bake sale - finite, tracked, and ruined by chanting \"buy now\" for ten minutes instead of writing a price. Power the network before you blame the craft. An energy acceptor on a cable turns foreign power into the Guild's own hunger. If the network shows red, it is not angry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is empty. Empty is honest. Angry is a soft projection taught by novels. Fill the emptiness with power, not with folklore. Do not build the controller in the same room as open water work. Fluix crystals may grow in water elsewhere, in a tray you respect. The controller prefers gossip about water, not baptism."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bring a water bucket to the inscriber room when silicon and growth demand it. Bring a lid. Bring a mop. Bring an apology already written if you are the sort of person who \"just wanted to see.\""
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "skylore:geologist_5",
+  "title": "Ore Sense",
+  "positionX": -150,
+  "positionY": 200,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/item/raw_gold.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_5/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_4",
+    "skylore:geologist_16",
+    "skylore:geologist_8"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Final Card, Unnumbered",
+  "icon": "minecraft:glow_ink_sac",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Unnumbered card - Cadet pages found warm in ancient stone: treat as specimen of pull, not as map. Sleep before you follow. Fence before you sleep. Eat with witnesses before you decide what the shine is asking. Carry cures. Wear the apron. Keep rods from wool. Grow berries in pots if you must, and also grow oak, and also grow the habit of asking who else is hungry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I close the box. Usefulness remains the curator. Plural remains the method. Atmos remains the farm. You remain the only non-restocking variable that matters tonight. Choose like someone who expects to wake in the same bed and cook breakfast for a crowd. Take the long way between temple and mine when you can."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The long way forces torch placement, fence glances, and the chance meeting that turns a solitary berry snack into a shared argument. Shared arguments are how Enoki stayed Enoki. Solitary edits are how farms plant destiny in single skulls. I will not fertilize that planting from a lectern. If you must catalogue under sculk light, write faster than the pull. Then leave."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The sheet at camp is a better instrument than any warm page found deep. Warm pages can be true and still be bait. Treat bait as specimen. Treat breakfast as method. Treat we as the hypothesis that keeps surviving Atmos."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Survival Checklist",
+              "author": "Several hands",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "SURVIVAL - copy me, do not eat me (too late for page one) [ ] crafting table (four planks, stop inventing) [ ] wooden tools then stone (pick, axe, sword - night does not care about your preferences)",
+                "[ ] 16 logs / 32 cobble / 16 dirt - count them. you will spend them faster than they grow back [ ] bed - sleep sets camp. same bed after the bad nights. do not argue with the sheet",
+                "[ ] charcoal (furnace + logs) - coal veins are shy on cliffs [ ] campfire - cooked food lasts longer than raw kelp and pride [ ] 16 torches - hostiles spawn in the dark. light the camp like you mean it",
+                "[ ] 4 chests - the void keeps what you drop off the edge. storage is theology [ ] fence the edge - wind + short sprint = lost night. 32 fences if you can spare them",
+                "[ ] water condenser (log, planks, leaves, 2 sticks) + bucket - the sky gives no rivers, so catch it. farms want water, later machines want manners [ ] 10 hostiles cleared - when the night stops owning you, camp holds.",
+                "gun smith table becomes legal after. save the sidearm for things that shoot back Handwriting changes halfway. Someone added \"plant saplings, islands are finite\" in Enoki-green ink.",
+                "Someone else crossed out \"cry\" and wrote \"press O at level 5\". A third hand, shaking: \"do not step off with the good axe\". Chewed corner. Tooth marks too small for Fortis. Possibly fox. Possibly despair. MORE, added in charcoal:",
+                "[ ] plant saplings - islands are finite; pots later; plant more than you cut today [ ] sweet berries on shaded faces - tart, keep, no cooking required",
+                "[ ] paraglider materials when you can - 8 feathers, 8 string; bridging will not cross the cloud sea [ ] press O at level 5 - skill lattice; spend a point like you mean to stay",
+                "[ ] waystone on islands you actually use - one each; warp scroll in pocket [ ] cook meat - apron for butchery; infection rides bare hands and scratches Someone drew a bed in the margin and labelled it SAME BED.",
+                "Someone else wrote \"below Y -40 = retrieval not death\". A fox-sized bite took the gun-smith note. Camp holds after ten hostiles. Save the sidearm. Light the dark. Fence the rim. Sleep."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Amanita Sightings",
+              "author": "Watch Captain Derr",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Watch log. Subject: Amanita. Tenebris. Hostile. Do not romanticize. Sighting one: dungeon mouth after moonrise. Torches died in a ring. Two scouts reported blades that would not land while the room sat dark. Block light matters.",
+                "Under seven, she does not take the hurt. Light the room. Keep it lit. Sighting two: outpost cellar.",
+                "She took a hit when someone flooded the floor with lanterns, then snuffed every placed light at once when she was hurt enough to care. Bring spare torches. The ones on the wall will not be there when you need them.",
+                "Sighting three: she withdrew rather than lost. Tenebris do not lose in their own language. They leave a sentence unfinished and expect you to hear the rest in the dark.",
+                "Laevis crews fight her differently from Tenebris-blooded ones. I will not write that difference as a recipe. I will write this: destruction is her game, and light is the only board she respects.",
+                "Watch Captain Derr Spare torch count is not optional paperwork. Sighting four: dungeon again.",
+                "Crew lit early, kept spare torches in pockets, lost the wall lights at the halfway mark anyway, and still won the room by treating darkness like a mechanic instead of a mood. She withdrew.",
+                "Log closed with: \"interest noted.\" Interest is not friendship. Interest is how Tenebris say your numbers got high enough to hear. Watch policy update: spare torches are mandatory kit for dungeon sorties near her sign.",
+                "Block light under seven means your blades are theatre. Keep the room lit. Relight when she snuffs. Withdraw if you must. She will. Log interest without romance."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Hit List (Charred)",
+              "author": "Amanita",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Enoki choir: soft. Spores and songs. I do not sing with soft things. I count what falls. Twenty-five hostiles. Then you are a rumor I might hear. Forty, and I stop running long enough to look.",
+                "Bring an iron sword if you want the looking to mean anything. Talk is mold. Destruction is my game. Your board. Your pieces. Your torches, if you understand rooms. I snuff light when I am bored of being polite. Keep spare flame.",
+                "Or do not. I withdraw. I do not lose. The choir can keep their salt and their pepper and their tired cheer. I keep the dark. If you want my notice, earn the numbers. If you want my friendship, you have misread the list.",
+                "A room that stays bright is a room I cannot treat as mine. That is the whole trick, and I am writing it down because I am bored of people who swing first and light second. Spare torches. Then the sword. Then the count.",
+                "Amanita (edges charred; readable anyway) Addendum, scratched harder: Choir songs do not count as combat. Healing spores do not count as courage. Twenty-five. Forty. Iron in hand. Light in room. Spare flame when I eat the lamps.",
+                "Withdrawal is my victory condition. Yours is still standing when the dark comes back polite. Destruction is my game. Play or leave. Do not write me soft.",
+                "Names I will not write: soft choir leads, daylight preachers, anyone who thinks forty is a metaphor. Forty is a count. Twenty-five is a knock. Iron sword is manners. Dark is mine. Light is your rent. Pay it. Char left on purpose.",
+                "Readable anyway. Come earn the notice."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_camp_defense_manual"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Bandit Tower Payroll",
+              "author": "Paymaster Kell",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "PAYROLL - Tower Three, week somebody scratched out with a knife that was not mine Lookouts: two shares each if they stayed awake. Do not pay lookouts who sleep on the rim.",
+                "Sleeping lookouts become stories other towers tell while laughing with their mouths closed. Chest runners: one share plus whatever they \"forget\" to log. Hear this: chests on these islands are per-soul funny.",
+                "Every stranded fool gets their own loot ghost in the lid. Stop arguing with the wood. Take your stack, close it, move. The good chest is never the obvious one under the banner.",
+                "The obvious one is theatre for heroes who read banners. Sappers: hazard share, paid when they mark what they bury. They plant mines on the stair and then forget who they told.",
+                "If you did not hear the mark, do not invent bravery on the third step. Unmarked mines are how payroll becomes a memorial and how I stop writing names with a steady hand. My cut: quiet. I write names. I do not walk soft for free.",
+                "I do not draw maps for looters who find this book. Softness is a skill. Softness keeps you off my memorial page. If you are not on this list, you are not getting paid.",
+                "If you are on this list and dead, wake up and ask Rusk about overtime. Different union. Scratch note on the back: payroll chest is trapped differently every week. Ask before you reach.",
+                "Or don't, and become a cautionary share for the next list. If Tower Two offers you a share to ignore their stair marks, take the share and still walk soft. Marks transfer. Softness does not.",
+                "I am done carving names into the underside of tables."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Overhead: Decommission",
+              "author": "Noven the Third",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "MEMO - dictate faster than QA, file under \"problems I invented and then admired\" Subject: Artillery platform designated Overhead. Status on paper: decommissioned.",
+                "Status in the factory yard: still armed, still rude, still my prototype, still not switched off because I got bored of the off switch and walked away to invent something cooler.",
+                "Behaviour you need, not a ballad: four generator pylons. While any pylon stands, the platform shrugs off most blows like criticism from people who are not me. It re-arms the pylons if you dawdle. I wrote that loop. I smiled.",
+                "I am also tired of interns composing victory toasts in the blast radius. Do not send speeches about friendship and a single wrench. Break the pylons. Do not narrate. Do not stand in the open admiring the silhouette.",
+                "If you linger, it plugs them back in and bills you in attitude. Don't you know who I am? Irrelevant. Decommission means off. Off means off. The yard disagrees. Fix the yard. This drink is orange juice. I asked for tangerine juice.",
+                "Both complaints are filed. - Noven the Third, founder of the company that named a people, still owed a quieter afternoon P.S. If you are reading this while any pylon still glows, you are already late. Break them.",
+                "Then break the habit of dawdling. I built the habit. You can unbuild the pylons. Addendum filed under boredom: I could switch it off remotely. I will not. Remote switches teach interns nothing. Pylons teach.",
+                "Dawdling teaches harder. Do not make me write a third memo."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

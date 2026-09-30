@@ -1,0 +1,23 @@
+{
+  "name": "The Species Named for the Company",
+  "icon": "minecraft:name_tag",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "There was a meeting. There are always meetings. Someone asked what to call the people who had stopped being merely human contractors with optional chrome and had become a lineage with cyan as a creed. Someone else said the company name already worked. Noven did not object. Objection would have implied the brand was smaller than the bloodline."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Teknari are cyborgs who treat longevity as hospitality toward their own inventories. Blond signals upper class. Pale signals engineer. Tan signals Main Asset weekends. Cyan signals you know whose brochure you are in. The corporation grew into the species the way a logo grows into a flag: gradually, then all at once, then with merchandise."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Public Relations requests that biographers avoid the phrase $(italic)accidental empire$(). Prefer $(italic)vertical integration of identity$(). Prefer $(italic)for the Good of all Teknari$(). Prefer not to mention the machines that sometimes ship without finishing QA because a deadline was louder than a checklist. Gretchen Voss has opinions. Gretchen Voss is usually right."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gretchen Voss is not in this chapter's pull quotes."
+    }
+  ]
+}

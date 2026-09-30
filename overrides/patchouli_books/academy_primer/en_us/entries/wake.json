@@ -1,0 +1,15 @@
+{
+  "name": "The Same Bed",
+  "icon": "minecraft:red_bed",
+  "category": "patchouli:cadet",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "You die. You wake. Same pillow, same bruise map, same argument with the ceiling. The Academy called it 'temporal adhesion under anomalous gravity.' Cadets called it the nightmare clause.$(br2)The Earth Spirit is the popular culprit. The Calyx would like you to believe it is a gift. Both of them need you walking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Practical advice: set a bed you can stand. Void under Y=-40 is not death; it is a retrieval. Something yanks you back onto stone like a fish that still owes taxes."
+    }
+  ]
+}

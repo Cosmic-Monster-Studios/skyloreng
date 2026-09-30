@@ -1,0 +1,265 @@
+{
+  "id": "skylore:vitae",
+  "title": "Spill Blood",
+  "order": 206,
+  "icon": {
+    "item": "neovitae:blood_orb_weak"
+  },
+  "theme": "nether_scar",
+  "grid_width": 7,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "read_the_vitae_guide",
+      "title": "Read the Vitae Guide",
+      "description": "Craft the Neo Vitae guide from a book and redstone. It teaches how to feed an altar without dying in it.",
+      "icon": {
+        "item": "neovitae:guide_book"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:guide_book",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_an_ara_vitae",
+      "title": "Craft an Ara Vitae",
+      "description": "Craft an Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not wearing an orb.",
+      "icon": {
+        "item": "neovitae:ara_vitae"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:ara_vitae",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "obtain_a_novicius_orb",
+      "title": "A Novicius Orb",
+      "description": "Lay a diamond on the Ara Vitae with 2000 Essentia Vitae. The Novicius Orb is your Anima. Right-click it to spill blood into the network.",
+      "icon": {
+        "item": "neovitae:blood_orb_weak"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:blood_orb_weak",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "obtain_a_tabula_rasa",
+      "title": "A Tabula Rasa",
+      "description": "Inscribe a Tabula Rasa on the Ara Vitae. Blank slates are the catalyst for every early sigil.",
+      "icon": {
+        "item": "neovitae:tabula_rasa"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:tabula_rasa",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "craft_a_blank_rune",
+      "title": "Craft a Blank Rune",
+      "description": "Craft a blank rune and start a ring around the altar. Blank runes are scaffolding. Specialized runes come after the ring exists.",
+      "icon": {
+        "item": "neovitae:rune_blank"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:rune_blank",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_a_divination_sigil",
+      "title": "Craft a Divination Sigil",
+      "description": "Make a Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima, or at the altar to read tier and fill.",
+      "icon": {
+        "item": "neovitae:sigil_divination"
+      },
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:sigil_divination",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_an_incense_altar",
+      "title": "Craft an Incense Altar",
+      "description": "Craft an Incense Altar and stand on a 3x3 pad within five blocks. Blessed Sacrifice deepens the next orb offering. Do not skip the pad.",
+      "icon": {
+        "item": "neovitae:incense_altar"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:incense_altar",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "craft_an_imperfect_ritual_stone",
+      "title": "Craft an Imperfect Ritual Stone",
+      "description": "Craft an imperfect ritual stone. Rituals are the rest of this book. The dungeon and sentient gear wait until you can draw a circle that holds.",
+      "icon": {
+        "item": "neovitae:imperfect_ritual_stone"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "neovitae:imperfect_ritual_stone",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "read_the_vitae_guide",
+      "to": "craft_an_ara_vitae",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_ara_vitae",
+      "to": "obtain_a_novicius_orb",
+      "gate": "and"
+    },
+    {
+      "from": "obtain_a_novicius_orb",
+      "to": "obtain_a_tabula_rasa",
+      "gate": "and"
+    },
+    {
+      "from": "obtain_a_tabula_rasa",
+      "to": "craft_a_blank_rune",
+      "gate": "and"
+    },
+    {
+      "from": "obtain_a_tabula_rasa",
+      "to": "craft_a_divination_sigil",
+      "gate": "and"
+    },
+    {
+      "from": "obtain_a_novicius_orb",
+      "to": "craft_an_incense_altar",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_blank_rune",
+      "to": "craft_an_imperfect_ritual_stone",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_divination_sigil",
+      "to": "craft_an_imperfect_ritual_stone",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "iss_ink"
+      }
+    ]
+  }
+}

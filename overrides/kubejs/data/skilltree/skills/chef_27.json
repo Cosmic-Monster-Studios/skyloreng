@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_27",
+  "title": "Reduction",
+  "positionX": 0,
+  "positionY": -730,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/bowl.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1.5,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_27/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_26",
+    "skylore:chef_13"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

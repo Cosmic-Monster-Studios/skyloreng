@@ -1,0 +1,15 @@
+{
+  "name": {
+    "text": "Flight Clearance"
+  },
+  "description": {
+    "text": "Clearance. No bonus."
+  },
+  "item_icon": "paraglider:paraglider",
+  "cost": 0,
+  "reward": [],
+  "reward_description": {
+    "text": "No bonus"
+  },
+  "weight": 100
+}

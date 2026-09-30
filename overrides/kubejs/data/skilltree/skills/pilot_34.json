@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_34",
+  "title": "Flare Tip",
+  "positionX": -720,
+  "positionY": -375,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/blaze_powder.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.burning_time",
+      "amount": -0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_34/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_29",
+    "skylore:pilot_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

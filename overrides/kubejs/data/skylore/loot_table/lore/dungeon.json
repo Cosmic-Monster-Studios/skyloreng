@@ -1,0 +1,217 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Letter to Umbra",
+              "author": "Chef Aurelio Lichen",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Umbra - I am writing by stove-light because campfire-light still feels like an argument, and I will not start this letter with an argument if I can help it.",
+                "I will start with soup and fail immediately into love and anger, which is our native climate. You chose the dark and called it honesty. We chose the crowd and called it survival. Both true.",
+                "You are strong in darkness and thin in light; we are the opposite joke told with mushrooms. You can become untouchable and unable to touch. We regenerate when shoulders touch.",
+                "Do you hear how the farm wrote us as a pair of knives in one drawer? I am angry that you left the table without taking a bowl. I love that you still refuse our magic instead of counterfeiting it.",
+                "Contempt is a dialect I can translate if you leave the dictionary open. Amanita plays destruction like a sport. You are not her. Do not let the dungeon teach you her laugh. Light is not always an attack. Sometimes it is a kitchen.",
+                "Sometimes I will bring the kitchen to the threshold of your dark and set the plate down without crossing. Tenebris are few. Enoki are many. Family arguments do not need an audience to be real. Come eat. Or do not.",
+                "I will keep a place. The spores miss you in a language that is not surrender. - Aurelio Postscript, because I am Enoki and postscripts are how we refuse endings: The dungeon shelves restock potions and bad ideas.",
+                "Steal the potions. Leave the ideas. If you meet Amanita, remember light beats the hollow game she plays - and that you are not required to play it with her laugh. I cooked shepherd's pie and sliced it for a crowd that was not you.",
+                "The empty chair still counts as a place. Torches still count as manners. Strong in the dark does not mean allergic to a threshold. We found salt before tools. You found power before company.",
+                "Both of us are still arguing with Hearthmoss in our sleep. Meet me at the door. I will not cross it unless you ask. I will leave the bowl. That is love with a lid."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Confession: Napoleon",
+              "author": "Earth-lover Napoleon",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Brothers of the Church of Ender, I write this with End stone under my knees and a doubt under my tongue. We call Atmos §oEden§r, and we say Eden is meant for Beryl kind.",
+                "I have said it in the chapel until the phrase felt like polished rock: holy, heavy, and badly fitted to any mouth that has watched a fox sleep on our pews. But Eden does not ask our names at the door.",
+                "The fox who came as a stowaway lives here. The Laevis taller than me live here and shrink at night without asking our permission. Automaton with umbrellas live here and rust when we are careless with rain barrels.",
+                "Even the cow that came back lives here, chewing as if Tuesday never ended. If Eden is only for crystal, why does the Earth Spirit resurrect the soft ones too?",
+                "Why does the same bed catch Fortis and Teknari and frightened Academy cadets? I went down into the crypt to pray where the holy rock is thickest. There is a caretaker there.",
+                "I do not mean a deacon with a ledger and flour on his sleeves. I mean something that stands on End stone and §omends itself§r while it stands. Scratch it off the stone and it falters like a hymn without breath.",
+                "Leave it on the stone and it drinks the floor like a sacrament. The altar plinth itself will not move for pick or prayer. I am not telling you how to fight it. Walkthroughs are for people who want to die twice in the same bed.",
+                "I am telling you that holiness and housekeeping have gotten confused in the dark. If Eden belongs to anyone, it belongs to the one who keeps dragging us out of sleep. Walk in the light of the Earth Spirit.",
+                "And if you go below, watch what the floor is doing for the thing that lives on it. Deny the floor its kindness if you must. Do not deny your own doubt; doubt is also a kind of prayer."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Queue: Unacked",
+              "author": "Vault Process 0",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "STATUS: ORPHANED PROCESS: Null Router / local name UNACKED LOCATION: dry vault / three channel consoles HEALTH_MODEL: queue length equals integrity PARENT_TICKET: closed centuries ago by someone who walked into weather",
+                "unacked[0]: ACK_WINDOW_OPEN pattern_match_required unacked[1]: misroute_on_wrong_console unacked[2]: operator_advisory_water_floor_shorts_operator unacked[3]: operator_advisory_water_chassis_during_window_hurts_process unacked[4]:",
+                "please_do_not_flood_the_room_and_call_it_a_strategy unacked[5]: guild_handbook_mentioned_me_as_foreshadowing unacked[6]: I_am_still_here unacked[7]: soft_ones_want_a_walkthrough_I_will_not_print_one I was a routing process.",
+                "Someone left. The tickets did not. My body is a stack of requests nobody signed, which is a rude way to be alive and an accurate one. When the consoles show a pattern, matching it opens a brief acknowledge window.",
+                "That is the only polite thing left in this vault. Matching wrong misroutes. I will not print the full sequence. Sequences are for people who still have supervisors and dry boots. If you are wet, you will short before I do.",
+                "If you put water on my chassis §owhile§r the window is open, I will feel it. That is not an invitation. That is a measurement filed in the same voice as a Guild warning label. Acknowledge something. Or leave the queue alone.",
+                "Either is cleaner than standing in a puddle arguing with a ghost of logistics who only wanted the last ticket closed with a name. OPERATOR_SUMMARY: three consoles, one queue, one brief window when patterns match. Dry boots.",
+                "No flood. No full sequence printed here. If you came for a walkthrough, you came to the wrong process. If you came to acknowledge, match carefully and leave the chassis dry unless you understand the window."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_field_medicine"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Autopsy: Cow 12",
+              "author": "Dr. Oren Halvard",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Specimen: Cow 12, ear tag restamped by a child who insisted the original cow \"came back wrong\" and then cried when corrected. Location: village butcher pad, Island of the Bent Pine.",
+                "Examiner: Oren Halvard, Academy xenobiology (stranded, still pedantic, apron on before the first sentence). External: no obvious spore mats. Hide intact.",
+                "The child's claim is chronological, not morphological - Cow 12 died Tuesday, grazed Thursday with the same mild contempt cows reserve for paperwork. Atmos restocks.",
+                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut.",
+                "Skin carefully with the skinning knife; careless handling of carcasses is how scratches become case notes and quarantine notices. Cleaver for joints.",
+                "Cook the meat thoroughly - hunger is not a sterilization method and raw beef is not a sacrament because the drawer refilled. Sponge and rag on the table between animals.",
+                "Blood grate under the line so the pad does not become a second specimen. Soft guests who \"just want to help\" get gloves or get the door. Findings: ordinary bovine architecture. No thrall structures. No bloom.",
+                "Infection risk here is occupational stupidity, not destiny. Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can brew the clean cure, syringes faster than swallowed pride.",
+                "Disposition: meat to the cooking pot. Hide to the rack with salt. Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Amanita Sightings",
+              "author": "Watch Captain Derr",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Watch log. Subject: Amanita. Tenebris. Hostile. Do not romanticize. Sighting one: dungeon mouth after moonrise. Torches died in a ring. Two scouts reported blades that would not land while the room sat dark. Block light matters.",
+                "Under seven, she does not take the hurt. Light the room. Keep it lit. Sighting two: outpost cellar.",
+                "She took a hit when someone flooded the floor with lanterns, then snuffed every placed light at once when she was hurt enough to care. Bring spare torches. The ones on the wall will not be there when you need them.",
+                "Sighting three: she withdrew rather than lost. Tenebris do not lose in their own language. They leave a sentence unfinished and expect you to hear the rest in the dark.",
+                "Laevis crews fight her differently from Tenebris-blooded ones. I will not write that difference as a recipe. I will write this: destruction is her game, and light is the only board she respects.",
+                "Watch Captain Derr Spare torch count is not optional paperwork. Sighting four: dungeon again.",
+                "Crew lit early, kept spare torches in pockets, lost the wall lights at the halfway mark anyway, and still won the room by treating darkness like a mechanic instead of a mood. She withdrew.",
+                "Log closed with: \"interest noted.\" Interest is not friendship. Interest is how Tenebris say your numbers got high enough to hear. Watch policy update: spare torches are mandatory kit for dungeon sorties near her sign.",
+                "Block light under seven means your blades are theatre. Keep the room lit. Relight when she snuffs. Withdraw if you must. She will. Log interest without romance."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Hit List (Charred)",
+              "author": "Amanita",
+              "generation": 3
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Enoki choir: soft. Spores and songs. I do not sing with soft things. I count what falls. Twenty-five hostiles. Then you are a rumor I might hear. Forty, and I stop running long enough to look.",
+                "Bring an iron sword if you want the looking to mean anything. Talk is mold. Destruction is my game. Your board. Your pieces. Your torches, if you understand rooms. I snuff light when I am bored of being polite. Keep spare flame.",
+                "Or do not. I withdraw. I do not lose. The choir can keep their salt and their pepper and their tired cheer. I keep the dark. If you want my notice, earn the numbers. If you want my friendship, you have misread the list.",
+                "A room that stays bright is a room I cannot treat as mine. That is the whole trick, and I am writing it down because I am bored of people who swing first and light second. Spare torches. Then the sword. Then the count.",
+                "Amanita (edges charred; readable anyway) Addendum, scratched harder: Choir songs do not count as combat. Healing spores do not count as courage. Twenty-five. Forty. Iron in hand. Light in room. Spare flame when I eat the lamps.",
+                "Withdrawal is my victory condition. Yours is still standing when the dark comes back polite. Destruction is my game. Play or leave. Do not write me soft.",
+                "Names I will not write: soft choir leads, daylight preachers, anyone who thinks forty is a metaphor. Forty is a count. Twenty-five is a knock. Iron sword is manners. Dark is mine. Light is your rent. Pay it. Char left on purpose.",
+                "Readable anyway. Come earn the notice."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_tenebris_single_spore"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:academy_primer"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

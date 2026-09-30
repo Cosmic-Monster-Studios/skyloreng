@@ -1,0 +1,23 @@
+{
+  "name": "Spores for a Crowd",
+  "icon": "minecraft:brown_mushroom",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We regenerate in a crowd. Our spores heal nearby allies. Stand close when the night gets mean. Torches still matter; night spawns do not care about philosophy. Light the camp. Then lean shoulder to shoulder and let the mycelium do what sermons cannot. Spores in a crowd are not a replacement for iron or torches. They are the reason iron and torches are worth wearing and placing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Night scaling difficulty is a teacher. Moons are guest lecturers with knives. Stand close. Light the square. Regenerate on purpose. Heal allies like you mean the word ally. If someone is itching behind the eyes, quarantine at the door. Cook meat. Wear the apron when butchering. Infection is an accident of the world. Hospitality is a choice. Carry cures before you need them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Doctors are faster and safer, never different in kind. If iron feels heavy under a white vest, good. Night should cost something. Gold buttons are not armour; they are promises small enough to sew. Cyan remains a Teknari memo. We will feed Noven if he sits. We will not dye ourselves into his quarterly report."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Iron under gold buttons is the only fashion advice that survives a mean moon."
+    }
+  ]
+}

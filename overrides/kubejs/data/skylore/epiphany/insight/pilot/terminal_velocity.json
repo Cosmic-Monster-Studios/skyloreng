@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Terminal Velocity"
+  },
+  "description": {
+    "text": "The last fall is a choice. Rope-bridge builder stays free. -10% fall damage, Unlocks crafting Ladder Builder."
+  },
+  "item_icon": "ropebridge:ladder_builder",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.fall_damage_multiplier",
+      "amount": -0.1,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "pilot_ladder_builder",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "-10% fall damage, Unlocks crafting Ladder Builder"
+  },
+  "weight": 100
+}

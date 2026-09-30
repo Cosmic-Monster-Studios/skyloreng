@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_16",
+  "title": "Night Glass",
+  "positionX": 233,
+  "positionY": 233,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/glass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_16/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_15",
+    "skylore:navigator_31"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "skylore:botanist_21",
+  "title": "Sunleaf",
+  "positionX": 314,
+  "positionY": -231,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/flower.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_21/0"
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.03,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_20",
+    "skylore:botanist_22",
+    "skylore:botanist_31"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

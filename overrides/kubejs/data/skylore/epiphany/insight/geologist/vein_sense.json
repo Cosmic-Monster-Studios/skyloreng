@@ -1,0 +1,15 @@
+{
+  "name": {
+    "text": "Vein Sense"
+  },
+  "description": {
+    "text": "The stone talks. No bonus."
+  },
+  "item_icon": "scannable:scanner",
+  "cost": 0,
+  "reward": [],
+  "reward_description": {
+    "text": "No bonus"
+  },
+  "weight": 100
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Field Exercises",
+  "icon": "minecraft:map",
+  "category": "patchouli:lore_academy_module_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Exercise A. Craft shears, gather eight wool, craft balloon fuel and a sandbag, inflate a white balloon, rise with left-click, descend with left-click, land on a fenced pad. File the form while your hands still shake. Shaking is data. Exercise B. Collect eight feathers and eight string. Sprint with the paraglider. Cross at least one gap you would not bridge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Note that the cloud sea remains uninterested in your scaffolding philosophy. Exercise C. Build boiler, engine, propeller, sail, then hull, then one of airship, biplane, gyrodyne, or quadrocopter. Fly once around the home island without inventing a warship. Ambition schedules after survival. Exercise D. Scout dock with compass, helm, ballast, four lift cells, brass engine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mooring optional until you enjoy chasing hulls. Keep blaze rods in a stone box labelled with a word Enoki will not have to smell. Cadet Solace: $(italic)I failed Exercise A by celebrating mid-rise and dropping a sandwich. Void kept the sandwich. Retrieval kept me. Module 7 kept the lecture.$() Between exercises, sleep. Press O at level five when experience allows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Anchor a waystone on islands you repeatedly abuse. Torches at the pad. Charcoal in the crate. Soup if Enoki forgive your propeller etiquette. British spelling throughout this primer is not optional; colour and armour are how Flight Office knows you read the ink. Remember retrieval is not a flight plan. Below about Y minus forty something pulls you back onto stone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Academy calls it retrieval. Cadets call it the walk of shame. Gear left in the void stays in the void. Fence before you celebrate. Celebrate after soup. Soup after forms. Forms after you can spell colour correctly in the margin without Solace correcting you with a feather."
+    }
+  ]
+}

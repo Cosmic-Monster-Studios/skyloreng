@@ -1,0 +1,36 @@
+{
+  "id": "skylore:botanist_18",
+  "title": "Mana Soft",
+  "positionX": -300,
+  "positionY": 660,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/lapis_lazuli.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_18/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_18/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_16",
+    "skylore:botanist_26"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

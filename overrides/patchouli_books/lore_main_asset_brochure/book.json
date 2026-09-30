@@ -1,0 +1,10 @@
+{
+  "name": "Main Asset - Official Tourism Brochure",
+  "landing_text": "Welcome to Main Asset, the equator-only tropical world built by Teknari machines and healed by Enoki spores. Pack cyan. Grow your fuel. One day you will see it for yourself.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_cyan.png",
+  "model": "patchouli:book_cyan",
+  "show_progress": false,
+  "i18n": false
+}

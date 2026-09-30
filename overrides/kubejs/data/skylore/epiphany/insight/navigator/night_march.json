@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Night March"
+  },
+  "description": {
+    "text": "Move when they sleep. +2% movement speed, +6% sneak speed."
+  },
+  "item_icon": "minecraft:torch",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.02,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.06,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+2% movement speed, +6% sneak speed"
+  },
+  "weight": 100
+}

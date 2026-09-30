@@ -1,0 +1,31 @@
+{
+  "name": "The Enoki Temperate Colony",
+  "icon": "minecraft:brown_mushroom",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Not everything is Caribbean heat. In the temperate band, far enough north that engineers stop complaining about humidity and start complaining about spore counts, the Enoki maintain a small colony island. They call their work healing. We call it a partnership with excellent optics and a clause about biomass that Legal still quotes at parties."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After the ecosystem crash - booked as a profit loss, never as a funeral, never as an apology - Enoki spores arrived in quantities polite people do not discuss at dinner. Magic spores. Cooperative ones. The kind that fuse instead of fight. The planet greened again. Beaches recovered their excuses for existing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In return, Teknari Heavy Industry invented Biomass Energy: fuel grown instead of dug, crushed from crops in industrial crushers, burned clean enough that Enoki guests stay for seconds at a mixer without flinching at the generators humming under the boardwalk."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Visit the colony if you enjoy avant-garde coats, white vests with gold buttons, and chefs who regenerate in a crowd and heal the people standing near them with the patience of professionals who have cooked for hungrier worlds. Bring a gift of salt and pepper. Do not bring open flame into their kitchens."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fire is their weakness, and we are still paying for the last insurance claim involving a decorative torch and a visiting executive who thought atmosphere meant literal firelight. The temperate colony is not a discount resort. It is proof that Main Asset can host more than one climate without undoing the equator project. Diversity, properly managed, is profitable."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Unmanaged diversity is what happened when we launched livestock at our own sky. We prefer the managed kind now."
+    }
+  ]
+}

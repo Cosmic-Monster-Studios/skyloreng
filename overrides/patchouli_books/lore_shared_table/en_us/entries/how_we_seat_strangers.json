@@ -1,0 +1,23 @@
+{
+  "name": "How We Seat Strangers",
+  "icon": "minecraft:oak_stairs",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Strangers arrive by capsule, by wreck, by glide that was half prayer. Cadets from the Academy speak in modules; we translate modules into knives and boards. Fortis speak in lists; we add salt. Teknari speak in memos; we feed them until the memo softens. Beryl misquote history mid-bite; we nod and pass bread. Automaton prefer dry chairs; we wipe spills like ritual."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Laevis measure berries; we respect crossed lines. Tenebris may refuse the lamp; we leave the plate at the threshold like a truce flag made of gravy. This is not soft power. This is how Hearthmoss learned biodiversity without dying of sameness. The shared table is foreign policy with spoons."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Main Asset taught us to heal a planet with spores and demand biomass fuel in return - crops crushed clean. On Atmos we practice the small version: heal a crowd, grow what we burn, restock patience. Glide training pairs belong after dessert unless the cloud is already eating a rope. Eight feathers, eight string, sprint, return for seconds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Retrieval from below Y minus forty returns bodies. The table returns meaning. Do both. Skip neither. Feathers and string after dessert taste like courage with sticky fingers."
+    }
+  ]
+}

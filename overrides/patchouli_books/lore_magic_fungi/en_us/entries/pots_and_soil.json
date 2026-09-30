@@ -1,0 +1,19 @@
+{
+  "name": "Pots and Soil",
+  "icon": "botanypots:terracotta_botany_pot",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Terracotta pot. Soil. Seed. Harvest the top. Hopper pots over a chest for crews who refuse to babysit every growth tick. Rich soil from compost when island dirt thins. Oak to sixty-four in a pot proves the island's finite trees are a suggestion you can refuse. Hopper pots over chests are Enoki hydroponics with labour politics: the chest works while you cook."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Glow berries in pots turn a dark farm into a polite constellation. Mine shafts like them. Temples like them less when pilgrims trip over theology. Label your paths. Carry torches even when berries light a corner; corners are not camps. Camps are fences, beds, and sixteen points of flame. Finite trees are a parable miners ignore until the last sapling. Pots refuse the parable."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sixty-four oak is a thesis statement: Atmos farms finitude and also sells the loophole. Take the loophole. Plant anyway. Humility and pots can share a bench. Pots argue with finitude. Plant saplings anyway so humility keeps a seat."
+    }
+  ]
+}

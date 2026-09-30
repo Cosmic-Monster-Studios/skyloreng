@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_27",
+  "title": "Strap Tension",
+  "positionX": 0,
+  "positionY": -730,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/chain.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_27/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_26",
+    "skylore:armorer_13"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

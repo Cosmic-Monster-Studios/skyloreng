@@ -1,0 +1,15 @@
+{
+  "name": "Fire - Passion",
+  "icon": "minecraft:campfire",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Passion is not volume. Passion is the willingness to keep a campfire lit when the island would rather you eat kelp raw. It is the heat that makes charcoal from logs when coal veins are shy. It is also the heat that ruins Enoki friendship if you wave it like a joke. Fortis passion built the Academy and then stranded half of it looking for Atmos. We do not apologise for looking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We apologise for the paperwork we left unfinished. When night scales meaner, passion puts torches in a ring and a shield on an arm. Passion does not confuse bravery with an unfenced edge. The void keeps what you drop. Passion learns that once."
+    }
+  ]
+}

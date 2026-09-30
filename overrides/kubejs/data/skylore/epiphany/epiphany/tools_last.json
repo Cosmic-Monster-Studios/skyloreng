@@ -1,0 +1,29 @@
+{
+  "name": {
+    "text": "Tools Last"
+  },
+  "description": {
+    "text": "Tools last because you treat them like they will. +4 mining efficiency, +0.5 entity reach."
+  },
+  "item_icon": "create:wrench",
+  "path": "skylore:crew",
+  "initial_state": "selectable",
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 4,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+4 mining efficiency, +0.5 entity reach"
+  },
+  "weight": 100
+}

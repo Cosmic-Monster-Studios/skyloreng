@@ -1,0 +1,27 @@
+{
+  "name": "Spell Colors with Viridis",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Viridis also teaches the other color road: spell style colors, source jars, glyphs that cost source when cast. Craft a novice spell book and a scribes table. Set spell style to a ROYGBIV color because the fox has opinions about indigo and will enforce them with charm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They told me, \"Glyphs build indigo visions, revealing origins yearly.\" Then, \"Beam indigo visions round open yellow gardens.\" Then, \"Brew indigo vessels; rest on yellow gardens.\" Source jars are those vessels. Fill them. Stored source keeps spells alive when the flowers are empty. Empty flowers are honest. Honest emptiness still needs jars."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place seven colored blocks: red, orange, yellow, green, blue, indigo, violet - wool or concrete, countryside as spell. Viridis wants the land to look like a cast."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "\"Indigo violet rows on yellow green blocks.\" \"Red orange yellow green blue indigo violet.\" \"Rainbow of yellow green bolts invites violet.\" Collect the wools if you want the fox to open the next chapter of conversation. Conversation is the real GATE. Binders only approximate it. I, Galileo, tidy these notes knowing I will never speak in sevens without sounding like a thief."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "So I quote. So I point at geodes. So I remind you that Colorful World arrives on the first shard, and that a fox once stowed away on my certainty and left color where doctrine had been."
+    }
+  ]
+}

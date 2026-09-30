@@ -1,0 +1,28 @@
+{
+  "id": "skylore:captain_38",
+  "title": "Board Net",
+  "positionX": 980,
+  "positionY": -60,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_sword.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.06,
+      "operation": 1,
+      "id": "skilltree:skylore/captain_38/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_21"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

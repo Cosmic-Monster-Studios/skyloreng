@@ -1,0 +1,151 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_violet_catechism"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "First Expedition to Eden",
+              "author": "Galileo of the Violet Hour",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "LOG - GALILEO OF THE VIOLET HOUR - FIRST MISSIONARY EXPEDITION We did not find Atmos. Atmos found the side of our hull while we were looking for a different rumor. Instruments stayed blank. Prayers got louder.",
+                "The mass of atmosphere held islands the way a hand holds beads, and we named it Eden because the Church had already packed that word.",
+                "Several missionaries left the ship for shore chapels and did not return on the clocks we brought. I do not say they died. On this place death is a paperwork problem.",
+                "I say they did not return to §ome§r, which is a narrower grief and an honest one.",
+                "Stowaway discovered on day three of island time: a fox, wonderful beyond budgeting, asleep on a coil of rope with the expression of someone who invented tickets. I did not authorize a fox. The fox authorized itself.",
+                "Viridis, if names can be given by startled priests. Color came later, after experiments I will not detail here because Nature's Staff and pride make poor shipmates. We built a small inscription habit with what ink we carried.",
+                "Eyes of ender in a jar like pickled appointments. End stone in the chapel corner humming at our dust. If you read this in wreckage: we came by accident. Others will come by ambition and vanish into rumor.",
+                "Keep a soft voice for foxes. Keep End stone near your knees. Walk in the light of the Earth Spirit, even when the map refuses to be drawn.",
+                "Later pages water-warped: we left markers of End stone and a spare iron-bound book habit for anyone who comes after. Famous hunters of Atmos will keep vanishing into rumor. Accidental priests will keep arriving.",
+                "If the fox steals your red wool, that is not theft. That is curriculum. Walk in the light of the Earth Spirit."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Rumor: The Proto-World",
+              "author": "Traveler Quill, copied by an Academy clerk",
+              "generation": 2
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Clerk's note: transcribed from a traveler who would not give a name. Marked rumor. Do not file under verified routes. They call it the blender world.",
+                "Before Atmos learned to keep its rooms separate, something mixed jungle against ice against quartz against farm in one body. A mother whose ground is her body. Walls that breathe when you scrape them.",
+                "Islands that are not islands so much as limbs. Someone at the End waystation said a Tempad learns a last route if you keep feeding it rooms you should not name. Not Ignis. Not the ordinary islands.",
+                "A card that opens after you have already gone too far. I did not try it. I am writing this from a bench that still has bark. They talk about six arms on six islands around a heart. The arms open only for a breath.",
+                "There is a thinking one. There is a clock that is not a clock, an infection that keeps its own hours. The traveler said, bring syringes. Said it twice. Said the Mother does not wait for your inventory to be tidy.",
+                "This is not a walkthrough. This is a rumor that smells like End dust and wet wool. If you follow it, do not tell the clerk you heard it from me. If you do not follow it, sleep well. The farm has enough rooms already.",
+                "Another traveler at the same bench swore the Tempad's last route smells like wet wool and End dust mixed in a jar. Swore the Mother's ground flexes when you dig. Swore the six arms are not metaphor.",
+                "I copied his words and watched him refuse to draw a map. Maps are how rumors become homework. Homework is how people die sure of themselves. Academy clerk addendum: do not index this under verified travel.",
+                "Do not sell copies to cadets with full syringes and empty sense. If Matris Calyx is real in the way crash reports are real, the infection clock will not care about your confidence. Bring syringes anyway. Bring them as manners.",
+                "Rumor etiquette is still etiquette."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Deacon's Floor Plan",
+              "author": "John the Woken",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Walk in the light of the Earth Spirit.",
+                "Also walk carefully in the crypt, and please stop slamming the upstairs door; I startle, and startling is not a political position even when I say smaller government and less taxes on a world with neither.",
+                "I am John the Woken, Church of Ender, soft voice, strong opinions about bureaucrats and iron golems. Fight the Man some other afternoon. This page is about the caretaker downstairs.",
+                "The Static Deacon heals while it stands on End stone. That is the whole pastoral hint. Deny the floor. Break what it stands on. Do not ask me for a dance chart or a timing hymn. Walkthroughs are bureaucracy.",
+                "Hints are kindness that still expects you to think. The altar plinth cannot be mined. I checked with a pick. I checked again with a worse mood.",
+                "Keep your bureaucrats away from me, and keep your expectations away from the plinth negotiating. Bring End stone for Church work upstairs if you must - inscription tables and honest ink want their geology.",
+                "Downstairs, End stone is the Deacon's favourite chair. Remove the chair. Keep spare light for other dark arguments.",
+                "When you are done startling me, I still want wand ingredients and a spellbook, and I will flinch politely when you hand them over. Margin: I drew the crypt stairs wrong on purpose. Maps that are too helpful become liturgies.",
+                "Deny the End stone. Leave the plinth alone. Walk in the light upstairs when you can. One more flinch for the record: if you bring blood work into the crypt at dinner hour, the Enoki will leave and I will hide behind a bookshelf.",
+                "Deny the End stone. Deny the dinner magic. Walk in the light when you return upstairs."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_dragon_and_stomach"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Manifest: To Main Asset",
+              "author": "Dispatch, dated ahead of itself",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "MANIFEST - DEPARTURE TO MAIN ASSET Date field: printed tomorrow. Corrected to next season. Corrected again to \"one day.\" Stamp ahead of itself and unashamed.",
+                "Passenger list (partial, hopeful, subject to waking): Cadet seats - open for anyone who still has an Academy number and a bed they can leave Local 88 - Foreman Rusk Adeyemi and whoever still clocks the lift Coin miners whose",
+                "drones never found this room and whose implants still hum Enoki kitchen staff - fire extinguished, spoons packed, potluck unresolved Fortis tall enough to duck the hatch without inventing a new bruise Laevis with berry ledgers",
+                "closed for the voyage and sun-habits noted One fox who speaks in colours - stowaway expected, seat unofficial John the Woken - if he stops flinching long enough to board Noven the Third - if tangerine juice is provisioned and the",
+                "yard stays quiet Tobiah Fenn - listed under both childhood handle and adult name, just in case Destination notes: Main Asset. Lush. Luxurious. Temperate colony already arguing about moss and biomass. One day.",
+                "Practical mercy for people leaving who still need today: anchor a waystone on each island you actually use. Carry warp scrolls for emergencies. Save Tempad location cards on blocks you trust, rooms named, walls avoided.",
+                "The manifest is a promise dated ahead of itself. The waystone is a door that works before the promise does. Boarding: not yet. Keep the list warm. Keep the doors labelled. Clerk initial: list updated whenever someone wakes kindly.",
+                "Crossed-out names are not deaths; they are people who found a waystone and a reason to stay one more season."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

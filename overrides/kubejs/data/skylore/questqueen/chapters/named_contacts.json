@@ -1,0 +1,737 @@
+{
+  "id": "skylore:named_contacts",
+  "title": "Named Contacts",
+  "order": 10,
+  "icon": {
+    "item": "minecraft:name_tag"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 7,
+  "grid_height": 7,
+  "tiles": [
+    {
+      "id": "meet_the_named_contacts",
+      "title": "Meet the Named Contacts",
+      "description": "Five people were here first.\n\nCamp holds. Anthon (gadgets), Noven (Create and Mekanism), John (spellbooks), Viridis (Ars Nouveau), and Amanita (combat) each have a job for you.",
+      "icon": {
+        "item": "minecraft:name_tag"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "bring_anthon_a_nether_star",
+      "title": "Bring Anthon a Nether Star",
+      "description": "Anthon\n\nAnthon is the gadget hermit in the tower. Bring him a nether star; he trades Supplementaries gear after you do.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "rewards": [],
+      "hidden_until": {
+        "type": "quest_complete",
+        "id": "skylore:ignis_ascent/land_on_ignis_once"
+      }
+    },
+    {
+      "id": "craft_a_brewing_stand",
+      "title": "Craft a Brewing Stand",
+      "description": "Craft a brewing stand. Anthon's first lesson is potions, then the tower gadgets.",
+      "icon": {
+        "item": "minecraft:brewing_stand"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:brewing_stand",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_cannon",
+      "title": "Craft a Cannon",
+      "description": "Craft a Supplementaries cannon. Anthon's tower gadgets start here; point it away from camp.",
+      "icon": {
+        "item": "supplementaries:cannon"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:cannon",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_jar",
+      "title": "Craft a Jar",
+      "description": "Craft a Supplementaries jar. Anthon uses his for leftovers; yours can hold stew or specimens.",
+      "icon": {
+        "item": "supplementaries:jar"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:jar",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_faucet",
+      "title": "Craft a Faucet",
+      "description": "Craft a Supplementaries faucet to drain jars. Anthon calls this the useful half of the tower kit.",
+      "icon": {
+        "item": "supplementaries:faucet"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:faucet",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_speaker",
+      "title": "Craft a Speaker",
+      "description": "Craft a speaker block for redstone announcements. Anthon uses his to grumble at passersby.",
+      "icon": {
+        "item": "supplementaries:speaker_block"
+      },
+      "pos": {
+        "x": 6,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:speaker_block",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_wind_vane",
+      "title": "Craft a Wind Vane",
+      "description": "Craft a Supplementaries wind vane and place it on the tower. It reads wind direction for the rest of the gadget kit.",
+      "icon": {
+        "item": "supplementaries:wind_vane"
+      },
+      "pos": {
+        "x": 6,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:wind_vane",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_tower_gadgets",
+ "title": "GATE - Tower Gadgets",
+      "description": "Now craftable: Anthon's tower gadget band\n\nCannon, jar, faucet, speaker, and wind vane are in. This GATE opens the rest of Anthon's Supplementaries gadgets.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 6,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "supplementaries:cannon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "supplementaries_gadgets"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Tower Gadgets"
+        }
+      ]
+    },
+    {
+      "id": "bring_noven_a_block_of_massive_mass",
+      "title": "Bring Noven a Block of Massive Mass",
+      "description": "Noven the Third\n\nNoven is the Create and Mekanism engineer. Carry him a block of massive mass; it slows you, and he wants the show.",
+      "icon": {
+        "item": "skylore:block_of_massive_mass"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "skylore:block_of_massive_mass",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_engineer_s_goggles",
+      "title": "Craft Engineer's Goggles",
+      "description": "Craft Create goggles. Noven's next lesson is mills, presses, and mixers; the goggles show stress on the network.",
+      "icon": {
+        "item": "create:goggles"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:goggles",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_iron_spellbook",
+      "title": "Craft an Iron Spellbook",
+      "description": "John the Woken\n\nJohn is the Iron's Spellbooks contact. Bring him an iron spellbook and keep your voice down; he startles easy.",
+      "icon": {
+        "item": "irons_spellbooks:iron_spell_book"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "irons_spellbooks:iron_spell_book",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_inscription_table",
+      "title": "Craft an Inscription Table",
+      "description": "Craft an inscription table and put a scroll into a spellbook slot. That is John's first casting lesson.",
+      "icon": {
+        "item": "irons_spellbooks:inscription_table"
+      },
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "irons_spellbooks:inscription_table",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "collect_red_wool",
+      "title": "Collect Red Wool",
+      "description": "Viridis\n\nViridis is the Ars Nouveau contact. Bring red wool; they collect colors, then send you to their spell chapter.",
+      "icon": {
+        "item": "minecraft:orange_wool"
+      },
+      "pos": {
+        "x": 2,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "minecraft:red_wool",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "collect_the_rest_of_the_rainbow",
+      "title": "Collect the Rest of the Rainbow",
+      "description": "Collect orange, yellow, lime, light blue, blue, and purple wool. Viridis wants the rest of the rainbow before they open the spell book.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:orange_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:yellow_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:lime_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:light_blue_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:blue_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:purple_wool",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "open_viridis_spectrum",
+      "title": "Open Viridis Spectrum",
+ "description": "Viridis Spectrum\n\nOpen the Viridis Spectrum chapter. That is Ars Nouveau color magic - not the Spectrum mod.",
+      "icon": {
+        "item": "ars_nouveau:novice_spell_book"
+      },
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "target": {
+        "chapter": "skylore:viridis_spectrum",
+        "tile": "meet_viridis"
+      }
+    },
+    {
+      "id": "get_25_mob_kills",
+      "title": "Get 25 Hostiles",
+      "description": "Amanita\n\nAmanita is the combat contact from Tenebris. Get twenty-five hostiles; she wants proof you can fight.",
+      "icon": {
+        "item": "minecraft:wither_skeleton_skull"
+      },
+      "pos": {
+        "x": 2,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "kill",
+          "tag": "skylore:hostiles",
+          "count": 25
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_iron_sword",
+      "title": "Craft an Iron Sword",
+      "description": "Craft an iron sword. Amanita's lesson is combat gear, not talk.",
+      "icon": {
+        "item": "minecraft:iron_sword"
+      },
+      "pos": {
+        "x": 3,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:iron_sword",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "anthon_answered",
+      "title": "Anthon's Answer",
+      "description": "You handed a hermit a Nether Star and he did not immediately sell it. That is a friendship.\n\nAnthon writes down what you did, in a ledger he will not let you read. Whatever the Academy thinks of him, he keeps his own records, and now you are in them.",
+      "icon": {
+        "item": "minecraft:nether_star"
+      },
+      "pos": {
+        "x": 4,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_anthon"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        },
+        {
+          "type": "toast",
+          "message": "Anthon's Answer"
+        }
+      ]
+    },
+    {
+      "id": "noven_files_a_report",
+      "title": "Noven Files a Report",
+      "description": "The Block of Massive Mass is off your back and on his desk, where it will become a line item.\n\nYou are now, in Teknari terms, a \"valued asset\". Try not to read the org chart too closely; everyone above you is also a valued asset.",
+      "icon": {
+        "item": "skylore:block_of_massive_mass"
+      },
+      "pos": {
+        "x": 5,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "skylore:block_of_massive_mass",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_noven"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        },
+        {
+          "type": "toast",
+          "message": "Noven Files a Report"
+        }
+      ]
+    },
+    {
+      "id": "john_the_woken_approves",
+      "title": "The Woken Approves",
+ "description": "John reads your spellbook the way a tax auditor reads a receipt: slowly, and looking for the lie.\n\nHe finds no lie. He finds something worse - potential. The Church of Ender has been waiting a long time for someone with the wrong questions.",
+      "icon": {
+        "item": "irons_spellbooks:inscription_table"
+      },
+      "pos": {
+        "x": 4,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "irons_spellbooks:iron_spell_book",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "irons_spellbooks:inscription_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_john"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        },
+        {
+          "type": "toast",
+          "message": "The Woken Approves"
+        }
+      ]
+    },
+    {
+      "id": "the_seven_wools",
+      "title": "Seven Wools, One Fox",
+      "description": "Red, orange, yellow, green, blue, indigo-ish, violet-ish. The fox inspects each one, says something about the spectrum, and does not explain.\n\nViridis has been on Atmos longer than the Academy has had a filing system. That is either wisdom or a very long con. Possibly both.",
+      "icon": {
+        "item": "minecraft:red_wool"
+      },
+      "pos": {
+        "x": 4,
+        "y": 6
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "minecraft:red_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:orange_wool",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:blue_wool",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_viridis"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 600
+        },
+        {
+          "type": "toast",
+          "message": "Seven Wools, One Fox"
+        }
+      ]
+    },
+    {
+      "id": "amanita_stops_running",
+      "title": "Amanita Stops Running",
+      "description": "The Tenebris does not lose. She withdraws, which in her language is the same sentence.\n\nSomething in the dark took an interest in you today. The Academy has no form for that, so it filed it under \"weather\".",
+      "icon": {
+        "item": "minecraft:iron_sword"
+      },
+      "pos": {
+        "x": 2,
+        "y": 6
+      },
+      "tasks": [
+        {
+          "type": "kill",
+          "tag": "skylore:hostiles",
+          "count": 40
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_amanita"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 700
+        },
+        {
+          "type": "toast",
+          "message": "Amanita Stops Running"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "meet_the_named_contacts",
+      "to": "bring_anthon_a_nether_star",
+      "gate": "and"
+    },
+    {
+      "from": "bring_anthon_a_nether_star",
+      "to": "craft_a_brewing_stand",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_brewing_stand",
+      "to": "craft_a_cannon",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_cannon",
+      "to": "craft_a_jar",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_jar",
+      "to": "craft_a_faucet",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_faucet",
+      "to": "craft_a_speaker",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_speaker",
+      "to": "craft_a_wind_vane",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_wind_vane",
+      "to": "gate_tower_gadgets",
+      "gate": "and"
+    },
+    {
+      "from": "meet_the_named_contacts",
+      "to": "bring_noven_a_block_of_massive_mass",
+      "gate": "and"
+    },
+    {
+      "from": "bring_noven_a_block_of_massive_mass",
+      "to": "craft_engineer_s_goggles",
+      "gate": "and"
+    },
+    {
+      "from": "meet_the_named_contacts",
+      "to": "craft_an_iron_spellbook",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_iron_spellbook",
+      "to": "craft_an_inscription_table",
+      "gate": "and"
+    },
+    {
+      "from": "meet_the_named_contacts",
+      "to": "collect_red_wool",
+      "gate": "and"
+    },
+    {
+      "from": "collect_red_wool",
+      "to": "collect_the_rest_of_the_rainbow",
+      "gate": "and"
+    },
+    {
+      "from": "collect_the_rest_of_the_rainbow",
+      "to": "open_viridis_spectrum",
+      "gate": "and"
+    },
+    {
+      "from": "meet_the_named_contacts",
+      "to": "get_25_mob_kills",
+      "gate": "and"
+    },
+    {
+      "from": "get_25_mob_kills",
+      "to": "craft_an_iron_sword",
+      "gate": "and"
+    },
+    {
+      "from": "bring_anthon_a_nether_star",
+      "to": "anthon_answered",
+      "gate": "and"
+    },
+    {
+      "from": "bring_noven_a_block_of_massive_mass",
+      "to": "noven_files_a_report",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_inscription_table",
+      "to": "john_the_woken_approves",
+      "gate": "and"
+    },
+    {
+      "from": "collect_the_rest_of_the_rainbow",
+      "to": "the_seven_wools",
+      "gate": "and"
+    },
+    {
+      "from": "get_25_mob_kills",
+      "to": "amanita_stops_running",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "camp_established"
+      }
+    ]
+  }
+}

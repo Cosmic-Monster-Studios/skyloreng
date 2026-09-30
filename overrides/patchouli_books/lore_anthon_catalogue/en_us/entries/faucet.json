@@ -1,0 +1,23 @@
+{
+  "name": "Faucet",
+  "icon": "minecraft:bucket",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a faucet to drain jars. This is the useful half of the tower kit. The cannon is the loud half. The speaker is the rude half. The faucet is the half that makes you look like you meant to be an adult on a floating rock. Adulthood is mostly drainage and labeling. Nobody puts that on a travel poster. Mount it so the drip lands where you intended."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Intentional drips are engineering. Accidental drips are how Automaton guests invent new religions about rust and write timestamped grief. Water hurts them. Healing costs them charge. Do not be the reason an Automaton files a sad note about your hospitality. I have enough sad notes in my own chest without authoring extras."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I call the faucet the useful half out loud so visitors stop asking which gadget is my favorite. Favorites are for people with fame and spare time. I have a tower. The faucet keeps the tower from smelling like a dock after a forgotten crate of fish. That is romance enough for a hermit. If you need more romance, bring stew and better questions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Test the faucet before you invite anyone who owns nice boots. Nice boots and surprise drips create committees. Committees create forms. Forms create the kind of silence that is not useful. Useful silence is the kind you fill with gadgets on purpose."
+    }
+  ]
+}

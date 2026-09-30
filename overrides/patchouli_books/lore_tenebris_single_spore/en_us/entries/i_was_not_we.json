@@ -1,0 +1,15 @@
+{
+  "name": "I Was Not We",
+  "icon": "minecraft:black_dye",
+  "category": "patchouli:lore_tenebris_single_spore",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Enoki tell a birth story about spores that died of selfishness until the cooperative ones fused. Charming. Incomplete. I am the remainder: a single spore that fought for itself and lived. Few of us. Enough. We reject their kitchens-as-theology and their magic-as-hug. We keep the dark arts because the dark does not demand a potluck. Strong in darkness. Weak in light."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Briefly untouchable - and briefly unable to touch. Power with a door that closes both ways. Aurelio writes me letters full of soup. I do not answer with recipes. I answer with silence that still somehow smells like pepper."
+    }
+  ]
+}

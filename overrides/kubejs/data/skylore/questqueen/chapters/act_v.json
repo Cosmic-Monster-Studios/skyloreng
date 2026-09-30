@@ -1,0 +1,24 @@
+{
+  "id": "skylore:act_v",
+  "title": "Act V: Cosmic Crossroads",
+  "order": 400,
+  "icon": {
+    "item": "minecraft:nether_star",
+    "glyph": "star"
+  },
+  "theme": "nether_scar",
+  "intro": {
+    "image": "skylore:textures/gui/intro/placeholder.png",
+    "body": "# Act V: Cosmic Crossroads\n## The fork in the sky\n{#C4A35A}Cataclysm bosses, then a choice.{/#}\n\nEarth Spirit or Calyx. The book will not pick for you."
+  },
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "automaton_network"
+      }
+    ]
+  }
+}

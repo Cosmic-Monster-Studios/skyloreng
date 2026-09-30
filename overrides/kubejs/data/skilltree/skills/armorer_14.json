@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_14",
+  "title": "Breach Kit",
+  "positionX": 99,
+  "positionY": 99,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/aim.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/armorer_14/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_1",
+    "skylore:armorer_15"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

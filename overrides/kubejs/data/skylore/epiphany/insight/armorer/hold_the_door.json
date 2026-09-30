@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Hold the Door"
+  },
+  "description": {
+    "text": "Close it and mean it. +0.08 knockback resistance, +1 max health."
+  },
+  "item_icon": "minecraft:iron_door",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.08,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.08 knockback resistance, +1 max health"
+  },
+  "weight": 100
+}

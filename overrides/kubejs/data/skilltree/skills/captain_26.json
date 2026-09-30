@@ -1,0 +1,28 @@
+{
+  "id": "skylore:captain_26",
+  "title": "Signal Flag",
+  "positionX": -900,
+  "positionY": 420,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/helm.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_26/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_2"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

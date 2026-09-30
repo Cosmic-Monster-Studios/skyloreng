@@ -1,0 +1,35 @@
+{
+  "id": "skylore:captain_34",
+  "title": "Bulkhead",
+  "positionX": 900,
+  "positionY": 420,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/iron_block.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_34/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_34/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_14"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

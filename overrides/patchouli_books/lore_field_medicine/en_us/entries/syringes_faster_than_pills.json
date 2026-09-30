@@ -1,0 +1,19 @@
+{
+  "name": "Syringes Faster Than Pills",
+  "icon": "minecraft:arrow",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Syringes act faster than anything swallowed. That is the trade: cost and care in exchange for minutes when minutes are the only currency left. Pills still matter. Pain pills quiet the flinch so you can finish walking home. Bandages are the first rung of ordinary trauma. Medkits are the top of the ordinary shelf."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Learn the order or the order will teach you during a night you will not enjoy. Doctors do this faster and safer. They do not do a different miracle. The profession is tempo and risk management, not a separate physics. Soft crews sometimes want priests. Hire a doctor instead, then let the Church of Ender keep End stone for their own arguments."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hospital beds and blood bags turn a cot into a clinic. Six beds are a ward. One bed is a hope with linens. Build what you can. Commandeer what you must. Keep iodine in the smell of the room so visitors take you seriously."
+    }
+  ]
+}

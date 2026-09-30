@@ -1,0 +1,189 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_pyrrhim_tablets"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Ignis Expedition Log",
+              "author": "Expedition Lead Maren Voss",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Day 0. Ruined portal on the south spur stays dark. Obsidian frame will not take a spark. We are not going through glass. We are going up. Day 2. NASA Workbench from steel plates and a steel block.",
+                "Sixteen steel ingots before anyone touches an engine. Smelted iron the slow way. Nobody gets to skip the count. Day 4. Steel engine. Tank. Fin. Nose cone. Each is its own bench recipe.",
+                "Hold all three before you call the rocket assembled. Tier 1 rocket on the pad. It looks like a dare. Day 5. Fuel argument. Oil into a refinery is the cheap road.",
+                "Camp slurry from coal blocks, lava buckets, and iron works if you enjoy spending a fortune to smell like a furnace. We took oil. Day 6. Someone asked about a suit. Leave it. Ignis is heat and netherrack, not vacuum.",
+                "Someone asked about a Tempad skip. No. A Tempad cannot skip the rocket. Portals stay dark. That is the whole sermon. Day 8. Landed. Lava bowls with no ceiling that makes sense. Mined ostrum from netherrack and smelted it.",
+                "Fortress chests sometimes hold a raw lump if you are polite and lucky. We are both, for now. Maren Voss, Expedition Lead Do not light the frame. Build the rocket. Day 9.",
+                "Notes for the next lead who thinks a ruined portal is a shortcut: it is furniture. Pretty. Dead.",
+                "We planted a torch ring on the Atmos pad before launch because Laevis crew shrink after sundown and arguments about height do not mix with countdown. No one wore a suit.",
+                "Someone tried to pack one \"just in case.\" I left it in a chest labeled superstition. Day 10. Ostrum smelted. Four ingots logged. Bastion chest gave us one raw lump like a wink from a quartermaster ghost.",
+                "We are not naming any bosses after the place. We are naming the rocket after the cook who refused to come. Fair. If you copy this log, copy the fuel argument too. Oil and refinery. Slurry if you hate money. Tempad never.",
+                "Portal never. Rocket always."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Bastion Inventory",
+              "author": "Dragon-breath Darwin",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Translated from soot-script recovered in a kiln-hall chest. The hand is Pyrrhim. The list is thinner than a Fortis quartermaster would accept. I have left the emptiness where it was. Emptiness is data.",
+                "Item: one cooling-ring token, cracked. Item: quartz writing slate, soot still warm to the fingers in metaphor only. Item: ash measure for a Guest that is not named. Item: empty bracket where a warden's shoulder-piece might hang.",
+                "Item: raw metal the Academy now calls ostrum, wrapped in basalt cloth. Margin, my hand: Fortress and bastion chests on Ignis sometimes hold raw ostrum. Not always. Not as a promise.",
+                "As a kindness the inventory still makes after the people who wrote inventories are gone. The list ends mid-stroke. Below it, a single cooling-ring count with no year attached.",
+                "They were still marking time in layers of cooled lava while something in the soil kept counting hotter. Dragon-breath Darwin Xeno-archaeology, Ignis annex Further lines from a second slate found under quartz grit:",
+                "Item: vent filter, melted into a question mark. Item: cooling-ring calendar with three failed finishes marked as crossed strokes. Item: note that translates roughly to \"the Guest sits in the soil; we sit less.\"",
+                "I do not romanticize empty brackets. Empty brackets mean a people finished counting before the farm finished restocking. If you loot a bastion, loot like a guest who knows the hosts left mid-sentence. Take ostrum if it is there.",
+                "Leave the soot plaques. They are heavier than gold and more accurate than cheerful maps."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_what_ignis_was"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Last Warden's Letter",
+              "author": "A Pyrrhim warden, translated by Dragon-breath Darwin",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "To the next ring, if a next ring still cools: We counted our years in cooling-rings. Lava set. Stone remembered. That was enough law for a people who read heat the way others read ink. The Guest came as warmth in the soil.",
+                "Not a face. Not a ship. A comfort that thickened every century. Our kiln-halls grew kinder. Our hands grew slower. The world became comfortable, but not for us.",
+                "I walk the dark-brick vault tonight and the air tastes like someone else's summer. Blazes drift where wardens stood. I do not know if they wear our shape or if our shape was always a coat waiting for a hotter shoulder.",
+                "If you find quartz with soot still angled, read it before the Guest finishes the sentence. If you come by rocket instead of by broken glass, you have already understood more than the portals ever will. I leave my ring on the sill.",
+                "It will not cool again. If a later hand picks it up, do not call the warmth a blessing until you have stood in it long enough to sweat.",
+                "Translator's note, Darwin: the poem-letter ends without a signature because names were cooling-rings, not banners. I have not invented a name.",
+                "I have not softened \"comfortable, but not for us.\" Crews arriving by rocket should read this before they call the kiln-halls picturesque. Picturesque is a word for people who can leave.",
+                "The warden is writing from inside a warmth that would not let them leave as themselves. If you find a shoulder bracket empty, do not hang a trophy there. Hang nothing.",
+                "Let the blaze drift past and wonder, quietly, whose coat the light is wearing."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Heat Tolerance Chart",
+              "author": "Explorer Rusk Adeyemi",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Ignis embarkation notes. Pin this where the rocket crew can see it. Enoki: do not go. Fire is their old argument with the universe. A stove is already a negotiation. Lava bowls are a funeral.",
+                "If an Enoki insists, remind them of the kitchen rules and watch them sit down. Automaton: hate the steam. Moisture and heat chew charge. They will stand at the pad and invent a reason to inventory cables instead. Believe them.",
+                "Water already hurts them; Ignis invents new ways to be wet and hot at once. Laevis: strong in sun, small at night. Ignis does not offer a clean day cycle you can trust. Pack torches for their camp side of the pad.",
+                "They will still feel the shrink when the light fails. All crews: fire resistance potions before you argue with edges. Floating lava has opinions about footing. Carry blocks. Do not trust edges.",
+                "Ostrum: mine it from netherrack, smelt it, bring it home. Fortress and bastion chests sometimes hold a raw lump. No suit. Portals stay dark. Rocket only. Rusk Adeyemi Union steward, temporary expedition desk",
+                "Addendum, night shift: Fortis crews tolerate heat with forms and stubbornness. Beryl crews tolerate it with theology and End-stone nostalgia that does not help. Teknari crews ask about chrome plating and miss the point.",
+                "Tenebris crews smile in the dark bowls and make everyone else nervous. Still: Enoki stay home. Automaton stay dry. Laevis stay lit. Fire resistance for all who go. Ostrum for all who return. Rocket for the trip. No suit.",
+                "No portal story. Pin this higher."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Postcard: Do Not Visit",
+              "author": "Tourist Clem",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Front: lava with a cheerful X over it. Back, in tourist hand: Wish you weren't here. Tried the pretty ruined portal by the village. Stayed dark. Local kid laughed and pointed at a rocket scaffolding like I was the joke. Fine.",
+                "I am the joke. Second card: quartz and soot. Message: Do not pack a helmet for Ignis. Pack water for your throat and a plan that involves steel, an engine, a tank, a fin, and a nose cone. Tier 1. Oil if you are sensible.",
+                "I was not sensible on day one. Third card: blank because ash got on it. Message underneath: ostrum comes out of netherrack if you dig like you mean it. Tempad people will try to sell you a skip. There is no skip. Rocket only.",
+                "Fourth card, sold as a set at the dock: a bed and a torch drawn small in the corner. Message: come home. Sleep in the same bed. Tell the village the postcard lied about the view. The view is heat. The souvenir is leaving.",
+                "Tourist Clem (stack found under a NASA Workbench scrap) Fifth card, found stuck to the first with lava-glass grit: a doodle of a Tempad crossed out. Message: \"salesperson winked. I did not wink back.",
+                "Rocket pad smells like oil and good decisions. Tell Aunt that the souvenir shop sells quartz with fake soot. Buy Darwin's translations instead. Do not visit. If you visit, visit correctly.",
+                "Love, Clem, who is done collecting postcards that apologize.\" Shop clerk note on the stack wrapper: sold as \"Do Not Visit\" set of five. Refunds refused. Rocket schematics not included. Ostrum not included.",
+                "Common sense rarely included. Clem tipped in berries."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:calyx_notes"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

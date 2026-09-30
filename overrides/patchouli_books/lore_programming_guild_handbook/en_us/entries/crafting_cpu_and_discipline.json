@@ -1,0 +1,23 @@
+{
+  "name": "Crafting CPU and Discipline",
+  "icon": "minecraft:furnace",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The crafting CPU is a room-sized courtesy: space for the network to hold a thought until the assemblers finish and the thought becomes a stack. Size it for the recipes you actually request, not the recipes you boast about in guild chat that no longer exists because most of us got bored of endless chat the same decade we got bored of endless uptime."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Foreshadowing, filed plainly for the soft reader who skips charters: an orphaned process can look like a network that never got its last acknowledge. If you meet a vault whose health is a queue of unacked requests, you are not in the handbook's happy path. You are in maintenance that became a ghost story with three channel consoles. Bring dry boots."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Match the consoles when the pattern shows. Wrong matches misroute. Do not invent a flood. Water on the floor shorts you. Water on the chassis during the window hurts it. That is enough hint. Walkthroughs are for people who want to die twice in the same bed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Guild closes this chapter the way we close all honest chapters: power down when you leave for a week, keep water in buckets with lids, label the misc until it stops being misc, and remember that storing a count is not the same as owning a world. Atmos already has an owner with spores for hands. Do not apply for the job by accident."
+    }
+  ]
+}

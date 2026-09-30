@@ -1,0 +1,398 @@
+{
+  "id": "skylore:refined_storage",
+  "title": "Second Network",
+  "order": 308,
+  "icon": {
+    "item": "refinedstorage:controller"
+  },
+  "theme": "copper_circuit",
+  "grid_width": 7,
+  "grid_height": 3,
+  "parent": "skylore:act_iv",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "ae2_io"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "craft_rs_machine_casing",
+      "title": "Machine Casing",
+      "description": "Refined Storage is the simpler cousin of the Church network: cable, casing and a controller. Start with a casing.",
+      "icon": {
+        "item": "refinedstorage:machine_casing"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:machine_casing",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_controller",
+      "title": "Controller",
+      "description": "The controller feeds the network.",
+      "icon": {
+        "item": "refinedstorage:controller"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:controller",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_cable",
+      "title": "Cable",
+      "description": "Cable carries the network.",
+      "icon": {
+        "item": "refinedstorage:cable"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:cable",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_disk_drive",
+      "title": "Disk Drive",
+      "description": "A drive holds storage disks.",
+      "icon": {
+        "item": "refinedstorage:disk_drive"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:disk_drive",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "gate_rs_basic",
+      "title": "GATE - Storage Network",
+      "description": "Now craftable: Importer, Exporter, Interface, Autocrafter, Pattern Grid, Wireless Transmitter\n\nA grid on the wall makes the network real. The rest of the network unlocks with it.",
+      "icon": {
+        "item": "refinedstorage:grid"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:grid",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "rs_basic"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "GATE - Storage Network"
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_importer",
+      "title": "Importer",
+      "description": "Pull items into the network.",
+      "icon": {
+        "item": "refinedstorage:importer"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:importer",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_exporter",
+      "title": "Exporter",
+      "description": "Push items out of the network.",
+      "icon": {
+        "item": "refinedstorage:exporter"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:exporter",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_autocrafter",
+      "title": "Autocrafter",
+      "description": "Let the network craft for you.",
+      "icon": {
+        "item": "refinedstorage:autocrafter"
+      },
+      "pos": {
+        "x": 6,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:autocrafter",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_pattern_grid",
+      "title": "Pattern Grid",
+      "description": "Teach the autocrafter recipes.",
+      "icon": {
+        "item": "refinedstorage:pattern_grid"
+      },
+      "pos": {
+        "x": 7,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedstorage:pattern_grid",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_kitchen_station",
+      "title": "Kitchen Station",
+      "description": "Refined Cooking puts your whole pantry on the network. Craft a Kitchen Station.",
+      "icon": {
+        "item": "refinedcooking:kitchen_station"
+      },
+      "pos": {
+        "x": 6,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedcooking:kitchen_station",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_rs_kitchen_access_point",
+      "title": "Kitchen Access Point",
+      "description": "Cook from anywhere you can reach a network.",
+      "icon": {
+        "item": "refinedcooking:kitchen_access_point"
+      },
+      "pos": {
+        "x": 7,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "refinedcooking:kitchen_access_point",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "craft_rs_machine_casing",
+      "to": "craft_rs_controller",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_controller",
+      "to": "craft_rs_cable",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_cable",
+      "to": "craft_rs_disk_drive",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_disk_drive",
+      "to": "gate_rs_basic",
+      "gate": "and"
+    },
+    {
+      "from": "gate_rs_basic",
+      "to": "craft_rs_importer",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_importer",
+      "to": "craft_rs_exporter",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_importer",
+      "to": "craft_rs_autocrafter",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_autocrafter",
+      "to": "craft_rs_pattern_grid",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_autocrafter",
+      "to": "craft_rs_kitchen_station",
+      "gate": "and"
+    },
+    {
+      "from": "craft_rs_kitchen_station",
+      "to": "craft_rs_kitchen_access_point",
+      "gate": "and"
+    }
+  ]
+}

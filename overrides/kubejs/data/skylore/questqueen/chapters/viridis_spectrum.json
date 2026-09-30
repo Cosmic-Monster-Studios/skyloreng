@@ -1,0 +1,361 @@
+{
+  "id": "skylore:viridis_spectrum",
+  "title": "Ars with Viridis",
+  "order": 205,
+  "icon": {
+    "item": "ars_nouveau:novice_spell_book"
+  },
+  "theme": "end_chorus",
+  "grid_width": 11,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "meet_viridis",
+      "title": "Meet Viridis",
+      "description": "Meet Viridis, a fox alchemist who teaches Ars Nouveau. Color is how her spells work.",
+      "icon": {
+        "item": "minecraft:lime_dye"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_spell_book_and_scribes_table",
+      "title": "Craft Spell Book and Scribes Table",
+      "description": "Craft a Novice Spell Book and a Scribes Table. Paper, gems, and a place to write glyphs so you can start casting.",
+      "icon": {
+        "item": "ars_nouveau:novice_spell_book"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:novice_spell_book",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:scribes_table",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        }
+      ]
+    },
+    {
+      "id": "gate_ars_tier_1",
+ "title": "GATE - Ars Tier 1",
+ "description": "Now craftable: Tier 1 glyphs (Harm, Ignite, Light…)\n\nThis GATE opens starter glyphs - source is the mana Ars Nouveau spends.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:glyph_harm",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ars_nouveau_t1"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Ars Tier 1"
+        }
+      ]
+    },
+    {
+      "id": "inscribe_harm_or_ignite",
+      "title": "Inscribe Harm or Ignite",
+      "description": "Inscribe a Harm or Ignite glyph and cast it once. John will flinch; Viridis will cheer.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "inscribe_harm_or_ignite_or_glyph_harm",
+      "title": "Harm",
+      "description": "Harm is the honest glyph: point at a thing, subtract from the thing. It scales with everything, which is why every Ars build starts here.\n\nViridis considers it “the plainest sentence in the language”. She is not wrong.",
+      "icon": {
+        "item": "ars_nouveau:glyph_harm"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:glyph_harm",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "inscribe_harm_or_ignite_or_glyph_ignite",
+      "title": "Ignite",
+      "description": "Ignite sets the target on fire, which is either a strategy or an apology depending on your reflexes.\n\nDo not inscribe it near the moss islands. The Enoki have a form for that.",
+      "icon": {
+        "item": "ars_nouveau:glyph_ignite"
+      },
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:glyph_ignite",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "set_spell_style_color",
+      "title": "Set Spell Style Color",
+      "description": "Open the spell book and set Spell Style to a ROYGBIV color. Viridis wants the beam to match you, and they have opinions about indigo.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 4,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "place_seven_colored_blocks",
+      "title": "Place Seven Colored Blocks",
+      "description": "Place one wool or concrete of each ROYGBIV color: red, orange, yellow, green, blue, indigo, violet. Viridis wants a countryside that looks like a spell.",
+      "icon": {
+        "glyph": "book"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "gate_ars_colors",
+ "title": "GATE - Ars Colors",
+ "description": "Now craftable: Source Jar, tier 2 glyph band.\n\nThe Source Jar is where Ars Nouveau keeps the mana it spends - glyphs cost source at cast time, so a spell you cannot afford is a spell that fizzles. Tier 2 glyphs are the first ones worth building a real spell around.\n\nFill a jar before you go looking for a fight. Empty source is the most common way a Viridis build dies.",
+      "icon": {
+        "glyph": "chest"
+      },
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:source_jar",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ars_nouveau_colors"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Ars Colors"
+        }
+      ]
+    },
+    {
+      "id": "craft_a_source_jar",
+      "title": "Craft a Source Jar",
+      "description": "Craft a Source Jar and fill it. Stored source keeps spells running when the flowers are empty.",
+      "icon": {
+        "item": "ars_nouveau:source_jar"
+      },
+      "pos": {
+        "x": 9,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ars_nouveau:source_jar",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "cast_a_colored_spell",
+      "title": "Cast a Colored Spell",
+      "description": "Cast any styled spell at full color. Optional: add a second jar so source does not run dry mid-cast.",
+      "icon": {
+        "glyph": "hammer"
+      },
+      "pos": {
+        "x": 10,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "meet_viridis",
+      "to": "craft_spell_book_and_scribes_table",
+      "gate": "and"
+    },
+    {
+      "from": "craft_spell_book_and_scribes_table",
+      "to": "gate_ars_tier_1",
+      "gate": "and"
+    },
+    {
+      "from": "gate_ars_tier_1",
+      "to": "inscribe_harm_or_ignite_or_glyph_harm",
+      "gate": "and"
+    },
+    {
+      "from": "inscribe_harm_or_ignite_or_glyph_harm",
+      "to": "inscribe_harm_or_ignite",
+      "gate": "or"
+    },
+    {
+      "from": "gate_ars_tier_1",
+      "to": "inscribe_harm_or_ignite_or_glyph_ignite",
+      "gate": "and"
+    },
+    {
+      "from": "inscribe_harm_or_ignite_or_glyph_ignite",
+      "to": "inscribe_harm_or_ignite",
+      "gate": "or"
+    },
+    {
+      "from": "gate_ars_tier_1",
+      "to": "set_spell_style_color",
+      "gate": "and"
+    },
+    {
+      "from": "inscribe_harm_or_ignite",
+      "to": "place_seven_colored_blocks",
+      "gate": "and"
+    },
+    {
+      "from": "set_spell_style_color",
+      "to": "place_seven_colored_blocks",
+      "gate": "and"
+    },
+    {
+      "from": "place_seven_colored_blocks",
+      "to": "gate_ars_colors",
+      "gate": "and"
+    },
+    {
+      "from": "gate_ars_colors",
+      "to": "craft_a_source_jar",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_source_jar",
+      "to": "cast_a_colored_spell",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "ars_nouveau_t1"
+      }
+    ]
+  }
+}

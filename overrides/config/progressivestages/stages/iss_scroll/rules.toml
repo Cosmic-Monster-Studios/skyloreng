@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"irons_spellbooks:scroll_forge"
+]
+always_unlocked = []

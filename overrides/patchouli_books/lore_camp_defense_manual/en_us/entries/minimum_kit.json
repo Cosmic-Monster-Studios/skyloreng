@@ -1,0 +1,15 @@
+{
+  "name": "Minimum Kit",
+  "icon": "minecraft:shield",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a shield and hold right-click to block. The first night already happened; this chapter is for the next ones. Night spawns get meaner as time passes. Moons have events. Do not schedule heroism under a bad face without kit. Wear an iron chestplate. Craft a bow and hold sixteen arrows. Range keeps hostiles off the camp door."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Fence the edge with enough posts that wind cannot invent a shortcut into the work area. The void keeps what you drop. Defences that fall off the rim are not defences. Sleep in a bed so respawn is a plan rather than a rumour. Torches break the dark where hostiles prefer to clock in."
+    }
+  ]
+}

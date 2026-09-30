@@ -1,0 +1,11 @@
+{
+  "name": "Two Roads",
+  "icon": "minecraft:ender_eye",
+  "category": "patchouli:hunger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)With the Earth Spirit.$() Follow the Dragon into the blender-world, the parasite's first draft, and kill the mother. Atmos stays a prison you can live in. The sequel gets to be about leaving.$(br2)$(bold)With the crop.$() Kill the Dragon. Export the berry. Discover you were inventory."
+    }
+  ]
+}

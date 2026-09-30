@@ -1,0 +1,11 @@
+{
+  "name": "Closing for the Crossroads",
+  "icon": "minecraft:end_stone",
+  "category": "patchouli:lore_dragon_and_stomach",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Two roads. Veiled on purpose. With the Spirit, follow the Dragon into the first draft and end the mother. With the crop, trust the berries' light at your peril and notice your story changing hands. Bring an eye of ender. Bring a nether star. Bring a dragon egg. Bring the humility to stop reading field notes as scripture. Walk carefully. The pencil is steady. The sky is not."
+    }
+  ]
+}

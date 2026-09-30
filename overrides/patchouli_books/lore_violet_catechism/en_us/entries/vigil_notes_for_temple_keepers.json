@@ -1,0 +1,19 @@
+{
+  "name": "Vigil Notes for Temple Keepers",
+  "icon": "minecraft:candle",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Keep the cauldron water changed. Keep cobwebs farmed before ink panic. Keep a spare iron spellbook behind a panel for students who arrive with copper pride and open air under their boots. Keep End stone swept of gravel nonsense. Keep the scroll forge fueled and the inscription table uncluttered by sales pamphlets - especially Bii reprints, which belong in the shame drawer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If a fox sits on the register, do not shout. If a Fortis visitor asks for a bullet list of miracles, give them a ladle and a chore. If a Teknari offers coin for a blessing, offer barter instead and a tour of the co-op slate. Money makes us film things. Filmed things make us worse. Temple keepers are not shopkeepers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Temple keepers are people who remember dry lightning while standing under soft rain that Atmos invents between biomes. Hold both weathers in one sentence. Then open the table and teach."
+    }
+  ]
+}

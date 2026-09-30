@@ -1,0 +1,23 @@
+{
+  "name": "Andesite Alloy and Wrench",
+  "icon": "minecraft:andesite",
+  "category": "patchouli:lore_create_primer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft eight andesite alloy before you invent a prettier plan. Every early machine on this floor asks for it like rent due on a cliff. Noven's engineering chapter is alloy all the way down until someone invents a louder metal and pretends the alloy was a tutorial. It was not a tutorial. It was the spine. Craft a wrench."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It rotates casings, sets filters, and fixes belts that developed opinions overnight about direction and destiny. Keep it labelled if you share a shop. Bess's ledger has a late fee that is silence at dinner, and Enoki notice silence. If a shaft faces the wrong way, do not rebuild the room to protect your ego. Use the wrench."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Future-you is already tired of past-you's architecture, and past-you is the reason clipboards exist. Clipboards stay in your inventory when you fall. Rooms do not. Rebuild less. Rotate more. Andesite alloy also teaches humility to Fortis hands that are strong and clumsy. Ask steadier fingers to help thread what you drop. Wind fellowship is a pillar for a reason."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Strength that cannot ask becomes weight that breaks presses."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_2",
+  "title": "Plate Fit",
+  "positionX": 0,
+  "positionY": -140,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_2/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_1",
+    "skylore:armorer_3"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

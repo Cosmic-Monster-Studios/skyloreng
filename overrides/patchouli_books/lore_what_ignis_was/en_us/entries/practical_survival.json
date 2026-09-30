@@ -1,0 +1,19 @@
+{
+  "name": "Practical Survival",
+  "icon": "minecraft:potion",
+  "category": "patchouli:lore_what_ignis_was",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fire resistance potions before bravado. Carry blocks for bridges you will hate building. Do not trust edges. Ostrum from netherrack. Smelt it. Check fortress and bastion chests for raw lumps when luck is awake. Oil and a refinery for rocket fuel if you are returning with dignity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Camp slurry from coal blocks, lava buckets, and iron if you are returning with debt and a story about how the well survey failed. Go bare-headed. Portals stay dark. The Earth Spirit still owns respawn, which is a comfort that is for you, unlike the Guest's comfort. Keep that distinction in your journal. It will save an argument later when someone calls every warmth a blessing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Academy draft ended an older version of this entry with \"see module seven.\" Darwin struck it. See a rocket. See a potion. See a block in your hand. See a cooling-ring that will not form for you because you are a visitor, not a people counting centuries into ash."
+    }
+  ]
+}

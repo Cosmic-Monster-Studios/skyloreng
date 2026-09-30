@@ -1,0 +1,33 @@
+{
+  "id": "skylore:botanist_9",
+  "title": "Moss Bed",
+  "positionX": -393,
+  "positionY": -327,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/block/moss_block.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.03,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_7",
+    "skylore:botanist_11",
+    "skylore:botanist_32"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

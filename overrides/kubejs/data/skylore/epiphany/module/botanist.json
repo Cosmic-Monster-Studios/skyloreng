@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Botanist"
+  },
+  "description": {
+    "text": "Enoki hydroponics. Luck on forage and harvest. Pots, not sermons."
+  },
+  "item_icon": "botanypots:terracotta_botany_pot",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "botanypots:terracotta_botany_pot",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft a terracotta botany pot."
+  },
+  "insights": [
+    {
+      "id": "skylore:botanist/field_notes",
+      "depth": 0
+    },
+    {
+      "id": "skylore:botanist/potting_mix",
+      "depth": 1
+    },
+    {
+      "id": "skylore:botanist/seed_tray",
+      "depth": 2
+    },
+    {
+      "id": "skylore:botanist/canopy",
+      "depth": 3
+    },
+    {
+      "id": "skylore:botanist/enoki_line",
+      "depth": 4
+    },
+    {
+      "id": "skylore:botanist/row_marker",
+      "depth": 5
+    },
+    {
+      "id": "skylore:botanist/wax_seal",
+      "depth": 6
+    },
+    {
+      "id": "skylore:botanist/forage",
+      "depth": 1
+    },
+    {
+      "id": "skylore:botanist/green_thumb",
+      "depth": 2
+    },
+    {
+      "id": "skylore:botanist/wild_stem",
+      "depth": 3
+    },
+    {
+      "id": "skylore:botanist/night_pick",
+      "depth": 4
+    },
+    {
+      "id": "skylore:botanist/keep_the_soil",
+      "depth": 5
+    },
+    {
+      "id": "skylore:botanist/basket",
+      "depth": 6
+    },
+    {
+      "id": "skylore:botanist/clean_cut",
+      "depth": 1
+    },
+    {
+      "id": "skylore:botanist/second_bloom",
+      "depth": 2
+    },
+    {
+      "id": "skylore:botanist/compost_heap",
+      "depth": 3
+    },
+    {
+      "id": "skylore:botanist/rain_catch",
+      "depth": 4
+    },
+    {
+      "id": "skylore:botanist/color_variant",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

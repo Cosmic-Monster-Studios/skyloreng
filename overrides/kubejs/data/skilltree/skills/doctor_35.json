@@ -1,0 +1,33 @@
+{
+  "id": "skylore:doctor_35",
+  "title": "Antiseptic",
+  "positionX": -220,
+  "positionY": -510,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/glass_bottle.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.045,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_34",
+    "skylore:doctor_40",
+    "skylore:doctor_13"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

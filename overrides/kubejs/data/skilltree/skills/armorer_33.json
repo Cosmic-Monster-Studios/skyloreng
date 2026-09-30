@@ -1,0 +1,49 @@
+{
+  "id": "skylore:armorer_33",
+  "title": "Slat Armor",
+  "positionX": 0,
+  "positionY": 520,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/iron_bars.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:damage_taken",
+      "amount": -0.06,
+      "operation": 1,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "attacker_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      },
+      "damage_condition": {
+        "type": "skilltree:projectile"
+      },
+      "attacker_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_33/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_32",
+    "skylore:armorer_25"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

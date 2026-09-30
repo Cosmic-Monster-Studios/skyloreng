@@ -1,0 +1,391 @@
+{
+  "id": "skylore:wired_up",
+  "title": "Wired Up",
+  "order": 106,
+  "icon": {
+    "item": "mekanismgenerators:wind_generator"
+  },
+  "theme": "ember_forge",
+  "grid_width": 9,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "craft_a_heat_or_solar_generator",
+      "title": "Craft a Heat or Solar Generator",
+      "description": "Craft a Heat Generator or a Solar Generator, then connect it with Universal Cable. That is enough to prove the grid works.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "mekanism:basic_universal_cable",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_a_heat_or_solar_generator_or_heat_generator",
+      "title": "Heat Generator",
+      "description": "A heat generator burns fuel for power and does not care what time it is.\n\nOn Atmos that matters. The sun is generous but not reliable, and the night is long enough to notice.",
+      "icon": {
+        "item": "mekanismgenerators:heat_generator"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanismgenerators:heat_generator",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_heat_or_solar_generator_or_solar_generator",
+      "title": "Solar Generator",
+      "description": "A solar generator is free power with a strict office hours policy.\n\nPair it with a heat generator and a battery, and your grid stops having opinions about the weather.",
+      "icon": {
+        "item": "mekanismgenerators:solar_generator"
+      },
+      "pos": {
+        "x": 1,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanismgenerators:solar_generator",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_universal_cable",
+      "title": "Craft Universal Cable",
+      "description": "Run Basic Universal Cable from the generator to the machine. Use a Configurator to set input and output sides.",
+      "icon": {
+        "item": "mekanism:basic_universal_cable"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanism:basic_universal_cable",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "gate_power_grid",
+ "title": "GATE - Power Grid",
+ "description": "Now craftable: Wind Generator, Advanced Solar Generator, Basic Energy Cube, Chargepad.\n\nOn Atmos, wind beats solar - the islands are high, the sun is not reliable, and a wind generator runs through the night. The Energy Cube is the battery everything else plugs into, and the Chargepad refills your gear without a cable.\n\nBuild the wind generator first. A grid with no generation is just expensive cabling.",
+      "icon": {
+        "item": "mekanism:industrial_alarm"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanismgenerators:wind_generator",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "power_grid"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Power Grid"
+        }
+      ],
+      "scrolls": [
+        "skylore:wired_up_gate_power_grid"
+      ]
+    },
+    {
+      "id": "craft_a_wind_generator",
+      "title": "Craft a Wind Generator",
+      "description": "Place a Wind Generator as high as the island allows. Output scales with height, and it runs at night.",
+      "icon": {
+        "item": "mekanismgenerators:wind_generator"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanismgenerators:wind_generator",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "mekanism:basic_universal_cable",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_an_advanced_solar_generator",
+      "title": "Craft an Advanced Solar Generator",
+ "description": "Craft an Advanced Solar Generator from four solar panels. Clouds cut the output - build more than one.",
+      "icon": {
+        "item": "mekanismgenerators:advanced_solar_generator"
+      },
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanismgenerators:advanced_solar_generator",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "mekanism:basic_universal_cable",
+          "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "craft_a_basic_energy_cube",
+      "title": "Craft a Basic Energy Cube",
+      "description": "Place a Basic Energy Cube with cable in and cable out. It stores power when the weather drops.",
+      "icon": {
+        "item": "mekanism:basic_energy_cube"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanism:basic_energy_cube",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "mekanism:advanced_universal_cable",
+          "count": 16
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "id": "craft_advanced_universal_cable",
+      "title": "Craft Advanced Universal Cable",
+      "description": "Craft Advanced Universal Cable with Infused Alloy. It carries more Joules before it bottlenecks.",
+      "icon": {
+        "item": "mekanism:advanced_universal_cable"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanism:advanced_universal_cable",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "id": "craft_a_chargepad",
+      "title": "Craft a Chargepad",
+      "description": "Stand on a Chargepad to charge your suit, tools, and batteries.",
+      "icon": {
+        "item": "mekanism:chargepad"
+      },
+      "pos": {
+        "x": 7,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanism:chargepad",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "id": "craft_an_ultimate_energy_cube",
+      "title": "Craft an Ultimate Energy Cube",
+      "description": "Craft an Ultimate Energy Cube when brownouts start during long miner runs. It is optional until then.",
+      "icon": {
+        "item": "mekanism:ultimate_energy_cube"
+      },
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "mekanism:ultimate_energy_cube",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "craft_a_heat_or_solar_generator_or_heat_generator",
+      "to": "craft_a_heat_or_solar_generator",
+      "gate": "or"
+    },
+    {
+      "from": "craft_a_heat_or_solar_generator_or_solar_generator",
+      "to": "craft_a_heat_or_solar_generator",
+      "gate": "or"
+    },
+    {
+      "from": "craft_a_heat_or_solar_generator",
+      "to": "craft_universal_cable",
+      "gate": "and"
+    },
+    {
+      "from": "craft_universal_cable",
+      "to": "gate_power_grid",
+      "gate": "and"
+    },
+    {
+      "from": "gate_power_grid",
+      "to": "craft_a_wind_generator",
+      "gate": "and"
+    },
+    {
+      "from": "gate_power_grid",
+      "to": "craft_an_advanced_solar_generator",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_wind_generator",
+      "to": "craft_a_basic_energy_cube",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_advanced_solar_generator",
+      "to": "craft_a_basic_energy_cube",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_basic_energy_cube",
+      "to": "craft_advanced_universal_cable",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_basic_energy_cube",
+      "to": "craft_a_chargepad",
+      "gate": "and"
+    },
+    {
+      "from": "craft_advanced_universal_cable",
+      "to": "craft_an_ultimate_energy_cube",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_chargepad",
+      "to": "craft_an_ultimate_energy_cube",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_ii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "mek_steel"
+      }
+    ]
+  }
+}

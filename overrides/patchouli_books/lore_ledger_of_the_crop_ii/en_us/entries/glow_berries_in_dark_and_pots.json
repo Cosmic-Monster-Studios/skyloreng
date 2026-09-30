@@ -1,0 +1,19 @@
+{
+  "name": "Glow Berries in Dark and Pots",
+  "icon": "minecraft:flower_pot",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Glow berries grow in dark places and light them. They fill hunger. They grow in botany pots when the vine is shy or the rain is loud. Hopper pots over a chest let a household restock its own ration shelf while hands do other work. Rich soil from compost makes the pots less sulky. This is Enoki kindness borrowed without shame. We left Teknari technology-as-savior."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We did not leave useful pots. Plant more than you boast about. Boasting attracts Teknari desks with futures contracts. Futures contracts dress hunger as infrastructure. Initial the margin $(italic)endless is a sales word$() and keep the vine off their ticker. Sixteen berries is a number that appears when paths fork. Sixty-four is a louder number later."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I will not print a map on a ledger page. Maps get eaten by sweetness. Numbers get counted. Count first."
+    }
+  ]
+}

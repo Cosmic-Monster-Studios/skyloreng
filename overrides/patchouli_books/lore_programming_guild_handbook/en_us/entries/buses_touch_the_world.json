@@ -1,0 +1,19 @@
+{
+  "name": "Buses Touch the World",
+  "icon": "minecraft:hopper",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Import buses pull. Export buses push. Storage buses convince an existing chest to pretend it was always part of the mind, which is a polite lie the Guild allows because polite lies keep factories calm. Interfaces and pattern providers continue the diplomacy between storeroom and machine until someone forgets a filter. Filter what you pull."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Unfiltered imports are how cobble tours the factory like a bad guest who rearranges the silver. Place buses on machines you understand. A bus on a mystery block is a ticket waiting for a century, and centuries are how orphaned processes happen."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Remember the foreshadow: somewhere in a dry vault a routing ghost still queues unacked requests because a supervisor closed the parent ticket and walked into weather. Build clean networks so you do not accidentally invent another ghost. Match patterns on purpose when patterns are required. Do not leave acknowledge windows open like doors in a storm."
+    }
+  ]
+}

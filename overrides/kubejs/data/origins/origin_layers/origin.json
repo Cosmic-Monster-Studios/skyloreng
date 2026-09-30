@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "origins": [
+    "skylore:fortis",
+    "skylore:enoki",
+    "skylore:teknari",
+    "skylore:beryl",
+    "skylore:automaton",
+    "skylore:tenebris",
+    "skylore:laevis"
+  ],
+  "name": "Skylore Species",
+  "order": 0
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Feasts, Sliced",
+  "icon": "farmersdelight:shepherds_pie_block",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Shepherd's pie. Honey glazed ham. Roast chicken when the farm allows ceremony. These are feast blocks. Place them on the table. Slice them. Do not try to eat the whole ham as a stack like a machine counting calories. We have watched Teknari try. We have taken the plate away gently and then less gently. Shepherd's pie on a shared table is a small nation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Honey glazed ham is a festival with rules: place, slice, pass, name the missing. Roast chicken is how we admit the farm restocked something we loved and we loved it again anyway. Feast blocks teach portion as ethics. Stack-eating teaches loneliness with gravy stains. Feasts are for crews that still have more than one heartbeat in the room. If you are alone, cook anyway."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The table remembers. Someone will arrive. Atmos restocks patience on a delay. Empty chairs are inventory of love. Aurelio keeps one for Umbra. The choir minutes record the refusal without cruelty. When the farm returns a cow without calves and without apology, we season harder and invite more voices. The joke tastes like yesterday only if you eat it alone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Alone is how the pull of bright berries finds a single mind and edits it. We refuse that edit with bowls and names. Restocked beef is common. Shared attention is not. Spend attention like a spice you cannot grow in a pot."
+    }
+  ]
+}

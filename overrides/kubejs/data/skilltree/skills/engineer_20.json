@@ -1,0 +1,37 @@
+{
+  "id": "skylore:engineer_20",
+  "title": "Artisan Grip",
+  "positionX": 97,
+  "positionY": -251,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/stick.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.08,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_20/0"
+    },
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.05,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_19",
+    "skylore:engineer_21",
+    "skylore:engineer_37"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

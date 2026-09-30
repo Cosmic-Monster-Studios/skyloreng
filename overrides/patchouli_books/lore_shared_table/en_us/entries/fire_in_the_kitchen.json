@@ -1,0 +1,23 @@
+{
+  "name": "Fire in the Kitchen",
+  "icon": "farmersdelight:stove",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fire is our weakness. Cook on a stove, not an open flame you wander away from. Campfires are for the first nights and for guests who have not learned our flinch. Keep blaze rods away from wool, away from lift cells, away from the white vest with the gold buttons you are about to stain. We will still stand near heat for you. We will ask you to watch the skillet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Love is attention with oven mitts. Balloon fuel and forge work are not kitchen work. Put stone between hobbies. Module 7 may borrow our charcoal; it may not borrow our calm. Pell Lichen's pamphlet On the Matter of Fire lives beside the good ladle. Read it before you decorate with flame. If a cadet arrives with glow berry stains and a far look, seat them between talkers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Berries that light the dark also edit solitude. Solitude is how farms plant ideas in single minds. We prefer committees. Committees prefer soup. Balloon baskets and Skydock cells may borrow our charcoal and our caution. They may not borrow our stove for envelope experiments. Wool remembers sheep. Rods remember heat. Keep them in different sentences of the same island."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Charcoal may travel to Flight Office. Open flame may not travel to our coats."
+    }
+  ]
+}

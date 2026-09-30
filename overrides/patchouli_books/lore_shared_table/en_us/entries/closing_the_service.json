@@ -1,0 +1,19 @@
+{
+  "name": "Closing the Service",
+  "icon": "minecraft:cake",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wash the board. Hang the apron. Invite the Tenebris sibling you are angry at, or write the letter and cook for the living. Avant-garde coats press better after soup. Gold buttons catch torchlight and look like tiny agreements. Cyan is Noven's memo, not our uniform. We close service the way we open it: with we. Spores for the crowd. Soup for the contract. Slice for the feast."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sleep for the sheet. One day Main Asset's summer. Tonight Atmos. The table is set. Sit down before the void invents your biography. We will taste like tomorrow's cow if the farm restocks the joke, and we will laugh carefully, together. Close the night with bed checks the way other peoples close with coin counts. The sheet is the ledger that answers when beacons do not."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Atmos moves without trajectory. We stay by cooking. That is the whole pamphlet, sliced. Beds answer when beacons do not. Count sheets, not pulses."
+    }
+  ]
+}

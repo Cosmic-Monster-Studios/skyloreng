@@ -1,0 +1,39 @@
+{
+  "name": "Maintenance Evenings and Brownout Manners",
+  "icon": "mekanism:basic_energy_cube",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every appliance manual lies a little when it pretends ownership is only triumph. Ownership is also evenings spent tracing universal cable with a configurator because someone reversed a side and blamed the wind. Ownership is noticing the solar array clocked out while the energized smelter still had a queue."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ownership is placing an energy cube where pride used to be and listening to brownouts become someone else's problem. Teknari Heavy Industry recommends a weekly ritual: walk the line from heat or solar or high wind into cable into cube into machines into chargepad. Touch each hum. Read each face. Enrichment should double without drama. Crushers should not sound like guilt."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Factories should look bored, which means they are working. The digital miner should be fed enough joules that its filters feel like policy rather than prayer. If Enoki guests visit, crush a token crop into bio-fuel while they watch. Partnerships are theater and truth at once. If Gretchen Voss left a rejection slip in your binder, frame it. Then obey it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "For the Good of all Teknari includes the Good of sleeping through the night without the lights inventing Morse code. Higher wind. Labeled sides. Opposite gases kept opposite. Steel begun in the infuser. Progress humming like a mid-century promise that finally learned connectors."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Showroom encore, printed small: steel begins in the metallurgic infuser with coal or charcoal courted to iron, then again as the recipe demands, then into casings that hold enrichment chambers doubling ore, crushers making dust and sand and crop-crush bio-fuel, energized smelters finishing faster than furnaces gossip, osmium compressors smiling with extra ingots, factories"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "multiplying slots, digital miners eating joules while islands quietly restock, heat that ignores clocks, solar that respects office hours, wind that loves height and works after dark, universal cable that needs a configurator's honesty, chargepads that greet your boots, energy cubes that forgive clouds. Recite it while you build."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Recite it when the crate arrives with a QA curse and a deadline blessing. Teknari Heavy Industry sells the hum. You supply the island. Together you invent a night that stays lit without apology. For the Good of all Teknari - higher, labeled, buffered, and slightly smug. Last sticker on the crate: install the chargepad where you enter."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Future-you will thank past-you every single evening the island tries to invent darkness as a personality."
+    }
+  ]
+}

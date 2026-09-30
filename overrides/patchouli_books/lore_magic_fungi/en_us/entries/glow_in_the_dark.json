@@ -1,0 +1,19 @@
+{
+  "name": "Glow in the Dark",
+  "icon": "minecraft:glow_berries",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Glow berries grow in dark places and light their own corner. They fill hunger. They grow in botany pots. The Laevis live on them and keep ledgers of the crop. Crossroads talk will ask for sixteen, then sixty-four, on a road I will not map here. Glow berries are the most argued specimen on Atmos. Dark growth. Self light. Pot culture. Hunger fill. Laevis livelihood."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cadet Solace wrote about their pull in pages that warm too much. Everyone tells you not to trust berries that glow. Everyone also eats them. File both. Clarity with an aftertaste is still a data point. Do not let the berry edit the story you tell yourself without witnesses at the table. I teach the botany and the company requirement. I refuse to teach the ending."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Endings that fit in a mushroom lecture are usually lies. Witnesses at the table are methodology. A berry eaten alone is an uncontrolled experiment. A berry eaten between an Enoki and a Laevis is peer review with butter. Crossroads numbers can wait until peer review finishes arguing about shine. Peer review with butter beats solitary glow every controlled season."
+    }
+  ]
+}

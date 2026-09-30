@@ -1,0 +1,35 @@
+{
+  "id": "skylore:armorer_36",
+  "title": "Corner Guard",
+  "positionX": -425,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/obsidian.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.9,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_36/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.04,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_36/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

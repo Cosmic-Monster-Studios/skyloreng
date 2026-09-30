@@ -1,0 +1,11 @@
+{
+  "name": "Teknari",
+  "icon": "minecraft:clock",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cyborgs who watched 1950s Earth television and decided that was a civilization. Chrome for longevity, not glory. They learn fast, bruise easy, and will sell you a laser that also tans. Noven the Third is their myth of a ten-year-old CEO. Do not ask about Main Asset. The chickens own it now."
+    }
+  ]
+}

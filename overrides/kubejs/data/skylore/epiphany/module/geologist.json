@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Geologist"
+  },
+  "description": {
+    "text": "Ore and strata. Cave eyes, wet mining, and the pick."
+  },
+  "item_icon": "scannable:scanner",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "scannable:scanner",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft a Scannable scanner."
+  },
+  "insights": [
+    {
+      "id": "skylore:geologist/vein_sense",
+      "depth": 0
+    },
+    {
+      "id": "skylore:geologist/hammer_tap",
+      "depth": 1
+    },
+    {
+      "id": "skylore:geologist/core_sample",
+      "depth": 2
+    },
+    {
+      "id": "skylore:geologist/prospecting",
+      "depth": 3
+    },
+    {
+      "id": "skylore:geologist/ore_fever",
+      "depth": 4
+    },
+    {
+      "id": "skylore:geologist/dense_vein",
+      "depth": 5
+    },
+    {
+      "id": "skylore:geologist/chief_surveyor",
+      "depth": 6
+    },
+    {
+      "id": "skylore:geologist/gem_flicker",
+      "depth": 1
+    },
+    {
+      "id": "skylore:geologist/gem_sight",
+      "depth": 2
+    },
+    {
+      "id": "skylore:geologist/crystal_echo",
+      "depth": 3
+    },
+    {
+      "id": "skylore:geologist/assay",
+      "depth": 4
+    },
+    {
+      "id": "skylore:geologist/ostrum_nose",
+      "depth": 5
+    },
+    {
+      "id": "skylore:geologist/pay_dirt",
+      "depth": 6
+    },
+    {
+      "id": "skylore:geologist/pick_swing",
+      "depth": 1
+    },
+    {
+      "id": "skylore:geologist/deep_cut",
+      "depth": 2
+    },
+    {
+      "id": "skylore:geologist/hardness_scale",
+      "depth": 3
+    },
+    {
+      "id": "skylore:geologist/shaft_ladder",
+      "depth": 4
+    },
+    {
+      "id": "skylore:geologist/wet_seam",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

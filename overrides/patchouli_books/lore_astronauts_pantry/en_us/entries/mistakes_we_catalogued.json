@@ -1,0 +1,23 @@
+{
+  "name": "Mistakes We Catalogued",
+  "icon": "minecraft:poisonous_potato",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mistake one: raw forage for a week called toughness. Mistake two: flint knife as sword until the board looked like a crime. Mistake three: walking away from a skillet because a cow restocked loudly outside. Mistake four: pots without hoppers over chests, then complaining that harvest is a career. Mistake five: compost ignored until dirt sulks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mistake six: butchering without an apron and asking Enoki why the coat smells like a ledger of bad decisions. Mistake seven: storing blaze rods beside wool beside balloon fuel because you were efficient. Mistake eight: treating saturation as optional maths. Chef Aurelio on every mistake: Come eat. Bring a torch. Stand close enough for spores if the dark invents teeth."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We regenerate in a crowd. You may borrow the crowd if you wash a bowl. Keep blaze rods away from wool and lift cells. Cook on a stove, not an open apology. Nutrition Office endorses the margin against regulation. Hunger makes radicals of librarians and softens Safety Officers until forms accept crumbs. Yesterday's cow is a joke earned by cooking."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Skip the cook and the joke bites."
+    }
+  ]
+}

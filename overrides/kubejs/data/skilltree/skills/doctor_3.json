@@ -1,0 +1,32 @@
+{
+  "id": "skylore:doctor_3",
+  "title": "Clean Hands",
+  "positionX": -220,
+  "positionY": 440,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/honey_bottle.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.03,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_1",
+    "skylore:doctor_5"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

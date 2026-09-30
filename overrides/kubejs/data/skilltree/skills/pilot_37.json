@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_37",
+  "title": "Yaw Damper",
+  "positionX": 960,
+  "positionY": -630,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/redstone.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_37/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_33",
+    "skylore:pilot_38"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

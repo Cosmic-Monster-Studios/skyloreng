@@ -1,0 +1,172 @@
+{
+  "id": "skylore:functional_flourish",
+  "title": "Factory Signs",
+  "order": 107,
+  "icon": {
+    "item": "create:placard"
+  },
+  "theme": "ember_forge",
+  "grid_width": 3,
+  "grid_height": 6,
+  "tiles": [
+    {
+      "id": "start_factory_labels",
+      "title": "Start Factory Labels",
+      "description": "Label chests, hang a display board, and add nixie tubes for stress and speed. You will thank yourself when the room fills up.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [],
+      "hidden_until": {
+        "type": "quest_complete",
+        "id": "skylore:novens_skyborn_engineering/gate_kinetic_logistics"
+      }
+    },
+    {
+      "id": "craft_a_placard",
+      "title": "Craft a Placard",
+      "description": "Put a Placard on a chest and write the contents. Future-you will find the right box.",
+      "icon": {
+        "item": "create:placard"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:placard",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_clipboard",
+      "title": "Craft a Clipboard",
+      "description": "Craft a Clipboard and write the mill recipe on it. It stays in your inventory when you fall.",
+      "icon": {
+        "item": "create:clipboard"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:clipboard",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_nixie_tube",
+      "title": "Craft a Nixie Tube",
+      "description": "Place a Nixie Tube on brass casing. It can show stress, speed, or a number you set.",
+      "icon": {
+        "item": "create:nixie_tube"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:nixie_tube",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_seat",
+      "title": "Craft a Seat",
+      "description": "Craft a Seat and put it on a train or elevator. Any colour counts. Standing the whole ride is optional.",
+      "icon": {
+        "item": "create:white_seat"
+      },
+      "pos": {
+        "x": 2,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "item_tag",
+          "tag": "create:seats",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_display_board",
+      "title": "Craft a Display Board",
+      "description": "Place a Display Board for large text. Warnings and item names both work.",
+      "icon": {
+        "item": "create:display_board"
+      },
+      "pos": {
+        "x": 2,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "create:display_board",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    }
+  ],
+  "links": [
+    {
+      "from": "start_factory_labels",
+      "to": "craft_a_placard",
+      "gate": "and"
+    },
+    {
+      "from": "start_factory_labels",
+      "to": "craft_a_clipboard",
+      "gate": "and"
+    },
+    {
+      "from": "start_factory_labels",
+      "to": "craft_a_nixie_tube",
+      "gate": "and"
+    },
+    {
+      "from": "start_factory_labels",
+      "to": "craft_a_seat",
+      "gate": "and"
+    },
+    {
+      "from": "start_factory_labels",
+      "to": "craft_a_display_board",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_ii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "create_logistics"
+      }
+    ]
+  }
+}

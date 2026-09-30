@@ -1,0 +1,19 @@
+{
+  "name": "LV Power and the Assembler",
+  "icon": "minecraft:redstone",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft an LV steam turbine or an LV diesel generator and cable it to your machines. Pipe steam into the turbine and it turns boiler pressure into EU without asking another brand for permission. The diesel generator burns liquid fuel when the boiler is busy arguing with the water pump about whose schedule matters. Either one completes the power beat. Both are acceptable."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Neither will summon a drone from a sky that cannot find this room. Place an electric macerator on copper cable. Same job as the bronze cousin, without the steam paperwork. Feed an assembler energy, items, and a recipe. It builds components while you sleep, dig, or file unpaid overtime jokes with Rusk. Noven prefers employees who never blink. The assembler never blinks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is not a metaphor Legal will defend in court; it is a sentence that happens to be true on the floor. Mass production is not optional on Noven's idea of a Tuesday. The assembler is the stamp that says the Teknari night shift has begun even if you are Fortis, Enoki, or a coin miner with a phantom leaderboard."
+    }
+  ]
+}

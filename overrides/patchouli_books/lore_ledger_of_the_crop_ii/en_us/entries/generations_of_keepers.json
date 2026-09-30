@@ -1,0 +1,19 @@
+{
+  "name": "Generations of Keepers",
+  "icon": "minecraft:oak_sign",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "My grandmother kept the ledger in a hand so small you needed sun to read it. My uncle kept it large because night shrank him and he hated feeling erased. I keep it medium and leave blank lines where surprise still fits. Blank lines are not negligence. Blank lines are hospitality for the next restock that should have stopped surprising us and did not."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Children copy pages as punishment and as honor. Both work. One boy tried to sell a ration card to a cyan-stamped desk. We voided the card and fed him rice for a week. He learned. Rice simply works. Berries simply persuade. Know which tool you are holding."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If this volume is found in an ancient city, know that Keepers sometimes carry books into deep places because deep places restock too, and someone should write it down without becoming a diary that turns into the crop's voice. Unsigned sweetness is how Volume III would fail. I intend not to fail that way."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Knife and Board",
+  "icon": "farmersdelight:flint_knife",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a flint knife and a cutting board. Right-click the board with the knife. Vegetables and meat need prep before the pot. The knife is a prep tool, not a weapon. Cadets who disagree invent mess and paperwork that Safety Office will not file for you. A cutting board is a border between forage and cuisine."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cross it and you enter the chapter where Atmos becomes edible on purpose. Stove next. Fuel it. Cooking pot on top with water and ingredients; right-click with a bowl when done. Skillet on the stove; hold right-click and stay with it or the food burns. Eggs are the cheapest lesson in attention you will pay. Walking away is how you invent charcoal that used to be dinner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chef Aurelio: Stay with the skillet. We forgive hunger. We do not forgive refusing to learn the stove. Fire is our weakness. Enclosed heat we can share. Open flame we flinch from like a family argument. Rice simply works. Pot, water, rice. No marketing budget. Reliable on Atmos. Cadets who want spectacle can wait for wellington."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cadets who want to live until spectacle should learn the pot that never joins a union and never fails a shift. Hand rice to anyone shaking after a glide. Spectacle can wait until hands stop shaking. Prep tools that become weapons invent messes Nutrition Office will not requisition away."
+    }
+  ]
+}

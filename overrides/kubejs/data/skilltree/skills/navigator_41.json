@@ -1,0 +1,42 @@
+{
+  "id": "skylore:navigator_41",
+  "title": "Cardinal Sync",
+  "positionX": -368,
+  "positionY": -368,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/ender_eye.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_41/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_41/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_41/2"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_40"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

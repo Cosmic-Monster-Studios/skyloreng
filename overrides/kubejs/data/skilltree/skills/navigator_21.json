@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_21",
+  "title": "Scout Reach",
+  "positionX": -166,
+  "positionY": 166,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/bow.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_21/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_20",
+    "skylore:navigator_22"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

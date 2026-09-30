@@ -1,0 +1,23 @@
+{
+  "name": "Pigment Pedestal",
+  "icon": "minecraft:pink_dye",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The notebook already knows the pedestal. The Academy license is what you feel when you finally craft one: amethyst, topaz, or citrine as a starter station. One pedestal is enough to begin. Cloning every crystal flavor because you are anxious is how temples become warehouses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Viridis tapped the rim and said, \"Yellow geodes break into vivid rainbow orchards.\" I translated that, after an hour, as permission to treat rock as orchard: harvest, mill, return. Pigment is dry color. You will want wet color later. Do not skip dry. Skipping dry is how ink becomes a tantrum. Place the pedestal where you can see it from a doorway."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Doorway visibility prevents the pedestal from becoming a forgotten altar. Forgotten altars attract the wrong kind of reverence. Reverence belongs to End stone and to foxes who remember your name in seven-word weather. Craft cyan pigment when the notebook is ready for CMY talk. Then magenta. Then yellow. The pedestal starts speaking in color when the set is honest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Honest sets are complete sets. Incomplete sets are how missionaries invent heresies about indigo being optional. Indigo is not optional. Ask Viridis. Better: listen when they refuse to make it optional."
+    }
+  ]
+}

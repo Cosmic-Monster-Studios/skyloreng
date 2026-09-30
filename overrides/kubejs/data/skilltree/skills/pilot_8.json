@@ -1,0 +1,31 @@
+{
+  "id": "skylore:pilot_8",
+  "title": "Air Brake",
+  "positionX": 0,
+  "positionY": -120,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/white_wool.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "amount": -0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_8/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_6",
+    "skylore:pilot_10",
+    "skylore:pilot_40",
+    "skylore:pilot_41"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

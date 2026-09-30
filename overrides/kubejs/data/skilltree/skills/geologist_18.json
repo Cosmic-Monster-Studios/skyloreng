@@ -1,0 +1,38 @@
+{
+  "id": "skylore:geologist_18",
+  "title": "Pressure Equal",
+  "positionX": 0,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/nautilus_shell.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_18/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_18/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_9",
+    "skylore:geologist_19",
+    "skylore:geologist_16",
+    "skylore:geologist_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

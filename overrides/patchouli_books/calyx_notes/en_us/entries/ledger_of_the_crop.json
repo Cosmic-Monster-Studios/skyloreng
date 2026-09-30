@@ -1,0 +1,19 @@
+{
+  "name": "The Ledger of the Crop",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:hunger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Laevis keep books. This one is a ledger, which is a book that admits it is a farm tool.$(br2)First entry: the fields are restocked. Two hundredth entry: the fields are restocked. At some point between the two, we stopped writing down our surprise."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The thing that restocks them is not a god and not a plague. It is the farm. Immortuos Calyx is its oldest name, the berry is the crop, and we are the equipment that tends it.$(br2)We know. We chose anyway."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "And understand what it does to a mind: it does not make you smarter. It edits the story you tell yourself about why you are doing this. By the time the story reads well, the crop is already in your hands."
+    }
+  ]
+}

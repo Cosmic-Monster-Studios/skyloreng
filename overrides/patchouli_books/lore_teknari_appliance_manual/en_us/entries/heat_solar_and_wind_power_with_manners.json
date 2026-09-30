@@ -1,0 +1,15 @@
+{
+  "name": "Heat, Solar, and Wind - Power with Manners",
+  "icon": "mekanismgenerators:wind_generator",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Heat generators burn fuel and do not care what the clock thinks. Ideal for nights, storms, and executives who demand uptime during speeches. Solar generators are free power with office hours. Clouds cut the output. Build more than one if your sky has opinions. Advanced arrays exist for people who have stopped pretending one panel is a lifestyle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wind generators are the Atmos special: place them as high as the island allows. Output scales with height. They run at night. They do not ask the sun for permission. Higher is better. This is not poetry. This is placement. Mix your sources. Diversity is profitable. Monoculture power is how brownouts become campfire stories."
+    }
+  ]
+}

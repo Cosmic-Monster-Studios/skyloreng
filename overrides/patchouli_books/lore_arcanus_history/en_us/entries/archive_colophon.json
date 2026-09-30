@@ -1,0 +1,15 @@
+{
+  "name": "Archive Colophon",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_arcanus_history",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Written by Arcanist Lumen-of-the-Day for co-op shelves and temple crates. Corrected by priests who remember the commercial. Challenged by Sales, who no longer work here."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If this history reaches a stranded astronaut before a priest does: craft the inscription table, promote ink in the cauldron, print at the scroll forge, carry iron, stand near End stone, and say the litany without irony. Irony is how Bii happened. We are done with Bii."
+    }
+  ]
+}

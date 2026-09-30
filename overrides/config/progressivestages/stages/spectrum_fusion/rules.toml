@@ -1,0 +1,8 @@
+[items]
+locked = [
+	"spectrum:fusion_shrine_basalt",
+	"spectrum:fusion_shrine_calcite",
+	"spectrum:cinderhearth",
+	"spectrum:crystal_apothecary"
+]
+always_unlocked = []

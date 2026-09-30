@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "kitchen_established"
+display_name = "Kitchen established"
+description = "Skylore stage kitchen_established"
+icon = "minecraft:book"
+dependencies = ["camp_established", "water_secured"]
+dependency_mode = "all"
+dependency_count = 2
+category = "Progression"
+color = "#7ec8e3"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

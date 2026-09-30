@@ -1,0 +1,19 @@
+{
+  "name": "Restock Entries, Continued",
+  "icon": "minecraft:wheat",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Entry 201: fields restocked. Entry 202: fields restocked. Entry 450: a child asked why we still write the sentence. I told her that surprise is a renewable resource if you refuse to let paperwork kill it. She wrote $(italic)fields restocked$() in a larger hand and underlined it twice. Good apprenticeship. Ore veins return. Cows return. Whole villages are older than anyone's founding story."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We do not pretend this is a god. Gods want temples and chants. Farms want labor and a ledger that admits labor is shared with something that is not us. The Church of Ender can keep End stone. We keep soil and pots. When soft astronauts crash and call the restock a miracle, be gentle. Miracles are how you survive the first month. Ledgers are how you survive the four hundredth."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Give them sixteen glow berries when the Crossroads questions begin. Do not give them the whole road. Roads are walked, not mailed."
+    }
+  ]
+}

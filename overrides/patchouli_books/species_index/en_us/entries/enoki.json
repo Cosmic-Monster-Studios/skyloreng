@@ -1,0 +1,11 @@
+{
+  "name": "Enoki",
+  "icon": "minecraft:brown_mushroom",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mycelium animating old wood. Born when selfish spores died. Chefs, alchemists, professional friends. Their planet was dying of sameness until Fortis taught it biodiversity. They heal the room. Fire does not negotiate. Tenebris is the family argument that left and learned magic."
+    }
+  ]
+}

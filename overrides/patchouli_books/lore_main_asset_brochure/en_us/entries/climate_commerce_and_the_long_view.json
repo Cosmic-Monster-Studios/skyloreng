@@ -1,0 +1,23 @@
+{
+  "name": "Climate, Commerce, and the Long View",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Main Asset was not always a brochure. There was a crash. There was a ledger entry that said $(italic)loss$() in a font too small for grief. There was an exit into the universe that looked like ambition and felt like exile. Then there were Fortis pamphlets about diversity, and chickens falling from the sky, and horses learning the geography of cocktail trays."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then there were Enoki, and spores, and a temperate island that smells like kitchen steam and rain that knows when to stop. Then there was biomass, and cyan leather, and a CEO who left young because he had finished his checklist too early and needed a harder planet to finish him. You are holding a tourism brochure. It is also a receipt for a world that refused to stay dead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Tourism Bureau does not speak for prophets. We speak for cabanas, mixers, and the quiet claim that summer can be engineered if you move enough dirt. If you are stranded somewhere the maps cannot find, keep this booklet dry. Read the packing list twice. Grow what you can crush. Wear cyan when you want to be taken seriously by people who invented seriousness as a brand color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "One day the itinerary will include Main Asset not as a rumor, but as a dock under your feet. Until then: for the Good of all Teknari, tip well, fence the horses, and leave the chickens their roofs."
+    }
+  ]
+}

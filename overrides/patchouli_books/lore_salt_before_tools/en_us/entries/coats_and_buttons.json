@@ -1,0 +1,23 @@
+{
+  "name": "Coats and Buttons",
+  "icon": "minecraft:gold_nugget",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fashion: avant-garde crossed with French military memory. White vest over the coat. Gold buttons. They look tired standing and relaxed lounging. Night still wants iron across the chest; style is not a shield. Cyan leather is Noven's uniform, not theirs. The butcher's apron is sacred workwear. Stains are honest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cadets who mock the buttons learn, over soup, that gold can be a kind of fence: bright, small, holding a shape together. Avant-garde coats with white vests are not vanity alone. They are a flag that says we survived fashion and famine and still button ourselves toward dinner. Iron chestplates after dark are the footnote that keeps the flag alive."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Columnist Ivo Satin will say this louder and with more darling. Archivists say it once and shelve it beside the salt. Ivo Satin will insist iron is the season's must-have. He is correct and annoying. Archivists prefer correct and annoying to pretty and dead. Aprons remain non-negotiable at the rail. Infection does not care about columns."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Correct and annoying outlives pretty and dead. Iron proves it nightly."
+    }
+  ]
+}

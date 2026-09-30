@@ -1,0 +1,10 @@
+{
+  "name": "Meta Industries Market Terms of Service",
+  "landing_text": "Binding terms for the Meta Industries Market implant and the assembly floor that follows. Read before you hammer anything. Delivery clauses remain in force even when delivery does not.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_gray.png",
+  "model": "patchouli:book_gray",
+  "show_progress": false,
+  "i18n": false
+}

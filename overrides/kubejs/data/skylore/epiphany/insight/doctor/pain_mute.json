@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Pain Mute"
+  },
+  "description": {
+    "text": "Mute the noise. +0.2 luck."
+  },
+  "item_icon": "marbledsfirstaid:pain_pills",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.2 luck"
+  },
+  "weight": 100
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Extended Field Notes",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:lore_tenebris_single_spore",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I add these pages because too many readers stop at contempt and never reach procedure. Contempt is traditional. Procedure keeps you from becoming a stain somebody else studies. Guide from book and redstone. Ara Vitae from stone, furnace, gold. Diamond on the empty altar draws from the unorbed. Weak orb - Novicius - becomes Anima you can spill on purpose. Tabula Rasa catalyses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blank runes scaffold the ring. Divination sigil reads air or altar. Incense altar wants a three-by-three pad within five blocks for Blessed Sacrifice. Imperfect ritual stone waits until the circle holds. Dungeons and sentient gear wait longer. Light thins us. Darkness feeds us. Untouchable moments close both doors."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Amanita snuffs lamps at half strength; bring spare torches if you insist on that argument. Do not bring blood work to dinner. Aurelio's letters still smell like soup. I still do not answer with recipes. I answer with rules. Rules are how rare power stops being an accident and becomes a choice you can survive."
+    }
+  ]
+}

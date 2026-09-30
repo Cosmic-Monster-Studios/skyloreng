@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_10",
+  "title": "Horizon",
+  "positionX": 140,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/spyglass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_10/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_1",
+    "skylore:navigator_11"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

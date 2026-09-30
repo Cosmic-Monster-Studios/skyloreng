@@ -1,0 +1,15 @@
+{
+  "name": "Dry Lightning",
+  "icon": "minecraft:lightning_rod",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rain did not attend the Static often enough to earn a reputation. Charge built in the dust until dry lightning rolled - bright, rainless, bureaucratic in its regularity. Storms without softness. Light without apology. Beryl bodies formed in that argument between grit and spark. We are crystal beings because the planet offered crystal and voltage and no other job openings."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Near End stone, even now, far from home, our hands remember. Power gathers. Spells sit up. Pilgrims who thought holiness was only metaphor discover their pockets humming. If you stand a Beryl on End stone and they go quiet, they are not posing. They are receiving mail from a dead climate."
+    }
+  ]
+}

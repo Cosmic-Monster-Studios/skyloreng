@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Mile Marker"
+  },
+  "description": {
+    "text": "Count them and keep going. +3% movement speed."
+  },
+  "item_icon": "minecraft:filled_map",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+3% movement speed"
+  },
+  "weight": 100
+}

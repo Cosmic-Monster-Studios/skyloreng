@@ -1,0 +1,15 @@
+{
+  "name": "A Farming Planet",
+  "icon": "minecraft:wheat",
+  "category": "patchouli:place",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The islands are not geography. They are inventory. The Calyx parks biomes, beasts, and cities in a gravity well strong enough to hold air and too weak to finish the job.$(br2)Things appear from nowhere because they are being restocked. Villages are old because the farm has been running since before your species learned fire — or because the farmer likes vintage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Beryl missionaries found it by accident and called it Eden. They were not entirely wrong. Eden was a garden with a landlord."
+    }
+  ]
+}

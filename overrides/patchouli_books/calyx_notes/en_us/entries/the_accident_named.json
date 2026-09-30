@@ -1,0 +1,15 @@
+{
+  "name": "The Accident, Named",
+  "icon": "minecraft:paper",
+  "category": "patchouli:hunger",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Two things are true, and only one of them is a rule.$(br2)$(bold)The wound.$() The spore you walked through, the scratch you ignored, the carcass you skinned with bare hands. That is infection. It is an accident of the world - it spreads the way dirt spreads, to anyone, on any road. Caught early, it is cheap to answer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)The road.$() A choice. It claims nobody. It marks nobody. Walk the Calyx road or the Spirit's, and the wound behaves exactly the same - because they were never the same thing.$(br2)If you can say that sentence yourself, this entry has done its work: infection is not the path."
+    }
+  ]
+}

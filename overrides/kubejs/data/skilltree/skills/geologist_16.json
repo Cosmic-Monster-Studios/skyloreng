@@ -1,0 +1,31 @@
+{
+  "id": "skylore:geologist_16",
+  "title": "Dive Helm",
+  "positionX": 0,
+  "positionY": 200,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/glass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.submerged_mining_speed",
+      "amount": 0.12,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_16/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_5",
+    "skylore:geologist_17",
+    "skylore:geologist_14",
+    "skylore:geologist_18"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

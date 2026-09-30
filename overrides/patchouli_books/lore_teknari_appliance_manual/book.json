@@ -1,0 +1,10 @@
+{
+  "name": "Teknari Heavy Industry - Home & Island Appliance Manual",
+  "landing_text": "Modern miracles for the modern island. Infuse. Enrich. Crush. Compress. Power the Good of all Teknari - day and night, higher is better.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_cyan.png",
+  "model": "patchouli:book_cyan",
+  "show_progress": false,
+  "i18n": false
+}

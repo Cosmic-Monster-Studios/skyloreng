@@ -1,0 +1,11 @@
+{
+  "type": "origins:attribute",
+  "modifier": {
+    "attribute": "minecraft:generic.max_health",
+    "operation": "addition",
+    "value": 6,
+    "name": "Teknari chrome-years"
+  },
+  "name": "Chrome Longevity",
+  "description": "The grafts were never for punching harder. They were for one more decade on the patio, watching the hedge stay perfect. Extra heartbeats, purchased."
+}

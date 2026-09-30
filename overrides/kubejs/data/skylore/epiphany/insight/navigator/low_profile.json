@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Low Profile"
+  },
+  "description": {
+    "text": "Do not be the tall one. +8% sneak speed, +0.5 armor."
+  },
+  "item_icon": "minecraft:leather_helmet",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.08,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+8% sneak speed, +0.5 armor"
+  },
+  "weight": 100
+}

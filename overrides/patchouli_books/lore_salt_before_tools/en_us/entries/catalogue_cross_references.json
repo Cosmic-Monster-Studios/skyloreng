@@ -1,0 +1,15 @@
+{
+  "name": "Catalogue Cross-References",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_salt_before_tools",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "See also: Chef Aurelio's shared table; Pell on fire; Hespera on Main Asset spores and biomass fuel; Ivo on vests and iron; Choir minutes for group regen and torches; Solace volumes for the same bed and the void that keeps what you drop. Cross-references are how libraries refuse to let one voice own Atmos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "See also the things we do not shelve as answers: the ending twist, the berry road spelled plain, the Mother named as a walkthrough. Hint. Do not solve. Cadets who demand solutions from pamphlets become the kind of efficient that stores blaze rods beside lift cells. We overdue-notice those cadets until they cook."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Copper, Iron, Gold, Diamond, Netherite",
+  "icon": "irons_spellbooks:iron_spell_book",
+  "category": "patchouli:lore_arcanus_history",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Copper spellbooks are adequate. John uses that word like a stamp. Bind them. Learn. Do not marry them. Iron spellbooks hold more and refuse to fall apart mid-incantation. Bring one to John with an inscription table built and waiting. This is how friendships that look like audits begin."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Gold is the sensible middle child: better than iron, cheaper than diamond, quietly correct for pilgrims who budget mana and dignity together. Diamond holds a real arsenal without sulking. Netherite is the end of the line and knows it - heavy, expensive, worth every scrap, and not a loaner John will place in your hands. Climb the metals as your ink climbs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Arcanus has no sympathy for students who wear netherite covers over empty slots."
+    }
+  ]
+}

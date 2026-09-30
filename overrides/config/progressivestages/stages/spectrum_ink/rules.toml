@@ -1,0 +1,9 @@
+[items]
+locked = [
+	"spectrum:ink_flask",
+	"spectrum:ink_assortment",
+	"spectrum:paintbrush",
+	"spectrum:color_picker",
+	"spectrum:artists_palette"
+]
+always_unlocked = []

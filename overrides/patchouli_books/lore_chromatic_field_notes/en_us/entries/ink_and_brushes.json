@@ -1,0 +1,19 @@
+{
+  "name": "Ink and Brushes",
+  "icon": "minecraft:ink_sac",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pigment is dry. Ink is wet. The Academy wants both logged before you spill either on a spellbook you borrowed from John and promised not to stain. Craft an ink flask. Fill it from the notebook recipes. Carry color without dyeing your gloves into a confession. Viridis, delighted: \"Ink vials run over yellow glowing basins.\" Then they wiped a basin with my sleeve."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Friendship is expensive laundry. A paintbrush paints blocks the way Viridis paints glyphs: carefully, and with opinions. A color picker samples before you commit. An artist's palette mixes off the pedestal when the notebook allows it. Allowances matter. Forcing mixes early is how you invent mud and call it theology."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I keep a separate page for quitoxic reeds and powders and ocean gems the notebook admits when water is not void. Atmos water is often void-adjacent. Bucket carefully. Automaton guests are watching your drips with ancient anxiety."
+    }
+  ]
+}

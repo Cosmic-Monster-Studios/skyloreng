@@ -1,0 +1,15 @@
+{
+  "name": "Water - Exploration",
+  "icon": "minecraft:water_bucket",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Exploration is how Fortis captains named ships after light and then lost them in cloud. It is ice melted, rain caught, buckets carried, later pumps humming when Meta Industries finally admits thirst is engineering. Walk your island's edge before you claim you know it. Glide before you bridge. Bridging will not cross the cloud sea. A paraglider will."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Water exploration includes the honesty of not knowing what is under the mist and going anyway with a bed set behind you. At experience level 5, press O and open the skill lattice. Spend what you earned. The lattice is how stranded crews stop being only tall."
+    }
+  ]
+}

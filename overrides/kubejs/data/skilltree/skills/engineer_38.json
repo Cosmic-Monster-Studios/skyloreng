@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_38",
+  "title": "Boom Reach",
+  "positionX": 250,
+  "positionY": -430,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/fishing_rod.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.65,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_38/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_37",
+    "skylore:engineer_39"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

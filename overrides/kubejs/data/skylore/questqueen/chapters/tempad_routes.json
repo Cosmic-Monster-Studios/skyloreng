@@ -1,0 +1,203 @@
+{
+  "id": "skylore:tempad_routes",
+  "title": "Tempad Routes",
+  "order": 307,
+  "icon": {
+    "item": "tempad:tempad"
+  },
+  "theme": "copper_circuit",
+  "grid_width": 7,
+  "grid_height": 2,
+  "tiles": [
+    {
+      "id": "start_tempad_routes",
+      "title": "Start Tempad Routes",
+ "description": "Craft toward a Tempad so you can save teleport routes. It will not open a door into Ignis - that still needs a rocket.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_a_tempad",
+      "title": "Craft a Tempad",
+      "description": "Craft a Tempad. It teleports you; AE2 wireless is for inventory.",
+      "icon": {
+        "item": "tempad:tempad"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "tempad:tempad",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "gate_tempad",
+ "title": "GATE - Tempad",
+      "description": "Now craftable: location cards and saved routes\n\nLocation cards and saved routes unlock next. Tempad jumps you; it does not replace island bridges for cargo.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "tempad:location_card",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "tempad_basic"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Tempad"
+        }
+      ]
+    },
+    {
+      "id": "craft_a_location_card",
+      "title": "Craft a Location Card",
+ "description": "Craft a Location Card and right-click a block you trust. Name it for the room - slag pit, brass floor, camp.",
+      "icon": {
+        "item": "tempad:location_card"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "tempad:location_card",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "tempad:location_card",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "save_two_tempad_routes",
+      "title": "Save Two Tempad Routes",
+      "description": "Save two routes, such as factory to camp and camp to balloon pad, then test both. If you land in a wall, pick a clearer block.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "confirm_ignis_needs_a_rocket",
+      "title": "Confirm Ignis Needs a Rocket",
+      "description": "Tempad can hop other dimensions. Ignis is the Nether and still needs an Ad Astra rocket.",
+      "icon": {
+        "glyph": "book"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "start_tempad_routes",
+      "to": "craft_a_tempad",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_tempad",
+      "to": "gate_tempad",
+      "gate": "and"
+    },
+    {
+      "from": "gate_tempad",
+      "to": "craft_a_location_card",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_location_card",
+      "to": "save_two_tempad_routes",
+      "gate": "and"
+    },
+    {
+      "from": "save_two_tempad_routes",
+      "to": "confirm_ignis_needs_a_rocket",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iv",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "ae2_cpu"
+      }
+    ]
+  }
+}

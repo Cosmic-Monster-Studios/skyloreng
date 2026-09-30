@@ -1,0 +1,10 @@
+{
+  "name": "Academy Crash Primer",
+  "landing_text": "If you can read this, the drop did not kill you. That is statistically rude of Atmos. The Academy made every cadet memorize three things: you can build a flying thing from wreckage, you will wake in the same bed, and you should not trust berries that glow.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_blue.png",
+  "model": "patchouli:book_blue",
+  "show_progress": false,
+  "i18n": false
+}

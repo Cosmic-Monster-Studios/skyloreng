@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Feast Night"
+  },
+  "description": {
+    "text": "Tonight we are not hungry. Craft a cake (epiphany gate). +2 max health."
+  },
+  "item_icon": "minecraft:cake",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 max health"
+  },
+  "weight": 100
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Specimen Cards",
+  "icon": "minecraft:paper",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Card A - Brown caps in village shade: edible, social, appears in choir metaphors, pairs with soup. Card B - Red caps near temple steps: photogenic, sometimes useful, never assume. Card C - Glow berries: dark growth, self-lighting, pot-friendly, Laevis political, Crossroads numerical later, solitude risk. Card D - Calyx-adjacent blooms: quarantine, gloves, cures first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Card E - Rich soil fungal threads in compost: speeds pots, smells like forgiveness, Enoki approve. Carry a flint knife for kitchen fungi, not for combat theatre. Graduate exercise: grow glow berries in a pot until you have enough to light a path and feed a doubt. Then cook a meal that does not include them. Invite three species. Light sixteen torches. Fence the rim. Sleep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "In the morning ask whether the berries edited your dreams. If yes, tell an Enoki and a Laevis at the same table. Specimen cards are love letters to future gloves. Without cards, temples become rumours and mines become appetites. With cards, even restocked shelves teach. Restocking without teaching is how farms raise cattle that think they are philosophers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cards for gloves are love letters. Unlabelled shelves are appetites wearing temple stone."
+    }
+  ]
+}

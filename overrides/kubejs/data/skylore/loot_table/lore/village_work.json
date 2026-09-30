@@ -1,0 +1,386 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_shared_table"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Temperate Colony Report",
+              "author": "Hespera Morrow-Cap",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Subject: Temperate Band Colony, Main Asset. Author: Morrow-Cap, Hespera. Species: Enoki. Tone: scientific with soup stains. Main Asset is the Teknari tropical world: land shoved to the equator until summer became policy.",
+                "Beach resorts. Chrome. Wine mixers. Then the ecosystem crashed and they booked it as profit loss and left.",
+                "After Fortis contact they bombarded their own planet with life - chickens, horses, portfolio language - and got chicken societies on towers and horses in the piña coladas. We built a small colony island in the temperate band.",
+                "The rest stays Caribbean-hot. We healed with a flood of magic spores. Not metaphor. Spores. The air went soft and green and the crash slowed. Upper-class Teknari kept their tans.",
+                "Engineers stayed pale and grateful in the way corporations are grateful: with contracts. The deal: biomass energy. Fuel crushed from crops, not dug from the old bones of the world.",
+                "In the machines it is bio-fuel from a crusher line. Grow it. Crush it. Burn clean enough to sleep. We asked for that. They invented it under pressure and called it innovation. We called dinner.",
+                "Noven the Third was born there in the early days of the species. He will not thank this report. One day you will see Main Asset. Until then, Atmos farms the same lesson: restock carefully, cook for crowds, pay debts in green.",
+                "Fence your edges here. Spores do not replace torches. Method notes: spore flood applied in temperate band over successive nights while Teknari engineers took notes and called them KPIs. We called them weather.",
+                "Chickens on towers were not relocated; they organised. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
+                "Bio-fuel line on Atmos translation: grow crops, crush in the loud machines, burn what you grew. The loud crushers do the crushing when the colony lesson travels. Do not dig the old bones first if the green debt is unpaid.",
+                "Closing: this report foreshadows a summer you may walk into later. Until then, Atmos. Fence. Torches. Spores. Stoves for Enoki kitchens. Blaze rods away from wool. One day you will see Main Asset. Bring a bowl."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Tasting Notes, Atmos",
+              "author": "Chef Aurelio Lichen",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Tasting Notes - Atmos Farm Cycle (provisional, forever) Cow, day-after-restock: §otastes like yesterday's cow.§r Of course it does. The farm returns what you take. Cook it anyway. Raw is how infection writes its name in your mouth.",
+                "We are not interested in that signature. Beef stew: roots and time. Rewards walking away. Skillet eggs: punish walking away. Learn both tempos. Rice: simply works. No marketing. Hand it to cadets who need a win.",
+                "Sweet berries, shaded face: tart apology. Glow berries, dark: light and hunger and a pull I will not season into destiny. Laevis keep the ledger. We keep the pot. Wear the apron when butchering. Skin carefully.",
+                "Infection from carcasses is an accident waiting for bare hands. Cleaver, hook, grate, sponge, rag. Clean station, faster station. Saturation is the quiet half of full; build plates that leave people ready to fence an edge.",
+                "Shepherd's pie and honey glazed ham: place, slice, share. Feast blocks are not backpack jokes. Fire: stove. Always stove for us. Blaze rods elsewhere. Crowd close for spores. Night lit for torches.",
+                "Final note: if it tastes like yesterday's cow, laugh, cook, invite Umbra even if Umbra refuses daylight, and taste tomorrow when the farm tells the same joke again. We will be ready with salt. Side notes from service:",
+                "Campfire is first heat; stove is Enoki heat. Charcoal bridges both. Wheat near water. Sweet berries on shade. Glow berries in dark and in pots - useful, luminous, politically complicated at potluck.",
+                "Kitchen line: flint knife, cutting board, cooking pot, skillet. Long crop counter after the kitchen gate. Feasts placed and sliced. Saturation is the quiet critic at the end of the plate.",
+                "Butchery: papers, hook, cleaver, skinning knife, apron, sponge, rag. Skin carefully. Cook thoroughly. Yesterday's cow is a joke we earn by surviving the farm's sense of humour. If Umbra reads this: the dark plate is still set.",
+                "Strength in darkness is your wine. Light is our bread. Come late. Come angry. Come."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Horse vs. Pina Colada",
+              "author": "Resort Security",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "INCIDENT 19-B / MAIN ASSET BEACHFRONT 7 / POST-DIVERSIFICATION WEEK 14 Time: 16:42 local (mixer hour). Location: Cabana Row C, Catalina station. Reporting officer: K. Mendez, Resort Security.",
+                "Guest A (linen, cyan pin, deposit paid) ordered a piña colada and set it on the low chrome table facing the surf. Guest B was photographing the string quartet.",
+                "Neither guest had signed the livestock-proximity waiver, which Legal still insists is optional and which Security still insists is not. At 16:44 a bay horse approached from the dune path. No saddle. No brand. Lead rope absent.",
+                "The animal investigated the fruit garnish, then the glass, then the entire concept of tables. The colada left the table. The table left dignity. Guest A shouted. Guest B laughed until Guest A did not.",
+                "This is the fourteenth mixer-adjacent spill since the portfolio diversification bombardment. Chickens remain a rooftop matter. Horses remain a beach matter. Both were launched at our own planet on purpose. Both are now atmosphere.",
+                "Atmosphere keeps filing paperwork. Action taken: horse escorted inland with a lead borrowed from Cabana 12's emergency kit. Temporary fence panels placed between the mixer line and the dune path.",
+                "Guest A issued Form 19-B and a complimentary replacement drink. Guest B issued a warning about laughing at paying customers. Recommendation: stock leads at every mixer station.",
+                "Fence the sandward edge of Cabana Row before next quarter's wine budget arrives. Horses are not hostile. Horses are curious. Curiosity plus an open beach equals foam on linen.",
+                "Note for off-world readers who find this carbon stuck in a crate: if you keep animals near anything you value, use a lead. Put up fences. Do not trust a free-roaming horse around glassware, crops, or the edge of an island.",
+                "Diversification looks good in Q3. It looks wet on a table."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Receipt: Gamer Axe",
+              "author": "Dale Cromwell Jr.",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "TEKNARI REGIONAL SALES - RECEIPT COPY (CUSTOMER RETAIN) - GENERATION: FIELD DUPLICATE Sold by: Dale Cromwell Jr., Regional Associate. Buyer: [illegible, water stain]. Date: stamped twice because the first stamp smeared.",
+                "Item: §lGamer Axe§r, company-origin tool, Noven-line branding. Description on the tag: an axe cool enough to exist. That is the official copy. I did not write it. I only sell it.",
+                "Includes chrome edge guard, cyan grip wrap, and a pamphlet that says the laser came later and the tan came with the laser, which is a sentence I have stopped trying to unpack at parties.",
+                "Origin note (required by Compliance): the Gamer Axe is where the corporation that became a species started getting ideas. Modular armor came after. Implants came after that.",
+                "If you are holding this receipt, you are holding a footnote with a barcode. Warranty: void on Atmos. Void if used to argue with void edges. Void if the buyer asks me what Atmos is while I am trying to close a timeshare.",
+                "Atmos is not in my territory map. My territory map has beaches, cabanas, and people who still pay deposits.",
+                "Care tip I am allowed to print because Noven's foundry people cleared it: if you want real steel for real work, stop posing with the chromed demo and start in the metallurgic infuser with coal or charcoal on iron.",
+                "That is how steel starts. The axe looks cooler. The infuser pays rent. Thank you for choosing Teknari. For the Good of all Teknari.",
+                "Please initial that you were offered the extended polish plan and declined like a person with taste."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Memo: Noven the Third",
+              "author": "Noven the Third",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "MEMO - FROM THE DESK OF NOVEN THE THIRD - READ IT STANDING UP You want access. Everyone wants access. Access is not a vibe. Access is a demonstration. Carry the Block of Massive Mass to me. Yes, it slows you. That is the point.",
+                "If you cannot cross a yard while the universe argues with your ankles, you are not ready for a floor that argues with your schedule. Do not send an intern. Do not roll it on a cart and call the cart innovation. Carry it.",
+                "Put it where I can see it. Watch me file you as a valued asset, which is Teknari for §oyou may now touch the expensive toys§r. After delivery you will craft engineers' goggles and a metallurgic infuser.",
+                "The goggles tell you when a machine is actually working instead of decorating your island. The infuser is where steel starts - coal or charcoal with iron - and where excuses go to die.",
+                "I do not care if your Academy paperwork calls this a hobby. I call it rent. Do not bring me orange juice. I asked for tangerine juice. If you do not know who I am, learn before you knock. If you do know, stop smiling like that.",
+                "Deadlines beat perfect QA. Fix what ships. Burnish what matters. Cyan is not optional if you want to look like you belong on my side of the railing. For the Good of all Teknari. Now move.",
+                "The block is not getting lighter while you reread this. I have made more advancements than most bloodlines make excuses. Do not arrive empty-handed and expect a tour. Do not confuse my beach childhood with softness.",
+                "Main Asset taught me summer. Atmos will teach you deadlines. Bring mass. Bring goggles after. Bring an infuser that has tasted coal. Bring tangerine or bring nothing to drink. The valued-asset list has room. My patience does not."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_teknari_appliance_manual"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Violet Hour Co-op Bylaws",
+              "author": "The Violet Hour Co-op",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "VIOLET HOUR CO-OP - BYLAWS (BARTER ONLY) - POSTED BESIDE THE BELL 1. No coin. Coin is a rumor that makes Beryl film commercials. We refuse money so we cannot be asked to buy now for ten minutes. 2.",
+                "Dues are labor, crops, ink, End stone, repaired tools, or teaching hours. Record exchanges on the slate. Erase grudges weekly. 3. Members copy human names with religious flourishes if they wish.",
+                "Mockery of flourishes is a fine payable in salt. 4. Church work and co-op work share the storeroom but not the cauldron ladles. Label ladles. 5. Guests may barter once without membership.",
+                "Second visit requires a sponsor who has slept in a village bed they actually use. TRUE NOTES FOR TRADING WITH LONG-LIVED NEIGHBORS: villagers keep professions at workstations. They need beds. They gather at a bell.",
+                "If you want a trade to exist tomorrow, do not break the station that invented it today. Restocking islands forgive many thefts; they do not forgive a smashed lectern and a surprised cleric. 6.",
+                "Horses near mixers are not co-op property. Chickens on roofs may elect observers. Observers do not get votes. 7. Walk in the light of the Earth Spirit. Tip Enoki cooks in help, not speeches. Amended after the Bii incident.",
+                "Never un-amend. 8. Night trades happen under torches because hostiles do not respect bylaws. Fence edges near the trading square. A bell without beds is a decoration. A workstation without a villager is a sculpture.",
+                "Keep both living. Closing stamp: Violet Hour Co-op refuses invoices, accepts salt, and walks in the light of the Earth Spirit even when the slate is full."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Umbrella Order x400",
+              "author": "Unit Called Margaret",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "PURCHASE ORDER - Village Co-op Desk From: Unit Called Margaret, gardener under eaves To: Whoever weaves canvas and has not yet emigrated into a charging pad forever Quantity: four hundred (400) umbrellas.",
+                "Reason: water hurts Automaton chassis. Rain is not a personality test.",
+                "Healing after a soaking costs charge I would rather spend on hopper pots, oak logs, and not arguing with soft guests about \"fresh air.\" Fresh air is how rust writes memoirs on my wrists.",
+                "Specification: wide canopy, non-conductive shaft preferred, hook that fits a wrist that does not sweat. Color irrelevant.",
+                "Cyan if the Teknari insist on branding for the Good of all Teknari; I will still call it an umbrella and not a lifestyle accessory.",
+                "Weather-proofing addendum: eaves, awnings, sealed cable runs, and a hard rule that no soft one leaves buckets open where we walk. Fluix work needs water. Controllers do not.",
+                "Keep the two rooms separate or keep a mop, a lid, and an apology already drafted. The Programming Guild handbook agrees; I checked while dripping. Delivery: under the botany roof, not in the open yard.",
+                "If you must leave them outside, stack them dry and ring the bell. I rust. I do not fetch in the rain for theatre. Theatre is what Beryl bake sales do when they chant BUY NOW.",
+                "Payment: favors, glow berries that light a shelf, labeled cables, or one quiet afternoon without anyone dumping a cauldron \"to see what happens.\" Signed, Margaret Margin by Deacon Willa: Church bake sale still owes one umbrella.",
+                "Count it against the four hundred. Stop chanting."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Autopsy: Cow 12",
+              "author": "Dr. Oren Halvard",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Specimen: Cow 12, ear tag restamped by a child who insisted the original cow \"came back wrong\" and then cried when corrected. Location: village butcher pad, Island of the Bent Pine.",
+                "Examiner: Oren Halvard, Academy xenobiology (stranded, still pedantic, apron on before the first sentence). External: no obvious spore mats. Hide intact.",
+                "The child's claim is chronological, not morphological - Cow 12 died Tuesday, grazed Thursday with the same mild contempt cows reserve for paperwork. Atmos restocks.",
+                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut.",
+                "Skin carefully with the skinning knife; careless handling of carcasses is how scratches become case notes and quarantine notices. Cleaver for joints.",
+                "Cook the meat thoroughly - hunger is not a sterilization method and raw beef is not a sacrament because the drawer refilled. Sponge and rag on the table between animals.",
+                "Blood grate under the line so the pad does not become a second specimen. Soft guests who \"just want to help\" get gloves or get the door. Findings: ordinary bovine architecture. No thrall structures. No bloom.",
+                "Infection risk here is occupational stupidity, not destiny. Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can brew the clean cure, syringes faster than swallowed pride.",
+                "Disposition: meat to the cooking pot. Hide to the rack with salt. Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Camp Slurry Recipe",
+              "author": "Engineer Brant",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "You want rocket fuel without finding oil. Fine. Be miserable with me. Camp slurry is the expensive apology. Coal blocks. Lava buckets. Iron. You will count the coal blocks like they are teeth.",
+                "You will drip lava where you meant to drip pride. You will spend iron that should have been tools. Then you will have slurry that burns like it resents you. A real oil well and a refinery is the cheap fuel. I said cheap.",
+                "I did not say free. I said you stop pretending five coal blocks and a prayer are a logistics plan. Drill. Pipe. Refine. Put the slurry recipe back on the shelf labeled \"emergencies and idiots.\"",
+                "If your pad is still dry and your Tier 1 rocket is still hungry, slurry will get you off the island. It will also empty your chests. Do not write me for sympathy.",
+                "I invented this recipe on a night when the oil survey came back blank and I hated everything, including myself. Engineer Brant P.S. Portals still do not light. Do not mix slurry with superstition.",
+                "Breakdown for people who still ask: coal blocks enough to make a dockworker cry, lava buckets that will teach you why Automaton hate steam, iron that should have been nails for a bridge.",
+                "Mix them into slurry that fuels a Tier 1 rocket the way a bad marriage fuels poetry. It works. It hurts. It is not clever. I watched a crew invent slurry piety because the oil survey was late. They launched. They lived.",
+                "They came home poorer and prouder. Pride does not refill chests. An oil well does. A refinery does. Write that on the NASA Workbench in charcoal if you must.",
+                "Then wipe it off before Darwin sees the handwriting and makes it a tablet."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_anthon_catalogue"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Noven's Achievements",
+              "author": "Noven the Third",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Feats I want to see on Atmos. Not vibes. Feats. Craft andesite alloy until your fingers apologize. Put a water wheel on flowing water and wear the goggles. Green stress units mean you are not lying to yourself. Build a press.",
+                "Build a mixer. Build a mill. If a machine ships without QA because a deadline blinked, fix it anyway. I founded a corporation at ten. I finished my list by twenty. You can finish a shaft. Bring me the Block of Massive Mass.",
+                "It slows you. That is the joke and the test. Put it on my desk. Become a valued asset in Teknari terms, which means a line item with legs. Do not ask who I am. Do not bring me orange juice when I asked for tangerine.",
+                "Do invent something cool enough to exist. Modular armor. Implants. A factory that runs while you glide to another island. I will file a report when you deliver the block. Try not to read the tone as affection. It is affection.",
+                "Do not tell Soft Marketing. Noven the Third Dictated, not delayed More feats, dictated while orange juice was wrong again: Wear the goggles until green stress means something.",
+                "Build belts so your hands stop being the logistics plan. Invent cool enough to exist. Modular armor. Implants after Neuropozyne, or enjoy regret. Submit the Block of Massive Mass without complaining about the slow.",
+                "Complaining is Soft Marketing's job. Mine is the list. Yours is finishing it. Last line before Soft Marketing edits me: Do not know who I am? Good. Know the Block of Massive Mass instead. Know the goggles.",
+                "Know a factory that runs while you are brave elsewhere. File yourself under done."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_create_primer"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Tool Rental Ledger",
+              "author": "Quartermaster Bess",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "LEDGER - Village stores. Open hours: when I feel like it. Closed hours: when you return tools muddy and surprised. Pickaxe, stone: deposit two cobble.",
+                "Late fee one iron if returned broken or \"lost to weather,\" which usually means the rim. Do not return a story from the void. The void keeps what you drop. That is not my refund policy and it is not a debate.",
+                "Pickaxe, iron: deposit four iron. Sharpen before return. I can tell. So can the next renter's knuckles.",
+                "Wrench (gear floor, Noven's annex): deposit goodwill equal to one stack of andesite alloy and one apology if you used it as a hammer. It rotates casings, sets filters, and fixes belts that developed opinions overnight.",
+                "Late fee is my silence at dinner, which the Enoki notice. Forge hammer (Meta Industries floor): deposit bronze plates equal to half a boiler's appetite. Right-click ingots for plates, rods, rings, bolts.",
+                "Return with all fingers attached. Fingers are not inventory slots. Shield: overnight only. Night gets meaner. I will not rent bravery without wood and iron and a promise you own a bed. Clipboard rentals cancelled.",
+                "People fall; clipboards stay in inventory; then they argue the clipboard was always theirs. Fair. Bring your own. Placards are free if you write the truth on the chest.",
+                "- Bess, quartermaster, unpaid therapist for missing wrenches and optimistic miners Final line item: forge hammer overdue notices are delivered personally. Bring plates or bring an explanation I have not heard.",
+                "I have heard most of them."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_camp_defense_manual"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Equator by Design",
+  "icon": "minecraft:sunflower",
+  "category": "patchouli:lore_main_asset_brochure",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Welcome to Main Asset, the jewel of the Teknari portfolio and the only world where summer is a zoning ordinance. Centuries ago our land-movers shoved every continent to the equator so the whole planet would stay tropical. The machines were loud. The shareholders were louder."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The result is lush, luxurious, and permanently warm: palm fronds that never brown, beaches that never close, and cabanas whose chrome railings stay cool to the touch because we engineer for comfort, for the Good of all Teknari. You will not find a temperate city on this brochure's cover photograph. The equator band is the product."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Resorts stack along white sand in tiers named after fiscal quarters. Catalina wine mixers run from late afternoon until the sky forgets which hour it is. Cabana boys in chrome move trays of fruit without breaking a sweat, because sweating is for people who have not yet invested in longevity implants."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Upper-class Teknari return here to deepen their tans between board meetings held in open-air conference shells. Engineers stay pale on factory floors elsewhere and send remittances home in cyan envelopes. Both are correct. Both are customers. Both will find something to buy before the week ends. We do not apologize for paradise. We invoice it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you are reading this off-world - on a cold island, in a wet capsule, under a sky that refuses to be found - keep the fold. One day you will see Main Asset with your own eyes, and the brochure will feel like a promissory note that finally cleared. The Tourism Bureau does not make idle promises. We make destinations."
+    }
+  ]
+}

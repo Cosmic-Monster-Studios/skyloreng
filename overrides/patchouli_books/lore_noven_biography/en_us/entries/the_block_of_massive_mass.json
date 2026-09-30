@@ -1,0 +1,23 @@
+{
+  "name": "The Block of Massive Mass",
+  "icon": "minecraft:obsidian",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Block of Massive Mass is dense enough to argue with your knees. Carry it to Noven. Do not set it down in a doorway and forget it; doorways on Atmos have opinions about edges. Do not ask for a cart. The point is the carry."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Staff who have delivered the block report the same sequence: Noven's eyebrows, Noven's joke about mass, Noven's sudden interest in whether you can read a stress network through goggles, Noven's sudden interest in whether your infuser has ever tasted coal. Then paperwork. Then you are a valued asset, which in Teknari terms means you are on a list that can invoice you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Public Relations reminds readers that the block is not a weapon and not a throne. It is a filter. Slow people reveal themselves. Fast people reveal themselves while complaining. Both types still have to walk. If you are reading this biography for tips, here is the only one that matters in this chapter: the Block of Massive Mass slows you, and that is intentional."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything after the delivery opens like a door that was always unlocked for people willing to look ridiculous in a hallway."
+    }
+  ]
+}

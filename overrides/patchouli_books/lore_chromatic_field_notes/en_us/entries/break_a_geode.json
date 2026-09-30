@@ -1,0 +1,23 @@
+{
+  "name": "Break a Geode",
+  "icon": "minecraft:amethyst_shard",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Field rule, verified on three islands and one bruised thumb: break a geode. The first shard gifts the Colorful World notebook. Spectrum treats that notebook as Academy xenomineralogy with a sense of humor. It is not a wizard class. It is a field log that arrives already half in love with your curiosity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Viridis, watching me bleed a little on amethyst: \"Offer your geode, break into violet ribbons.\" Then they sat on the shards like a king of careful messes. I wrote the notebook's arrival in both our hands. Mine steady. Theirs rainbow. Do not clone the rest of the notebook into other books. The notebook hides recipes on purpose. Purpose is a teacher. Teachers dislike spoiling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I dislike spoiling too, except when crews walk past geodes like they are furniture. Geodes are doors. Break one. Accept the gift. Log what you find before you invent a third theory. Topaz and citrine open the same family of stations later. Amethyst is the shard most crews meet first because the islands are generous with purple and stingy with patience."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Patience is a pigment too. It just does not look like one until you run out. Amethyst powder from milling has its own patience; Spectrum prefers dust when it wants fine color, and fine color is how pedestals stop sulking. Sulking pedestals are still more useful than untouched geodes. Untouched geodes are how certainty stays pale."
+    }
+  ]
+}

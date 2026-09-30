@@ -1,0 +1,29 @@
+{
+  "id": "skylore:geologist_7",
+  "title": "Core Read",
+  "positionX": -338,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/calcite.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_7/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_6",
+    "skylore:geologist_8"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

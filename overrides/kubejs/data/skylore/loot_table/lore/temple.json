@@ -1,0 +1,217 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_magic_fungi"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_violet_catechism"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "First Expedition to Eden",
+              "author": "Galileo of the Violet Hour",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "LOG - GALILEO OF THE VIOLET HOUR - FIRST MISSIONARY EXPEDITION We did not find Atmos. Atmos found the side of our hull while we were looking for a different rumor. Instruments stayed blank. Prayers got louder.",
+                "The mass of atmosphere held islands the way a hand holds beads, and we named it Eden because the Church had already packed that word.",
+                "Several missionaries left the ship for shore chapels and did not return on the clocks we brought. I do not say they died. On this place death is a paperwork problem.",
+                "I say they did not return to §ome§r, which is a narrower grief and an honest one.",
+                "Stowaway discovered on day three of island time: a fox, wonderful beyond budgeting, asleep on a coil of rope with the expression of someone who invented tickets. I did not authorize a fox. The fox authorized itself.",
+                "Viridis, if names can be given by startled priests. Color came later, after experiments I will not detail here because Nature's Staff and pride make poor shipmates. We built a small inscription habit with what ink we carried.",
+                "Eyes of ender in a jar like pickled appointments. End stone in the chapel corner humming at our dust. If you read this in wreckage: we came by accident. Others will come by ambition and vanish into rumor.",
+                "Keep a soft voice for foxes. Keep End stone near your knees. Walk in the light of the Earth Spirit, even when the map refuses to be drawn.",
+                "Later pages water-warped: we left markers of End stone and a spare iron-bound book habit for anyone who comes after. Famous hunters of Atmos will keep vanishing into rumor. Accidental priests will keep arriving.",
+                "If the fox steals your red wool, that is not theft. That is curriculum. Walk in the light of the Earth Spirit."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Baptismal Register",
+              "author": "Priest Rowan-in-the-Light",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "BAPTISMAL REGISTER - CHAPEL OF THE VIOLET HOUR - ENTRIES SELECTED FOR THE TRAVELING COPY Martin Luther with the spirit of life - baptized at dawn beside End stone.",
+                "Note: insisted the water be \"theologically room-temperature.\" It was. He still complained. Assigned ink-farming duty. Dragon-breath Caesar - arrived with a spear and a marketing idea. Marketing confiscated. Spear blessed.",
+                "Now walks in the light and flinches less than John. Karl Marx the day - requested communal ownership of the cauldron. Granted ownership of ladle-cleaning instead. Excellent at slate tallies. Poor at jokes.",
+                "Cleopatra of the Static Storm - brought dry-lightning stories from homeworld dust. Children listen. Adults tip grain. Keeps a jar of End stone chips like sweets. Newton who fell upward - void-fall retrieval enthusiast.",
+                "Documents Y-levels with unsettling joy. Baptized twice because the first time he was busy taking notes mid-rite. Joan of the Arcane Anvil - not yet allowed near the anvil. Name is aspirational. Iron spellbook pending.",
+                "Sponsor: Galileo of the Violet Hour. Viridis (fox, stowaway, most wonderful) - not baptized. Refused. Sat on the register. Left rainbow hair on the page. Entry retained as relic. Priest's closing: our names are wrong on purpose.",
+                "Wrongness is how we remember we are guests copying a song. Walk in the light of the Earth Spirit. Bring End stone when you visit. Soft shoes near John.",
+                "Additional entry: Earth-lover Napoleon - doubts filed in triplicate, faith retained in the margins. Baptized with End stone under the left palm. Note from Rowan: doubts are allowed; unpaid ladle duty is not.",
+                "Register traveling copy ends here. Soft shoes. Soft voices. Light."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Church Bake Sale Ledger",
+              "author": "Deacon Willa-of-the-Day",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Church of Ender Annual Bake Sale - Island Twelve, Week of the Violet Hour. Prices in favors. Cash is a rumor. Marketing is a wound we keep picking. Glow-glazed flatbread. Three favors or one decent axe head.",
+                "Sold to a Laevis boy who paid in berries that lit the tablecloth. Acceptable. Note: berries grow in dark corners and in pots; do not put the whole vine on the altar as \"decoration.\" Holy honeycomb tart.",
+                "Two favors and a promise to attend evening prayer. Promise not kept. Still ate the tart. Marketing failure of the decade: we wrote BUY NOW on a placard and chanted it for ten minutes like the old Bii commercials. Nobody bought.",
+                "Children cried. Sister Mica said the actors in those commercials were also terrible. Stop copying them. Rice simply worked. One favor per bowl from the cooking pot on the stove. Highest volume. No excitement.",
+                "Deacon note: rice has no marketing budget and needs none. Repeat next year. Mixed salad with shaved sweet berries. One favor.",
+                "Sweet berries grow on shaded faces of the island; forage there before inventing holy metaphors about tartness. Cooked stew (stove, water, patience). Two favors or one iron knife.",
+                "Feast blocks must be sliced, not eaten as a stack - Sister Mica tried with a honey-glazed ham. We explained twice. AppleSkin would have helped her pride; a knife helped the line. End-stone-shaped cookies (are sand).",
+                "Free to children. Children are not yet Beryl. Children still count. Umbrella owed to Unit Called Margaret: one, from prior favors. Count it. Total favors owed to Church: fourteen. Favors owed by Church: nine.",
+                "Net: five toward crypt candles. Personal note: barter is holy. Bad slogans are not. Next year we write prices in favors and stop chanting at pastry."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_field_medicine"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Special Witch's Brew",
+              "author": "Anthon",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Special Witch's Brew. Serves one fool and whoever sits too close. You will need a brewing stand. That is the first lesson. Not a pot. Not a wish. A brewing stand.",
+                "If you cannot craft one, you are not ready for my hospitality, and I say that with all due respect. The brew gives you five hundred seconds of nausea. I serve it with a toast. Cheers to life. You will not feel cheerful.",
+                "You will feel like the dock after a storm, which is honest. I do not write the exact stand steps here because people who skip the stand also skip reading. Build the stand. Learn potions the hard way.",
+                "Then drink what I hand you and sit on the tower steps until the horizon stops arguing. If you came for fame, the brew will not give it. If you came for a nether star trade later, sober up first. Grumble grumble.",
+                "The machine in my chest makes my belly rumble either way. Bring a bucket of water for after. The tower steps are stone, and stone does not care that you are dizzy. Sit until you can read the horizon without bargaining.",
+                "Anthon Tower hospitality, such as it is Toast text, optional: Cheers to life, which includes nausea, which includes honesty, which includes climbing my stairs afterward without blaming the horizon.",
+                "If you vomit off the balcony, aim away from camp. That rule is cousin to the cannon rule. Cousins should stick together. Brewing stand. Then brew. Then sit. Then decide whether you still want fame. Fame never tasted like this.",
+                "This tastes like a dock after weather. I miss it. I serve it anyway."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_chromatic_field_notes"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Deacon's Floor Plan",
+              "author": "John the Woken",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Walk in the light of the Earth Spirit.",
+                "Also walk carefully in the crypt, and please stop slamming the upstairs door; I startle, and startling is not a political position even when I say smaller government and less taxes on a world with neither.",
+                "I am John the Woken, Church of Ender, soft voice, strong opinions about bureaucrats and iron golems. Fight the Man some other afternoon. This page is about the caretaker downstairs.",
+                "The Static Deacon heals while it stands on End stone. That is the whole pastoral hint. Deny the floor. Break what it stands on. Do not ask me for a dance chart or a timing hymn. Walkthroughs are bureaucracy.",
+                "Hints are kindness that still expects you to think. The altar plinth cannot be mined. I checked with a pick. I checked again with a worse mood.",
+                "Keep your bureaucrats away from me, and keep your expectations away from the plinth negotiating. Bring End stone for Church work upstairs if you must - inscription tables and honest ink want their geology.",
+                "Downstairs, End stone is the Deacon's favourite chair. Remove the chair. Keep spare light for other dark arguments.",
+                "When you are done startling me, I still want wand ingredients and a spellbook, and I will flinch politely when you hand them over. Margin: I drew the crypt stairs wrong on purpose. Maps that are too helpful become liturgies.",
+                "Deny the End stone. Leave the plinth alone. Walk in the light upstairs when you can. One more flinch for the record: if you bring blood work into the crypt at dinner hour, the Enoki will leave and I will hide behind a bookshelf.",
+                "Deny the End stone. Deny the dinner magic. Walk in the light when you return upstairs."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:species_index"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

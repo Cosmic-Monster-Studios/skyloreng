@@ -1,0 +1,30 @@
+{
+  "id": "skylore:geologist_9",
+  "title": "Quarry Pace",
+  "positionX": -112,
+  "positionY": 0,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "minecraft:textures/item/iron_pickaxe.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.1,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_9/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_8",
+    "skylore:geologist_18",
+    "skylore:geologist_11"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

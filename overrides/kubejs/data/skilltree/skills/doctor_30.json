@@ -1,0 +1,30 @@
+{
+  "id": "skylore:doctor_30",
+  "title": "Burn Cream",
+  "positionX": 220,
+  "positionY": -325,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/magma_cream.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.burning_time",
+      "amount": -0.1,
+      "operation": 1,
+      "id": "skilltree:skylore/doctor_30/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_22",
+    "skylore:doctor_40",
+    "skylore:doctor_31"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

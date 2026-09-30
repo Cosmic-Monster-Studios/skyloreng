@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_16",
+  "title": "Aero Kit",
+  "positionX": 284,
+  "positionY": 176,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.step_height",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_16/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_15",
+    "skylore:pilot_17"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

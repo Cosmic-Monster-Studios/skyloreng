@@ -1,0 +1,13 @@
+# Ars Nouveau DOES ship one item per glyph in 1.21 (44+ of them), so glyph-level gating works.
+# Only `glyph_press` was missing from the original list; `glyph_amplify` stands in for it.
+# Every id here was confirmed with `give @s <id> 1` on Skylore Dev 1.21 - see
+# docs/IN_GAME_VERIFICATION.md for why that check is the authority and not the lang-key scan.
+[items]
+locked = [
+	"ars_nouveau:glyph_harm",
+	"ars_nouveau:glyph_ignite",
+	"ars_nouveau:glyph_light",
+	"ars_nouveau:glyph_bounce",
+	"ars_nouveau:glyph_amplify"
+]
+always_unlocked = []

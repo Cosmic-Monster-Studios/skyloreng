@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Seed Tray"
+  },
+  "description": {
+    "text": "Label the rows. +0.15 luck."
+  },
+  "item_icon": "minecraft:wheat_seeds",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.15,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.15 luck"
+  },
+  "weight": 100
+}

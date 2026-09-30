@@ -1,0 +1,24 @@
+{
+  "id": "skylore:act_iv",
+  "title": "Act IV: Automaton Network",
+  "order": 300,
+  "icon": {
+    "item": "minecraft:comparator",
+    "glyph": "key"
+  },
+  "theme": "copper_circuit",
+  "intro": {
+    "image": "skylore:textures/gui/intro/placeholder.png",
+    "body": "# Act IV: Automaton Network\n## Storage that thinks\n{#C4A35A}Applied Energistics. A network that wants a name.{/#}\n\nScan the islands. Route the Tempad. Do not get the cables wet."
+  },
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "church_of_ender"
+      }
+    ]
+  }
+}

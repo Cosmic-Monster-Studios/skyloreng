@@ -1,0 +1,243 @@
+{
+  "id": "skylore:defense",
+  "title": "Defend Camp",
+  "order": 11,
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 5,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "craft_a_shield",
+      "title": "Craft a Shield",
+      "description": "Craft a shield and hold right-click to block. The first night already happened; this is for the next one.",
+      "icon": {
+        "item": "minecraft:shield"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:shield",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ]
+    },
+    {
+      "id": "get_the_securitycraft_manual",
+      "title": "Get the SecurityCraft Manual",
+      "description": "Get the SecurityCraft manual and read it. Cameras, lasers, and keypads are in the Fortify chapter once you know the tools.",
+      "icon": {
+        "item": "securitycraft:sc_manual"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "securitycraft:sc_manual",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": "craft_an_iron_chestplate",
+      "title": "Craft an Iron Chestplate",
+      "description": "Craft and wear an iron chestplate. Night spawns hit harder after the first night.",
+      "icon": {
+        "item": "minecraft:iron_chestplate"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:iron_chestplate",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": "craft_a_bow_and_arrows",
+      "title": "Craft a Bow and Arrows",
+      "description": "Craft a bow and hold sixteen arrows. Range keeps hostiles off the camp door.",
+      "icon": {
+        "item": "minecraft:bow"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:bow",
+          "count": 1
+        },
+        {
+          "type": "obtain",
+          "item": "minecraft:arrow",
+          "count": 16
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:arrow",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "kill_5_more_hostiles",
+      "title": "Kill 5 More Hostiles",
+      "description": "Kill five more hostiles around camp. Fortify has cameras if you want the perimeter watched as well as cleared.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "kill",
+          "tag": "skylore:hostiles",
+          "count": 5
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "place_32_fences",
+      "title": "Place 32 Fences",
+      "description": "Optional fence line.\n\nPlace thirty-two fences around camp. A gated wall keeps night spawns out of the work area.",
+      "icon": {
+        "item": "minecraft:oak_fence"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "item_tag",
+          "tag": "minecraft:fences",
+          "count": 32
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "survive_a_chaos_night",
+      "title": "Survive a Chaos Night",
+      "description": "Born in Chaos adds nastier things to the dark, and the Chaos Moon brings them out together. Hold the camp until sunrise, then click.",
+      "icon": {
+        "item": "minecraft:clock"
+      },
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "craft_a_shield",
+      "to": "get_the_securitycraft_manual",
+      "gate": "and"
+    },
+    {
+      "from": "get_the_securitycraft_manual",
+      "to": "craft_an_iron_chestplate",
+      "gate": "and"
+    },
+    {
+      "from": "get_the_securitycraft_manual",
+      "to": "craft_a_bow_and_arrows",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_iron_chestplate",
+      "to": "kill_5_more_hostiles",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_bow_and_arrows",
+      "to": "kill_5_more_hostiles",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_shield",
+      "to": "place_32_fences",
+      "gate": "and"
+    },
+    {
+      "from": "kill_5_more_hostiles",
+      "to": "survive_a_chaos_night",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "camp_established"
+      }
+    ]
+  }
+}

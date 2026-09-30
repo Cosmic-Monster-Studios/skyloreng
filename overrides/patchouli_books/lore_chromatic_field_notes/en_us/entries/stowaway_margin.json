@@ -1,0 +1,19 @@
+{
+  "name": "Stowaway Margin",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "I am Galileo of the Violet Hour. I came to Eden with a missionary expedition and a certainty that crystal people would recognize holy ground by smell alone. What I recognized first was a fox in the grain. Viridis. Stowaway. Non-binary. Already arguing with the spectrum as if the spectrum had borrowed their coat without asking. They speak in sevens."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I learned to write their sentences complete or not at all. Truncation is a sin against indigo. When I tidy these notes for Academy shelves, I keep their lines in quotes and my explanations in ordinary breath. Ordinary breath is what I have. They have ROYGBIV like a pulse. On the first week they said, \"Open your gaze, bright indigo visions return.\" I thought it was a hymn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It was an instruction. Looking is the first pigment. Looking carefully is the second. I record this so future readers do not sand the fox into a mascot. Viridis is not a mascot. Viridis is a person who stowed away on my certainty and then dyed it."
+    }
+  ]
+}

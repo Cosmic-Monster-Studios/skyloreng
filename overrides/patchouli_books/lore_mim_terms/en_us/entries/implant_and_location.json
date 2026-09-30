@@ -1,0 +1,27 @@
+{
+  "name": "Implant and Location",
+  "icon": "minecraft:compass",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "By accepting a Meta Industries Market implant you consent to millimeter tracking of your person for the sole purpose of supply logistics as defined by galactic commerce statutes we helped write and then underlined twice. We do not sell your coordinates to advertisers, governments, curious cousins, or poets. We disclose them only to the drones authorised to drop your parcels."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That sentence is the whole mercy clause. Memorise it when the sky stays empty. On Atmos the drones do not arrive. Atmos cannot be found. The implant continues to report with the cheerful precision of a machine that has never been hungry. The warehouse continues to print receipts with your childhood handle in the margin if you ever had one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The gap between those two facts is not a refundable defect. It is a jurisdictional weather pattern. Filing a ticket will produce a form that already knows your name and still cannot spell the room you woke in. If your parcel is marked Undeliverable, do not expect a human voice. Expect a stamp. Expect a date printed ahead of itself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Expect Continuity of Employment language that smiles while you dig. Legal did not invent Atmos. Legal invented the paperwork that survives Atmos. Keep the implant powered by living. Keep your expectations lower than the cloud sea. Former child miners, stranded cadets, and Fortis tall enough to bump our doorframes are all covered under the same tracking clause."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Millimeters do not care about species. Drones do not care about speeches. The floor still wants metal."
+    }
+  ]
+}

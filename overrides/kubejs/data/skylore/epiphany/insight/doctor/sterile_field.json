@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Sterile Field"
+  },
+  "description": {
+    "text": "Dirt stays out. +1 max health."
+  },
+  "item_icon": "minecraft:glass_bottle",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 max health"
+  },
+  "weight": 100
+}

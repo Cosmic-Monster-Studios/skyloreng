@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": "Wet Seam"
+  },
+  "description": {
+    "text": "The wet seam still pays. +2 oxygen bonus, Unlocks crafting Copper Diving Helmet."
+  },
+  "item_icon": "create:copper_diving_helmet",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 2,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:kubejs_stage",
+      "stage": "geologist_diving_helmet",
+      "action": "add"
+    }
+  ],
+  "reward_description": {
+    "text": "+2 oxygen bonus, Unlocks crafting Copper Diving Helmet"
+  },
+  "weight": 100
+}

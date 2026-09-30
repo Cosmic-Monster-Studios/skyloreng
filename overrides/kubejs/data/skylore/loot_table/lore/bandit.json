@@ -1,0 +1,179 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Q3: Diversify Portfolio",
+              "author": "Teknari Board",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "INTERNAL - TEKNARI BOARD - Q3 STRATEGY CIRCULAR - NOT FOR GUEST LOBBIES Subject: Biological diversification of Main Asset (homeworld).",
+                "Following Fortis contact and a review of their Four Pillars materials (see attached pamphlets, especially Earth / diversity), the Board authorizes immediate correction of Main Asset's monoculture risk profile.",
+                "The equator project delivered tropical yield. It did not deliver resilience. The ecosystem crash remains booked as a profit loss. Losses look better when they become pivots. Action: launch living assets at Main Asset.",
+                "Primary payloads: chickens (high reproduction, low unit cost, feather secondary market) and horses (branding value, beach atmosphere, tourist photographs).",
+                "Delivery method: atmospheric insertion from orbital platforms already written off as exploration overhead. Framing for press: §oportfolio diversification§r. Framing for Legal: §oecological remediation via kinetic biodiversity§r.",
+                "Expected outcomes: restored food webs, new hospitality verticals, and a narrative in which Teknari did not flee a dead paradise so much as reinvest. Enoki partnership remains the long-term healing track.",
+                "Biomass energy remains the non-fossil obligation. Chickens and horses are the visible quarter's win. Risks: rooftop poultry societies, mixer disruptions, Form 19-B volume. Acceptable. Security will fence what needs fencing.",
+                "Sales will sell the photographs. Language for managers: we are not bombing our planet. We are allocating livestock capital. We are not desperate. We are early.",
+                "For the Good of all Teknari, diversity is now a line item with feathers and hooves. Distribution: Board, Regional Sales, Tourism Bureau, Resort Security. Dale Cromwell Jr. may quote the tourist-facing summary only.",
+                "Do not show guests the phrase §oatmospheric insertion§r."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Receipt: Gamer Axe",
+              "author": "Dale Cromwell Jr.",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "TEKNARI REGIONAL SALES - RECEIPT COPY (CUSTOMER RETAIN) - GENERATION: FIELD DUPLICATE Sold by: Dale Cromwell Jr., Regional Associate. Buyer: [illegible, water stain]. Date: stamped twice because the first stamp smeared.",
+                "Item: §lGamer Axe§r, company-origin tool, Noven-line branding. Description on the tag: an axe cool enough to exist. That is the official copy. I did not write it. I only sell it.",
+                "Includes chrome edge guard, cyan grip wrap, and a pamphlet that says the laser came later and the tan came with the laser, which is a sentence I have stopped trying to unpack at parties.",
+                "Origin note (required by Compliance): the Gamer Axe is where the corporation that became a species started getting ideas. Modular armor came after. Implants came after that.",
+                "If you are holding this receipt, you are holding a footnote with a barcode. Warranty: void on Atmos. Void if used to argue with void edges. Void if the buyer asks me what Atmos is while I am trying to close a timeshare.",
+                "Atmos is not in my territory map. My territory map has beaches, cabanas, and people who still pay deposits.",
+                "Care tip I am allowed to print because Noven's foundry people cleared it: if you want real steel for real work, stop posing with the chromed demo and start in the metallurgic infuser with coal or charcoal on iron.",
+                "That is how steel starts. The axe looks cooler. The infuser pays rent. Thank you for choosing Teknari. For the Good of all Teknari.",
+                "Please initial that you were offered the extended polish plan and declined like a person with taste."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Glow Berry Futures",
+              "author": "Teknari Desk, countersigned by a Laevis",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "TEKNARI DESK - INSTRUMENT OF FORWARD PURCHASE Commodity: glow berry bio-resonance / \"berry energy\" (desk term; do not print older names on the flyer) Volume: open - seller supplies what the islands restock Buyer: Teknari Desk,",
+                "Atmos outreach cell (cyan stamps, pale signatures, QA pending) Seller: countersigned below by a Laevis who should have known better and did Clause 1.",
+                "Buyer pays in chrome-adjacent favors, cables, and the promise that technology will valorize the crop for the Good of all Teknari. Disclaimers attached; read them or do not, the desk already booked the profit. Clause 2.",
+                "Seller admits the sun makes Laevis strong and night makes them small, and that berries are food, light, and ledger ink - not a ticker symbol wearing a halo. Clause 3.",
+                "Desk foresells \"endless light as infrastructure.\" Seller initials the margin: §oendless is a sales word.§r Desk initials the same margin as \"noted, proceed.\" Clause 4.",
+                "If a later party decides an old dragon is archaic next to a vine, that party is not a signatory here. This contract only buys hunger dressed as power. It does not authorize endings.",
+                "It foreshadows them the way a receipt foreshadows a lawsuit. Laevis countersignature: I signed because the desk would not leave the door and the children were watching. I did not sell the Earth Spirit. I sold surplus fruit.",
+                "If the story you tell yourself about this paper starts glowing, stop reading and eat rice. Rice simply works. Sixteen berries are a question. Sixty-four are a louder one. Do not put those numbers on the village notice board.",
+                "Desk note: counterparty attitude logged as \"agricultural.\" Follow up on the long road. Smile in cyan."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Noven's Achievements",
+              "author": "Noven the Third",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Feats I want to see on Atmos. Not vibes. Feats. Craft andesite alloy until your fingers apologize. Put a water wheel on flowing water and wear the goggles. Green stress units mean you are not lying to yourself. Build a press.",
+                "Build a mixer. Build a mill. If a machine ships without QA because a deadline blinked, fix it anyway. I founded a corporation at ten. I finished my list by twenty. You can finish a shaft. Bring me the Block of Massive Mass.",
+                "It slows you. That is the joke and the test. Put it on my desk. Become a valued asset in Teknari terms, which means a line item with legs. Do not ask who I am. Do not bring me orange juice when I asked for tangerine.",
+                "Do invent something cool enough to exist. Modular armor. Implants. A factory that runs while you glide to another island. I will file a report when you deliver the block. Try not to read the tone as affection. It is affection.",
+                "Do not tell Soft Marketing. Noven the Third Dictated, not delayed More feats, dictated while orange juice was wrong again: Wear the goggles until green stress means something.",
+                "Build belts so your hands stop being the logistics plan. Invent cool enough to exist. Modular armor. Implants after Neuropozyne, or enjoy regret. Submit the Block of Massive Mass without complaining about the slow.",
+                "Complaining is Soft Marketing's job. Mine is the list. Yours is finishing it. Last line before Soft Marketing edits me: Do not know who I am? Good. Know the Block of Massive Mass instead. Know the goggles.",
+                "Know a factory that runs while you are brave elsewhere. File yourself under done."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Tool Rental Ledger",
+              "author": "Quartermaster Bess",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "LEDGER - Village stores. Open hours: when I feel like it. Closed hours: when you return tools muddy and surprised. Pickaxe, stone: deposit two cobble.",
+                "Late fee one iron if returned broken or \"lost to weather,\" which usually means the rim. Do not return a story from the void. The void keeps what you drop. That is not my refund policy and it is not a debate.",
+                "Pickaxe, iron: deposit four iron. Sharpen before return. I can tell. So can the next renter's knuckles.",
+                "Wrench (gear floor, Noven's annex): deposit goodwill equal to one stack of andesite alloy and one apology if you used it as a hammer. It rotates casings, sets filters, and fixes belts that developed opinions overnight.",
+                "Late fee is my silence at dinner, which the Enoki notice. Forge hammer (Meta Industries floor): deposit bronze plates equal to half a boiler's appetite. Right-click ingots for plates, rods, rings, bolts.",
+                "Return with all fingers attached. Fingers are not inventory slots. Shield: overnight only. Night gets meaner. I will not rent bravery without wood and iron and a promise you own a bed. Clipboard rentals cancelled.",
+                "People fall; clipboards stay in inventory; then they argue the clipboard was always theirs. Fair. Bring your own. Placards are free if you write the truth on the chest.",
+                "- Bess, quartermaster, unpaid therapist for missing wrenches and optimistic miners Final line item: forge hammer overdue notices are delivered personally. Bring plates or bring an explanation I have not heard.",
+                "I have heard most of them."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Bandit Tower Payroll",
+              "author": "Paymaster Kell",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "PAYROLL - Tower Three, week somebody scratched out with a knife that was not mine Lookouts: two shares each if they stayed awake. Do not pay lookouts who sleep on the rim.",
+                "Sleeping lookouts become stories other towers tell while laughing with their mouths closed. Chest runners: one share plus whatever they \"forget\" to log. Hear this: chests on these islands are per-soul funny.",
+                "Every stranded fool gets their own loot ghost in the lid. Stop arguing with the wood. Take your stack, close it, move. The good chest is never the obvious one under the banner.",
+                "The obvious one is theatre for heroes who read banners. Sappers: hazard share, paid when they mark what they bury. They plant mines on the stair and then forget who they told.",
+                "If you did not hear the mark, do not invent bravery on the third step. Unmarked mines are how payroll becomes a memorial and how I stop writing names with a steady hand. My cut: quiet. I write names. I do not walk soft for free.",
+                "I do not draw maps for looters who find this book. Softness is a skill. Softness keeps you off my memorial page. If you are not on this list, you are not getting paid.",
+                "If you are on this list and dead, wake up and ask Rusk about overtime. Different union. Scratch note on the back: payroll chest is trapped differently every week. Ask before you reach.",
+                "Or don't, and become a cautionary share for the next list. If Tower Two offers you a share to ignore their stair marks, take the share and still walk soft. Marks transfer. Softness does not.",
+                "I am done carving names into the underside of tables."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

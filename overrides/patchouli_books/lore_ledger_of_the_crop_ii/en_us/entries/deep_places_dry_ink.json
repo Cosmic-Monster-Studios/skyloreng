@@ -1,0 +1,19 @@
+{
+  "name": "Deep Places, Dry Ink",
+  "icon": "minecraft:cobbled_deepslate",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Keepers sometimes carry volumes into ancient stone because the farm restocks there too, and someone should write $(italic)fields restocked$() without becoming sweetness. Take torches. Take a bed if you are foolish enough to sleep below. Take cures. The itch is accident; the sweetness is persuasion. Know which patient you are treating when you treat yourself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I have left blank lines in this volume on purpose. The next Keeper may hate my handwriting and still need the blanks. Hate is agricultural too. It grows if you water it. Prefer rain on crops, not on arguments. Volume II ends without a trumpet. Trumpets are Beryl marketing."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We close the book, wash the hands, and eat in the sun while we are still tall enough to reach the high shelf."
+    }
+  ]
+}

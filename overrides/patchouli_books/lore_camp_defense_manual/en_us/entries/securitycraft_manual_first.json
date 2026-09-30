@@ -1,0 +1,15 @@
+{
+  "name": "SecurityCraft Manual First",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Obtain the SecurityCraft manual and read it before you place anything that beeps. Cameras, lasers, and keypads are not folk craft. They are a chapter you open with literacy. Craft a level-one block reinforcer and right-click ordinary blocks. Reinforce one hundred blocks when you mean the walls to outlast a mood. Reinforced fence gates still open after a raid."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ordinary oak remembers every punch. Motion-activated lights on the perimeter. Night movers trip them so you can see them coming. Security cameras watch approaches. Hostiles show up on the feed whether you are emotionally ready or not."
+    }
+  ]
+}

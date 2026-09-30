@@ -1,0 +1,19 @@
+{
+  "name": "Tangerine Juice and Other Non-Negotiables",
+  "icon": "minecraft:orange_tulip",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quote, verified, reused until the ink faded: \"This drink is orange juice. I asked for tangerine juice.\" Quote, verified, reused at every orientation: \"Don't you know who I am?\" Public Relations does not ask readers to love these lines. Public Relations asks readers to treat them as operational constraints. If you host Noven, label the citrus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you approach Noven, know the name. If you work for Noven, ship on time and accept that QA sometimes loses to the calendar, then fix the machine before Gretchen finds you. He likes advancements. He likes lists that get shorter. He likes Main Asset in the rearview as childhood and Atmos in the windshield as unfinished business. He does not like being bored."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Boredom is how empires invent hobbies that become species. Cyan leather remains the uniform. Wear it if you want the room to assume you understand the brand. Dye it properly. Faded cyan looks like doubt."
+    }
+  ]
+}

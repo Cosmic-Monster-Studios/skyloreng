@@ -1,0 +1,31 @@
+{
+  "name": "Cooling-Rings",
+  "icon": "minecraft:magma_block",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Pyrrhim counted time in cooling-rings. Not hours. Not harvests. Layers. Lava set, stone remembered, and a new ring meant a year the heat had agreed to become history. I have held quartz tablets where the soot strokes thicken on the left edge the way a Fortis ledger thickens when a clerk is tired. The rings are the calendar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything else is commentary written by people who expected the next century to arrive cooler than the last. In the field I learned to stop asking for dates. Ask instead how many rings since the Guest first warmed the soil. Ask how many rings since the kiln-halls stopped needing to fight the cold. The answers arrive as textures under the thumb. Smooth ring, old peace."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rough ring, a century that did not finish cooling before the next heat arrived. Nested rings mean a season that tried to be ordinary and failed politely. The Pyrrhim were patient. Patience is a technology. Atmos does not always reward it, but Ignis still shows the work in basalt and ash. When you walk a dark-brick fortress, you are walking a repurposed kiln-hall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The vaults were built for a people who read heat the way Beryl read End stone: as law. My translations keep their formality. I do not tidy their sentences into Academy cheer. They were formal because heat is formal. It does not negotiate."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It either cools into a ring you can count, or it does not, and then you have a different kind of year, the kind that refuses to become history on schedule. Carry water for your throat. Carry respect for the rings. If a tablet mentions a Guest without a face, do not invent a face for your report. The absence is the point. Invented faces are how committees sleep."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Pyrrhim did not sleep through this."
+    }
+  ]
+}

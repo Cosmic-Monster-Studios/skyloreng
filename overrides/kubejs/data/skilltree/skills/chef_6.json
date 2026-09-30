@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_6",
+  "title": "Plate Pass",
+  "positionX": 0,
+  "positionY": -520,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/stew.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/chef_6/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_5",
+    "skylore:chef_26"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

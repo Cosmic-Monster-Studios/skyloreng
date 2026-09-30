@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_8",
+  "title": "Proof Dough",
+  "positionX": 166,
+  "positionY": -166,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/bread.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_8/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_7",
+    "skylore:chef_9"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

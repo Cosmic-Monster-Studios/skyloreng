@@ -1,0 +1,34 @@
+{
+  "id": "skylore:navigator_12",
+  "title": "World Map",
+  "positionX": 330,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/map.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:gained_experience",
+      "multiplier": 0.08,
+      "experience_source": "mobs"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/navigator_12/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_11",
+    "skylore:navigator_30"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

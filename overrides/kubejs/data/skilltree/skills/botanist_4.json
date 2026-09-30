@@ -1,0 +1,29 @@
+{
+  "id": "skylore:botanist_4",
+  "title": "Canopy Cut",
+  "positionX": 0,
+  "positionY": 140,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/shears.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/botanist_4/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_2",
+    "skylore:botanist_6"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

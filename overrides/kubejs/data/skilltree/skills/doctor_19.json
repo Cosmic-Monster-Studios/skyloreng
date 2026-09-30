@@ -1,0 +1,37 @@
+{
+  "id": "skylore:doctor_19",
+  "title": "Field Serum",
+  "positionX": 220,
+  "positionY": 15,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/glistering_melon_slice.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_19/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_19/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_18",
+    "skylore:doctor_10",
+    "skylore:doctor_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

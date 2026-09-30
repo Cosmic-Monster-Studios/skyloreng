@@ -1,0 +1,29 @@
+{
+  "id": "skylore:geologist_26",
+  "title": "Vein Echo",
+  "positionX": 450,
+  "positionY": 400,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/raw_gold.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.09,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_26/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_15",
+    "skylore:geologist_27"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

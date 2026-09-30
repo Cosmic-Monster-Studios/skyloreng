@@ -1,0 +1,23 @@
+{
+  "name": "Closing Slide",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "If you take one sentence: Enoki trust magic because magic remembered how to be plural. Salt before tools. Stove before open flame. Glow berries in the dark and in pots. Stand close when night invents new teeth. Press O when the lattice opens. Glide when the ledge requires it. One waystone per island you use."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I will be in the library with ink on my cuffs, revising usefulness until the farm restocks my patience. Take specimens if you must. Leave a note. I regenerate patience slower than spores regenerate skin. Mushrooms that survived by being useful taught a people to survive by being plural. We before I. Pot before cliff."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is the mycology that matters on a farm that restocks everything except your choices. Choices are the non-restocking resource. Ore returns. Cows return. Villages linger at forty. Your decision about berries, fire, and company does not return unchanged once spent. Spend like an archivist of your own life. Leave notes. Leave bowls. Leave the dark a threshold, not a throne."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Choices do not restock clean. Spend them like an archivist who expects readers."
+    }
+  ]
+}

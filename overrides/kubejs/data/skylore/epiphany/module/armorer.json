@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Armorer"
+  },
+  "description": {
+    "text": "Plates and camp guns. The wall, not the chair."
+  },
+  "item_icon": "minecraft:iron_chestplate",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "minecraft:iron_chestplate",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft an iron chestplate."
+  },
+  "insights": [
+    {
+      "id": "skylore:armorer/fitting_room",
+      "depth": 0
+    },
+    {
+      "id": "skylore:armorer/measure_twice",
+      "depth": 1
+    },
+    {
+      "id": "skylore:armorer/breastplate",
+      "depth": 2
+    },
+    {
+      "id": "skylore:armorer/proofed",
+      "depth": 3
+    },
+    {
+      "id": "skylore:armorer/hull_proof",
+      "depth": 4
+    },
+    {
+      "id": "skylore:armorer/full_harness",
+      "depth": 5
+    },
+    {
+      "id": "skylore:armorer/loadout",
+      "depth": 6
+    },
+    {
+      "id": "skylore:armorer/sidearm_drill",
+      "depth": 1
+    },
+    {
+      "id": "skylore:armorer/weight_belt",
+      "depth": 2
+    },
+    {
+      "id": "skylore:armorer/camp_guns",
+      "depth": 3
+    },
+    {
+      "id": "skylore:armorer/zero_in",
+      "depth": 4
+    },
+    {
+      "id": "skylore:armorer/brace",
+      "depth": 5
+    },
+    {
+      "id": "skylore:armorer/frag_ready",
+      "depth": 6
+    },
+    {
+      "id": "skylore:armorer/armor_belt",
+      "depth": 1
+    },
+    {
+      "id": "skylore:armorer/knock_plate",
+      "depth": 2
+    },
+    {
+      "id": "skylore:armorer/mail",
+      "depth": 3
+    },
+    {
+      "id": "skylore:armorer/helm_seal",
+      "depth": 4
+    },
+    {
+      "id": "skylore:armorer/hold_the_door",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

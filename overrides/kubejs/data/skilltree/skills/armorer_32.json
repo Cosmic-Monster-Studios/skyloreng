@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_32",
+  "title": "Drum Feed",
+  "positionX": 0,
+  "positionY": 425,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/hopper.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.06,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_32/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_19",
+    "skylore:armorer_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

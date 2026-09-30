@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"supplementaries:notice_board"
+]
+always_unlocked = []

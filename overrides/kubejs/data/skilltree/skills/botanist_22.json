@@ -1,0 +1,37 @@
+{
+  "id": "skylore:botanist_22",
+  "title": "Mycel Heart",
+  "positionX": 394,
+  "positionY": -326,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/root.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_22/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_22/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_21",
+    "skylore:botanist_23",
+    "skylore:botanist_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

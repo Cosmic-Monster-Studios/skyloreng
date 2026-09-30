@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Full Harness"
+  },
+  "description": {
+    "text": "Every strap buckled. +1 armor, +1 max health."
+  },
+  "item_icon": "minecraft:chainmail_chestplate",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": "add_value"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 armor, +1 max health"
+  },
+  "weight": 100
+}

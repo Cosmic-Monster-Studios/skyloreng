@@ -1,0 +1,19 @@
+{
+  "name": "On Translation Ethics",
+  "icon": "minecraft:feather",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Do not make the Pyrrhim quaint. Do not make them mascots for your rocket poster. They were adults with a calendar made of lava. They lost a climate. Losing a climate is not cute. It is an eviction notice written in degrees. I translate \"Guest\" as Guest because the soot word is closer to \"warmth that sits down\" than to \"invader.\" Sitting down is worse. Invaders can be fought."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Furniture becomes the room. The Calyx later made Ignis a room on purpose. The tablets are the minutes of the meeting nobody attended on time. When a student asks for a pronunciation key, I give them a cooling-ring and tell them to listen to it not happen. Humor is allowed. Mockery is not. If you catch yourself mocking, go mine ostrum until your arms understand weight again."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Weight is a teacher. So is heat. So is a portal that refuses you."
+    }
+  ]
+}

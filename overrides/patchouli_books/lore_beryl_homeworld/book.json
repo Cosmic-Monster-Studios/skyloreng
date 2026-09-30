@@ -1,0 +1,10 @@
+{
+  "name": "The Static - Homeworld of the Beryl",
+  "landing_text": "A planet that outran time, collapsed into charged dust, and learned lightning without rain. Fortis hands pulled us out. End stone still hums like home.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_gray.png",
+  "model": "patchouli:book_gray",
+  "show_progress": false,
+  "i18n": false
+}

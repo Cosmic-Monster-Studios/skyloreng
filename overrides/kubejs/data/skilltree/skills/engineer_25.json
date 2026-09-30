@@ -1,0 +1,44 @@
+{
+  "id": "skylore:engineer_25",
+  "title": "Master Artificer",
+  "positionX": 304,
+  "positionY": 41,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/netherite_ingot.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "engineer_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.2,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 1.25,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_25/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 1.25,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_25/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_24"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

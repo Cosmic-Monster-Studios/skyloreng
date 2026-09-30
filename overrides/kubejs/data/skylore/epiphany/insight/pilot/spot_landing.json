@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Spot Landing"
+  },
+  "description": {
+    "text": "Pick your dirt. +1 safe fall distance."
+  },
+  "item_icon": "minecraft:leather_boots",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 safe fall distance"
+  },
+  "weight": 100
+}

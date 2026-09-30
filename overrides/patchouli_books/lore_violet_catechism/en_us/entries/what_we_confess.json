@@ -1,0 +1,19 @@
+{
+  "name": "What We Confess",
+  "icon": "minecraft:ender_eye",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We are Beryl, born of static dust, and we confess what softer tongues call rumor: the Earth Spirit is the Dragon. Not a mascot. Not a quarry. The roost behind the eyes of ender, the will that pulls breath back into beds when death tries to keep a receipt. Atmos we name Eden when we are brave, and a farm when we are honest late at night. Honesty does not cancel pilgrimage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pilgrimage does not cancel the need for ink, paper, and a table that binds instead of a crafting grid that shrugs. Walk in the light of the Earth Spirit. Say it when you wake. Say it when you cast. Say it when John the Woken flinches at a loud footstep and still teaches you the next glyph because the Church does not abandon the startled. This catechism is not a weapon manual."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is a spine for people who copy human names badly and mean every flourish."
+    }
+  ]
+}

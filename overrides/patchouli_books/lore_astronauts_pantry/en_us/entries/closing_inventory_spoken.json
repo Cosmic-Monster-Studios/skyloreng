@@ -1,0 +1,19 @@
+{
+  "name": "Closing Inventory, Spoken",
+  "icon": "minecraft:speaker",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Say it aloud before you sleep so the sheet hears the checklist: campfire, charcoal, flint knife, cutting board, stove, pot, skillet, long crop counter after the kitchen stands, terracotta pots, hopper pots over chests, rich soil from compost, butcher apron, cooked meat, cures in the pocket, torches in the square, fence on the rim, bed you trust, someone to eat with if they will"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "sit. If Aurelio is listening from the margin, tell him the Academy kept his notes against regulation. If he answers with soup, you are doing Module zero correctly - the module nobody numbers because hunger numbers it for you. Rise tomorrow. Left-click the balloon only after breakfast. Sprint the glider only after someone knows which bed is yours. Atmos restocks cows."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You restock the courage to cook them into tomorrow."
+    }
+  ]
+}

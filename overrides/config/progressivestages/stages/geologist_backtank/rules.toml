@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"create:copper_backtank"
+]
+always_unlocked = []

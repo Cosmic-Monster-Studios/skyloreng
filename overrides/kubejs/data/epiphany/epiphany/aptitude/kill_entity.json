@@ -1,0 +1,30 @@
+{
+  "default": 2,
+  "specials": [
+    {
+      "target": "minecraft:ender_dragon",
+      "reward": 80,
+      "first_reward": 200
+    },
+    {
+      "target": "minecraft:wither",
+      "reward": 60,
+      "first_reward": 150
+    },
+    {
+      "target": "minecraft:warden",
+      "reward": 40,
+      "first_reward": 80
+    },
+    {
+      "target": "minecraft:elder_guardian",
+      "reward": 25,
+      "first_reward": 50
+    }
+  ],
+  "exclude": [
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    "minecraft:iron_golem"
+  ]
+}

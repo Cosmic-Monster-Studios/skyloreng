@@ -1,0 +1,23 @@
+{
+  "name": "Wireless and the Edge",
+  "icon": "minecraft:ender_pearl",
+  "category": "patchouli:lore_programming_guild_handbook",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A wireless crafting terminal paired to an access point on a cable lets you speak to the storeroom without living inside it. Range is not infinity. Infinity is what bored us. Use the tool to craft on an island you can still fence. Do not open a terminal mid-glide over cloud sea unless you enjoy the void keeping both you and the thought you were having."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Waystones still matter for bodies. Tempad cards still matter for rooms you trust. The network stores counts; it does not store your bones. Soft crews that treat wireless craft as flight training invent new Academy forms. We prefer fewer forms and more labels. When you fall, the clipboard stays. The ego does not. Pack accordingly."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Audit checklist before you leave a build for a season: power stable, cells inserted, channels under budget, water lidded, signs posted, misc renamed until it confesses, and no orphaned ticket left blinking in a side vault. Orphaned tickets become Unacked. Unacked becomes a ghost story with a health bar made of queue length. You have been warned in three chapters."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A fourth would be nagging. The Guild is not your parent. The Guild is a filing cabinet with standards. Meet them or meet rust. Prefer the standards."
+    }
+  ]
+}

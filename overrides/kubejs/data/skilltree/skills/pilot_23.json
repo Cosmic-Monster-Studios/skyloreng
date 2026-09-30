@@ -1,0 +1,36 @@
+{
+  "id": "skylore:pilot_23",
+  "title": "Vector Thrust",
+  "positionX": 648,
+  "positionY": -258,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/diamond.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.08,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_23/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.05,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_23/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_22",
+    "skylore:pilot_24"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

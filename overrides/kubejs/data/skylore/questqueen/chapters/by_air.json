@@ -1,0 +1,935 @@
+{
+  "id": "skylore:by_air",
+  "title": "Craft an Airframe",
+  "order": 4,
+  "icon": {
+    "item": "average_hot_air_balloons:white_hot_air_balloon"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 14,
+  "grid_height": 8,
+  "tiles": [
+    {
+      "id": "start_flight_training",
+      "title": "Start Flight Training",
+      "description": "Academy Module 7: Rudimentary Airframes. Start with canvas and heat. Engines wait.",
+      "icon": {
+        "item": "average_hot_air_balloons:white_hot_air_balloon"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "scrolls": [
+        "skylore:by_air_start_flight_training"
+      ]
+    },
+    {
+      "id": "craft_shears",
+      "title": "Craft Shears",
+      "description": "Craft shears to cut wool for balloon canvas. Shear sheep if the island has any, or find wool on another island.",
+      "icon": {
+        "item": "minecraft:shears"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:shears",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "collect_wool",
+      "title": "Collect Wool",
+ "description": "Gather eight wool for the balloon envelope. Color does not matter yet - white is fine.",
+      "icon": {
+        "item": "minecraft:white_wool"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:white_wool",
+          "count": 8
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "collect_10_sand",
+      "title": "Collect 10 Sand",
+      "description": "Collect ten sand for sandbags. Dump ballast when you need to climb.",
+      "icon": {
+        "item": "minecraft:sand"
+      },
+      "pos": {
+        "x": 2,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:sand",
+          "count": 10
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_flint_and_steel",
+      "title": "Craft Flint and Steel",
+      "description": "Craft flint and steel. You will need fire discipline even if the balloon fuel is leather and coal.",
+      "icon": {
+        "item": "minecraft:flint_and_steel"
+      },
+      "pos": {
+        "x": 2,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:flint_and_steel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_sandbag",
+      "title": "Craft a Sandbag",
+      "description": "Craft a sandbag from leather and sand. Left-click in the basket to descend.",
+      "icon": {
+        "item": "average_hot_air_balloons:sandbag"
+      },
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "average_hot_air_balloons:sandbag",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_balloon_fuel",
+      "title": "Craft Balloon Fuel",
+      "description": "Craft balloon fuel from leather and coal or charcoal. Left-click in the basket to ascend.",
+      "icon": {
+        "item": "average_hot_air_balloons:balloon_fuel"
+      },
+      "pos": {
+        "x": 3,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "average_hot_air_balloons:balloon_fuel",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_craft_a_hot_air_balloon",
+ "title": "GATE - Craft a Hot Air Balloon",
+      "description": "Now craftable: Boiler, Engine, Propeller, Sail\n\nCraft a white hot air balloon. Super early flight. This GATE opens Immersive Aircraft engine parts when you are ready for a machine.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "average_hot_air_balloons:white_hot_air_balloon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "academy_airframe"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Craft a Hot Air Balloon"
+        }
+      ]
+    },
+    {
+      "id": "craft_a_rope_bridge",
+      "title": "Craft a Rope Bridge",
+      "description": "Craft a rope-bridge builder and span the gaps between islands. A bad jump over open air will kill you; a rope will not.",
+      "icon": {
+        "item": "ropebridge:bridge_builder"
+      },
+      "pos": {
+        "x": 2,
+        "y": 6
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ropebridge:bridge_builder",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_paraglider",
+      "title": "Craft a Paraglider",
+      "description": "Craft a paraglider and sprint off a ledge to glide. It is the smallest flyer the Academy still counts as a device.",
+      "icon": {
+        "item": "paraglider:paraglider"
+      },
+      "pos": {
+        "x": 2,
+        "y": 7
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "paraglider:paraglider",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_boiler_or_engine",
+      "title": "Craft a Boiler or Engine",
+      "description": "Craft a boiler or an engine. You will mount it on a hull later; for now this is the heat that makes a real aircraft possible.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "craft_a_boiler_or_engine_or_boiler",
+      "title": "Boiler",
+      "description": "The boiler is the hot half of an aircraft engine. Water in, steam out, and a distinct smell that the Academy insists is normal.\n\nBuild the boiler before the engine. An engine with nothing to boil is a very expensive paperweight.",
+      "icon": {
+        "item": "immersive_aircraft:boiler"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:boiler",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_boiler_or_engine_or_engine",
+      "title": "Engine",
+      "description": "The engine is where the boiler’s steam becomes forward motion, which is the entire point of an aircraft.\n\nHull, boiler, engine, propeller. Miss one and you have built a shed.",
+      "icon": {
+        "item": "immersive_aircraft:engine"
+      },
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:engine",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_propeller",
+      "title": "Craft a Propeller",
+      "description": "Craft a propeller and keep the blades pointed away from camp. You need thrust before a hull is worth building.",
+      "icon": {
+        "item": "immersive_aircraft:propeller"
+      },
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:propeller",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": "craft_a_sail",
+      "title": "Craft a Sail",
+      "description": "Craft a sail. Airships need canvas that is not a balloon envelope.",
+      "icon": {
+        "item": "immersive_aircraft:sail"
+      },
+      "pos": {
+        "x": 5,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:sail",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_hulls",
+ "title": "GATE - Hulls",
+ "description": "Now craftable: Hull, Hull Reinforcement, Enhanced Propeller, Steel Boiler, Eco Engine, Nether Engine.\n\nThese are the parts a flying machine is assembled from, not a machine by themselves. Hull sets the airframe, boiler and engine set the power, propeller or sail sets the push.\n\nBuild one part at a time - Immersive Aircraft wants exact shapes, and guessing at the frame wastes a lot of steel.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:hull",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ia_engine"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Hulls"
+        }
+      ],
+      "scrolls": [
+        "skylore:by_air_gate_hulls"
+      ]
+    },
+    {
+      "id": "craft_a_hull",
+      "title": "Craft a Hull",
+      "description": "Craft a hull. It is the body of the aircraft; reinforcement can wait until you have flown one.",
+      "icon": {
+        "item": "immersive_aircraft:hull"
+      },
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:hull",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "gate_aircraft",
+ "title": "GATE - Aircraft",
+      "description": "Now craftable: Airship, Biplane, Gyrodyne, Quadrocopter\n\nHull and wing are done. This GATE opens the actual flying machines.",
+      "icon": {
+        "glyph": "book"
+      },
+      "pos": {
+        "x": 9,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:airship",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ia_hull"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Aircraft"
+        }
+      ]
+    },
+    {
+      "id": "craft_an_aircraft",
+      "title": "Craft an Aircraft",
+      "description": "Craft a biplane, airship, gyrodyne, or quadrocopter. Place it, get in, and learn the controls over open air.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "chest"
+      },
+      "pos": {
+        "x": 11,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ]
+    },
+    {
+      "id": "craft_an_aircraft_or_airship",
+      "title": "Airship",
+      "description": "The Airship is the sensible one: slow, roomy, and it does not care that you are carrying a chest full of cobblestone.\n\nIf you plan to move a base rather than visit one, this is the machine.",
+      "icon": {
+        "item": "immersive_aircraft:airship"
+      },
+      "pos": {
+        "x": 10,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:airship",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_aircraft_or_biplane",
+      "title": "Biplane",
+      "description": "The Biplane is the fun one. Two wings, one seat, and a turning circle that will show you parts of Atmos you were not aiming for.\n\nFaster than the airship, louder than everything.",
+      "icon": {
+        "item": "immersive_aircraft:biplane"
+      },
+      "pos": {
+        "x": 10,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:biplane",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_aircraft_or_gyrodyne",
+      "title": "Gyrodyne",
+ "description": "The Gyrodyne hovers, which means it can land on things that are not runways - a category that describes most of Atmos.\n\nThe Academy describes this as “vertical integration”. Nobody else does.",
+      "icon": {
+        "item": "immersive_aircraft:gyrodyne"
+      },
+      "pos": {
+        "x": 10,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:gyrodyne",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_an_aircraft_or_quadrocopter",
+      "title": "Quadrocopter",
+      "description": "The Quadrocopter is four rotors and a strong opinion about staying level.\n\nPrecision landings, tiny footprint, and a motor note that will annoy every Enoki within a hundred metres.",
+      "icon": {
+        "item": "immersive_aircraft:quadrocopter"
+      },
+      "pos": {
+        "x": 10,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:quadrocopter",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_better_engines",
+ "title": "GATE - Airframe Upgrades",
+      "description": "Now craftable: Industrial Gears, Sturdy Pipes, Improved Landing Gear, Cargo Airship, Bamboo Hopper, Warship\n\nThis GATE opens Immersive Aircraft upgrade parts and heavy frames for longer hops between islands.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "hammer"
+      },
+      "pos": {
+        "x": 12,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:industrial_gears",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ia_upgrades"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Airframe Upgrades"
+        }
+      ]
+    },
+    {
+      "id": "gate_better_engines_or_gears",
+      "title": "Industrial Gears",
+      "description": "Industrial Gears are what you fit when the stock drivetrain has started making a noise you can hear over the engine.",
+      "icon": {
+        "item": "immersive_aircraft:industrial_gears"
+      },
+      "pos": {
+        "x": 10,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:industrial_gears",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_better_engines_or_pipes",
+      "title": "Sturdy Pipes",
+      "description": "Sturdy Pipes hold higher pressure than the standard ones, which matters the moment you upgrade anything else.",
+      "icon": {
+        "item": "immersive_aircraft:sturdy_pipes"
+      },
+      "pos": {
+        "x": 12,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:sturdy_pipes",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_better_engines_or_landing",
+      "title": "Improved Landing Gear",
+      "description": "Improved Landing Gear is for people who intend to stop, rather than arrive.",
+      "icon": {
+        "item": "immersive_aircraft:improved_landing_gear"
+      },
+      "pos": {
+        "x": 13,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:improved_landing_gear",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_fast_engine",
+      "title": "Craft a Heavy Airframe",
+      "description": "Craft a cargo airship, bamboo hopper, or warship. These are the long-haul frames for island-to-island runs.\n\nAny one of the listed pieces completes this beat.",
+      "icon": {
+        "glyph": "shield"
+      },
+      "pos": {
+        "x": 13,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ]
+    },
+    {
+      "id": "craft_a_fast_engine_or_cargo",
+      "title": "Cargo Airship",
+      "description": "The Cargo Airship trades speed for capacity. It is a warehouse that has learned to be somewhere else.\n\nSlow, heavy, and absolutely worth it the first time you move a factory without dismantling it.",
+      "icon": {
+        "item": "immersive_aircraft:cargo_airship"
+      },
+      "pos": {
+        "x": 11,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:cargo_airship",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_fast_engine_or_hopper",
+      "title": "Bamboo Hopper",
+ "description": "The Bamboo Hopper is the light scout - cheap, quick, and made of the least reputable structural material available.\n\nIt will get you there. It will also rattle.",
+      "icon": {
+        "item": "immersive_aircraft:bamboo_hopper"
+      },
+      "pos": {
+        "x": 13,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:bamboo_hopper",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_fast_engine_or_warship",
+      "title": "Warship",
+      "description": "The Warship is an aircraft that has stopped pretending the sky is peaceful.\n\nHeavy frame, real weapons, and a silhouette that makes other crews reconsider their route.",
+      "icon": {
+        "item": "immersive_aircraft:warship"
+      },
+      "pos": {
+        "x": 11,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "immersive_aircraft:warship",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    }
+  ],
+  "links": [
+    {
+      "from": "start_flight_training",
+      "to": "craft_shears",
+      "gate": "and"
+    },
+    {
+      "from": "start_flight_training",
+      "to": "collect_wool",
+      "gate": "and"
+    },
+    {
+      "from": "start_flight_training",
+      "to": "collect_10_sand",
+      "gate": "and"
+    },
+    {
+      "from": "start_flight_training",
+      "to": "craft_flint_and_steel",
+      "gate": "and"
+    },
+    {
+      "from": "start_flight_training",
+      "to": "craft_a_rope_bridge",
+      "gate": "and"
+    },
+    {
+      "from": "start_flight_training",
+      "to": "craft_a_paraglider",
+      "gate": "and"
+    },
+    {
+      "from": "collect_10_sand",
+      "to": "craft_sandbag",
+      "gate": "and"
+    },
+    {
+      "from": "craft_flint_and_steel",
+      "to": "craft_balloon_fuel",
+      "gate": "and"
+    },
+    {
+      "from": "craft_shears",
+      "to": "gate_craft_a_hot_air_balloon",
+      "gate": "and"
+    },
+    {
+      "from": "collect_wool",
+      "to": "gate_craft_a_hot_air_balloon",
+      "gate": "and"
+    },
+    {
+      "from": "craft_sandbag",
+      "to": "gate_craft_a_hot_air_balloon",
+      "gate": "and"
+    },
+    {
+      "from": "craft_balloon_fuel",
+      "to": "gate_craft_a_hot_air_balloon",
+      "gate": "and"
+    },
+    {
+      "from": "gate_craft_a_hot_air_balloon",
+      "to": "craft_a_boiler_or_engine_or_boiler",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_boiler_or_engine_or_boiler",
+      "to": "craft_a_boiler_or_engine",
+      "gate": "or"
+    },
+    {
+      "from": "gate_craft_a_hot_air_balloon",
+      "to": "craft_a_boiler_or_engine_or_engine",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_boiler_or_engine_or_engine",
+      "to": "craft_a_boiler_or_engine",
+      "gate": "or"
+    },
+    {
+      "from": "gate_craft_a_hot_air_balloon",
+      "to": "craft_a_propeller",
+      "gate": "and"
+    },
+    {
+      "from": "gate_craft_a_hot_air_balloon",
+      "to": "craft_a_sail",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_boiler_or_engine",
+      "to": "gate_hulls",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_propeller",
+      "to": "gate_hulls",
+      "gate": "and"
+    },
+    {
+      "from": "gate_hulls",
+      "to": "craft_a_hull",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_hull",
+      "to": "gate_aircraft",
+      "gate": "and"
+    },
+    {
+      "from": "gate_aircraft",
+      "to": "craft_an_aircraft_or_airship",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_aircraft_or_airship",
+      "to": "craft_an_aircraft",
+      "gate": "or"
+    },
+    {
+      "from": "gate_aircraft",
+      "to": "craft_an_aircraft_or_biplane",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_aircraft_or_biplane",
+      "to": "craft_an_aircraft",
+      "gate": "or"
+    },
+    {
+      "from": "gate_aircraft",
+      "to": "craft_an_aircraft_or_gyrodyne",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_aircraft_or_gyrodyne",
+      "to": "craft_an_aircraft",
+      "gate": "or"
+    },
+    {
+      "from": "gate_aircraft",
+      "to": "craft_an_aircraft_or_quadrocopter",
+      "gate": "and"
+    },
+    {
+      "from": "craft_an_aircraft_or_quadrocopter",
+      "to": "craft_an_aircraft",
+      "gate": "or"
+    },
+    {
+      "from": "craft_an_aircraft",
+      "to": "gate_better_engines_or_gears",
+      "gate": "and"
+    },
+    {
+      "from": "gate_better_engines_or_gears",
+      "to": "gate_better_engines",
+      "gate": "or"
+    },
+    {
+      "from": "craft_an_aircraft",
+      "to": "gate_better_engines_or_pipes",
+      "gate": "and"
+    },
+    {
+      "from": "gate_better_engines_or_pipes",
+      "to": "gate_better_engines",
+      "gate": "or"
+    },
+    {
+      "from": "craft_an_aircraft",
+      "to": "gate_better_engines_or_landing",
+      "gate": "and"
+    },
+    {
+      "from": "gate_better_engines_or_landing",
+      "to": "gate_better_engines",
+      "gate": "or"
+    },
+    {
+      "from": "gate_better_engines",
+      "to": "craft_a_fast_engine_or_cargo",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_fast_engine_or_cargo",
+      "to": "craft_a_fast_engine",
+      "gate": "or"
+    },
+    {
+      "from": "gate_better_engines",
+      "to": "craft_a_fast_engine_or_hopper",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_fast_engine_or_hopper",
+      "to": "craft_a_fast_engine",
+      "gate": "or"
+    },
+    {
+      "from": "gate_better_engines",
+      "to": "craft_a_fast_engine_or_warship",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_fast_engine_or_warship",
+      "to": "craft_a_fast_engine",
+      "gate": "or"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "camp_established"
+      }
+    ]
+  }
+}

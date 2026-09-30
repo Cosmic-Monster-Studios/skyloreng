@@ -1,0 +1,27 @@
+{
+  "name": "Choosing Mortality",
+  "icon": "minecraft:soul_lantern",
+  "category": "patchouli:lore_automaton_on_boredom",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mortality, for us, is scheduled unfinishedness. Batteries empty. Joints seize. Rain wins arguments it did not earn. Healing costs charge, so sometimes you write a diary instead of mending, like Margaret under the eaves counting rust like rosary beads. Soft healers offer bandages and kind eyes. Kind eyes do not refill a cell. Plan accordingly."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Choosing that cost is how we stayed kin to the soft ones without becoming their mirrors. They die and wake in beds. We deplete and must decide whether the next charge is worth the next hour. Different nightmare. Same need for meaning. Meaning is what you do with a limited budget when unlimited budgets made you blank."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I keep one percent on because someone has to remember why the other ninety-nine went dark. That is not nobility. Nobility wants statues. This is a filing decision with a preference for roofs. If you are Automaton and reading this, you may switch off more of yourself tomorrow. File a note first. The living argue less with paperwork than with silence that left no inventory."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you are soft and reading this, do not pity us. Pity is a puddle with moral lighting. Offer an umbrella and a dry chair. Then ask about the chess game. Lark and Reed will still be moving knights when your grandchildren need one waystone per island they actually use, or a Tempad card on a clear block that will not put them inside a wall."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Travel advice is also mortality advice: choose destinations on purpose."
+    }
+  ]
+}

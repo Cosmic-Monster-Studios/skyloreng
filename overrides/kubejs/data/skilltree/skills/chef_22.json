@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_22",
+  "title": "Flambe",
+  "positionX": -233,
+  "positionY": 233,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/fire_charge.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.08,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_22/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_21",
+    "skylore:chef_34"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,29 @@
+{
+  "id": "skylore:navigator_19",
+  "title": "Trail Dust",
+  "positionX": 0,
+  "positionY": 330,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/gunpowder.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/navigator_19/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:navigator_18",
+    "skylore:navigator_32"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

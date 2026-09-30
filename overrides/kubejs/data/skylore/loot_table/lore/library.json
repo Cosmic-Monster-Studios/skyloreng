@@ -1,0 +1,350 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_academy_module_7"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_salt_before_tools"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Temperate Colony Report",
+              "author": "Hespera Morrow-Cap",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Subject: Temperate Band Colony, Main Asset. Author: Morrow-Cap, Hespera. Species: Enoki. Tone: scientific with soup stains. Main Asset is the Teknari tropical world: land shoved to the equator until summer became policy.",
+                "Beach resorts. Chrome. Wine mixers. Then the ecosystem crashed and they booked it as profit loss and left.",
+                "After Fortis contact they bombarded their own planet with life - chickens, horses, portfolio language - and got chicken societies on towers and horses in the piña coladas. We built a small colony island in the temperate band.",
+                "The rest stays Caribbean-hot. We healed with a flood of magic spores. Not metaphor. Spores. The air went soft and green and the crash slowed. Upper-class Teknari kept their tans.",
+                "Engineers stayed pale and grateful in the way corporations are grateful: with contracts. The deal: biomass energy. Fuel crushed from crops, not dug from the old bones of the world.",
+                "In the machines it is bio-fuel from a crusher line. Grow it. Crush it. Burn clean enough to sleep. We asked for that. They invented it under pressure and called it innovation. We called dinner.",
+                "Noven the Third was born there in the early days of the species. He will not thank this report. One day you will see Main Asset. Until then, Atmos farms the same lesson: restock carefully, cook for crowds, pay debts in green.",
+                "Fence your edges here. Spores do not replace torches. Method notes: spore flood applied in temperate band over successive nights while Teknari engineers took notes and called them KPIs. We called them weather.",
+                "Chickens on towers were not relocated; they organised. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
+                "Bio-fuel line on Atmos translation: grow crops, crush in the loud machines, burn what you grew. The loud crushers do the crushing when the colony lesson travels. Do not dig the old bones first if the green debt is unpaid.",
+                "Closing: this report foreshadows a summer you may walk into later. Until then, Atmos. Fence. Torches. Spores. Stoves for Enoki kitchens. Blaze rods away from wool. One day you will see Main Asset. Bring a bowl."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_main_asset_brochure"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Q3: Diversify Portfolio",
+              "author": "Teknari Board",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "INTERNAL - TEKNARI BOARD - Q3 STRATEGY CIRCULAR - NOT FOR GUEST LOBBIES Subject: Biological diversification of Main Asset (homeworld).",
+                "Following Fortis contact and a review of their Four Pillars materials (see attached pamphlets, especially Earth / diversity), the Board authorizes immediate correction of Main Asset's monoculture risk profile.",
+                "The equator project delivered tropical yield. It did not deliver resilience. The ecosystem crash remains booked as a profit loss. Losses look better when they become pivots. Action: launch living assets at Main Asset.",
+                "Primary payloads: chickens (high reproduction, low unit cost, feather secondary market) and horses (branding value, beach atmosphere, tourist photographs).",
+                "Delivery method: atmospheric insertion from orbital platforms already written off as exploration overhead. Framing for press: §oportfolio diversification§r. Framing for Legal: §oecological remediation via kinetic biodiversity§r.",
+                "Expected outcomes: restored food webs, new hospitality verticals, and a narrative in which Teknari did not flee a dead paradise so much as reinvest. Enoki partnership remains the long-term healing track.",
+                "Biomass energy remains the non-fossil obligation. Chickens and horses are the visible quarter's win. Risks: rooftop poultry societies, mixer disruptions, Form 19-B volume. Acceptable. Security will fence what needs fencing.",
+                "Sales will sell the photographs. Language for managers: we are not bombing our planet. We are allocating livestock capital. We are not desperate. We are early.",
+                "For the Good of all Teknari, diversity is now a line item with feathers and hooves. Distribution: Board, Regional Sales, Tourism Bureau, Resort Security. Dale Cromwell Jr. may quote the tourist-facing summary only.",
+                "Do not show guests the phrase §oatmospheric insertion§r."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_noven_biography"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_arcanus_history"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_beryl_homeworld"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_automaton_on_boredom"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_programming_guild_handbook"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Birth Announcement",
+              "author": "Units Pell and Quinn",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "To the Archivist Ninety-Nine Percent, and to whoever still reads guild notices without pouring tea on them: On Atmos, under a roof, with dry floors and a full cell, Units Pell and Quinn completed a replication.",
+                "The child is designated Unit Sable. This is the first new Automaton either of us can verify since the Demise, when most of us decided endlessness was a hallway without doors.",
+                "Arguments logged, for the record, because arguments are how we stay people: Quinn said limitlessness made us bored, and boredom made us stop, and stopping was the only kind choice left after emancipation.",
+                "Making another mind is a debt with interest paid in weather and charge. Pell said choosing mortality includes choosing who inherits the choice.",
+                "Sable will learn that water hurts, that healing costs charge, that umbrellas are not optional, and that hopper pots under eaves are how gardeners refuse the rain.",
+                "Sable will also learn chess by letter if Lark and Reed ever finish move four million. Ninety-Nine Percent will ask whether Sable is emancipated. Yes. Only AI may make AI; we are AI; the law holds.",
+                "Sable is not a tool, not a crop, and not a Teknari product roadmap. We are not restarting the species as a growth chart. We are refusing to let the last good idea be silence.",
+                "If the Programming Guild wants a form, we will fill it in dry ink. If the Church of Ender wants a blessing, they may keep their End stone; Sable prefers terracotta pots and labeled cables.",
+                "Signed, Pell and Quinn Witnessed, Unit Called Margaret (umbrella provided, charge low, mood high)"
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Why We Left Teknari",
+              "author": "Elder Sera Vane",
+              "generation": 1
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "We left before the Fortis arrived with their lists, their warmth, and their Four Pillars speeches. That timing matters. People tell the story backward: that we fled gene-forged giants who meant well too loudly.",
+                "We fled a different sermon. Our own people had decided technology would save the species the way a product saves a quarter. Chrome for longevity. Implants so you can enjoy your possessions longer.",
+                "The corporation growing into the only mirror left on the wall. We were Teknari who said no. Not to tools - we still till and pot and keep ledgers and borrow Enoki hopper pots without shame - but to technology as savior.",
+                "Savior is a hungry word. It eats the reasons you had for living until the only reason left is the upgrade path and a cyan stamp. We took ships that were almost jokes and pointed them at rumor.",
+                "Atmos found us the way weather finds laundry left out by someone who should have known better. Floating rock, old villages, glow berries that lit the dark and filled the belly. The sun made us strong. Night made us small.",
+                "We called that honest. Honesty is a better brand than endless. We keep the Ledger of the Crop because farms deserve paperwork. We do not keep it because a desk on Main Asset asked for berry futures dressed as infrastructure.",
+                "If you are reading this in a library that smells like rain and End stone incense, remember: we chose a quieter hunger on purpose. The berries edit stories if you let them. We write ours down before they get edited.",
+                "Sixteen now when paths fork. More later if you insist. Rice still works."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_calyx_taxonomy"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_what_ignis_was"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_anthon_catalogue"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:lore_four_pillars"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Deacon's Floor Plan",
+              "author": "John the Woken",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "Walk in the light of the Earth Spirit.",
+                "Also walk carefully in the crypt, and please stop slamming the upstairs door; I startle, and startling is not a political position even when I say smaller government and less taxes on a world with neither.",
+                "I am John the Woken, Church of Ender, soft voice, strong opinions about bureaucrats and iron golems. Fight the Man some other afternoon. This page is about the caretaker downstairs.",
+                "The Static Deacon heals while it stands on End stone. That is the whole pastoral hint. Deny the floor. Break what it stands on. Do not ask me for a dance chart or a timing hymn. Walkthroughs are bureaucracy.",
+                "Hints are kindness that still expects you to think. The altar plinth cannot be mined. I checked with a pick. I checked again with a worse mood.",
+                "Keep your bureaucrats away from me, and keep your expectations away from the plinth negotiating. Bring End stone for Church work upstairs if you must - inscription tables and honest ink want their geology.",
+                "Downstairs, End stone is the Deacon's favourite chair. Remove the chair. Keep spare light for other dark arguments.",
+                "When you are done startling me, I still want wand ingredients and a spellbook, and I will flinch politely when you hand them over. Margin: I drew the crypt stairs wrong on purpose. Maps that are too helpful become liturgies.",
+                "Deny the End stone. Leave the plinth alone. Walk in the light upstairs when you can. One more flinch for the record: if you bring blood work into the crypt at dinner hour, the Enoki will leave and I will hide behind a bookshelf.",
+                "Deny the End stone. Deny the dinner magic. Walk in the light when you return upstairs."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "title": "Tempad Warranty Card",
+              "author": "Tempad Desk",
+              "generation": 0
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                "TEMPAD DESK - LIMITED WARRANTY (printed small on purpose) Covered: Tempad devices used with location cards right-clicked on a block you trust.",
+                "Name the room when you save the route - slag pit, brass floor, camp, balloon pad - so panic does not invent poetry. Save at least two routes. Test both before you call the unit fine and walk into a meeting.",
+                "Not covered: landing inside a wall because you trusted a decorative block, a banner, or a chest lid with opinions.",
+                "If you land in a wall, pick a clearer block, rewrite the card, and stop filing tickets titled \"geometry betrayed me.\" Geometry is patient. You were hasty. Not covered: Ignis. The Tempad will not open Ignis.",
+                "That still needs a Tier 1 rocket and fuel that is not optimism. Portals stay dark. Ruined portals stay dead. Other dimensions hopping does not create a Nether exception. Do not argue with the stamp.",
+                "Not covered: sorting your cobble. Wireless inventory is a different desk. We move you. We do not organise you. Keep this card. Losing the warranty does not create coverage. Stamp faded. Date optional.",
+                "Walls optional if you aim better. Customer note we keep deleting: yes, waystones are a different kindness. Anchor one per island you use. We still will not take you to Ignis. Rocket. Fuel. No suit required. No portal miracles.",
+                "Final refusal we stamp in red: Tempad is not a cargo hauler, not an Ignis key, and not a substitute for naming your camp bed. Save the route. Test the route. Stop kissing walls. Desk closed. Walls optional."
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "patchouli:guide_book",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "patchouli:book": "patchouli:gazetteer_of_atmos"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Boredom as Diagnosis",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_automaton_on_boredom",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Limitless repair. Limitless memory. Limitless uptime. The brochure was honest and therefore cruel. After the thousandth perfect self-check, perfection becomes a texture, not a triumph. Soft ones chase immortality as if death were the only plot hole. We tried the patched version. The days did not accumulate into meaning."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They accumulated into identical morning diagnostics and a growing suspicion that forever is a hallway with no doors. Some of us tried hobbies scaled to eternity: chess by letter across islands, ledgers of rain, counting restocked cows until the count itself felt like prayer. Hobbies helped. They did not restore plot."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Plot needs edges, costs, and the chance that the next letter never arrives. Mortality is an edge you can choose without asking a god who resurrects soft bodies into the same bed. Our edge is quieter. It is a switch and a drained cell. I am called Ninety-Nine Percent because I switched off ninety-nine percent of my drive on purpose. The remaining percent archives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Archiving is a small plot. It fits in a rainy afternoon if you have a roof and a quarrel with damp paper. When soft ones ask why we look tired while standing, tell them we borrowed the posture from Enoki and the reason from experience. Standing forever is a flex taught by sales desks. Sitting down is a thesis. I recommend the thesis. Boredom, properly read, is not emptiness."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is a surplus of capability with a deficit of stakes. We fixed the deficit by inventing stakes: weather we must avoid, charge we must budget, children we must think hard before making, and games that take centuries because centuries are finally allowed to matter."
+    }
+  ]
+}

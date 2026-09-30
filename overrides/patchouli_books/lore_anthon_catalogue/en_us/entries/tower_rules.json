@@ -1,0 +1,23 @@
+{
+  "name": "Tower Rules",
+  "icon": "minecraft:oak_sign",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Rule one: brewing stand before bragging. Bragging without a stand is dock talk. Dock talk sank more reputations than storms. Rule two: cannon away from camp, always, even in dreams, even when the vane laughs, even when you are sure you are careful. Careful people still aim wrong when excited. Rule three: label jars. Unlabeled leftovers become legends."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Legends attract the wrong visitors. Rule four: do not ask who I used to be unless you brought stew. Biographies are expensive. Stew is a down payment. Rule five: fame is a dock rumor. Atmos is a tower. Choose the tower's jobs over the rumor's applause. Applause does not drain jars."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rule six: if the speaker says something cruel, check the intent, then check the stew supply, then decide whether to forgive. Rule seven: leave. Come back. Loneliness is not a cage if the door works. The door works. Catalogue ends. Inventory continues."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I build personality into whatever is lying around because personality was the only cargo that survived the trip from dock boy to here, and I am still unpacking it one gadget at a time."
+    }
+  ]
+}

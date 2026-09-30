@@ -1,0 +1,19 @@
+{
+  "name": "The Gravity Well",
+  "icon": "minecraft:ender_pearl",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The well holds air. The well does not pull everything in. That sentence should bother engineers and comfort poets, which is how you know it is dangerous. Instruments outside still fail to find Atmos reliably; the mass of atmosphere drifts with no tidy trajectory. Famous explorers who went looking often failed to return."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rumors remain: treasure, black hole, celestial being, time travel. Rumors are what you get when a farm refuses to be on a map. Inside, void-fall below about Y -40 is not death. Retrieval pulls you back onto stone. The Academy files it. Locals shrug. Shrugging is taxonomy for \"we adapted.\" Edges still kill for a while. The void keeps what you drop. Fence your camp."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Plant saplings because trees are finite even when ore is not. The farm restocks according to its own priorities, not yours."
+    }
+  ]
+}

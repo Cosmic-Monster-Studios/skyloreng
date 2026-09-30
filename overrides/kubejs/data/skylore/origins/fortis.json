@@ -1,0 +1,12 @@
+{
+  "powers": [
+    "skylore:fortis_genetic_superiority",
+    "skylore:fortis_four_pillars",
+    "skylore:fortis_motor_dexterity_loss"
+  ],
+  "icon": "minecraft:golden_apple",
+  "order": 1,
+  "impact": 2,
+  "name": "Fortis",
+  "description": "Gene-forged heirs of Earth. The Four Pillars — Fire, Earth, Water, Wind — still live in your marrow. You work harder, heal faster, and outlast almost anyone. The catch: centuries of tinkering stole your fine motor grace. You are a hammer in a world that sometimes needs a needle."
+}

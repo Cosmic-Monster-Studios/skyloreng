@@ -1,0 +1,19 @@
+{
+  "name": "Glow Berries, Public Relations",
+  "icon": "minecraft:glow_berries",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Glow berries grow in the dark and light it. They fill hunger. They grow in pots. Laevis live on them and become strong in sun while shrinking at night. Teknari desks call them berry energy and draft futures. Unsigned diaries call them sweetness until the voice is no longer the writer's. I will say this once in a taxonomy voice: the berry is bait with excellent public relations."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It edits the story you tell yourself about why you reach for another handful. It must never be described in this book as a promise that the reader will be infected. Infection remains an accident path. The berry road is a different temptation - hinted, not assigned. Sixteen berries appear when paths fork. More later, if you insist on counting toward a louder hunger."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rice simply works. Remember rice when the story gets too bright."
+    }
+  ]
+}

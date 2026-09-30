@@ -1,0 +1,36 @@
+{
+  "id": "skylore:botanist_19",
+  "title": "Canopy Walk",
+  "positionX": 160,
+  "positionY": -20,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/leaf.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_19/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.03,
+      "operation": 1,
+      "id": "skilltree:skylore/botanist_19/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_10",
+    "skylore:botanist_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

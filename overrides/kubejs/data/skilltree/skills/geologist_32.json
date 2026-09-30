@@ -1,0 +1,37 @@
+{
+  "id": "skylore:geologist_32",
+  "title": "Wet Cut",
+  "positionX": 193,
+  "positionY": -200,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/sand.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.submerged_mining_speed",
+      "amount": 0.14,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_32/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_32/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_31",
+    "skylore:geologist_33",
+    "skylore:geologist_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

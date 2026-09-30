@@ -1,0 +1,31 @@
+{
+  "id": "skylore:captain_5",
+  "title": "Signal Code",
+  "positionX": -400,
+  "positionY": 140,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/helm.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_5/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_6",
+    "skylore:captain_3",
+    "skylore:captain_7",
+    "skylore:captain_28"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,82 @@
+# CurseForge pack tree: only manifest + overrides ship.
+# Local tooling (tools/, docs/, .cursor/) stays on disk but is not committed.
+
+# ---------------------------------------------------------------------------
+# Minecraft / CurseForge runtime (never pack content)
+# ---------------------------------------------------------------------------
+saves/
+logs/
+crash-reports/
+screenshots/
+downloads/
+libraries/
+versions/
+local/
+ESM/
+ldlib2/
+.mixin.out/
+dynamic-data-pack-cache/
+dynamic-resource-pack-cache/
+moonlight-global-datapacks/
+schematics/
+easy_npc/
+# Instance mods folder at repo root only — not overrides/mods/
+/mods/
+options.txt
+usercache.json
+usernamecache.json
+command_history.txt
+patchouli_data.json
+TrashSlotSaveState.json
+ponders_watched.json
+launcher_profiles.json
+minecraftinstance.json
+installer.log
+
+# Never commit jars (CurseForge downloads CF mods; first-party jars stay local)
+*.jar
+
+# ---------------------------------------------------------------------------
+# Aside / backup / scratch
+# ---------------------------------------------------------------------------
+aside-*/
+pack/
+pack/aside-*/
+mods-aside-*/
+mods-archive/
+kubejs-aside-*/
+kubejs-backup-*/
+config-backup-*/
+.rollback-mods/
+tacz_backup/
+tacz.broken-*/
+tacz+*/
+*.bak
+*.bak-*
+skylore-verify/
+skylore-verify-*.ps1
+tmp-*/
+*.class
+__pycache__/
+launch-capture.log
+COMMIT_MSG_TMP.txt
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# ---------------------------------------------------------------------------
+# Local-only (keep on disk, never commit)
+# ---------------------------------------------------------------------------
+.cursor/
+.hermes/
+docs/
+tools/
+marionette-out/
+marionette/
+marionette-neoforge-*-share/

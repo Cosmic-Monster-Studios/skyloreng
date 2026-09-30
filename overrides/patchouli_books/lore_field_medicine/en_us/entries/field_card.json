@@ -1,0 +1,15 @@
+{
+  "name": "Field Card",
+  "icon": "minecraft:paper",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pocket card for packs: anti-parasitic x2, calyxanide when available, syringe, pain pills, bandages, medkit, infection scanner if you have it, apron if you butcher, sponge and rag if you share a pad. Cook meat. Quarantine at the door. Do not hug drifters for solidarity. Solidarity is a ward schedule, not a hug."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If you remember Halvard for anything, remember the itch is early, the hunger is not yours, and early calyxanide ends stories that otherwise learn to write like vines. Carry cures before you need them. I will keep saying it until the ink runs or the farm does."
+    }
+  ]
+}

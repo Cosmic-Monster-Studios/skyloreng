@@ -1,0 +1,23 @@
+{
+  "name": "Jar for Leftovers",
+  "icon": "minecraft:glass_bottle",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a jar. I use mine for leftovers. Stew. Specimens. The occasional idea that would spoil on a plate. Yours can hold whatever your conscience permits and whatever the village board will not fine you for. The jar is not cute. Cute is for people who never stacked dock crates in the rain while a supervisor counted wrong on purpose. A jar without a faucet is a museum."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Museums are fine if you like dust and captions. I like drains. Put the jar where you can see it from the stair so you remember you are a person who keeps things instead of a person who only invents noise to scare the quiet away. Quiet is not the enemy. Quiet is the raw material. Jars give quiet a shape. Dock boy lesson: label the jar. Unlabeled jars become horror stories."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Horror stories are also fine on Atmos, where the cows come back and the portals do not. Prefer labels. Prefer stew that knows its own name. Prefer specimens that do not surprise you at midnight when the wind vane is already laughing like a metal uncle. If you break a jar, sweep. The tower is high. Glass travels farther than dignity. Dignity is scrap. Scrap can be useful."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sweep anyway. Future guests step where you stepped. Some of them are Automaton. Glass and water and apologies make a bad welcome mat."
+    }
+  ]
+}

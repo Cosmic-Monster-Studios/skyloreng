@@ -1,0 +1,27 @@
+{
+  "name": "We Set Places",
+  "icon": "minecraft:bowl",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We do not plate for one if two can walk in. The shared table is how Enoki stay Enoki on a farm that restocks cows and forgets names. Pull a chair. If there is no chair, sit on the floor and call it lounging. We look tired standing. We look honest sitting. We measure wealth in places set."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A capsule crash that yields one survivor is a tragedy that can still become a table of two if someone walks from the next island with a bowl. Bridging will not cross the cloud sea; a paraglider will; soup will cross almost anything if the hands are willing. Seat the stranger facing away from the rim until they learn the void's hobbies. Ask about their bed. Beds are sacred here."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Edges kill for a while. Retrieval is not hospitality. Hospitality is what you do after retrieval, with salt. Rice first when the day is sharp. Then whatever the island grew. Sweet berries from shade. Glow berries from dark corners if the Laevis have not claimed the ledger yet. We share anyway. Sharing is how ledgers soften. A meal is not a stack."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A meal is a pause that keeps the fence-menders alive. We keep a second ladle for arguments that arrive late. Umbra may never sit. The ladle still knows the shape of hope. Cadets ask whether restocking makes love cheap. We say no. Restocking makes ingredients common. Attention stays rare. Rare things we spend on purpose at this table."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We keep spare bowls stacked like arguments waiting their turn. Arguments that eat together end softer than arguments that shout across cloud gaps."
+    }
+  ]
+}

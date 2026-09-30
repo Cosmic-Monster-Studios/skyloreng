@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Silent Camp"
+  },
+  "description": {
+    "text": "No fire, no story. +8% sneak speed."
+  },
+  "item_icon": "minecraft:white_wool",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.08,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+8% sneak speed"
+  },
+  "weight": 100
+}

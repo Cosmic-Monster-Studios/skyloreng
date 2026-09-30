@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Pilot"
+  },
+  "description": {
+    "text": "Flight and airframes. Light gravity, slow fall, and bow work."
+  },
+  "item_icon": "paraglider:paraglider",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "paraglider:paraglider",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft a paraglider."
+  },
+  "insights": [
+    {
+      "id": "skylore:pilot/flight_clearance",
+      "depth": 0
+    },
+    {
+      "id": "skylore:pilot/altitude_hold",
+      "depth": 1
+    },
+    {
+      "id": "skylore:pilot/wind_reading",
+      "depth": 2
+    },
+    {
+      "id": "skylore:pilot/glide_ratio",
+      "depth": 3
+    },
+    {
+      "id": "skylore:pilot/spot_landing",
+      "depth": 4
+    },
+    {
+      "id": "skylore:pilot/feather_fall",
+      "depth": 5
+    },
+    {
+      "id": "skylore:pilot/soft_landing",
+      "depth": 6
+    },
+    {
+      "id": "skylore:pilot/harness_check",
+      "depth": 1
+    },
+    {
+      "id": "skylore:pilot/thermal_catch",
+      "depth": 2
+    },
+    {
+      "id": "skylore:pilot/slipstream",
+      "depth": 3
+    },
+    {
+      "id": "skylore:pilot/packed_chute",
+      "depth": 4
+    },
+    {
+      "id": "skylore:pilot/ace",
+      "depth": 5
+    },
+    {
+      "id": "skylore:pilot/terminal_velocity",
+      "depth": 6
+    },
+    {
+      "id": "skylore:pilot/bow_draw",
+      "depth": 1
+    },
+    {
+      "id": "skylore:pilot/lead_target",
+      "depth": 2
+    },
+    {
+      "id": "skylore:pilot/steady_aim",
+      "depth": 3
+    },
+    {
+      "id": "skylore:pilot/long_shot",
+      "depth": 4
+    },
+    {
+      "id": "skylore:pilot/marksmanship",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

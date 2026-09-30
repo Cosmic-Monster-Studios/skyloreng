@@ -1,0 +1,44 @@
+{
+  "id": "skylore:pilot_13",
+  "title": "Ace of Skies",
+  "positionX": -900,
+  "positionY": -400,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/nether_star.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "pilot_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.fall_damage_multiplier",
+      "amount": -0.2,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_13/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 4,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_13/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "amount": -0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_13/2"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_36"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "skylore:chef_11",
+  "title": "Feast Line",
+  "positionX": 235,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/cake.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_11/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_11/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_10",
+    "skylore:chef_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

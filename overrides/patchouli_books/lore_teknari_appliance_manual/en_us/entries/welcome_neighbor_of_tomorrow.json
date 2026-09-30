@@ -1,0 +1,19 @@
+{
+  "name": "Welcome, Neighbor of Tomorrow",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Congratulations on your purchase, inheritance, salvage, or \"found in a crate that fell out of a deadline.\" Teknari Heavy Industry builds appliances for people who intend to keep their possessions long enough to need spare parts. This manual speaks in the warm voice of a showroom that never closes, because the factory floor does not punch out and neither should your ambition."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You will find herein the metallurgic infuser, the steel casing, the enrichment chamber, the crusher, the energized smelter, the osmium compressor, factories for the busy, a digital miner for the ambitious, and the power family that keeps them honest: heat, solar, wind, universal cable, and the chargepad that welcomes you home like a butler made of voltage. Cyan is our color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Reliability is our promise. Shipping past QA is not our promise, but it is occasionally our reality. If a rejection slip rides along, believe the slip. Then plug the machine in anyway and make it earn the crate. For the Good of all Teknari. Please initial the warranty card even if the card is wet."
+    }
+  ]
+}

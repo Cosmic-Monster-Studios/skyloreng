@@ -1,0 +1,37 @@
+{
+  "id": "skylore:captain_23",
+  "title": "Admiralty",
+  "positionX": 360,
+  "positionY": -340,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/diamond_helmet.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_23/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_23/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_22",
+    "skylore:captain_24",
+    "skylore:captain_20"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

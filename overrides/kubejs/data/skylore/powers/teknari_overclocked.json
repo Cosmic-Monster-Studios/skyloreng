@@ -1,0 +1,9 @@
+{
+  "type": "origins:modify_xp_gain",
+  "modifier": {
+    "operation": "multiply_total",
+    "value": 0.4
+  },
+  "name": "Engineering Mind",
+  "description": "You ingest manuals the way other people ingest breakfast. Experience arrives faster. The corporation calls this 'human capital.' You call it Tuesday."
+}

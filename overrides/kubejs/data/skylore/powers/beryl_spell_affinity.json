@@ -1,0 +1,28 @@
+{
+  "type": "origins:conditioned_attribute",
+  "modifier": {
+    "attribute": "minecraft:generic.armor",
+    "operation": "addition",
+    "value": 6,
+    "name": "Beryl endstone-covenant"
+  },
+  "tick_rate": 10,
+  "condition": {
+    "type": "origins:block_in_radius",
+    "radius": 10,
+    "shape": "cube",
+    "block_condition": {
+      "type": "origins:or",
+      "conditions": [
+        { "type": "origins:block", "block": "minecraft:end_stone" },
+        { "type": "origins:block", "block": "minecraft:end_stone_bricks" },
+        { "type": "origins:block", "block": "minecraft:purpur_block" },
+        { "type": "origins:block", "block": "minecraft:purpur_pillar" },
+        { "type": "origins:block", "block": "minecraft:obsidian" },
+        { "type": "origins:block", "block": "minecraft:crying_obsidian" }
+      ]
+    }
+  },
+  "name": "Covenant of End Stone",
+  "description": "The Earth Spirit is a geological event. Stand near End stone, purpur, or obsidian and your crystal lattice remembers it is related to a dragon."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "The Shared Table",
+  "landing_text": "We cook together or we only survive. Feasts are placed and sliced. Soup is a contract. Spores are hospitality with teeth.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "model": "patchouli:book_brown",
+  "show_progress": false,
+  "i18n": false
+}

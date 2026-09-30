@@ -1,0 +1,5 @@
+[items]
+locked = [
+	"tempad:location_card"
+]
+always_unlocked = []

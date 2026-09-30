@@ -1,0 +1,19 @@
+{
+  "name": "Long Watch Menu",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "First hour: rice, sweet berries, water from bucket or melted ice or rain-cauldron. Second hour: skillet egg if you can watch it. Third hour: stew that forgives absence. Fourth hour: feast slices if the crew earned ceremony. Dawn: coffee if the long counter has entered your life, and a vow not to fly afterward."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Between hours: check torches, check fence, check bed, check that nobody is itching behind the eyes. The pantry is a clinic with salt. Glow berries may appear on the watch menu. Eat them in company. Do not let a crop edit the story you tell yourself alone. Cadet Solace wrote about pull in pages that warm too much. File both hunger and caution."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When airframes and lift cells enter your life, remember wool is food for fire. Module 7 and this pantry share a wall and a quarrel. Share soup across the quarrel. That is Academy tradition whether Flight Office admits it in British ink or not. Efficiency that stores rods beside wool is how islands learn holes and Enoki learn your name angrily."
+    }
+  ]
+}

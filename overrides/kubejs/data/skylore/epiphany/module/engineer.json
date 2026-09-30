@@ -1,0 +1,96 @@
+{
+  "name": {
+    "text": "Engineer"
+  },
+  "description": {
+    "text": "Machines and industry. Haste, reach, and bits that last."
+  },
+  "item_icon": "create:wrench",
+  "initial_state": "locked",
+  "condition": {
+    "type": "epiphany:item_crafted",
+    "item": "create:wrench",
+    "count": 1
+  },
+  "condition_description": {
+    "text": "Craft a Create wrench."
+  },
+  "insights": [
+    {
+      "id": "skylore:engineer/field_kit",
+      "depth": 0
+    },
+    {
+      "id": "skylore:engineer/bolt_torque",
+      "depth": 1
+    },
+    {
+      "id": "skylore:engineer/gear_mesh",
+      "depth": 2
+    },
+    {
+      "id": "skylore:engineer/caliper",
+      "depth": 3
+    },
+    {
+      "id": "skylore:engineer/precision_fit",
+      "depth": 4
+    },
+    {
+      "id": "skylore:engineer/hardened_bits",
+      "depth": 5
+    },
+    {
+      "id": "skylore:engineer/authorized_socket",
+      "depth": 6
+    },
+    {
+      "id": "skylore:engineer/bit_swap",
+      "depth": 1
+    },
+    {
+      "id": "skylore:engineer/file_edge",
+      "depth": 2
+    },
+    {
+      "id": "skylore:engineer/stress_test",
+      "depth": 3
+    },
+    {
+      "id": "skylore:engineer/shop_pace",
+      "depth": 4
+    },
+    {
+      "id": "skylore:engineer/wrench_fit",
+      "depth": 5
+    },
+    {
+      "id": "skylore:engineer/spare_bolt",
+      "depth": 6
+    },
+    {
+      "id": "skylore:engineer/oil_rag",
+      "depth": 1
+    },
+    {
+      "id": "skylore:engineer/clamp_down",
+      "depth": 2
+    },
+    {
+      "id": "skylore:engineer/repair_habit",
+      "depth": 3
+    },
+    {
+      "id": "skylore:engineer/the_good_one",
+      "depth": 4
+    },
+    {
+      "id": "skylore:engineer/stress_margin",
+      "depth": 5
+    }
+  ],
+  "on_complete_reward_description": {
+    "text": "Module complete: +1 Epiphany slot."
+  },
+  "weight": 100
+}

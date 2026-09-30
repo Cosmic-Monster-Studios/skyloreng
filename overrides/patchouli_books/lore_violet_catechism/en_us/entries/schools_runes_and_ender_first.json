@@ -1,0 +1,15 @@
+{
+  "name": "Schools, Runes, and Ender First",
+  "icon": "irons_spellbooks:ender_rune",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Runes mark schools. Ender is our color: teleport, recall, portal. Hold an ender rune and learn to arrive quietly. Holy heals and wisps keep groups standing - Enoki understand that ministry. Fire scorches enemies, not kitchens. Lightning chains what melee should not touch. Nature roots and skins and blooms. Blood and eldritch exist and do not belong at dinner."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The catechism does not ban the darker manuscripts. The catechism asks you to cast them away from shared tables and Enoki coats. Arcane anvil upgrades scroll tier and fuses gear ordinary anvils refuse. Build it when your iron book starts feeling like a hallway instead of a room."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "skylore:doctor_16",
+  "title": "Plate Mask",
+  "positionX": 220,
+  "positionY": 270,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_helmet.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_16/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_15",
+    "skylore:doctor_4",
+    "skylore:doctor_17"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

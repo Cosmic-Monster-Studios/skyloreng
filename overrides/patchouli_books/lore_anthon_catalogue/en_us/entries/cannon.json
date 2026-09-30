@@ -1,0 +1,23 @@
+{
+  "name": "Cannon",
+  "icon": "minecraft:dispenser",
+  "category": "patchouli:lore_anthon_catalogue",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft a cannon. Point it away from camp. Away. From. Camp. If you need that sentence repeated, you need it repeated before you load anything, before you smile, before you tell yourself you are careful. I am lonely, not reckless. Lonely people still prefer their neighbors unperforated. Perforated neighbors stop bringing stew. The cannon is honesty with a muzzle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It does what it looks like it does. Vroom vroom is for machines that are not cannons. Cannons get silence and a clear lane. Clear lanes are love letters to the village board and to anyone sleeping in a bed the island remembers. Sleeping in the same bed is how you stay on the map. Do not teach an island to remember shrapnel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dock boy fame fantasy included fireworks and applause and a name shouted across water. Atmos fame fantasy includes not hitting the bed someone trusts. If you must test fire, tell the watch. Tell the Enoki kitchen. Tell anyone with spores and opinions."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then point away from camp again, because people forget mid-sentence when they are excited, and excitement is a kind of dumb I am against. GATE is a word for binders. Finished work is a word for towers. Finish the cannon. Finish the aim. Then go upstairs and touch the vane like a person who intends to keep having neighbors."
+    }
+  ]
+}

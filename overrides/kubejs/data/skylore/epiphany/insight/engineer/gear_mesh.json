@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Gear Mesh"
+  },
+  "description": {
+    "text": "Teeth find teeth. +1 mining efficiency."
+  },
+  "item_icon": "create:cogwheel",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+1 mining efficiency"
+  },
+  "weight": 100
+}

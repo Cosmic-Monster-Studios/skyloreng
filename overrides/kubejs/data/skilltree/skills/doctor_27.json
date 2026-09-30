@@ -1,0 +1,33 @@
+{
+  "id": "skylore:doctor_27",
+  "title": "Saline Drip",
+  "positionX": -220,
+  "positionY": -130,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/honey_bottle.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.04,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_26",
+    "skylore:doctor_12",
+    "skylore:doctor_28"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

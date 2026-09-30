@@ -1,0 +1,29 @@
+{
+  "id": "skylore:pilot_20",
+  "title": "Prop Wash",
+  "positionX": 492,
+  "positionY": -72,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/compass.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_20/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_19",
+    "skylore:pilot_21"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

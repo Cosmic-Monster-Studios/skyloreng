@@ -1,0 +1,19 @@
+{
+  "name": "Copper Cable, Not the Others",
+  "icon": "minecraft:copper_ingot",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Craft copper cable in honest lengths. Meta Industries moves energy as EU on its own runs. Do not confuse them with the loud grid's universal cable, and do not confuse them with the gear floor's stress shafts wearing a costume. Three languages of power exist on Atmos. Mixing them without labels is how foundries become modern art."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Electric Age gate opens on an electric macerator. From there the LV line unlocks: LV steam turbine, LV diesel generator, storage units, and the desk that never clocks out. Steam made the parts. Electricity makes the night shift permanent. Cable the machines you want alive when you are elsewhere on the island arguing with a rim."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Future-you will thank past-you for labels, or future-you will write a grievance. Local 88 accepts both outcomes as character development."
+    }
+  ]
+}

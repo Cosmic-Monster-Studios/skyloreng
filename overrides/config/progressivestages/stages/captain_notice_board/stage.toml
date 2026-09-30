@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "captain_notice_board"
+display_name = "Captain: Notice Board"
+description = "Profession craft license from the Captain tree."
+icon = "supplementaries:notice_board"
+dependencies = []
+dependency_mode = "all"
+dependency_count = 1
+category = "Profession"
+color = "#e8b86d"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore", "profession"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

@@ -1,0 +1,36 @@
+{
+  "id": "skylore:pilot_11",
+  "title": "Cloud Step",
+  "positionX": -420,
+  "positionY": 0,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/powder_snow_bucket.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.step_height",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_11/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_11/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_9",
+    "skylore:pilot_26"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

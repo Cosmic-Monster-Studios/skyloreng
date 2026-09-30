@@ -1,0 +1,10 @@
+{
+  "name": "From Bii to Arcanus - A Working History",
+  "landing_text": "We failed at selling leisure. We succeeded at binding ink to paper. Copper to netherite, school by school - Arcanus remembers the commercial so we never film another.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_purple.png",
+  "model": "patchouli:book_purple",
+  "show_progress": false,
+  "i18n": false
+}

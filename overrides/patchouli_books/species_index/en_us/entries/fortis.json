@@ -1,0 +1,11 @@
+{
+  "name": "Fortis",
+  "icon": "minecraft:golden_apple",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gene-forged humans who exported the idea of Earth until it became a religion, a policy, and a marketing campaign. Strong. Clumsy. Four Pillars: passion, diversity, exploration, fellowship. They will try to fix Atmos by making it more like home. Atmos is not home."
+    }
+  ]
+}

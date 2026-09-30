@@ -1,0 +1,29 @@
+{
+  "id": "skylore:armorer_4",
+  "title": "Rim Guard",
+  "positionX": 0,
+  "positionY": -330,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/iron_nugget.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/armorer_4/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:armorer_3",
+    "skylore:armorer_5"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

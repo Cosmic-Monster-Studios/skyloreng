@@ -1,0 +1,895 @@
+{
+  "id": "skylore:living_mana",
+  "title": "Colorful World",
+  "order": 204,
+  "icon": {
+    "item": "spectrum:guidebook"
+  },
+  "theme": "verdant_grove",
+  "grid_width": 12,
+  "grid_height": 6,
+  "tiles": [
+    {
+      "id": "find_colorful_world",
+      "title": "Find Colorful World",
+ "description": "Break a geode. Spectrum gifts the field notebook - Colorful World - on the first shard. This is Academy xenomineralogy, not a wizard class. Write what you find. The rest of Spectrum stays locked until the book says otherwise.",
+      "icon": {
+        "item": "spectrum:guidebook"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:guidebook",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "gate_pigment_pedestal",
+ "title": "GATE - Pigment Pedestal",
+      "description": "Now craftable: Pigment Pedestal (amethyst, topaz, citrine, and the CMY station)\n\nThe notebook already hides recipes. This GATE is the Academy license to build the station.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:pedestal_basic_topaz",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "spectrum_pedestal"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Pigment Pedestal"
+        }
+      ]
+    },
+    {
+      "id": "craft_a_pigment_pedestal_or_amethyst",
+      "title": "Amethyst Pedestal",
+      "description": "Amethyst geode. The station most crews build first, because the shards are the easiest to find and the Academy’s primer starts here.\n\nOne pedestal is enough. The variants are about which colour you want to be looking at while you work.",
+      "icon": {
+        "item": "spectrum:pedestal_basic_amethyst"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:pedestal_basic_amethyst",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_pigment_pedestal_or_topaz",
+      "title": "Topaz Pedestal",
+      "description": "Topaz geode. Same station, different shard, slightly better light in a dark room.",
+      "icon": {
+        "item": "spectrum:pedestal_basic_topaz"
+      },
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:pedestal_basic_topaz",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_pigment_pedestal_or_citrine",
+      "title": "Citrine Pedestal",
+ "description": "Citrine geode. Same station again - Spectrum is colour theory with a hammer, and the hammer does not care which crystal it is made of.",
+      "icon": {
+        "item": "spectrum:pedestal_basic_citrine"
+      },
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:pedestal_basic_citrine",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_a_pigment_pedestal",
+      "title": "Craft a Pigment Pedestal",
+ "description": "Craft a pigment pedestal from a geode shard. Amethyst, topaz, or citrine - any starter station counts. Do not clone the rest of the notebook into this book.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "first_pigment",
+      "title": "First Pigment",
+      "description": "Make cyan pigment. CMY is the set the pedestal wants later. Spectrum keeps onyx and moonstone until the notebook unlocks them.",
+      "icon": {
+        "item": "spectrum:cyan_pigment"
+      },
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:cyan_pigment",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "magenta_pigment",
+      "title": "Magenta Pigment",
+      "description": "Make magenta pigment. Second CMY channel. Log the recipe in Colorful World before you invent a third.",
+      "icon": {
+        "item": "spectrum:magenta_pigment"
+      },
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:magenta_pigment",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "yellow_pigment",
+      "title": "Yellow Pigment",
+      "description": "Make yellow pigment. Third CMY channel. With all three, the pedestal starts talking in color.",
+      "icon": {
+        "item": "spectrum:yellow_pigment"
+      },
+      "pos": {
+        "x": 7,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:yellow_pigment",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "topaz_shard",
+      "title": "Topaz Shard",
+      "description": "Find a topaz shard. Viridis treats geode hunting as field work, not treasure hunting.",
+      "icon": {
+        "item": "spectrum:topaz_shard"
+      },
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:topaz_shard",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "citrine_shard",
+      "title": "Citrine Shard",
+      "description": "Find a citrine shard. Same notebook. Different island rock.",
+      "icon": {
+        "item": "spectrum:citrine_shard"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:citrine_shard",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "amethyst_powder",
+      "title": "Amethyst Powder",
+      "description": "Mill amethyst into powder. Spectrum prefers dust when it wants a fine color.",
+      "icon": {
+        "item": "spectrum:amethyst_powder"
+      },
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:amethyst_powder",
+          "count": 4
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_spectrum_ink",
+ "title": "GATE - Color Ink",
+      "description": "Now craftable: Ink Flask, Ink Assortment, Paintbrush, Color Picker, Artist's Palette\n\nPigment is dry. Ink is wet. The Academy wants both logged before you spill them on the pad.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:ink_flask",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "spectrum_ink"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Color Ink"
+        }
+      ]
+    },
+    {
+      "id": "craft_ink_flask",
+      "title": "Ink Flask",
+      "description": "Craft an ink flask and fill it from the notebook recipes. Carry color without dyeing your gloves.",
+      "icon": {
+        "item": "spectrum:ink_flask"
+      },
+      "pos": {
+        "x": 9,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:ink_flask",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ]
+    },
+    {
+      "id": "craft_paintbrush",
+      "title": "Paintbrush",
+ "description": "Craft a paintbrush. Spectrum paints blocks the same way Viridis paints glyphs - carefully.",
+      "icon": {
+        "item": "spectrum:paintbrush"
+      },
+      "pos": {
+        "x": 9,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:paintbrush",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_color_picker",
+      "title": "Color Picker",
+      "description": "Craft a color picker. Sample a block before you commit a whole wall.",
+      "icon": {
+        "item": "spectrum:color_picker"
+      },
+      "pos": {
+        "x": 8,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:color_picker",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_artists_palette",
+      "title": "Artist's Palette",
+      "description": "Craft an artist's palette. Mix pigments off the pedestal when the notebook allows it.",
+      "icon": {
+        "item": "spectrum:artists_palette"
+      },
+      "pos": {
+        "x": 10,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:artists_palette",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "quitoxic_powder",
+      "title": "Quitoxic Powder",
+      "description": "Harvest quitoxic reeds and powder them. Spectrum chemistry starts wet and ends in a jar.",
+      "icon": {
+        "item": "spectrum:quitoxic_powder"
+      },
+      "pos": {
+        "x": 6,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:quitoxic_powder",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "mermaids_gem",
+      "title": "Mermaid's Gem",
+      "description": "Find a mermaid's gem. Ocean color for the notebook when the island has water that is not void.",
+      "icon": {
+        "item": "spectrum:mermaids_gem"
+      },
+      "pos": {
+        "x": 7,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:mermaids_gem",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "gate_spectrum_fusion",
+ "title": "GATE - Fusion",
+      "description": "Now craftable: Fusion Shrine, Cinderhearth, Crystal Apothecary\n\nPedestal crafts were primer. Fusion is the Academy midterm. Build the shrine the notebook shows.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "pos": {
+        "x": 8,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:fusion_shrine_basalt",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "spectrum_fusion"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        },
+        {
+          "type": "toast",
+ "message": "GATE - Fusion"
+        }
+      ]
+    },
+    {
+      "id": "craft_fusion_shrine",
+      "title": "Fusion Shrine",
+      "description": "Craft a basalt or calcite fusion shrine. Place it where the notebook diagram matches the floor.",
+      "icon": {
+        "glyph": "star"
+      },
+      "pos": {
+        "x": 10,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_fusion_shrine_or_basalt",
+      "title": "Basalt Fusion Shrine",
+      "description": "The basalt fusion shrine is the workhorse. Fusion is where Spectrum stops being coloured rocks and starts changing what you are made of.\n\nBuild the basalt one unless you have a reason. Reasons are expensive.",
+      "icon": {
+        "item": "spectrum:fusion_shrine_basalt"
+      },
+      "pos": {
+        "x": 9,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:fusion_shrine_basalt",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "craft_fusion_shrine_or_calcite",
+      "title": "Calcite Fusion Shrine",
+      "description": "The calcite fusion shrine is the dressed-up version. Same function, more quartz, considerably better with a view.",
+      "icon": {
+        "item": "spectrum:fusion_shrine_calcite"
+      },
+      "pos": {
+        "x": 9,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:fusion_shrine_calcite",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "liquid_crystal",
+      "title": "Liquid Crystal",
+      "description": "Bucket liquid crystal. Spectrum treats it like a reagent, not a decoration.",
+      "icon": {
+        "item": "spectrum:liquid_crystal_bucket"
+      },
+      "pos": {
+        "x": 11,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:liquid_crystal_bucket",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": "craft_cinderhearth",
+      "title": "Cinderhearth",
+      "description": "Build a cinderhearth. Heat that is not a campfire. Follow the structure placer if the notebook says so.",
+      "icon": {
+        "item": "spectrum:cinderhearth"
+      },
+      "pos": {
+        "x": 10,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:cinderhearth",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "craft_crystal_apothecary",
+      "title": "Crystal Apothecary",
+      "description": "Craft a crystal apothecary. Gem chemistry after fusion, not before.",
+      "icon": {
+        "item": "spectrum:crystal_apothecary"
+      },
+      "pos": {
+        "x": 11,
+        "y": 4
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:crystal_apothecary",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "onyx_shard",
+      "title": "Onyx Shard",
+      "description": "Find an onyx shard when Colorful World unlocks it. Do not force black pigment early.",
+      "icon": {
+        "item": "spectrum:onyx_shard"
+      },
+      "pos": {
+        "x": 8,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:onyx_shard",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "moonstone_shard",
+      "title": "Moonstone Shard",
+      "description": "Find a moonstone shard. Last geode band the notebook admits on Atmos.",
+      "icon": {
+        "item": "spectrum:moonstone_shard"
+      },
+      "pos": {
+        "x": 9,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:moonstone_shard",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": "radiance_staff",
+      "title": "Radiance Staff",
+      "description": "Craft a radiance staff. Field light for xenomineralogy after dark.",
+      "icon": {
+        "item": "spectrum:radiance_staff"
+      },
+      "pos": {
+        "x": 10,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:radiance_staff",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "id": "knowledge_gem",
+      "title": "Knowledge Gem",
+      "description": "Craft a knowledge gem. Store experience the notebook spent teaching you color.",
+      "icon": {
+        "item": "spectrum:knowledge_gem"
+      },
+      "pos": {
+        "x": 11,
+        "y": 5
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "spectrum:knowledge_gem",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "find_colorful_world",
+      "to": "gate_pigment_pedestal",
+      "gate": "and"
+    },
+    {
+      "from": "gate_pigment_pedestal",
+      "to": "craft_a_pigment_pedestal_or_amethyst",
+      "gate": "and"
+    },
+    {
+      "from": "gate_pigment_pedestal",
+      "to": "craft_a_pigment_pedestal_or_topaz",
+      "gate": "and"
+    },
+    {
+      "from": "gate_pigment_pedestal",
+      "to": "craft_a_pigment_pedestal_or_citrine",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_pigment_pedestal_or_amethyst",
+      "to": "craft_a_pigment_pedestal",
+      "gate": "or"
+    },
+    {
+      "from": "craft_a_pigment_pedestal_or_topaz",
+      "to": "craft_a_pigment_pedestal",
+      "gate": "or"
+    },
+    {
+      "from": "craft_a_pigment_pedestal_or_citrine",
+      "to": "craft_a_pigment_pedestal",
+      "gate": "or"
+    },
+    {
+      "from": "craft_a_pigment_pedestal",
+      "to": "first_pigment",
+      "gate": "and"
+    },
+    {
+      "from": "first_pigment",
+      "to": "magenta_pigment",
+      "gate": "and"
+    },
+    {
+      "from": "magenta_pigment",
+      "to": "yellow_pigment",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_pigment_pedestal",
+      "to": "topaz_shard",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_pigment_pedestal",
+      "to": "citrine_shard",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_pigment_pedestal",
+      "to": "amethyst_powder",
+      "gate": "and"
+    },
+    {
+      "from": "yellow_pigment",
+      "to": "gate_spectrum_ink",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_ink",
+      "to": "craft_ink_flask",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_ink",
+      "to": "craft_paintbrush",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_ink",
+      "to": "craft_color_picker",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_ink",
+      "to": "craft_artists_palette",
+      "gate": "and"
+    },
+    {
+      "from": "yellow_pigment",
+      "to": "quitoxic_powder",
+      "gate": "and"
+    },
+    {
+      "from": "yellow_pigment",
+      "to": "mermaids_gem",
+      "gate": "and"
+    },
+    {
+      "from": "craft_ink_flask",
+      "to": "gate_spectrum_fusion",
+      "gate": "and"
+    },
+    {
+      "from": "quitoxic_powder",
+      "to": "gate_spectrum_fusion",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_fusion",
+      "to": "craft_fusion_shrine_or_basalt",
+      "gate": "and"
+    },
+    {
+      "from": "gate_spectrum_fusion",
+      "to": "craft_fusion_shrine_or_calcite",
+      "gate": "and"
+    },
+    {
+      "from": "craft_fusion_shrine_or_basalt",
+      "to": "craft_fusion_shrine",
+      "gate": "or"
+    },
+    {
+      "from": "craft_fusion_shrine_or_calcite",
+      "to": "craft_fusion_shrine",
+      "gate": "or"
+    },
+    {
+      "from": "craft_fusion_shrine",
+      "to": "liquid_crystal",
+      "gate": "and"
+    },
+    {
+      "from": "craft_fusion_shrine",
+      "to": "craft_cinderhearth",
+      "gate": "and"
+    },
+    {
+      "from": "craft_fusion_shrine",
+      "to": "craft_crystal_apothecary",
+      "gate": "and"
+    },
+    {
+      "from": "liquid_crystal",
+      "to": "onyx_shard",
+      "gate": "and"
+    },
+    {
+      "from": "liquid_crystal",
+      "to": "moonstone_shard",
+      "gate": "and"
+    },
+    {
+      "from": "craft_crystal_apothecary",
+      "to": "radiance_staff",
+      "gate": "and"
+    },
+    {
+      "from": "craft_crystal_apothecary",
+      "to": "knowledge_gem",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "spectrum_pedestal"
+      }
+    ]
+  }
+}

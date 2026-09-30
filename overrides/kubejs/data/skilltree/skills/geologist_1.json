@@ -1,0 +1,59 @@
+{
+  "id": "skylore:geologist_1",
+  "title": "Crew Geologist",
+  "positionX": -450,
+  "positionY": 400,
+  "buttonSize": 32,
+  "backgroundTexture": "skilltree:textures/icons/background/class.png",
+  "iconTexture": "skilltree:textures/icons/geologist.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": true,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "class"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.1,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_1/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_1/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_1/2"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": -0.05,
+      "operation": 1,
+      "id": "skilltree:skylore/geologist_1/3"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "skilltree:stat_value",
+      "statTypeId": "minecraft:crafted",
+      "statId": "scannable:scanner",
+      "minValue": 1
+    }
+  ],
+  "directConnections": [
+    "skylore:geologist_2",
+    "skylore:geologist_3"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

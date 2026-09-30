@@ -1,0 +1,43 @@
+{
+  "id": "skylore:engineer_40",
+  "title": "Machine Hub",
+  "positionX": 60,
+  "positionY": -40,
+  "buttonSize": 20,
+  "backgroundTexture": "skilltree:textures/icons/background/notable.png",
+  "iconTexture": "skilltree:textures/icons/themes/gear.png",
+  "borderTexture": "skilltree:textures/tooltip/notable.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.1,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_40/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_40/1"
+    },
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.06,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_5",
+    "skylore:engineer_17"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

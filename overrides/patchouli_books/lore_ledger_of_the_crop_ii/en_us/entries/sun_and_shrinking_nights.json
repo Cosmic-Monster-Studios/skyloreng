@@ -1,0 +1,19 @@
+{
+  "name": "Sun and Shrinking Nights",
+  "icon": "minecraft:clock",
+  "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "By day we are tall. By night we shrink. House ration cards say it plainly because children ignore poetry. Schedule heavy lifting for sun. Schedule sleep for dark. Torches around the bed keep the shrinking hours from becoming a spawn story. A claimed bed is sacred on Atmos for reasons the Academy files under nightmare clause and we file under Wednesday."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "I have watched soft ones try to \"fix\" us with lamps and lectures. Lamps help the room. Lectures help the lecturer. We remain Laevis: empowered by sun, diminished by night, stubborn about both. Stubbornness is agricultural. Crops do not apologize for seasons. If you travel island to island, set one waystone on each island you actually use."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Night is a bad time to invent navigation. Berries light a hand. They do not light a flight plan."
+    }
+  ]
+}

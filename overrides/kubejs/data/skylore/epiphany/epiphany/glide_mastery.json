@@ -1,0 +1,29 @@
+{
+  "name": {
+    "text": "Glide Mastery"
+  },
+  "description": {
+    "text": "The ground can wait. -15% gravity, +3 safe fall distance."
+  },
+  "item_icon": "minecraft:elytra",
+  "path": "skylore:crew",
+  "initial_state": "selectable",
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.gravity",
+      "amount": -0.15,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 3,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "-15% gravity, +3 safe fall distance"
+  },
+  "weight": 100
+}

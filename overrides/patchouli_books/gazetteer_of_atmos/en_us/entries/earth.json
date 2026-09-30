@@ -1,0 +1,11 @@
+{
+  "name": "The Earth Idea",
+  "icon": "minecraft:grass_block",
+  "category": "patchouli:place",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fortis propaganda (the useful kind): diversity is how a planet stays alive. They exported that idea until every world tried to be Earth. Enoki worlds that were only mushroom learned trees. Teknari worlds learned something besides quarterly reports.$(br2)Side effect: when too much life stacks in one place, a dragon-shaped argument shows up."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "skylore:engineer_36",
+  "title": "Safety Latch",
+  "positionX": -60,
+  "positionY": -510,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/iron_bars.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:item_durability_loss_avoidance",
+      "chance": 0.1,
+      "item_condition": {
+        "type": "skilltree:none"
+      }
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_36/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

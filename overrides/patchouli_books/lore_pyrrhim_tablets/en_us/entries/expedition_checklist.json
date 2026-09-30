@@ -1,0 +1,19 @@
+{
+  "name": "Expedition Checklist",
+  "icon": "minecraft:compass",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Before launch: NASA Workbench. Sixteen steel. Steel engine. Tank. Fin. Nose cone. Tier 1 rocket assembled without missing a band. Fuel plan that prefers oil and a refinery. Slurry only if your well survey came back as blank as a tourist's diary. Fire resistance. Blocks. Water for throats. Notes. Empty quartz slate if you are arrogant enough to add a line."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On landing: do not kiss the ground. The ground may be a bowl. Walk like someone who has read about edges. Mine ostrum from netherrack. Check chests without becoming a pirate story. Leave the soot where it is unless you have wrapping and a reason. On return: tell the truth about portals. Tell the truth about suits."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tell the truth about the Guest without giving it a face your village can put on a festival mask. Festival masks are how warnings become decorations. Darwin's signature ends this checklist. The signature is not a blessing. It is a receipt."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Stress Test"
+  },
+  "description": {
+    "text": "It will hold. +4% block break speed."
+  },
+  "item_icon": "create:stressometer",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.04,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "+4% block break speed"
+  },
+  "weight": 100
+}

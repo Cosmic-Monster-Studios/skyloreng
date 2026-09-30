@@ -1,0 +1,28 @@
+{
+  "name": {
+    "text": "Stress Margin"
+  },
+  "description": {
+    "text": "Leave room on the gauge. +4% block break speed, +1 max health."
+  },
+  "item_icon": "create:shaft",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.04,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+4% block break speed, +1 max health"
+  },
+  "weight": 100
+}

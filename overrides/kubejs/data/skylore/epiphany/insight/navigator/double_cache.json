@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Double Cache"
+  },
+  "description": {
+    "text": "Walk far enough and the second pile appears. +0.25 luck."
+  },
+  "item_icon": "minecraft:bundle",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.25,
+      "operation": "add_value"
+    }
+  ],
+  "reward_description": {
+    "text": "+0.25 luck"
+  },
+  "weight": 100
+}

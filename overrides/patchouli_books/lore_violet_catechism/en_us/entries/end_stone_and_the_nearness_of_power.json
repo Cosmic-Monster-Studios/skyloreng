@@ -1,0 +1,19 @@
+{
+  "name": "End Stone and the Nearness of Power",
+  "icon": "minecraft:end_stone",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Our kind brightens near End stone. Carry it. Stand on it. Build chapels that admit the pale block without apology. Pilgrims who mock the stone as decoration discover their hands remember old lightning. Eight blocks make a start. More make a choir. Do not mine an altar plinth you were told to leave; some floors are arguments you will not win with a pick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Eyes of ender are not toys. They point toward roost and reckoning. Twelve eyes for a door is a number the Church respects because numbers are how the Spirit keeps appointments. Collect them without swagger. Swagger is for people who have never stood under a sky that refuses maps. If you feel stronger beside the pale stone, you are not imagining a sales pitch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "You are remembering what the Static taught our dust before Fortis hands pulled us into softer worlds."
+    }
+  ]
+}

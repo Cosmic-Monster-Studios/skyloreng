@@ -1,0 +1,29 @@
+{
+  "id": "skylore:botanist_15",
+  "title": "Wild Graft",
+  "positionX": 140,
+  "positionY": 480,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/vine.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "amount": 0.35,
+      "operation": 0,
+      "id": "skilltree:skylore/botanist_15/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:botanist_1",
+    "skylore:botanist_17"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

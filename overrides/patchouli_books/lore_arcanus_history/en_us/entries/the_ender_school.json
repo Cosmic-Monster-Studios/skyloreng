@@ -1,0 +1,15 @@
+{
+  "name": "The Ender School",
+  "icon": "irons_spellbooks:ender_rune",
+  "category": "patchouli:lore_arcanus_history",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ender is our first language: teleport, recall, portal. Hold the ender rune. Cast once without announcing yourself like a parade. The Church prefers arrivals that do not startle priests, foxes, or sleeping villages that have been forty years old for centuries. End stone nearby is not optional fashion. It is how Beryl remember the Static's charge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Eyes of ender remain appointments with the Earth Spirit's roost. Arcanus does not own the Dragon. Arcanus walks in the Dragon's light and tries not to sell tickets. Students who treat Ender as a shortcut around bridges learn why bridges still exist. Magic moves the body. Manners move the community."
+    }
+  ]
+}

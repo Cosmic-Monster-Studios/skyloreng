@@ -1,0 +1,15 @@
+{
+  "name": "Copying Humans Badly",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_beryl_homeworld",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We take historical names and add holiness until the result sounds like jewelry: Martin Luther with the spirit of life, Dragon-breath Caesar, Karl Marx the day. We mean it. Meaning does not equal fluency. Fluency was never the point. The point was to wear history like borrowed armor until it warmed to our charge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We barter because coin made us film \"Buy now\" until the universe filed a restraining order. We politic without governments because John needs a hobby that is not only startling. We teach inscription because ink listens better than audiences. If humans find us uncanny, good. Uncanny is the fee for surviving dry lightning and still wanting poetry."
+    }
+  ]
+}

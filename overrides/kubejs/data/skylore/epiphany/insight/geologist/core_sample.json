@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Core Sample"
+  },
+  "description": {
+    "text": "Take a bite of the seam. permanent Night Vision I."
+  },
+  "item_icon": "minecraft:raw_iron",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:effect",
+      "effect": "minecraft:night_vision",
+      "duration": -1,
+      "amplifier": 0
+    }
+  ],
+  "reward_description": {
+    "text": "permanent Night Vision I"
+  },
+  "weight": 100
+}

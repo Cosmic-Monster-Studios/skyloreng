@@ -1,0 +1,40 @@
+{
+  "id": "skylore:doctor_13",
+  "title": "Chief Medical",
+  "positionX": -480,
+  "positionY": -560,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/nether_star.png",
+  "borderTexture": "skilltree:textures/tooltip/keystone.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "doctor_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 6,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_13/0"
+    },
+    {
+      "type": "skilltree:incoming_healing",
+      "multiplier": 0.12,
+      "player_multiplier": {
+        "type": "skilltree:none"
+      },
+      "player_condition": {
+        "type": "skilltree:none"
+      }
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_35"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

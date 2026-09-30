@@ -1,0 +1,15 @@
+{
+  "name": "Camp Holds, Then the Table",
+  "icon": "minecraft:bow",
+  "category": "patchouli:lore_camp_defense_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Clear ten hostiles. When the night stops owning you, camp holds. Only then does the gun smith table become legal. Arriving with an Academy sidearm and thirty-two rounds does not authorise a private armoury. Paperwork exists. Paperwork is disliked. Paperwork still gates the table. Ammunition sits behind the armorer's license. Do not invent a workaround involving hope."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hope is not a calibre. Optional fence lines of thirty-two posts are recorded as best practice. Best practice is how crews stop writing the same incident twice."
+    }
+  ]
+}

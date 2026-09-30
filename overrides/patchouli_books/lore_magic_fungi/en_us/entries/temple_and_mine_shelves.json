@@ -1,0 +1,19 @@
+{
+  "name": "Temple and Mine Shelves",
+  "icon": "minecraft:chest",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Temple chests and mine crates restock with the farm's sense of humour. Useful fungi beside cursed blooms. Glow berries beside ink. Labelled gloves are a love language. Magic fungi light corners. They do not replace a sheet. Second exercise: carry cures before the itch. Skin a carcass with an apron. Wash. Then handle a red cap with gloves."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usefulness and danger share shelves on purpose. The farm is a teacher with poor boundaries. You supply the boundaries. Magic supplies the plural. Machines supply the crush for bio-fuel when the debt from Main Asset comes due. Beds supply the morning. Boundaries are the only custom tool the farm will not fabricate for you. Magic will not invent them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Machines will not invent them. Beds will invent mornings. You invent the line between useful light and solitary edit. Draw it in torch spacing and guest lists. You draw the line between useful light and solitary edit. Torch spacing is punctuation."
+    }
+  ]
+}

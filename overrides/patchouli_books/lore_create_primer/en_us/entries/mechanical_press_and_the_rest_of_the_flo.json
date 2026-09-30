@@ -1,0 +1,19 @@
+{
+  "name": "Mechanical Press and the Rest of the Floor",
+  "icon": "minecraft:iron_block",
+  "category": "patchouli:lore_create_primer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Place a mechanical press on a basin. When it works through a clean cycle, open the rest of Noven's engineering chapter for millstones, mixers, saws, and drills. The press is the proof stone. One honest stamp and the floor stops being a rumour whispered by people who have not cranked. Feed it stress from the wheel or the crank. Watch the goggles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If the press stalls, you do not have a machine problem wearing confidence. You have a power problem wearing a machine costume. Add flow, add a larger wheel, stop stealing stress for a decorative fan somebody built to feel like Main Asset. Do not stand under the press to check clearance. That sentence has a body count, a form, and a kettle-side story Rusk tells without smiling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clearance is measured with eyes and a wrench, not with a skull."
+    }
+  ]
+}

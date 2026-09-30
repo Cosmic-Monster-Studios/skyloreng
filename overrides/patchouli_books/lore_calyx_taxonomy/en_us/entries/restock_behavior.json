@@ -1,0 +1,19 @@
+{
+  "name": "Restock Behavior",
+  "icon": "minecraft:diamond_ore",
+  "category": "patchouli:lore_calyx_taxonomy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Restock is not kindness and not theft. It is the farm maintaining working stock. Dig a vein; wait; find stone pregnant again. Kill a cow; meet its sibling wearing the same mild face. Soft ethics departments argue endlessly. Taxonomy shrugs and updates the table."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Implications for play - said dryly: plant saplings because trees are finite even when ore is not; fence edges because retrieval does not return your dropped pack; carry energy for miners because the island's generosity does not pay your power bill. The farm can afford rock. You cannot afford laziness dressed as faith. Laevis ledgers track crop. My taxonomy tracks shapes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Both are refusals to be surprised forever."
+    }
+  ]
+}

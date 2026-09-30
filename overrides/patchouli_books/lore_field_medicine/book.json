@@ -1,0 +1,10 @@
+{
+  "name": "Field Medicine on Atmos",
+  "landing_text": "Itch behind the eyes, hunger that is not yours. Anti-parasitic first, then calyxanide. Syringes faster than pills. Carry cures before you need them.",
+  "version": 1,
+  "creative_tab": "minecraft:tools_and_utilities",
+  "book_texture": "patchouli:textures/gui/book_red.png",
+  "model": "patchouli:book_red",
+  "show_progress": false,
+  "i18n": false
+}

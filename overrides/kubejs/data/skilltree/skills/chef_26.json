@@ -1,0 +1,29 @@
+{
+  "id": "skylore:chef_26",
+  "title": "Herb Bundle",
+  "positionX": 0,
+  "positionY": -615,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/wheat_seeds.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.3,
+      "operation": 0,
+      "id": "skilltree:skylore/chef_26/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:chef_6",
+    "skylore:chef_27"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

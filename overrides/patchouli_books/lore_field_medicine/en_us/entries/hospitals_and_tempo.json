@@ -1,0 +1,15 @@
+{
+  "name": "Hospitals and Tempo",
+  "icon": "minecraft:red_bed",
+  "category": "patchouli:lore_field_medicine",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A hospital bed is not a shrine. It is tempo made furniture. Blood bags tell truths that bravado edits. Expand from one cot to six when the island's accidents outgrow politeness. Keep the good syringes where the night shift can find them without opening a sermon. The Doctor tree - brewing as proof, then licenses - makes you faster and safer. It does not invent a second biology."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soft crews love believing professionals are wizards. Professionals are people who restock bandages before the story needs a miracle. On Atmos you will die and wake. That fact makes amateurs careless. Carelessness is how mites travel. Wake, then wash, then check the kit. The Earth Spirit owns the bed. You own the inventory."
+    }
+  ]
+}

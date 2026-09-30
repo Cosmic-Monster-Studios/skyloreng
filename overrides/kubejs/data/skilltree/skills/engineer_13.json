@@ -1,0 +1,37 @@
+{
+  "id": "skylore:engineer_13",
+  "title": "Master Excavator",
+  "positionX": 304,
+  "positionY": -110,
+  "buttonSize": 26,
+  "backgroundTexture": "skilltree:textures/icons/background/keystone.png",
+  "iconTexture": "minecraft:textures/item/netherite_pickaxe.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [
+    "engineer_keystone"
+  ],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.25,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_13/1"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.25,
+      "operation": 1,
+      "id": "skilltree:skylore/engineer_13/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_12"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

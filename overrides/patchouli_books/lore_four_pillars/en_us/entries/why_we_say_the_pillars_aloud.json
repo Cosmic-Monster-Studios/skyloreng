@@ -1,0 +1,15 @@
+{
+  "name": "Why We Say the Pillars Aloud",
+  "icon": "minecraft:book",
+  "category": "patchouli:lore_four_pillars",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "We were gene-forged for strength and disease resilience, about two metres tall and heavy enough that chairs file complaints. Hair over most of the body. Clumsy hands with delicate tools. That last gift is why we practice patience out loud. The Four Pillars are not decoration. They are how a people who could have become a weapon chose to become a table instead."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Say them in order when you wake. Say them again when you are angry enough to break a wrench by trying to thread it. Fire: passion. Earth: diversity. Water: exploration. Wind: fellowship. If you reverse them to sound clever, you will still be wrong, and the Circle will feed you anyway."
+    }
+  ]
+}

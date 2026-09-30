@@ -1,0 +1,23 @@
+{
+  "name": "The Guest",
+  "icon": "minecraft:blaze_powder",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "They did not name the Guest the way we name corporations or captains. They named a symptom. Warmth in the soil. A century hotter. Another century kinder to crops that were never meant to be kind. The kiln-halls grew pleasant. Pleasant is a warning label when your species is built for glass and basalt and reading heat as weather you can trust."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "After the Terraform, Ignis became one of the farm's working rooms. Lava bowls float over void. There is no bedrock ceiling that makes geological sense if you grew up on a planet that believed in floors. Blazes and piglins are restocked livestock in Calyx shapes. The Pyrrhim are the absence inside the inventory."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Their tablets are the complaint form nobody filed in time, and the soot is still filing it. I do not solve what lives in the bowls. I translate what died counting them. If your expedition wants a sermon, take this one: comfort that arrives without a face is still an arrival. Count your rings. Count who the comfort is for."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "If the comfort is not for you, leave a tablet for the next fool who thinks warmth is always welcome. Field reminder, practical and unromantic: fire resistance helps you read longer. Edges lie. Carry blocks. The Guest did not leave a visitor badge. The Calyx did not leave an apology. You leave with ostrum or you leave with a story. Prefer ostrum."
+    }
+  ]
+}

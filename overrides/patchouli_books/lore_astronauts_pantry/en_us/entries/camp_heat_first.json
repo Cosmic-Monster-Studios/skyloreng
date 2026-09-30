@@ -1,0 +1,27 @@
+{
+  "name": "Camp Heat First",
+  "icon": "minecraft:campfire",
+  "category": "patchouli:lore_astronauts_pantry",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Before knives and pots, make charcoal and a campfire. Cooked food outlasts raw kelp and optimism. Sweet berries grow on shaded faces of islands; they keep without theatre. Till wheat near water. A stone hoe is not glamorous. It is how you stop negotiating with kelp while night invents teeth behind your shoulder. The first week after a crash is a negotiation with pride."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Campfire ends the negotiation. Charcoal is how you refuse to hunt coal on a cliff face when the furnace will take logs honestly. Plant saplings. Islands have finite trees until pots disagree later. Nutrition Office has watched crews skip these steps and invent philosophies. Philosophies do not grill. Academy policy: saturation matters."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Readouts that show the quiet half of hunger are authorised once pride finishes its shift. Full is not ready. Ready is whether you can fence an edge after dinner without napping into a moon event. Chef Aurelio, margin: We do not eat alone if we can help it. Your campfire is a door. Leave it open. We will arrive with bowls and opinions about open flame. Water belongs beside heat."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Buckets. Ice melt. Rain in cauldrons. Later pumps exist for crews who live long enough to argue about pipes. Early crews argue about not dying thirsty. Win that argument first. Fence the water shelf the way you fence any rim. The void keeps what you drop, including the bucket you meant to fill again at dawn. Hunger is weather."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The pantry is a climate treaty written in charcoal and salt."
+    }
+  ]
+}

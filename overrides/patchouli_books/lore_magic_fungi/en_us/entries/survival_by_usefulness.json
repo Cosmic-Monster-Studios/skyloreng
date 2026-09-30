@@ -1,0 +1,23 @@
+{
+  "name": "Survival by Usefulness",
+  "icon": "minecraft:brown_mushroom",
+  "category": "patchouli:lore_magic_fungi",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "On Atmos, useless pretty things still exist, but the fungi that last are the ones that feed, light, heal, or bind a crowd. I catalogue usefulness the way a farmer catalogues weather: with respect and suspicion. Usefulness is a harsh curator. Pretty fungi that poison guests do not get choir hymns. Caps that feed, light, bind, or heal get specimen cards and dinner invitations."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Enoki themselves are the long experiment: mycelium that chose cooperation and then chose magic because magic could stay plural while machines kept asking for a single operator and a deadline. Temple shelves and mine shelves both restock specimens. Do not assume rarity equals safety. Assume gloves."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Loot rules mean every stranded soul gets their own chest; do not fight a villager over what is already yours in another tense. Suspicion is a scientific instrument. Respect without suspicion is how cadets lick glowing things and write theology with their tongues. Suspicion without respect is how miners burn useful shelves. Hold both. Label both. Wash both."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Suspicion and respect are twin instruments. Calibrate both before you taste."
+    }
+  ]
+}

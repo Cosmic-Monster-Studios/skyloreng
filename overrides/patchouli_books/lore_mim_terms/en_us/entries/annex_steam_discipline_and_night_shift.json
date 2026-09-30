@@ -1,0 +1,27 @@
+{
+  "name": "Annex - Steam Discipline and Night Shift",
+  "icon": "minecraft:bucket",
+  "category": "patchouli:lore_mim_terms",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Operators who pass the bronze boiler and then treat water as a village rumour will fail the electric gate with perfect confidence. Keep a bronze water pump in the plan once steam age unlocks it. Ice and rain buckets remain legal. Pumps are how foundries stop stealing cauldrons from Claimant B."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Steam discipline means hatches that face pipes, pipes that face turbines, turbines that face copper cable, cable that faces the macerator you meant to feed. Diesel generators are not a moral failing; they are a schedule when the boiler is busy. Assemblers are not optional decoration once the assembly gate opens."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Feed them energy, items, and a recipe, then leave the island without abandoning the shift. Night shift on Atmos is not a clock. It is the decision to let machines work while you sleep in a bed you set, with torches in a ring, because nights get meaner and Local 88 is tired of unpaid overtime jokes that stop being jokes. Meta Industries did not build the farm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Meta Industries built the implant that still reports to drones that cannot arrive. The floor is how you refuse to wait for a parcel that will not come. If this annex contradicts Marketing, trust the hatch. If this annex contradicts Noven's smile, trust the cable label. If this annex contradicts your childhood high score, trust the forge hammer. Initial here."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Or hammer first and initial never. The millimeters continue either way."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Litany for Stranded Students",
+  "icon": "minecraft:writable_book",
+  "category": "patchouli:lore_violet_catechism",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Say: the Earth Spirit is the Dragon. Say: power near End stone is inheritance, not fashion. Say: eyes of ender are appointments. Say: inscription table, cauldron, scroll forge - in that grammar. Say: iron spellbook before vanity metals. Say: walk in the light of the Earth Spirit. If this booklet washes onto an island with no chapel, build a small one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Place End stone where your knees can find it. Keep ink wet. Keep John alive in your manners even if he is three islands away flinching at a bell. We copy human names with flourishes because holiness should sound like history wearing jewelry. We barter because coin is a rumor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We teach because Atmos returns the dead and someone must teach the returned how to cast without making the same hole in the sky twice. Go gently. Cast precisely. Walk in the light of the Earth Spirit."
+    }
+  ]
+}

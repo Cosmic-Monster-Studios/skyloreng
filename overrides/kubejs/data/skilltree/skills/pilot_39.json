@@ -1,0 +1,36 @@
+{
+  "id": "skylore:pilot_39",
+  "title": "Bank Angle",
+  "positionX": 1064,
+  "positionY": -754,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/aim.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.04,
+      "operation": 1,
+      "id": "skilltree:skylore/pilot_39/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "amount": 0.25,
+      "operation": 0,
+      "id": "skilltree:skylore/pilot_39/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:pilot_38",
+    "skylore:pilot_25"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

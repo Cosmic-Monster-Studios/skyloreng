@@ -1,0 +1,27 @@
+{
+  "name": "Soot Script",
+  "icon": "minecraft:quartz",
+  "category": "patchouli:lore_pyrrhim_tablets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Soot on quartz. That is the archive. I brush lightly. I do not wash. Water is a vandal in this library. The strokes lean like cooling fractures. A full tablet can hold a century of understatement and still have room for a quartermaster's complaint about ash measures. Sample translation, tablet twelve, east vault: \"The Guest arrived as warmth in the soil."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We did not invite a face. We invited a comfort. Comfort thickened. Our hands slowed. The world became comfortable, but not for us.\" I have read that last clause aloud to three Academy committees. Two asked for a diagram. One asked if the Guest was a metaphor. The Guest is not a metaphor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Metaphors do not raise the ambient temperature of a planet until a people counts fewer cold rings than their grandparents did. Metaphors do not empty kiln-halls while leaving the bricks neat. Script notes for students who will ignore them: vertical stacks mark solemn vows. Horizontal runs mark inventories. Crossed strokes mark a cooling-ring that failed to finish."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Failed rings appear more often in late tablets. That is not poetry. That is a trend line drawn in ash by hands that knew ash better than ink. If your copyist \"corrects\" crossed strokes into neat lines, fire the copyist. Neatness is a kind of amnesia. If you find a slate, wrap it. Do not display it over a lava fall for drama. Drama is cheap. Quartz is not."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Neither is the hour you spend not falling in."
+    }
+  ]
+}

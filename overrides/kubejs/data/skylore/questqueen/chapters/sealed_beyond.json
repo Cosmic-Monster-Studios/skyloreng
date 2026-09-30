@@ -1,0 +1,204 @@
+{
+  "id": "skylore:sealed_beyond",
+  "title": "Sealed Beyond",
+  "order": 403,
+  "icon": {
+    "item": "minecraft:nether_star"
+  },
+  "theme": "nether_scar",
+  "locked_style": "outline",
+  "grid_width": 5,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "defeat_netherite_monstrosity",
+      "title": "Defeat the Wither",
+      "description": "Defeat the Wither in the Nether and take a Nether Star. This sealed-beyond scar fight replaces the removed Cataclysm Netherite Monstrosity encounter.",
+      "icon": {
+        "item": "minecraft:nether_star"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:nether_star",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "stage",
+          "stage": "sealed_beyond_slayer"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "hidden_until": {
+        "type": "quest_complete",
+        "id": "skylore:ignis_ascent/unlock_gate_tier_1_rocket"
+      }
+    },
+    {
+      "id": "defeat_ignis_cataclysm_boss",
+      "title": "Claim Netherite Prestige",
+      "description": "Forge or obtain a Netherite Ingot after clearing a Nether fortress. Replaces the removed Cataclysm Ignis boss step (not the Ad Astra Ignis world).",
+      "icon": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:netherite_ingot",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:netherite_ingot",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "id": "defeat_harbinger_optional",
+      "title": "Defeat Harbinger (Optional)",
+      "description": "Slay the Harbinger if you want its loot. This fight is optional and is not required for the Crossroads.",
+      "icon": {
+        "glyph": "key"
+      },
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 1800
+        }
+      ]
+    },
+    {
+      "id": "defeat_the_leviathan",
+      "title": "Claim the Ocean Monument",
+      "description": "Conquer an Ocean Monument and take a Heart of the Sea. Replaces the removed Cataclysm Leviathan encounter under the islands.",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:heart_of_the_sea",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ]
+    },
+    {
+      "id": "defeat_the_earth_spirit",
+      "title": "Defeat the Earth Spirit",
+ "description": "Defeat the Ender Dragon - the Earth Spirit - and take the Dragon Egg. That fight opens the Crossroads, where you choose what to do with the parasite and this world.",
+      "icon": {
+        "item": "minecraft:dragon_egg"
+      },
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:dragon_egg",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:dragon_head",
+          "count": 1
+        },
+        {
+          "type": "stage",
+          "stage": "cosmic_crossroads"
+        },
+        {
+          "type": "xp",
+          "amount": 5000
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "defeat_netherite_monstrosity",
+      "to": "defeat_ignis_cataclysm_boss",
+      "gate": "and"
+    },
+    {
+      "from": "defeat_ignis_cataclysm_boss",
+      "to": "defeat_harbinger_optional",
+      "gate": "and"
+    },
+    {
+      "from": "defeat_netherite_monstrosity",
+      "to": "defeat_the_leviathan",
+      "gate": "and"
+    },
+    {
+      "from": "defeat_ignis_cataclysm_boss",
+      "to": "defeat_the_leviathan",
+      "gate": "and"
+    },
+    {
+      "from": "defeat_the_leviathan",
+      "to": "defeat_the_earth_spirit",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_v",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "automaton_network"
+      }
+    ]
+  }
+}

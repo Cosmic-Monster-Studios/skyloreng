@@ -1,0 +1,19 @@
+{
+  "name": "Water Wheel and Goggles",
+  "icon": "minecraft:water_bucket",
+  "category": "patchouli:lore_create_primer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Drop a water wheel into flowing water. That is the whole argument, honestly, and Noven's engineering chapter spends the rest of its pages denying that simplicity while proving it. Wear the goggles. Green stress units mean you have power. Sulking colours mean the flow is wrong, the wheel is dry, or you are staring at a pond that refuses to commit to motion."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A large water wheel is four times the wood and considerably more smug about torque. Torque is the difference between a factory and a decoration. Small wheels for shallow excuses and early camps. Large wheels when you mean to run a press without begging the crank for overtime Local 88 would recognise. Ice melts into water if you apply torch patience."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Rain fills cauldrons left under broken eaves. Iron buckets move water to where a wheel can argue with it. Village councils will dispute rights; flowing water still turns shafts whether Claimant A or B wins the minutes. Do not wait for a natural cascade if you can build a short, rude one with blocks and a bucket. Atmos rewards rudeness that obeys physics."
+    }
+  ]
+}

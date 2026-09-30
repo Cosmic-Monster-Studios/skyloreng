@@ -1,0 +1,6 @@
+[items]
+locked = [
+	"skydock:dreadnought_dock_controller",
+	"skydock:engine_aether"
+]
+always_unlocked = []

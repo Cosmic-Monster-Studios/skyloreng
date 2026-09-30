@@ -1,0 +1,14 @@
+{
+  "type": "origins:multiple",
+  "sated": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:feed",
+      "food": 1,
+      "saturation": 1
+    }
+  },
+  "name": "No Mouth, Still a Joke About Lunch",
+  "description": "Hunger was a hobby you tried. You put it back. You do not starve. Charge is the real meal, and Atmos keeps forgetting to install outlets."
+}

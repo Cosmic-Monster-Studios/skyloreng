@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Hardened Bits"
+  },
+  "description": {
+    "text": "The edge stays on. permanent Haste I."
+  },
+  "item_icon": "create:andesite_alloy",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:effect",
+      "effect": "minecraft:haste",
+      "duration": -1,
+      "amplifier": 0
+    }
+  ],
+  "reward_description": {
+    "text": "permanent Haste I"
+  },
+  "weight": 100
+}

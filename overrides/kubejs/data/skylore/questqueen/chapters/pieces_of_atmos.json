@@ -1,0 +1,155 @@
+{
+  "id": "skylore:pieces_of_atmos",
+  "title": "Survey the Islands",
+  "order": 9,
+  "icon": {
+    "item": "minecraft:writable_book"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 3,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "note_the_island_layout",
+      "title": "Note the Island Layout",
+ "description": "Walk the nearby islands and write down what does not match - jungle against ice, villages older than your crash. The layout is the first clue that Atmos is assembled, not grown.",
+      "icon": {
+        "item": "minecraft:writable_book"
+      },
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "find_a_field_guide",
+      "title": "Find a Field Guide",
+      "description": "Find a guidebook and read it. The Academy primer was wet; this one is dry field notes on Atmos.",
+      "icon": {
+        "item": "patchouli:guide_book"
+      },
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "patchouli:guide_book",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "find_a_village_bell",
+      "title": "Find a Village Bell",
+      "description": "Find a village and take a bell. The villagers were here long before the crash.",
+      "icon": {
+        "item": "minecraft:bell"
+      },
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:bell",
+          "count": 1
+        }
+      ],
+      "rewards": []
+    },
+    {
+      "id": "find_an_eye_of_ender",
+      "title": "Find an Eye of Ender",
+ "description": "Find an eye of ender. The End is tied to the Earth Spirit - you will need this later.",
+      "icon": {
+        "item": "minecraft:ender_eye"
+      },
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:ender_eye",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "atmos_truth"
+        }
+      ]
+    },
+    {
+      "id": "one_more_island",
+      "title": "One More Island",
+ "description": "You charted four things and signed the survey - and then the tide pulled back and left a fifth: a scrap of shore that was not on any map you wrote. It has a chest on it. It was not there yesterday.",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      },
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "hidden_until": {
+        "type": "chapter_complete",
+        "id": "skylore:pieces_of_atmos"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:heart_of_the_sea",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "note_the_island_layout",
+      "to": "find_a_field_guide",
+      "gate": "and"
+    },
+    {
+      "from": "note_the_island_layout",
+      "to": "find_a_village_bell",
+      "gate": "and"
+    },
+    {
+      "from": "note_the_island_layout",
+      "to": "find_an_eye_of_ender",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "camp_established"
+      }
+    ]
+  }
+}

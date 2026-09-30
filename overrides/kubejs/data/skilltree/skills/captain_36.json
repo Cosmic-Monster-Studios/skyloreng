@@ -1,0 +1,35 @@
+{
+  "id": "skylore:captain_36",
+  "title": "Captain's Mast",
+  "positionX": 940,
+  "positionY": 180,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/oak_sign.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.75,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_36/0"
+    },
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/captain_36/1"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:captain_17"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

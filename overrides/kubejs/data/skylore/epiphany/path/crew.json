@@ -1,0 +1,10 @@
+{
+  "name": {
+    "text": "Profession Skills"
+  },
+  "description": {
+    "text": "Epiphanies from the profession trees."
+  },
+  "item_icon": "minecraft:experience_bottle",
+  "weight": 100
+}

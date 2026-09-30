@@ -1,0 +1,19 @@
+{
+  "name": "Fusion Shrine",
+  "icon": "minecraft:basalt",
+  "category": "patchouli:lore_chromatic_field_notes",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pedestal crafts are primer. Fusion is the midterm. Build the shrine the notebook diagrams on the floor. Basalt fusion shrine is the workhorse. Calcite is the dressed-up cousin with more quartz and better views. Same function. Different vanity. Vanity is allowed if the diagram still matches."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Viridis walked the ring and said, \"Build indigo vaults; rest orange yellow gardens.\" I heard structure. I heard rest. Fusion changes what you are made of if you let the notebook finish its sentence. Do not rush the sentence. Rushing is how missionaries used to baptize islands that were not asking. Bucket liquid crystal when the work calls for reagent instead of decoration."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cinderhearth heat is not campfire heat. Crystal apothecary work comes after fusion, not before, no matter how pretty the gems look in a hurry. Pretty is a trap with good lighting."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "The Arcane Anvil",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "patchouli:lore_arcanus_history",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ordinary anvils will not upgrade this genealogy of gear. Craft an arcane anvil to raise scroll tier and fuse what the Church considers fusible. John will nod. John will flinch. Both are compliments. Do not haul your first copper book to the arcane anvil expecting netherite manners. Climb. Copper teaches. Iron proves. Gold negotiates. Diamond arsenals."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Netherite ends the argument about whether you are serious. The anvil is a gate, not a personality. Still, name it if naming helps you respect it. Beryl name everything with flourishes; an anvil can survive a flourish."
+    }
+  ]
+}

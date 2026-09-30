@@ -1,0 +1,31 @@
+{
+  "id": "skylore:doctor_4",
+  "title": "Field Dress",
+  "positionX": 0,
+  "positionY": 220,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/block/white_wool.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 1,
+      "operation": 0,
+      "id": "skilltree:skylore/doctor_4/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:doctor_2",
+    "skylore:doctor_6",
+    "skylore:doctor_7",
+    "skylore:doctor_16"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

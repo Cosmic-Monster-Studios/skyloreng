@@ -1,0 +1,36 @@
+{
+  "id": "skylore:geologist_36",
+  "title": "Lode Mark",
+  "positionX": 205,
+  "positionY": -420,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "minecraft:textures/item/diamond.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.45,
+      "operation": 0,
+      "id": "skilltree:skylore/geologist_36/0"
+    },
+    {
+      "type": "skilltree:loot_duplication",
+      "chance": 0.03,
+      "multiplier": 1.0,
+      "loot_type": "chests"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:geologist_35",
+    "skylore:geologist_37",
+    "skylore:geologist_33"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

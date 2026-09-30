@@ -1,0 +1,25 @@
+[schema]
+version = 4
+
+[stage]
+id = "doctor_adrenaline_injector"
+display_name = "Doctor: Adrenaline Injector"
+description = "Profession craft license from the Doctor tree."
+icon = "marbledsfirstaid:adrenaline_syringe"
+dependencies = []
+dependency_mode = "all"
+dependency_count = 1
+category = "Profession"
+color = "#e8b86d"
+slot_group = ""
+slot_limit = 0
+slot_policy = "deny"
+duration = ""
+hidden = false
+scope = "team"
+tags = ["skylore", "profession"]
+
+[display]
+frame = "task"
+reveal = "always"
+background = "minecraft:textures/gui/advancements/backgrounds/stone.png"

@@ -1,0 +1,29 @@
+{
+  "id": "skylore:engineer_6",
+  "title": "Gear Mesh",
+  "positionX": 0,
+  "positionY": 120,
+  "buttonSize": 16,
+  "backgroundTexture": "skilltree:textures/icons/background/lesser.png",
+  "iconTexture": "skilltree:textures/icons/themes/clock.png",
+  "borderTexture": "skilltree:textures/tooltip/lesser.png",
+  "isStartingPoint": false,
+  "isAlwaysStartingPoint": false,
+  "tags": [],
+  "bonuses": [
+    {
+      "type": "skilltree:attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.1,
+      "operation": 0,
+      "id": "skilltree:skylore/engineer_6/0"
+    }
+  ],
+  "requirements": [],
+  "directConnections": [
+    "skylore:engineer_5",
+    "skylore:engineer_7"
+  ],
+  "longConnections": [],
+  "oneWayConnections": []
+}

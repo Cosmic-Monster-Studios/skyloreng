@@ -1,0 +1,22 @@
+{
+  "name": {
+    "text": "Grease Fire"
+  },
+  "description": {
+    "text": "Controlled. Mostly. -25% burn time."
+  },
+  "item_icon": "minecraft:blaze_powder",
+  "cost": 1,
+  "reward": [
+    {
+      "type": "epiphany:attribute",
+      "attribute": "minecraft:generic.burning_time",
+      "amount": -0.25,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "reward_description": {
+    "text": "-25% burn time"
+  },
+  "weight": 100
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Soup as Contract",
+  "icon": "farmersdelight:vegetable_soup",
+  "category": "patchouli:lore_shared_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vegetable soup is a social contract. You put roots and time in a pot. You hand a bowl to the person who fenced the edge while you chopped. They hand back a story. That is payment. Coin culture can wait on other worlds. Meta Industries can keep their millimetre tracking and their drones that never find Atmos. Cooking pot on the stove. Water. Ingredients. Bowl when ready."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Skillet for the eggs that teach attention. Flint knife and cutting board before either, because prep is respect. Soup as contract means Safety Officer Teel's forms get crumbs until he remembers he has a mouth. It means Cadet Solace's charcoal apology counts as a dish if he sits and speaks day numbers without hiding the unravelling. Contracts can be delicious."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "That is our jurisprudence. We say we because the spores that fought only for themselves died, and the cooperative ones fused. The kitchen is that sentence with salt. Salt and pepper before tools. Archivist Reed keeps the pamphlet. We steal the sentence nightly because thieves who cook are called chefs. Teel once tried to file soup as an unauthorised morale intervention."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "We stamped his form with gravy. He returned the next week with a clean form and a dirty bowl. That is conversion the Enoki way: no sermons, only seconds. Gravy on paperwork is an Enoki filing system. Teel still returns. That is data."
+    }
+  ]
+}

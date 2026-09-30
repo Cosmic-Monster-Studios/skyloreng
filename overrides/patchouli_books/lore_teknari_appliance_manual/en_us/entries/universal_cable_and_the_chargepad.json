@@ -1,0 +1,19 @@
+{
+  "name": "Universal Cable and the Chargepad",
+  "icon": "mekanism:basic_universal_cable",
+  "category": "patchouli:lore_teknari_appliance_manual",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Run basic universal cable from generator to machine like a handshake that never ends. Use a configurator to set input and output sides. Mis-sided cable is how competent people invent superstition. Upgrade to advanced cable with infused alloy when the joules get ambitious. Bottlenecks are rude. Rudeness is avoidable."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The chargepad is hospitality: stand on it and let your suit, tools, and batteries drink. Place it where you enter the shop so every homecoming is also a top-up. Guests will think you are kind. You are kind. You are also preventing mid-shift failures that look like drama. Gretchen Voss wants you to label runs. Gretchen Voss is correct. Noven wants you to ship."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Noven is also correct on alternate Tuesdays. This manual supports both religions."
+    }
+  ]
+}

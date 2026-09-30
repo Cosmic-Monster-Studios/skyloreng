@@ -1,0 +1,23 @@
+{
+  "name": "The Gamer Axe and the Laser",
+  "icon": "minecraft:iron_axe",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The Gamer Axe was not a joke that escaped the lab. It was a product thesis: make an axe cool enough that people want to own it before they need it. Sales still uses that line. Dale Cromwell Jr. can recite it while smearing a receipt stamp. The axe led to the laser."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The laser led to a tan, because Noven tested outdoor ranging gear on Main Asset beaches and refused to do so under a canopy like a person concerned with skin. Public Relations photographs from that era show chrome, cyan, and a young executive who already looked impatient with anyone slower than a quarterly report."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "From the laser came modular armor: plates that could be swapped, upgraded, and billed as lifestyle. From modular armor came implants, because flesh is a warranty problem and chrome is a subscription. From implants came longevity as a consumer good. From longevity came a culture that chrome up so it can enjoy its possessions longer. Teknari did not invent wanting things."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Teknari invented wanting things with better connectors. If you find a chromed axe in a crate on some colder rock, understand you are holding a museum label that still cuts wood."
+    }
+  ]
+}

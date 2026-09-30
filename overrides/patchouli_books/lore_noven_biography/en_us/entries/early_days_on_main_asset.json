@@ -1,0 +1,27 @@
+{
+  "name": "Early Days on Main Asset",
+  "icon": "minecraft:sunflower",
+  "category": "patchouli:lore_noven_biography",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Noven the Third was born on Main Asset in the early days of the Teknari species, which is a sentence Public Relations is allowed to print because Legal prefers vagueness to dates that can be audited. The beaches were already intentional."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The tan was optional then and became mandatory later for anyone who wanted to look like they belonged at a Catalina mixer without explaining their foundry hours. He founded the corporation at ten. Not a club. Not a lemonade stand with chrome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A corporation with letterhead, cyan seals, and a mission statement that already contained the phrase $(italic)for the Good of all Teknari$() before there were enough Teknari to make the plural feel crowded. Adults signed what he put in front of them because the prototypes worked and because arguing with a ten-year-old who ships product on schedule is a losing hobby."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "By twenty he had finished everything on the first checklist: tools cool enough to exist, energy dense enough to brag about, armor modular enough to upsell, and a personal brand loud enough that the species eventually named itself after the company instead of the other way around. Most people spend a lifetime becoming a footnote. Noven spent a childhood becoming the header."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Public Relations does not claim this was wholesome. Public Relations claims it was effective."
+    }
+  ]
+}
