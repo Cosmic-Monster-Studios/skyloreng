@@ -97,18 +97,6 @@ function detectOrigin(player) {
 	return originFromApi(player) || originFromNbt(player)
 }
 
-function giveStarterBook(player) {
-	if (player.persistentData.skylorePrimer) return
-	player.persistentData.skylorePrimer = 1
-	try {
-		player.give(Item.of('patchouli:guide_book', { 'patchouli:book': 'skylore:academy_primer' }))
-	} catch (e) {
-		try {
-			player.give(Item.of('patchouli:guide_book', '{patchouli:book:"skylore:academy_primer"}'))
-		} catch (e2) {}
-	}
-}
-
 function syncSpecies(player, announce) {
 	const originId = detectOrigin(player)
 	if (!originId || !ORIGIN_SYNC[originId] || !player.stages) return originId
@@ -153,7 +141,6 @@ PlayerEvents.loggedIn(event => {
 		player.stages.add('survivor_tier_1')
 	}
 	syncSpecies(player, true)
-	giveStarterBook(player)
 })
 
 PlayerEvents.tick(event => {
