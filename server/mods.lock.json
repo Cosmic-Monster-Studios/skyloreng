@@ -1,0 +1,1454 @@
+{
+  "60089": {
+    "fileID": 5637846,
+    "fileName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+    "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+    "url": "https://edge.forgecdn.net/files/5637/846/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+  },
+  "64760": {
+    "fileID": 8336498,
+    "fileName": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+    "sha1": "8760079e80039f982f1a92d3ee9d60a2bcab3251",
+    "url": "https://edge.forgecdn.net/files/8336/498/%5b1.21.1%5d%20SecurityCraft%20v1.10.2.1.jar"
+  },
+  "220318": {
+    "fileID": 8288121,
+    "fileName": "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+    "sha1": "",
+    "url": ""
+  },
+  "223794": {
+    "fileID": 8992605,
+    "fileName": "appliedenergistics2-19.2.18.jar",
+    "sha1": "bcd04bc7f181b2ffa314625f284c8eca6fee7fe4",
+    "url": "https://edge.forgecdn.net/files/8992/605/appliedenergistics2-19.2.18.jar"
+  },
+  "228525": {
+    "fileID": 7606240,
+    "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+    "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+    "url": "https://edge.forgecdn.net/files/7606/240/bookshelf-neoforge-1.21.1-21.1.81.jar"
+  },
+  "231484": {
+    "fileID": 8404453,
+    "fileName": "cookingforblockheads-neoforge-1.21.1-21.1.24.jar",
+    "sha1": "ddc2b4d7b2d5cc48283c251d39aa03897318be7f",
+    "url": "https://edge.forgecdn.net/files/8404/453/cookingforblockheads-neoforge-1.21.1-21.1.24.jar"
+  },
+  "233019": {
+    "fileID": 5426792,
+    "fileName": "AI-Improvements-1.21-0.5.3.jar",
+    "sha1": "b4a8e11384454bcc341043b251db7fb5afdfdf45",
+    "url": "https://edge.forgecdn.net/files/5426/792/AI-Improvements-1.21-0.5.3.jar"
+  },
+  "233071": {
+    "fileID": 8697050,
+    "fileName": "craftingtweaks-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "b6252039445978a742f439fc398f2a198b86bd4e",
+    "url": "https://edge.forgecdn.net/files/8697/50/craftingtweaks-neoforge-1.21.1-21.1.11.jar"
+  },
+  "235577": {
+    "fileID": 8163135,
+    "fileName": "trashslot-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "",
+    "url": ""
+  },
+  "237749": {
+    "fileID": 7796187,
+    "fileName": "coroutil-neoforge-1.21.0-1.3.9.jar",
+    "sha1": "0f5a6309ce8394721b97740e6f3e45665f13b8de",
+    "url": "https://edge.forgecdn.net/files/7796/187/coroutil-neoforge-1.21.0-1.3.9.jar"
+  },
+  "238050": {
+    "fileID": 7891267,
+    "fileName": "RopeBridge-1.21.1-4.0.4.jar",
+    "sha1": "fdb61468f2b49b1f70fe8195c7bbc702046fe58c",
+    "url": "https://edge.forgecdn.net/files/7891/267/RopeBridge-1.21.1-4.0.4.jar"
+  },
+  "238086": {
+    "fileID": 8843626,
+    "fileName": "kubejs-neoforge-2101.7.2-build.377.jar",
+    "sha1": "150c5d6efc09b969ac350ea205128dff832e0850",
+    "url": "https://edge.forgecdn.net/files/8843/626/kubejs-neoforge-2101.7.2-build.377.jar"
+  },
+  "240630": {
+    "fileID": 6506298,
+    "fileName": "JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar",
+    "sha1": "e739d69b2de31ca8c0cb4691ab08e823f153bc44",
+    "url": "https://edge.forgecdn.net/files/6506/298/JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar"
+  },
+  "242818": {
+    "fileID": 8491811,
+    "fileName": "CodeChickenLib-1.21.1-4.6.1.529.jar",
+    "sha1": "354d850ca72568b88d67e3c903efced7e62dc90f",
+    "url": "https://edge.forgecdn.net/files/8491/811/CodeChickenLib-1.21.1-4.6.1.529.jar"
+  },
+  "243076": {
+    "fileID": 8211701,
+    "fileName": "refinedstorage-neoforge-2.0.9.jar",
+    "sha1": "bf05b983968e75b5466a270c68d1fdc7ba2a5e77",
+    "url": "https://edge.forgecdn.net/files/8211/701/refinedstorage-neoforge-2.0.9.jar"
+  },
+  "244844": {
+    "fileID": 8980655,
+    "fileName": "ForgeEndertech-1.21.1-12.1.4.0-NeoForge-build.1161.jar",
+    "sha1": "57552932d2b40961fe80eeca4937b917fe166ceb",
+    "url": "https://edge.forgecdn.net/files/8980/655/ForgeEndertech-1.21.1-12.1.4.0-NeoForge-build.1161.jar"
+  },
+  "244849": {
+    "fileID": 8032495,
+    "fileName": "AdHooks-1.21.1-11.1.1.1-NeoForge-build.0821.jar",
+    "sha1": "2b18833a3a2961210bd09ea8ced9486c43b88e42",
+    "url": "https://edge.forgecdn.net/files/8032/495/AdHooks-1.21.1-11.1.1.1-NeoForge-build.0821.jar"
+  },
+  "245174": {
+    "fileID": 6159037,
+    "fileName": "EnderStorage-1.21.1-2.13.0.191.jar",
+    "sha1": "5b5fc717242a9eb2d8b4a5e57ea1a38446722864",
+    "url": "https://edge.forgecdn.net/files/6159/37/EnderStorage-1.21.1-2.13.0.191.jar"
+  },
+  "245755": {
+    "fileID": 8969751,
+    "fileName": "waystones-neoforge-1.21.1-21.1.46.jar",
+    "sha1": "75718161662d9ec957ba22e10e497788ec1687ba",
+    "url": "https://edge.forgecdn.net/files/8969/751/waystones-neoforge-1.21.1-21.1.46.jar"
+  },
+  "248787": {
+    "fileID": 7854442,
+    "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar",
+    "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+    "url": "https://edge.forgecdn.net/files/7854/442/appleskin-neoforge-mc1.21-3.0.9.jar"
+  },
+  "250294": {
+    "fileID": 8478801,
+    "fileName": "modular-routers-13.2.7+mc1.21.1.jar",
+    "sha1": "386fcae227b6d7963ba11e9808be4bc0910079da",
+    "url": "https://edge.forgecdn.net/files/8478/801/modular-routers-13.2.7%2bmc1.21.1.jar"
+  },
+  "250398": {
+    "fileID": 6368976,
+    "fileName": "Controlling-neoforge-1.21.1-19.0.5.jar",
+    "sha1": "8a34424fc1428778be2fdbfa4da67b21b70bcbfe",
+    "url": "https://edge.forgecdn.net/files/6368/976/Controlling-neoforge-1.21.1-19.0.5.jar"
+  },
+  "250419": {
+    "fileID": 8693034,
+    "fileName": "enchdesc-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "4d453df785ac21e0e7389cba949f4fa460c3e267",
+    "url": "https://edge.forgecdn.net/files/8693/34/enchdesc-neoforge-1.21.1-21.1.11.jar"
+  },
+  "250498": {
+    "fileID": 7760267,
+    "fileName": "mowziesmobs-1.21.1-1.8.2.jar",
+    "sha1": "d64475cd77444b056ece6472c79d40293dc63c6c",
+    "url": "https://edge.forgecdn.net/files/7760/267/mowziesmobs-1.21.1-1.8.2.jar"
+  },
+  "250577": {
+    "fileID": 7773841,
+    "fileName": "AkashicTome-1.8-30.jar",
+    "sha1": "6493e575f295e18fac1f7c5399c05c53caa1f7ce",
+    "url": "https://edge.forgecdn.net/files/7773/841/AkashicTome-1.8-30.jar"
+  },
+  "252848": {
+    "fileID": 7892954,
+    "fileName": "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+    "sha1": "e19721873bebc4dbc1674bb101af39d0ea406b95",
+    "url": "https://edge.forgecdn.net/files/7892/954/NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+  },
+  "256717": {
+    "fileID": 5623731,
+    "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+    "url": "https://edge.forgecdn.net/files/5623/731/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+  },
+  "257356": {
+    "fileID": 8790499,
+    "fileName": "incontrol-1.21-10.3.0.jar",
+    "sha1": "eb89f724834b393e9a76c404df642d930e50eb19",
+    "url": "https://edge.forgecdn.net/files/8790/499/incontrol-1.21-10.3.0.jar"
+  },
+  "266784": {
+    "fileID": 8719707,
+    "fileName": "scannable-MC1.21.1-neoforge-1.8.0+d42c576.jar",
+    "sha1": "e649030e1b5856c286243f2c42a1e06e9c03f880",
+    "url": "https://edge.forgecdn.net/files/8719/707/scannable-MC1.21.1-neoforge-1.8.0%2bd42c576.jar"
+  },
+  "268560": {
+    "fileID": 7904058,
+    "fileName": "Mekanism-1.21.1-10.7.19.85.jar",
+    "sha1": "b78945c40cfe7640408f3fd1e44da385a8c8b805",
+    "url": "https://edge.forgecdn.net/files/7904/58/Mekanism-1.21.1-10.7.19.85.jar"
+  },
+  "268566": {
+    "fileID": 7904061,
+    "fileName": "MekanismGenerators-1.21.1-10.7.19.85.jar",
+    "sha1": "44c4d8006597580ff7e4101b5a22f7b426cdcaf6",
+    "url": "https://edge.forgecdn.net/files/7904/61/MekanismGenerators-1.21.1-10.7.19.85.jar"
+  },
+  "268567": {
+    "fileID": 7904062,
+    "fileName": "MekanismTools-1.21.1-10.7.19.85.jar",
+    "sha1": "4433b3eec0a5a0bf415d873e710a1cecea5850bc",
+    "url": "https://edge.forgecdn.net/files/7904/62/MekanismTools-1.21.1-10.7.19.85.jar"
+  },
+  "272515": {
+    "fileID": 5850587,
+    "fileName": "BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar",
+    "sha1": "870521cfaa1a4cb6c830e2409e8b9e4cf179aff2",
+    "url": "https://edge.forgecdn.net/files/5850/587/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar"
+  },
+  "277616": {
+    "fileID": 7374098,
+    "fileName": "solcarrot-1.21.1-1.16.6.jar",
+    "sha1": "32e9bbe18ae1f2f7f672ce08af51ec1928599182",
+    "url": "https://edge.forgecdn.net/files/7374/98/solcarrot-1.21.1-1.16.6.jar"
+  },
+  "280510": {
+    "fileID": 7115922,
+    "fileName": "attributefix-neoforge-1.21.1-21.1.3.jar",
+    "sha1": "7aae849f6d2a6cb1368227407ea5deb552e100ba",
+    "url": "https://edge.forgecdn.net/files/7115/922/attributefix-neoforge-1.21.1-21.1.3.jar"
+  },
+  "289240": {
+    "fileID": 7795089,
+    "fileName": "Paraglider-neoforge-21.1.5.jar",
+    "sha1": "39043f24e897fade07a138bb8d60bfe08d8103b1",
+    "url": "https://edge.forgecdn.net/files/7795/89/Paraglider-neoforge-21.1.5.jar"
+  },
+  "297038": {
+    "fileID": 7704907,
+    "fileName": "CraftPresence-2.7.1+1.21.1-neoforge.jar",
+    "sha1": "a0629a26ec41099fad1c0f6143d15b5b2c4f3ab2",
+    "url": "https://edge.forgecdn.net/files/7704/907/CraftPresence-2.7.1%2b1.21.1-neoforge.jar"
+  },
+  "298187": {
+    "fileID": 6850515,
+    "fileName": "buildinggadgets2-1.3.9.jar",
+    "sha1": "666a155981e3cd231f67809b9e2a0238377bbbfc",
+    "url": "https://edge.forgecdn.net/files/6850/515/buildinggadgets2-1.3.9.jar"
+  },
+  "306770": {
+    "fileID": 7730942,
+    "fileName": "Patchouli-1.21.1-93-NEOFORGE.jar",
+    "sha1": "5413bb9b8fc35ebe46b06b48bf9afafbd8471140",
+    "url": "https://edge.forgecdn.net/files/7730/942/Patchouli-1.21.1-93-NEOFORGE.jar"
+  },
+  "308989": {
+    "fileID": 5694215,
+    "fileName": "caelus-neoforge-7.0.1+1.21.1.jar",
+    "sha1": "e4c2e1af4e3082d68f7df75f7c8ce30116d71515",
+    "url": "https://edge.forgecdn.net/files/5694/215/caelus-neoforge-7.0.1%2b1.21.1.jar"
+  },
+  "309927": {
+    "fileID": 6529130,
+    "fileName": "curios-neoforge-9.5.1+1.21.1.jar",
+    "sha1": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4",
+    "url": "https://edge.forgecdn.net/files/6529/130/curios-neoforge-9.5.1%2b1.21.1.jar"
+  },
+  "312353": {
+    "fileID": 8791899,
+    "fileName": "artifacts-neoforge-13.2.5.jar",
+    "sha1": "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+    "url": "https://edge.forgecdn.net/files/8791/899/artifacts-neoforge-13.2.5.jar"
+  },
+  "314906": {
+    "fileID": 8791113,
+    "fileName": "ftb-chunks-neoforge-2101.1.22.jar",
+    "sha1": "a53f1bb7965c6954a348d4f321f03d3971ad503f",
+    "url": "https://edge.forgecdn.net/files/8791/113/ftb-chunks-neoforge-2101.1.22.jar"
+  },
+  "319596": {
+    "fileID": 5446174,
+    "fileName": "Pehkui-3.8.3+1.21-neoforge.jar",
+    "sha1": "4ae35b04b0fca7b170417a12d6da6a693281574b",
+    "url": "https://edge.forgecdn.net/files/5446/174/Pehkui-3.8.3%2b1.21-neoforge.jar"
+  },
+  "324717": {
+    "fileID": 8591319,
+    "fileName": "Jade-1.21.1-NeoForge-15.10.6.jar",
+    "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+    "url": "https://edge.forgecdn.net/files/8591/319/Jade-1.21.1-NeoForge-15.10.6.jar"
+  },
+  "326652": {
+    "fileID": 8889050,
+    "fileName": "cupboard-1.21.1-4.2.jar",
+    "sha1": "6c2d786a161f49470dad92b2edaefdac38a1e79b",
+    "url": "https://edge.forgecdn.net/files/8889/50/cupboard-1.21.1-4.2.jar"
+  },
+  "328085": {
+    "fileID": 7963363,
+    "fileName": "create-1.21.1-6.0.10.jar",
+    "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+    "url": "https://edge.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar"
+  },
+  "342584": {
+    "fileID": 9060865,
+    "fileName": "collective-1.21.1-8.42.jar",
+    "sha1": "b9db90bc675290ad490300b056d3f3f82425f2eb",
+    "url": "https://edge.forgecdn.net/files/9060/865/collective-1.21.1-8.42.jar"
+  },
+  "348521": {
+    "fileID": 5729127,
+    "fileName": "cloth-config-15.0.140-neoforge.jar",
+    "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+    "url": "https://edge.forgecdn.net/files/5729/127/cloth-config-15.0.140-neoforge.jar"
+  },
+  "351264": {
+    "fileID": 8335665,
+    "fileName": "kotlinforforge-5.12.0-all.jar",
+    "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
+    "url": "https://edge.forgecdn.net/files/8335/665/kotlinforforge-5.12.0-all.jar"
+  },
+  "353928": {
+    "fileID": 8243851,
+    "fileName": "botanypots-neoforge-1.21.1-21.1.44.jar",
+    "sha1": "fcb58dfa5f52819c85da40025fa50d0ddccbbb47",
+    "url": "https://edge.forgecdn.net/files/8243/851/botanypots-neoforge-1.21.1-21.1.44.jar"
+  },
+  "361276": {
+    "fileID": 8968561,
+    "fileName": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+    "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
+    "url": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar"
+  },
+  "361385": {
+    "fileID": 8064883,
+    "fileName": "pamhc2crops-NEOFORGE-1.21.1-1.0.9.jar",
+    "sha1": "2a735b24c61a0007fe98de6cc2dc5d5fff4915a2",
+    "url": "https://edge.forgecdn.net/files/8064/883/pamhc2crops-NEOFORGE-1.21.1-1.0.9.jar"
+  },
+  "362393": {
+    "fileID": 7119609,
+    "fileName": "atmospheric-1.21.1-7.0.1.jar",
+    "sha1": "522bbf4f8e0dcb1754c464e66ab301d8235ea315",
+    "url": "https://edge.forgecdn.net/files/7119/609/atmospheric-1.21.1-7.0.1.jar"
+  },
+  "363363": {
+    "fileID": 9039351,
+    "fileName": "ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
+    "sha1": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
+    "url": "https://edge.forgecdn.net/files/9039/351/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar"
+  },
+  "365460": {
+    "fileID": 7847533,
+    "fileName": "pamhc2trees-NEOFORGE-1.21.1-1.0.9.jar",
+    "sha1": "85d54e1d4d32f669d3f183945dc813360263ca91",
+    "url": "https://edge.forgecdn.net/files/7847/533/pamhc2trees-NEOFORGE-1.21.1-1.0.9.jar"
+  },
+  "372534": {
+    "fileID": 6919485,
+    "fileName": "pamhc2foodcore-NEOFORGE-1.21.1-1.0.4.jar",
+    "sha1": "dc2b5671914879d4731034668028f4d8cbcd775c",
+    "url": "https://edge.forgecdn.net/files/6919/485/pamhc2foodcore-NEOFORGE-1.21.1-1.0.4.jar"
+  },
+  "382216": {
+    "fileID": 8819375,
+    "fileName": "blueprint-1.21.1-8.2.0.jar",
+    "sha1": "b947d5faef872a3f4c856a814c994d70f2065666",
+    "url": "https://edge.forgecdn.net/files/8819/375/blueprint-1.21.1-8.2.0.jar"
+  },
+  "388172": {
+    "fileID": 8893490,
+    "fileName": "geckolib-neoforge-1.21.1-4.9.3.jar",
+    "sha1": "5cfe835472a5c5457ae9ac192d9d7b317454d5ac",
+    "url": "https://edge.forgecdn.net/files/8893/490/geckolib-neoforge-1.21.1-4.9.3.jar"
+  },
+  "394468": {
+    "fileID": 8756580,
+    "fileName": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+    "url": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13%2bmc1.21.1.jar"
+  },
+  "398521": {
+    "fileID": 8765184,
+    "fileName": "FarmersDelight-1.21.1-1.3.4.jar",
+    "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+    "url": "https://edge.forgecdn.net/files/8765/184/FarmersDelight-1.21.1-1.3.4.jar"
+  },
+  "401955": {
+    "fileID": 9052154,
+    "fileName": "ars_nouveau-1.21.1-5.13.3.jar",
+    "sha1": "541b3286d187deeb9a1297a509d0d3539d8af0f6",
+    "url": "https://edge.forgecdn.net/files/9052/154/ars_nouveau-1.21.1-5.13.3.jar"
+  },
+  "404465": {
+    "fileID": 9008089,
+    "fileName": "ftb-library-neoforge-2101.1.37.jar",
+    "sha1": "b6e503587afcd678ec257e4abdc6362ff18c2fef",
+    "url": "https://edge.forgecdn.net/files/9008/89/ftb-library-neoforge-2101.1.37.jar"
+  },
+  "404468": {
+    "fileID": 8724782,
+    "fileName": "ftb-teams-neoforge-2101.1.11.jar",
+    "sha1": "62b65f752d0326edd13244e58d5f2aec035da4e9",
+    "url": "https://edge.forgecdn.net/files/8724/782/ftb-teams-neoforge-2101.1.11.jar"
+  },
+  "405388": {
+    "fileID": 9039018,
+    "fileName": "Modern-Industrialization-2.5.9.jar",
+    "sha1": "e42ea7759b693f654c41a04ce72ca6178c8e7dbb",
+    "url": "https://edge.forgecdn.net/files/9039/18/Modern-Industrialization-2.5.9.jar"
+  },
+  "407206": {
+    "fileID": 8642154,
+    "fileName": "chat_heads-0.15.7-neoforge-1.21.jar",
+    "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
+    "url": "https://edge.forgecdn.net/files/8642/154/chat_heads-0.15.7-neoforge-1.21.jar"
+  },
+  "411357": {
+    "fileID": 8188485,
+    "fileName": "botanytrees-neoforge-1.21.1-21.1.7.jar",
+    "sha1": "9ed861d8a2405cfa75a9ef677f9d99eb5deed73f",
+    "url": "https://edge.forgecdn.net/files/8188/485/botanytrees-neoforge-1.21.1-21.1.7.jar"
+  },
+  "411857": {
+    "fileID": 6627162,
+    "fileName": "immortuoscalyx-neoforge-1.21.1-2.2.0.jar",
+    "sha1": "78d16bf1b4de11282639135bd210203c4154fbb5",
+    "url": "https://edge.forgecdn.net/files/6627/162/immortuoscalyx-neoforge-1.21.1-2.2.0.jar"
+  },
+  "412082": {
+    "fileID": 8852720,
+    "fileName": "supplementaries-1.21.1-3.9.9-neoforge.jar",
+    "sha1": "06ed05381a5653d90398dc6ebf3ad1154add6374",
+    "url": "https://edge.forgecdn.net/files/8852/720/supplementaries-1.21.1-3.9.9-neoforge.jar"
+  },
+  "415438": {
+    "fileID": 7958876,
+    "fileName": "croptopia-neoforge-1.21.1-4.2.4.jar",
+    "sha1": "2f03480a38c5d9113d22ae2012c69b165079c0e0",
+    "url": "https://edge.forgecdn.net/files/7958/876/croptopia-neoforge-1.21.1-4.2.4.jar"
+  },
+  "416294": {
+    "fileID": 8463898,
+    "fileName": "rhino-2101.2.8-build.91.jar",
+    "sha1": "56eab1d464ed0811c64040c64bd047df5cbc3aad",
+    "url": "https://edge.forgecdn.net/files/8463/898/rhino-2101.2.8-build.91.jar"
+  },
+  "419699": {
+    "fileID": 8492726,
+    "fileName": "architectury-13.0.11-neoforge.jar",
+    "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
+    "url": "https://edge.forgecdn.net/files/8492/726/architectury-13.0.11-neoforge.jar"
+  },
+  "422301": {
+    "fileID": 9074419,
+    "fileName": "sophisticatedbackpacks-1.21.1-3.26.8.2189.jar",
+    "sha1": "046f95d4fe6582a600bf61f248cc04402b2a35d4",
+    "url": "https://edge.forgecdn.net/files/9074/419/sophisticatedbackpacks-1.21.1-3.26.8.2189.jar"
+  },
+  "429235": {
+    "fileID": 7524151,
+    "fileName": "ferritecore-7.0.3-neoforge.jar",
+    "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+    "url": "https://edge.forgecdn.net/files/7524/151/ferritecore-7.0.3-neoforge.jar"
+  },
+  "433760": {
+    "fileID": 8925075,
+    "fileName": "notenoughanimations-neoforge-1.12.6-mc1.21.1.jar",
+    "sha1": "2098ae4965ebefb2dc8d5aec42a7d5282414fddc",
+    "url": "https://edge.forgecdn.net/files/8925/75/notenoughanimations-neoforge-1.12.6-mc1.21.1.jar"
+  },
+  "439890": {
+    "fileID": 9029800,
+    "fileName": "createaddition-1.7.2.jar",
+    "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
+    "url": "https://edge.forgecdn.net/files/9029/800/createaddition-1.7.2.jar"
+  },
+  "442508": {
+    "fileID": 7150870,
+    "fileName": "DungeonsArise-1.21.1-2.1.68-release.jar",
+    "sha1": "c651339154da7b9e9cf47a80fdef22c4d59cad5c",
+    "url": "https://edge.forgecdn.net/files/7150/870/DungeonsArise-1.21.1-2.1.68-release.jar"
+  },
+  "443900": {
+    "fileID": 8351631,
+    "fileName": "pipez-neoforge-1.21.1-1.2.31.jar",
+    "sha1": "a5671f7e8d38dfc092ace4091250e8f9e1245e1e",
+    "url": "https://edge.forgecdn.net/files/8351/631/pipez-neoforge-1.21.1-1.2.31.jar"
+  },
+  "445274": {
+    "fileID": 8158315,
+    "fileName": "relics-1.21.1-0.12.8.jar",
+    "sha1": "1fe7d57ebfa56ebd0aeecfed01075f8b55b94ef7",
+    "url": "https://edge.forgecdn.net/files/8158/315/relics-1.21.1-0.12.8.jar"
+  },
+  "448233": {
+    "fileID": 8942303,
+    "fileName": "entityculling-neoforge-1.11.2-mc1.21.1.jar",
+    "sha1": "2f723582d44b60b41d701a797846eaa45a3fef58",
+    "url": "https://edge.forgecdn.net/files/8942/303/entityculling-neoforge-1.11.2-mc1.21.1.jar"
+  },
+  "452834": {
+    "fileID": 7508749,
+    "fileName": "rightclickharvest-neoforge-4.6.1+1.21.1.jar",
+    "sha1": "473b960c0cae751b7752a43df4756010e30988fa",
+    "url": "https://edge.forgecdn.net/files/7508/749/rightclickharvest-neoforge-4.6.1%2b1.21.1.jar"
+  },
+  "455508": {
+    "fileID": 8242804,
+    "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+    "url": "https://edge.forgecdn.net/files/8242/804/iris-neoforge-1.8.14-beta.1%2bmc1.21.1.jar"
+  },
+  "470193": {
+    "fileID": 9008904,
+    "fileName": "connectivity-1.21.1-7.7.jar",
+    "sha1": "b4900c9a46123e2c7d6bfd653abbced92aab560b",
+    "url": "https://edge.forgecdn.net/files/9008/904/connectivity-1.21.1-7.7.jar"
+  },
+  "488090": {
+    "fileID": 8028802,
+    "fileName": "midnightlib-neoforge-1.9.3+1.21.1.jar",
+    "sha1": "e0c9a1ffc6a53435029a23d9c110c44620595469",
+    "url": "https://edge.forgecdn.net/files/8028/802/midnightlib-neoforge-1.9.3%2b1.21.1.jar"
+  },
+  "491794": {
+    "fileID": 7892943,
+    "fileName": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
+    "sha1": "9f62af344988a6e2d855b113e61cf0e1611c7e0f",
+    "url": "https://edge.forgecdn.net/files/7892/943/ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+  },
+  "492246": {
+    "fileID": 5824111,
+    "fileName": "maxhealthfix-neoforge-1.21.1-21.1.4.jar",
+    "sha1": "56243df705c150933642f7108b0d882322147d63",
+    "url": "https://edge.forgecdn.net/files/5824/111/maxhealthfix-neoforge-1.21.1-21.1.4.jar"
+  },
+  "496698": {
+    "fileID": 8200620,
+    "fileName": "castle_in_the_sky-1.21.1.1.jar",
+    "sha1": "5cb283e49b1469b3acca7815813c765a1c194e15",
+    "url": "https://edge.forgecdn.net/files/8200/620/castle_in_the_sky-1.21.1.1.jar"
+  },
+  "499826": {
+    "fileID": 5905995,
+    "fileName": "AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
+    "sha1": "829d33e71b30e9158d772f5963bb6020f6026d78",
+    "url": "https://edge.forgecdn.net/files/5905/995/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar"
+  },
+  "499980": {
+    "fileID": 9066398,
+    "fileName": "moonlight-1.21.1-3.7.1-neoforge.jar",
+    "sha1": "19aeef889ec098c3e852183f303de84f185e09f2",
+    "url": "https://edge.forgecdn.net/files/9066/398/moonlight-1.21.1-3.7.1-neoforge.jar"
+  },
+  "502561": {
+    "fileID": 6375501,
+    "fileName": "EquipmentCompare-1.21.1-neoforge-1.3.13.jar",
+    "sha1": "fff2c71ff62d7c74bf9e73754536706cdf4893d1",
+    "url": "https://edge.forgecdn.net/files/6375/501/EquipmentCompare-1.21.1-neoforge-1.3.13.jar"
+  },
+  "513769": {
+    "fileID": 5591010,
+    "fileName": "ItemBorders-1.21-neoforge-1.2.5.jar",
+    "sha1": "b5ae56007c0bbb86b9a05f9f12b522ed485d7884",
+    "url": "https://edge.forgecdn.net/files/5591/10/ItemBorders-1.21-neoforge-1.2.5.jar"
+  },
+  "514923": {
+    "fileID": 6517779,
+    "fileName": "tempad-1.21.1-3.0.4-all.jar",
+    "sha1": "7a4d6837c6f7a4c9a8f4e7054952df25c148033e",
+    "url": "https://edge.forgecdn.net/files/6517/779/tempad-1.21.1-3.0.4-all.jar"
+  },
+  "520110": {
+    "fileID": 6423863,
+    "fileName": "Iceberg-1.21.1-neoforge-1.3.2.jar",
+    "sha1": "f6014d198be9503573cd9cb41cc789d282768ad8",
+    "url": "https://edge.forgecdn.net/files/6423/863/Iceberg-1.21.1-neoforge-1.3.2.jar"
+  },
+  "521590": {
+    "fileID": 5591015,
+    "fileName": "Highlighter-1.21-neoforge-1.1.11.jar",
+    "sha1": "22d29eba774530b40a540fdf5ce2d14d89bbe036",
+    "url": "https://edge.forgecdn.net/files/5591/15/Highlighter-1.21-neoforge-1.1.11.jar"
+  },
+  "531761": {
+    "fileID": 8969738,
+    "fileName": "balm-neoforge-1.21.1-21.0.66.jar",
+    "sha1": "dd3606a349f4a3c8fb5bd0ab22905675c02b0d74",
+    "url": "https://edge.forgecdn.net/files/8969/738/balm-neoforge-1.21.1-21.0.66.jar"
+  },
+  "532127": {
+    "fileID": 6400660,
+    "fileName": "LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+    "sha1": "e7d3b66f3afe115c709749739f26f807ca8e827b",
+    "url": "https://edge.forgecdn.net/files/6400/660/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar"
+  },
+  "533942": {
+    "fileID": 6269728,
+    "fileName": "BridgingMod-2.6.2+1.21.1.neoforge-release.jar",
+    "sha1": "18c4fdadf7d1b4632ae0e0914e4075847306b52f",
+    "url": "https://edge.forgecdn.net/files/6269/728/BridgingMod-2.6.2%2b1.21.1.neoforge-release.jar"
+  },
+  "538392": {
+    "fileID": 8970913,
+    "fileName": "modonomicon-1.21.1-neoforge-1.120.7.jar",
+    "sha1": "dc06fd2fa4d539f74fcb46be867b99b03a863962",
+    "url": "https://edge.forgecdn.net/files/8970/913/modonomicon-1.21.1-neoforge-1.120.7.jar"
+  },
+  "543972": {
+    "fileID": 8531196,
+    "fileName": "refinedcooking-neoforge-1.21.1-6.4.1.jar",
+    "sha1": "73aa19266fe92cdc5c076ef4ea81290d00ab3e5c",
+    "url": "https://edge.forgecdn.net/files/8531/196/refinedcooking-neoforge-1.21.1-6.4.1.jar"
+  },
+  "545467": {
+    "fileID": 5647988,
+    "fileName": "SkyVillages-1.0.6-1.21.x-neoforge-release.jar",
+    "sha1": "645eb49d4019e5550afd4055f380c26edd126611",
+    "url": "https://edge.forgecdn.net/files/5647/988/SkyVillages-1.0.6-1.21.x-neoforge-release.jar"
+  },
+  "549225": {
+    "fileID": 7530361,
+    "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
+    "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+    "url": "https://edge.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar"
+  },
+  "551586": {
+    "fileID": 8931182,
+    "fileName": "L_Ender's Cataclysm 1.21.1-3.33.jar",
+    "sha1": "f0310277167c82fd16a5c2bab220b5c5c262f133",
+    "url": "https://edge.forgecdn.net/files/8931/182/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+  },
+  "552758": {
+    "fileID": 6787236,
+    "fileName": "Modern-Dynamics-0.9.6.jar",
+    "sha1": "3f206d55dc002f217a2a4e5b1cce9327fd67bfa6",
+    "url": "https://edge.forgecdn.net/files/6787/236/Modern-Dynamics-0.9.6.jar"
+  },
+  "556967": {
+    "fileID": 9021449,
+    "fileName": "spectrum-1.12.9-1.21.1-neo.jar",
+    "sha1": "9f93a810e822a725d25ef526e9c0a10b6444fbe1",
+    "url": "https://edge.forgecdn.net/files/9021/449/spectrum-1.12.9-1.21.1-neo.jar"
+  },
+  "567009": {
+    "fileID": 8707472,
+    "fileName": "mystical_index-neoforge-1.21.1-1.1.jar",
+    "sha1": "ff96b8d1fe226f7c14000905e78c33b9a2661ed8",
+    "url": "https://edge.forgecdn.net/files/8707/472/mystical_index-neoforge-1.21.1-1.1.jar"
+  },
+  "568563": {
+    "fileID": 9055219,
+    "fileName": "entity_texture_features-7.2.5-1.21-neoforge.jar",
+    "sha1": "ae5d4d282221a455ccd87bef7cd0f5122685426d",
+    "url": "https://edge.forgecdn.net/files/9055/219/entity_texture_features-7.2.5-1.21-neoforge.jar"
+  },
+  "570073": {
+    "fileID": 5973188,
+    "fileName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+    "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
+    "url": "https://edge.forgecdn.net/files/5973/188/resourcefullib-neoforge-1.21-3.0.12.jar"
+  },
+  "570630": {
+    "fileID": 8009262,
+    "fileName": "lootjs-neoforge-1.21.1-3.7.0.jar",
+    "sha1": "54ffddd1763ae4af84e9bbcb22e4081a1e7f3556",
+    "url": "https://edge.forgecdn.net/files/8009/262/lootjs-neoforge-1.21.1-3.7.0.jar"
+  },
+  "574622": {
+    "fileID": 8876969,
+    "fileName": "culturaldelights-1.21.1-0.18.1.jar",
+    "sha1": "0be069977520f620e9ff771399430e79b51c3640",
+    "url": "https://edge.forgecdn.net/files/8876/969/culturaldelights-1.21.1-0.18.1.jar"
+  },
+  "580555": {
+    "fileID": 8081408,
+    "fileName": "emi-1.1.24+1.21.1+neoforge.jar",
+    "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+    "url": "https://edge.forgecdn.net/files/8081/408/emi-1.1.24%2b1.21.1%2bneoforge.jar"
+  },
+  "580689": {
+    "fileID": 6640970,
+    "fileName": "lootintegrations-1.21.1-4.7.jar",
+    "sha1": "ba601fe630f444d974838bfd80a185a0e3e0309c",
+    "url": "https://edge.forgecdn.net/files/6640/970/lootintegrations-1.21.1-4.7.jar"
+  },
+  "582327": {
+    "fileID": 6296628,
+    "fileName": "smoothchunk-1.21-4.1.jar",
+    "sha1": "f54d5d352e15560240f151a7d054096a33a58f4a",
+    "url": "https://edge.forgecdn.net/files/6296/628/smoothchunk-1.21-4.1.jar"
+  },
+  "618298": {
+    "fileID": 9074355,
+    "fileName": "sophisticatedcore-1.21.1-1.5.6.2374.jar",
+    "sha1": "d517ce8b730bb5511f158909aeaf873e0ebb338f",
+    "url": "https://edge.forgecdn.net/files/9074/355/sophisticatedcore-1.21.1-1.5.6.2374.jar"
+  },
+  "619320": {
+    "fileID": 9074514,
+    "fileName": "sophisticatedstorage-1.21.1-1.6.2.2154.jar",
+    "sha1": "cff78bd00bcb8328390e4dd70d03910182d34427",
+    "url": "https://edge.forgecdn.net/files/9074/514/sophisticatedstorage-1.21.1-1.6.2.2154.jar"
+  },
+  "620770": {
+    "fileID": 7441587,
+    "fileName": "expandeddelight-0.1.4.jar",
+    "sha1": "cf26fe18c3a9deec525fe0f0e7c2d3b9f4e9f484",
+    "url": "https://edge.forgecdn.net/files/7441/587/expandeddelight-0.1.4.jar"
+  },
+  "623764": {
+    "fileID": 7766752,
+    "fileName": "jamlib-neoforge-1.3.6+1.21.1.jar",
+    "sha1": "0e422dd29b3f82eaf2a450a0370ace82b8d00f82",
+    "url": "https://edge.forgecdn.net/files/7766/752/jamlib-neoforge-1.3.6%2b1.21.1.jar"
+  },
+  "626761": {
+    "fileID": 8657120,
+    "fileName": "t_and_t-fabric-neoforge-1.13.11.jar",
+    "sha1": "8f00e36a11568c0b66bbdf5c0e9ee492e511b303",
+    "url": "https://edge.forgecdn.net/files/8657/120/t_and_t-fabric-neoforge-1.13.11.jar"
+  },
+  "633823": {
+    "fileID": 8127603,
+    "fileName": "almostunified-neoforge-1.21.1-1.4.2.jar",
+    "sha1": "f9a58fa95780f4b045d30559c1fdaedaa7f0fba3",
+    "url": "https://edge.forgecdn.net/files/8127/603/almostunified-neoforge-1.21.1-1.4.2.jar"
+  },
+  "635042": {
+    "fileID": 8874894,
+    "fileName": "adastra-1.21.1-1.16.26-neoforge.jar",
+    "sha1": "b6c4560cc625a6847e016af576954ff1f0431d99",
+    "url": "https://edge.forgecdn.net/files/8874/894/adastra-1.21.1-1.16.26-neoforge.jar"
+  },
+  "637808": {
+    "fileID": 8309583,
+    "fileName": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+    "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+    "url": "https://edge.forgecdn.net/files/8309/583/BrewinAndChewin-neoforge-4.5.0%2b1.21.1.jar"
+  },
+  "638111": {
+    "fileID": 6372979,
+    "fileName": "Prism-1.21.1-neoforge-1.0.11.jar",
+    "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
+    "url": "https://edge.forgecdn.net/files/6372/979/Prism-1.21.1-neoforge-1.0.11.jar"
+  },
+  "639842": {
+    "fileID": 8430183,
+    "fileName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+    "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
+    "url": "https://edge.forgecdn.net/files/8430/183/bettercombat-neoforge-2.4.0%2b1.21.1.jar"
+  },
+  "646668": {
+    "fileID": 8303106,
+    "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar",
+    "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
+    "url": "https://edge.forgecdn.net/files/8303/106/createbigcannons-5.11.7%2bmc.1.21.1.jar"
+  },
+  "656526": {
+    "fileID": 8824216,
+    "fileName": "revelationary-neoforge-1.5.2+1.21.1.jar",
+    "sha1": "b4a77518afdb87106b435c0a8c80874f7db60f95",
+    "url": "https://edge.forgecdn.net/files/8824/216/revelationary-neoforge-1.5.2%2b1.21.1.jar"
+  },
+  "658587": {
+    "fileID": 7389814,
+    "fileName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+    "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+    "url": "https://edge.forgecdn.net/files/7389/814/player-animation-lib-forge-2.0.4%2b1.21.1.jar"
+  },
+  "659674": {
+    "fileID": 8929365,
+    "fileName": "sliceanddice-4.3.4-neoforge.jar",
+    "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
+    "url": "https://edge.forgecdn.net/files/8929/365/sliceanddice-4.3.4-neoforge.jar"
+  },
+  "659887": {
+    "fileID": 8746001,
+    "fileName": "simplyswords-neoforge-1.70.2-1.21.1.jar",
+    "sha1": "05b074ff774467f1fe9fb5592151b7845c321cbc",
+    "url": "https://edge.forgecdn.net/files/8746/1/simplyswords-neoforge-1.70.2-1.21.1.jar"
+  },
+  "662675": {
+    "fileID": 8335027,
+    "fileName": "ends_delight-2.6.1+neoforge.1.21.1.jar",
+    "sha1": "0613a535d82b7a3d51d0caf0e04b082cb4c062e9",
+    "url": "https://edge.forgecdn.net/files/8335/27/ends_delight-2.6.1%2bneoforge.1.21.1.jar"
+  },
+  "663013": {
+    "fileID": 7167927,
+    "fileName": "watercondenser-1.21.1-1.6.0.jar",
+    "sha1": "ba5dea22a79ba35bfe6608de370d74ce9ad81ede",
+    "url": "https://edge.forgecdn.net/files/7167/927/watercondenser-1.21.1-1.6.0.jar"
+  },
+  "666014": {
+    "fileID": 8914644,
+    "fileName": "immersive_aircraft-1.5.2+1.21.1-neoforge.jar",
+    "sha1": "6f7dded9292e8bd32feb24082aad2987c72af908",
+    "url": "https://edge.forgecdn.net/files/8914/644/immersive_aircraft-1.5.2%2b1.21.1-neoforge.jar"
+  },
+  "667299": {
+    "fileID": 7437845,
+    "fileName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+    "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+    "url": "https://edge.forgecdn.net/files/7437/845/yet_another_config_lib_v3-3.8.2%2b1.21.1-neoforge.jar"
+  },
+  "676721": {
+    "fileID": 8763471,
+    "fileName": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+    "sha1": "ddbe9cbc25e8f663218aa1e9fdfc4b99f0e11e4b",
+    "url": "https://edge.forgecdn.net/files/8763/471/create-aeronautics-bundled-1.21.1-1.3.2.jar"
+  },
+  "686437": {
+    "fileID": 8268280,
+    "fileName": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar",
+    "sha1": "73704f38ac368c03716f9cc8f537470d3b352fa2",
+    "url": "https://edge.forgecdn.net/files/8268/280/born_in_chaos_%5bNeoforge%5d_1.21.1_1.7.6.jar"
+  },
+  "686911": {
+    "fileID": 8875640,
+    "fileName": "ImmediatelyFast-NeoForge-1.6.14+1.21.1.jar",
+    "sha1": "fee59af2f39c66d09c4c09f441c799e76af70f97",
+    "url": "https://edge.forgecdn.net/files/8875/640/ImmediatelyFast-NeoForge-1.6.14%2b1.21.1.jar"
+  },
+  "693313": {
+    "fileID": 7773534,
+    "fileName": "Corgilib-NeoForge-1.21.1-5.0.0.9.jar",
+    "sha1": "6699f876f9e10f936910055f7fe1a283d8bb9e0f",
+    "url": "https://edge.forgecdn.net/files/7773/534/Corgilib-NeoForge-1.21.1-5.0.0.9.jar"
+  },
+  "711216": {
+    "fileID": 8966202,
+    "fileName": "Geophilic v3.7.mod.jar",
+    "sha1": "4d668978e18b450c030ed4be096fce52d3a9ceca",
+    "url": "https://edge.forgecdn.net/files/8966/202/Geophilic%20v3.7.mod.jar"
+  },
+  "714059": {
+    "fileID": 6467772,
+    "fileName": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+    "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
+    "url": "https://edge.forgecdn.net/files/6467/772/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+  },
+  "715867": {
+    "fileID": 8680809,
+    "fileName": "FishAreCool-neoforge-1.0.0-1.21.1.jar",
+    "sha1": "827183de8265e145dfbdbb9a56c275ca7375ce79",
+    "url": "https://edge.forgecdn.net/files/8680/809/FishAreCool-neoforge-1.0.0-1.21.1.jar"
+  },
+  "771265": {
+    "fileID": 8634104,
+    "fileName": "spell_power-neoforge-1.6.0+1.21.1.jar",
+    "sha1": "29a1f6bf29db1868b3b22f3a8cf287b26a429ab2",
+    "url": "https://edge.forgecdn.net/files/8634/104/spell_power-neoforge-1.6.0%2b1.21.1.jar"
+  },
+  "790626": {
+    "fileID": 8774737,
+    "fileName": "modernfix-neoforge-5.27.24+mc1.21.1.jar",
+    "sha1": "1fe7f8b4176e86507cc8ed5460b6acdd3dac5529",
+    "url": "https://edge.forgecdn.net/files/8774/737/modernfix-neoforge-5.27.24%2bmc1.21.1.jar"
+  },
+  "807653": {
+    "fileID": 9011566,
+    "fileName": "spell_engine-neoforge-1.10.9+1.21.1.jar",
+    "sha1": "ca6deb6ee834f53b05bc09822ad706199c810da6",
+    "url": "https://edge.forgecdn.net/files/9011/566/spell_engine-neoforge-1.10.9%2b1.21.1.jar"
+  },
+  "820977": {
+    "fileID": 8944879,
+    "fileName": "create-central-kitchen-2.6.2.jar",
+    "sha1": "fc25056911ed744f4f7f762f4939d9805aa9f340",
+    "url": "https://edge.forgecdn.net/files/8944/879/create-central-kitchen-2.6.2.jar"
+  },
+  "841890": {
+    "fileID": 8061947,
+    "fileName": "athena-neoforge-1.21.1-4.0.6.jar",
+    "sha1": "4bcbdf388bd5e387beca7c627224aac33584b55b",
+    "url": "https://edge.forgecdn.net/files/8061/947/athena-neoforge-1.21.1-4.0.6.jar"
+  },
+  "855414": {
+    "fileID": 8680204,
+    "fileName": "irons_spellbooks-1.21.1-3.16.3.jar",
+    "sha1": "017fd8140c477f9ae602cf95594f1c23bef1d6e3",
+    "url": "https://edge.forgecdn.net/files/8680/204/irons_spellbooks-1.21.1-3.16.3.jar"
+  },
+  "856996": {
+    "fileID": 8241767,
+    "fileName": "cristellib-neoforge-1.21.1-3.1.7.jar",
+    "sha1": "d250804b7ecea365bc736ec36ec6fc3f933917f1",
+    "url": "https://edge.forgecdn.net/files/8241/767/cristellib-neoforge-1.21.1-3.1.7.jar"
+  },
+  "858542": {
+    "fileID": 5831692,
+    "fileName": "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "sha1": "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+    "url": "https://edge.forgecdn.net/files/5831/692/Searchables-neoforge-1.21.1-1.0.2.jar"
+  },
+  "859365": {
+    "fileID": 7370269,
+    "fileName": "totw_modded-neoforge-1.21-1.0.9.jar",
+    "sha1": "c7b03934cce6eb7a8253ee0a8c416f137710f6ee",
+    "url": "https://edge.forgecdn.net/files/7370/269/totw_modded-neoforge-1.21-1.0.9.jar"
+  },
+  "885449": {
+    "fileID": 5872111,
+    "fileName": "EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar",
+    "sha1": "0ee19acd03b6f03b568b2682b7e662bfd8af73ef",
+    "url": "https://edge.forgecdn.net/files/5872/111/EpheroLib-1.21.1-NEO-FORGE-1.2.0.jar"
+  },
+  "892827": {
+    "fileID": 8996449,
+    "fileName": "crabbersdelight-1.21.1-1.3.1.jar",
+    "sha1": "28a459c17e69ce83e7b1f9dd3e22ee4ca62d1248",
+    "url": "https://edge.forgecdn.net/files/8996/449/crabbersdelight-1.21.1-1.3.1.jar"
+  },
+  "896746": {
+    "fileID": 8825641,
+    "fileName": "amendments-1.21-2.1.10-neoforge.jar",
+    "sha1": "d0cae2882177b7ad285021b48c128ddcc7022464",
+    "url": "https://edge.forgecdn.net/files/8825/641/amendments-1.21-2.1.10-neoforge.jar"
+  },
+  "897116": {
+    "fileID": 7473565,
+    "fileName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+    "sha1": "6c209e6b755ff26218efd55aedf2dea49183d29b",
+    "url": "https://edge.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+  },
+  "905743": {
+    "fileID": 8707336,
+    "fileName": "wooden-jetpack-neoforge-2.0.0.jar",
+    "sha1": "7577cc48c29cfdcd60570e3f7269bbc50933015d",
+    "url": "https://edge.forgecdn.net/files/8707/336/wooden-jetpack-neoforge-2.0.0.jar"
+  },
+  "909375": {
+    "fileID": 8412915,
+    "fileName": "wits-neoforge-1.3.1.jar",
+    "sha1": "a03b6bd7d05bb1955036a9cd37e0e14121193d3e",
+    "url": "https://edge.forgecdn.net/files/8412/915/wits-neoforge-1.3.1.jar"
+  },
+  "910125": {
+    "fileID": 8579316,
+    "fileName": "mi_sound_addon-1.3.1-1.21.1.jar",
+    "sha1": "6d1161cae826fc23bb4e0f08c31bca6c74e48184",
+    "url": "https://edge.forgecdn.net/files/8579/316/mi_sound_addon-1.3.1-1.21.1.jar"
+  },
+  "916747": {
+    "fileID": 8040848,
+    "fileName": "OctoLib-NEOFORGE-0.6.2+1.21.jar",
+    "sha1": "f4f66d677b104c6af7f5c0f7e3c08d8e4370ecad",
+    "url": "https://edge.forgecdn.net/files/8040/848/OctoLib-NEOFORGE-0.6.2%2b1.21.jar"
+  },
+  "919759": {
+    "fileID": 8749909,
+    "fileName": "dynamicvillage-0.9-1.21.1.jar",
+    "sha1": "334ceffc91199d2755d81acd57d42dd94412c4bf",
+    "url": "https://edge.forgecdn.net/files/8749/909/dynamicvillage-0.9-1.21.1.jar"
+  },
+  "940057": {
+    "fileID": 6054947,
+    "fileName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+    "sha1": "2016eed89eac0eb0510d2190c3b0b80bf4346191",
+    "url": "https://edge.forgecdn.net/files/6054/947/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+  },
+  "955399": {
+    "fileID": 8109792,
+    "fileName": "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+    "sha1": "",
+    "url": ""
+  },
+  "962162": {
+    "fileID": 8723067,
+    "fileName": "ranged_weapon_api-neoforge-3.0.0+1.21.1.jar",
+    "sha1": "74a47fd693e7eb45d9fc0fe8e9058c5d02e610b2",
+    "url": "https://edge.forgecdn.net/files/8723/67/ranged_weapon_api-neoforge-3.0.0%2b1.21.1.jar"
+  },
+  "973620": {
+    "fileID": 8536224,
+    "fileName": "butchery-5.2-neoforge-1.21.1.jar",
+    "sha1": "4311176b59aa9891af932a8520564fd73817e73a",
+    "url": "https://edge.forgecdn.net/files/8536/224/butchery-5.2-neoforge-1.21.1.jar"
+  },
+  "984493": {
+    "fileID": 8846749,
+    "fileName": "man_of_many_planes-0.2.2+1.21.1-neoforge.jar",
+    "sha1": "b43cc2658ddfdbf78bee855d7296742f67f18a54",
+    "url": "https://edge.forgecdn.net/files/8846/749/man_of_many_planes-0.2.2%2b1.21.1-neoforge.jar"
+  },
+  "990498": {
+    "fileID": 9071776,
+    "fileName": "SpectralDecorations-1.10.1-1.21.1-neo.jar",
+    "sha1": "5cc1f1bd800890e6b790422999912299e3832a52",
+    "url": "https://edge.forgecdn.net/files/9071/776/SpectralDecorations-1.10.1-1.21.1-neo.jar"
+  },
+  "1001614": {
+    "fileID": 8345326,
+    "fileName": "lionfishapi-3.1.jar",
+    "sha1": "353ca00ed118eb67cf11085abbbd699884722326",
+    "url": "https://edge.forgecdn.net/files/8345/326/lionfishapi-3.1.jar"
+  },
+  "1005914": {
+    "fileID": 8883390,
+    "fileName": "fzzy_config-0.7.7+1.21+neoforge.jar",
+    "sha1": "518eadc53c065a74a49207769209c116e77d1849",
+    "url": "https://edge.forgecdn.net/files/8883/390/fzzy_config-0.7.7%2b1.21%2bneoforge.jar"
+  },
+  "1005935": {
+    "fileID": 7644984,
+    "fileName": "particleanimationlib-0.1.2+1.21-neo.jar",
+    "sha1": "dcaa9e253f99e3550fb318f52bba616b10b21362",
+    "url": "https://edge.forgecdn.net/files/7644/984/particleanimationlib-0.1.2%2b1.21-neo.jar"
+  },
+  "1012297": {
+    "fileID": 7674083,
+    "fileName": "modernindustrialrouters-2.1.1.jar",
+    "sha1": "aec10702d53cd7e630d3295fd4bd2bab030c936d",
+    "url": "https://edge.forgecdn.net/files/7674/83/modernindustrialrouters-2.1.1.jar"
+  },
+  "1015100": {
+    "fileID": 8894736,
+    "fileName": "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+    "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
+    "url": "https://edge.forgecdn.net/files/8894/736/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+  },
+  "1015105": {
+    "fileID": 6272264,
+    "fileName": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar",
+    "sha1": "5d06a5850af7c577612d4592706a8e156bbe1cbf",
+    "url": "https://edge.forgecdn.net/files/6272/264/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+  },
+  "1015112": {
+    "fileID": 5954804,
+    "fileName": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar",
+    "sha1": "73a660c13063450e555e5e2c015ae24d606b32b4",
+    "url": "https://edge.forgecdn.net/files/5954/804/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar"
+  },
+  "1015155": {
+    "fileID": 6294123,
+    "fileName": "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+    "sha1": "166cba4d367c6dd103d1d5dcab7a31174bec799e",
+    "url": "https://edge.forgecdn.net/files/6294/123/TravelersTitles-1.21.1-NeoForge-5.1.3.jar"
+  },
+  "1023259": {
+    "fileID": 6961457,
+    "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
+    "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+    "url": "https://edge.forgecdn.net/files/6961/457/prickle-neoforge-1.21.1-21.1.11.jar"
+  },
+  "1028211": {
+    "fileID": 8421542,
+    "fileName": "common-storage-lib-neoforge-1.21.1-0.0.10.jar",
+    "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329",
+    "url": "https://edge.forgecdn.net/files/8421/542/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+  },
+  "1056812": {
+    "fileID": 7703679,
+    "fileName": "UniLib-1.2.1+1.21.1-neoforge.jar",
+    "sha1": "4833a5685125ece15fed1108a5a7064527dc9d69",
+    "url": "https://edge.forgecdn.net/files/7703/679/UniLib-1.2.1%2b1.21.1-neoforge.jar"
+  },
+  "1067672": {
+    "fileID": 9039294,
+    "fileName": "tesseract-api-neoforge-1.12.17-1.21.1.jar",
+    "sha1": "8c07817b125ffe4695e688ae8fbdef5182dab2d6",
+    "url": "https://edge.forgecdn.net/files/9039/294/tesseract-api-neoforge-1.12.17-1.21.1.jar"
+  },
+  "1068413": {
+    "fileID": 9041936,
+    "fileName": "mi-tweaks-1.9.6-1.21.1.jar",
+    "sha1": "c8fb2acf6d814a65bc39f34de85a27b6c8e28aec",
+    "url": "https://edge.forgecdn.net/files/9041/936/mi-tweaks-1.9.6-1.21.1.jar"
+  },
+  "1068418": {
+    "fileID": 9039325,
+    "fileName": "extended-industrialization-1.16.3-1.21.1.jar",
+    "sha1": "0dbd2d0ffc40fa3ab2132faf9683ea35d561755b",
+    "url": "https://edge.forgecdn.net/files/9039/325/extended-industrialization-1.16.3-1.21.1.jar"
+  },
+  "1072515": {
+    "fileID": 8421537,
+    "fileName": "tacznpcs-2.1.0-1.21.1.jar",
+    "sha1": "b5cee6ca3ed5fa1cdef8b3abb39eafd0a13f0bf4",
+    "url": "https://edge.forgecdn.net/files/8421/537/tacznpcs-2.1.0-1.21.1.jar"
+  },
+  "1089065": {
+    "fileID": 8873846,
+    "fileName": "industrialization_overdrive-1.14.0+1.21.1.jar",
+    "sha1": "bad56e7585fb8b993ba3935e6e64c4bb3d501c0a",
+    "url": "https://edge.forgecdn.net/files/8873/846/industrialization_overdrive-1.14.0%2b1.21.1.jar"
+  },
+  "1104939": {
+    "fileID": 8004708,
+    "fileName": "create_sky_village-0.0.38 NeoForge 1.21.1.jar",
+    "sha1": "35ff34bab02e1d9e0a1930737664b653997bd593",
+    "url": "https://edge.forgecdn.net/files/8004/708/create_sky_village-0.0.38%20NeoForge%201.21.1.jar"
+  },
+  "1130998": {
+    "fileID": 8075284,
+    "fileName": "taczjs-neoforge-1.4.2+mc1.21.1.jar",
+    "sha1": "a7afb74bff9af5a58e0469dd58d805a696ace62d",
+    "url": "https://edge.forgecdn.net/files/8075/284/taczjs-neoforge-1.4.2%2bmc1.21.1.jar"
+  },
+  "1140577": {
+    "fileID": 8734901,
+    "fileName": "cable_facades-1.21.1-NeoForge-2.1.4.jar",
+    "sha1": "ab793d3c2dbb5a492f2bee15d75f3a45011c4578",
+    "url": "https://edge.forgecdn.net/files/8734/901/cable_facades-1.21.1-NeoForge-2.1.4.jar"
+  },
+  "1151126": {
+    "fileID": 8884193,
+    "fileName": "curvy_pipes-1.21.1-1.15.10.jar",
+    "sha1": "c73395eaaf47eeb79a7cc9f30559c9f0a451b596",
+    "url": "https://edge.forgecdn.net/files/8884/193/curvy_pipes-1.21.1-1.15.10.jar"
+  },
+  "1152836": {
+    "fileID": 8227753,
+    "fileName": "create_radar-0.4.9.4-1.21.1.jar",
+    "sha1": "9726fced4bf86c9e2c0ea09b35bc39ed3ac007b6",
+    "url": "https://edge.forgecdn.net/files/8227/753/create_radar-0.4.9.4-1.21.1.jar"
+  },
+  "1173950": {
+    "fileID": 8897145,
+    "fileName": "guideme-21.1.19.jar",
+    "sha1": "e85cd4c266f974dd360c46e8dad7ecf4c7ee96c6",
+    "url": "https://edge.forgecdn.net/files/8897/145/guideme-21.1.19.jar"
+  },
+  "1185929": {
+    "fileID": 8023449,
+    "fileName": "marbledsfirstaid-1.21.1neo-1.2.1.0.jar",
+    "sha1": "beb70f9213dba3ab8420e478bdcda066d5b1d878",
+    "url": "https://edge.forgecdn.net/files/8023/449/marbledsfirstaid-1.21.1neo-1.2.1.0.jar"
+  },
+  "1193263": {
+    "fileID": 8318385,
+    "fileName": "tacz-tweaks-3.0.0-alpha.10+1.21.1-neoforge.jar",
+    "sha1": "573cb2061daebc436912ec79e613f60232144230",
+    "url": "https://edge.forgecdn.net/files/8318/385/tacz-tweaks-3.0.0-alpha.10%2b1.21.1-neoforge.jar"
+  },
+  "1203668": {
+    "fileID": 8925499,
+    "fileName": "Data_Anchor-neoforge-1.21.1-2.0.0.17.jar",
+    "sha1": "8794eb858535764839e1c1299d3f3ba82d275ad0",
+    "url": "https://edge.forgecdn.net/files/8925/499/Data_Anchor-neoforge-1.21.1-2.0.0.17.jar"
+  },
+  "1214728": {
+    "fileID": 9039106,
+    "fileName": "easy_npc_config_ui-neoforge-1.21.1-7.14.0.jar",
+    "sha1": "bbd73773506ddbc15b39266be2c1fbabda9ef962",
+    "url": "https://edge.forgecdn.net/files/9039/106/easy_npc_config_ui-neoforge-1.21.1-7.14.0.jar"
+  },
+  "1216624": {
+    "fileID": 8900055,
+    "fileName": "CreateDragonsPlus-1.11.9.jar",
+    "sha1": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb",
+    "url": "https://edge.forgecdn.net/files/8900/55/CreateDragonsPlus-1.11.9.jar"
+  },
+  "1222140": {
+    "fileID": 8937656,
+    "fileName": "cookscollection-0.6.1.jar",
+    "sha1": "46a4ec47cdb021ee2ecf9fdb5f54f7a6b6dc15dd",
+    "url": "https://edge.forgecdn.net/files/8937/656/cookscollection-0.6.1.jar"
+  },
+  "1225640": {
+    "fileID": 8050027,
+    "fileName": "hospitals-4.0.0-neoforge-1.21.1.jar",
+    "sha1": "858fe9c73b1860b5c63c3f9f5c23fac356c8ddd7",
+    "url": "https://edge.forgecdn.net/files/8050/27/hospitals-4.0.0-neoforge-1.21.1.jar"
+  },
+  "1238419": {
+    "fileID": 9069262,
+    "fileName": "taczaddon-1.1.8.3-neoforge-1.21.1.jar",
+    "sha1": "c699de9a0dcaa91bad0e23cd31cbd81abb7835bc",
+    "url": "https://edge.forgecdn.net/files/9069/262/taczaddon-1.1.8.3-neoforge-1.21.1.jar"
+  },
+  "1274025": {
+    "fileID": 7776832,
+    "fileName": "Abandoned Watchtowers 7.0.1 NeoForge 1.21.1.jar",
+    "sha1": "833b3e6bd0a0868833610678c7d76affa9c5e991",
+    "url": "https://edge.forgecdn.net/files/7776/832/Abandoned%20Watchtowers%207.0.1%20NeoForge%201.21.1.jar"
+  },
+  "1279407": {
+    "fileID": 7587771,
+    "fileName": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+    "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
+    "url": "https://edge.forgecdn.net/files/7587/771/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+  },
+  "1285044": {
+    "fileID": 6641971,
+    "fileName": "villager_windmill-1.0.0-neoforge-1.21.1.jar",
+    "sha1": "a89eb0b1b989563e31c3a34c7397ae9e659b5cac",
+    "url": "https://edge.forgecdn.net/files/6641/971/villager_windmill-1.0.0-neoforge-1.21.1.jar"
+  },
+  "1288358": {
+    "fileID": 6684699,
+    "fileName": "average_hot_air_balloons-1.1.0-neoforge-1.21.1.jar",
+    "sha1": "1ade1c07479378e1e303a8456789a9db133dd36e",
+    "url": "https://edge.forgecdn.net/files/6684/699/average_hot_air_balloons-1.1.0-neoforge-1.21.1.jar"
+  },
+  "1303410": {
+    "fileID": 8233006,
+    "fileName": "ohmymeteors-1.5.0+1.21+neo.jar",
+    "sha1": "0d696177caa84fe2cfe85f61ad926f47c32c0835",
+    "url": "https://edge.forgecdn.net/files/8233/6/ohmymeteors-1.5.0%2b1.21%2bneo.jar"
+  },
+  "1308987": {
+    "fileID": 9039094,
+    "fileName": "easy_npc-neoforge-1.21.1-7.14.0.jar",
+    "sha1": "903b8429e9f9b601a3cbe8df877b3b7eadcba33f",
+    "url": "https://edge.forgecdn.net/files/9039/94/easy_npc-neoforge-1.21.1-7.14.0.jar"
+  },
+  "1312371": {
+    "fileID": 8673825,
+    "fileName": "sable-neoforge-1.21.1-2.0.5.jar",
+    "sha1": "05f666e973d32baaaf405acb9bbed6615b909971",
+    "url": "https://edge.forgecdn.net/files/8673/825/sable-neoforge-1.21.1-2.0.5.jar"
+  },
+  "1325673": {
+    "fileID": 8784270,
+    "fileName": "tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
+    "sha1": "1afde176d9c9c3df9f681322583dcec7b9516ad8",
+    "url": "https://edge.forgecdn.net/files/8784/270/tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar"
+  },
+  "1340029": {
+    "fileID": 7967633,
+    "fileName": "ezactions-neoforge-1.21.1-2.0.3.5.jar",
+    "sha1": "df2234c19d6a0df369c8954c6282ecf71d60dc77",
+    "url": "https://edge.forgecdn.net/files/7967/633/ezactions-neoforge-1.21.1-2.0.3.5.jar"
+  },
+  "1353462": {
+    "fileID": 9027337,
+    "fileName": "tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar",
+    "sha1": "c6ef4976de69a46c4e267bd7f91c730d2dc43a4e",
+    "url": "https://edge.forgecdn.net/files/9027/337/tacz-neoforge-1.21.1-1.1.8-hotfix-r7.jar"
+  },
+  "1353465": {
+    "fileID": 8387504,
+    "fileName": "tacz-pack-upgrader-2.1.3.jar",
+    "sha1": "7b3f519278a7778cc82142023376c62b089c97b4",
+    "url": "https://edge.forgecdn.net/files/8387/504/tacz-pack-upgrader-2.1.3.jar"
+  },
+  "1376660": {
+    "fileID": 9063196,
+    "fileName": "tacz_turrets-neoforge-3.0.0-1.21.1.jar",
+    "sha1": "fa009a47c42c9f705c8106fe8cef0db71269e5ae",
+    "url": "https://edge.forgecdn.net/files/9063/196/tacz_turrets-neoforge-3.0.0-1.21.1.jar"
+  },
+  "1379562": {
+    "fileID": 7224268,
+    "fileName": "critical_strike-neoforge-1.0.4+1.21.1.jar",
+    "sha1": "e6bf40bd03826c5ce2d57153b8bd9f3463cf5111",
+    "url": "https://edge.forgecdn.net/files/7224/268/critical_strike-neoforge-1.0.4%2b1.21.1.jar"
+  },
+  "1385248": {
+    "fileID": 8073660,
+    "fileName": "realmrpg_balloons-1.0.0-neoforge-1.21.1.jar",
+    "sha1": "f338f274581c67b174f1208984655c0eb1ded022",
+    "url": "https://edge.forgecdn.net/files/8073/660/realmrpg_balloons-1.0.0-neoforge-1.21.1.jar"
+  },
+  "1401640": {
+    "fileID": 8531888,
+    "fileName": "cyber_ware_port-1.21.1-1.7.1.jar",
+    "sha1": "53374a3c92fe43f5f7dbcb4a654fabdd59c31d19",
+    "url": "https://edge.forgecdn.net/files/8531/888/cyber_ware_port-1.21.1-1.7.1.jar"
+  },
+  "1404763": {
+    "fileID": 9073080,
+    "fileName": "neovitae-1.21.1-1.1.32.jar",
+    "sha1": "046300a5bc82b79b3bbb4f826bd09fd941884104",
+    "url": "https://edge.forgecdn.net/files/9073/80/neovitae-1.21.1-1.1.32.jar"
+  },
+  "1420691": {
+    "fileID": 8922017,
+    "fileName": "lootintegrations_borninchaos-1.1.jar",
+    "sha1": "631b5f757af480fb204dedddbcae6fbddafffa56",
+    "url": "https://edge.forgecdn.net/files/8922/17/lootintegrations_borninchaos-1.1.jar"
+  },
+  "1425148": {
+    "fileID": 8648987,
+    "fileName": "emvneoforge-1.21.1-1.1.0.jar",
+    "sha1": "186f89d1c13c804f38708fca82afd7e8f6b11442",
+    "url": "https://edge.forgecdn.net/files/8648/987/emvneoforge-1.21.1-1.1.0.jar"
+  },
+  "1460273": {
+    "fileID": 9061312,
+    "fileName": "progressivestages-3.0.6.jar",
+    "sha1": "0f2c33d64c0835953f954033ccc23b0dd1b96867",
+    "url": "https://edge.forgecdn.net/files/9061/312/progressivestages-3.0.6.jar"
+  },
+  "1475755": {
+    "fileID": 8715141,
+    "fileName": "SimplyTooltips-neoforge-0.1.5.jar",
+    "sha1": "6227453d5b628b1009d6ec516a0da5b588849744",
+    "url": "https://edge.forgecdn.net/files/8715/141/SimplyTooltips-neoforge-0.1.5.jar"
+  },
+  "1477368": {
+    "fileID": 8338857,
+    "fileName": "TaczCreativeSupplement-1.0-1211.jar",
+    "sha1": "160b344aca05aee3fd7ab72522324e6194625677",
+    "url": "https://edge.forgecdn.net/files/8338/857/TaczCreativeSupplement-1.0-1211.jar"
+  },
+  "1492763": {
+    "fileID": 8973642,
+    "fileName": "irons_lib-1.21.1-2.2.0.jar",
+    "sha1": "33ca1a58dc0b384a6de26171f34b3bf608aaeeb2",
+    "url": "https://edge.forgecdn.net/files/8973/642/irons_lib-1.21.1-2.2.0.jar"
+  },
+  "1510842": {
+    "fileID": 8700301,
+    "fileName": "infected_ore_info-1.1.0.jar",
+    "sha1": "199f144aeded02cf2461cfb61eb3e8d85ab70e4d",
+    "url": "https://edge.forgecdn.net/files/8700/301/infected_ore_info-1.1.0.jar"
+  },
+  "1514529": {
+    "fileID": 8836872,
+    "fileName": "aeroclaims-0.9.4.jar",
+    "sha1": "83b48a5a406f4adab9f320a4d91d0dda27f5beb5",
+    "url": "https://edge.forgecdn.net/files/8836/872/aeroclaims-0.9.4.jar"
+  },
+  "1518758": {
+    "fileID": 7971997,
+    "fileName": "aeronauticscovers-1.21.1-NeoForge-1.0.1.jar",
+    "sha1": "c4404a98d85c75e5e80ace462c3ed1bdf0b1c93e",
+    "url": "https://edge.forgecdn.net/files/7971/997/aeronauticscovers-1.21.1-NeoForge-1.0.1.jar"
+  },
+  "1521349": {
+    "fileID": 8701394,
+    "fileName": "create_aeronautics_toolgun-0.3.6.jar",
+    "sha1": "81103160768a52a5bc7fffb5fadc1c441883d5d5",
+    "url": "https://edge.forgecdn.net/files/8701/394/create_aeronautics_toolgun-0.3.6.jar"
+  },
+  "1522473": {
+    "fileID": 8743051,
+    "fileName": "aeroworks-1.5.0.jar",
+    "sha1": "a14ff1c30f3c824b36ee6e2e711a47fd537a5c5f",
+    "url": "https://edge.forgecdn.net/files/8743/51/aeroworks-1.5.0.jar"
+  },
+  "1523676": {
+    "fileID": 8265245,
+    "fileName": "KineticGrip-1.21.1-1.0.5.jar",
+    "sha1": "c3363b8e398ea87f548547aaccb4739f0226a75c",
+    "url": "https://edge.forgecdn.net/files/8265/245/KineticGrip-1.21.1-1.0.5.jar"
+  },
+  "1524471": {
+    "fileID": 8632751,
+    "fileName": "waystonessable-1.0.7.jar",
+    "sha1": "cebbc2cf9a7a8b2255caff04f2109d9611b28091",
+    "url": "https://edge.forgecdn.net/files/8632/751/waystonessable-1.0.7.jar"
+  },
+  "1528764": {
+    "fileID": 8976817,
+    "fileName": "climbable_ropes-2.1.4.jar",
+    "sha1": "7b830925ecde368f0848470d52d840f6b74a6de8",
+    "url": "https://edge.forgecdn.net/files/8976/817/climbable_ropes-2.1.4.jar"
+  },
+  "1529882": {
+    "fileID": 8618590,
+    "fileName": "create_aeronautics_throwable_rope_connector-0.4.3.jar",
+    "sha1": "63fcbbc960461d42a59b417665fb938c79919514",
+    "url": "https://edge.forgecdn.net/files/8618/590/create_aeronautics_throwable_rope_connector-0.4.3.jar"
+  },
+  "1530014": {
+    "fileID": 8888976,
+    "fileName": "create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.2.0.jar",
+    "sha1": "d505c3675adb535a23b2abc794e034bc809098d4",
+    "url": "https://edge.forgecdn.net/files/8888/976/create_aeronautics_ftb_chunks-1.21.1-NeoForge-1.2.0.jar"
+  },
+  "1530288": {
+    "fileID": 8195668,
+    "fileName": "tacz_aero_compat-1.8.0.jar",
+    "sha1": "119204f6baf382da70903db2c16d7ddde4adbe69",
+    "url": "https://edge.forgecdn.net/files/8195/668/tacz_aero_compat-1.8.0.jar"
+  },
+  "1532334": {
+    "fileID": 8547039,
+    "fileName": "createaeronauticscurios-neoforge-1.21.1-2.2.jar",
+    "sha1": "ded927b94810ff89791e1e57bcd20b468bd98a9f",
+    "url": "https://edge.forgecdn.net/files/8547/39/createaeronauticscurios-neoforge-1.21.1-2.2.jar"
+  },
+  "1536749": {
+    "fileID": 8299825,
+    "fileName": "create_mekanism_compat-0.1.21.jar",
+    "sha1": "048742b32d94daeba286e85d57ce6aa961f36280",
+    "url": "https://edge.forgecdn.net/files/8299/825/create_mekanism_compat-0.1.21.jar"
+  },
+  "1537420": {
+    "fileID": 8673342,
+    "fileName": "create_aeronautics_automated_logistics-0.6.2.jar",
+    "sha1": "1954f5c4f72620942851241bd18217197ed59b46",
+    "url": "https://edge.forgecdn.net/files/8673/342/create_aeronautics_automated_logistics-0.6.2.jar"
+  },
+  "1537945": {
+    "fileID": 9070149,
+    "fileName": "gadgets-and-gizmos-bundled-V1.2.7.jar",
+    "sha1": "afc0abb9c9c3bbdcb9ab815fc76ee89402383deb",
+    "url": "https://edge.forgecdn.net/files/9070/149/gadgets-and-gizmos-bundled-V1.2.7.jar"
+  },
+  "1542760": {
+    "fileID": 8087867,
+    "fileName": "tacz_c-1.0.2+neoforge.1.21.1.jar",
+    "sha1": "3468c424e12c4357e1d9b46b2c1e7886fa10c08c",
+    "url": "https://edge.forgecdn.net/files/8087/867/tacz_c-1.0.2%2bneoforge.1.21.1.jar"
+  },
+  "1548056": {
+    "fileID": 8790451,
+    "fileName": "create_aeronautics_transmission_linkage-0.2.8.jar",
+    "sha1": "bccaf90652905ae5f28dcc7e1134099d188ca020",
+    "url": "https://edge.forgecdn.net/files/8790/451/create_aeronautics_transmission_linkage-0.2.8.jar"
+  },
+  "1549100": {
+    "fileID": 8876165,
+    "fileName": "aeroportals-1.21.1-1.3.3.jar",
+    "sha1": "ea57ea1792a76c1ff5ca3aa5a192fff4fa88a8ba",
+    "url": "https://edge.forgecdn.net/files/8876/165/aeroportals-1.21.1-1.3.3.jar"
+  },
+  "1559550": {
+    "fileID": 8427886,
+    "fileName": "shield_generators-1.4.0.jar",
+    "sha1": "050371fd20177994e225fb6d397c6f2318167c59",
+    "url": "https://edge.forgecdn.net/files/8427/886/shield_generators-1.4.0.jar"
+  },
+  "1587379": {
+    "fileID": 8938713,
+    "fileName": "scalingdifficulty-1.1.0+1.21.1.jar",
+    "sha1": "2c90077ba7c6973669463008f0d40e4225dbf2ad",
+    "url": "https://edge.forgecdn.net/files/8938/713/scalingdifficulty-1.1.0%2b1.21.1.jar"
+  },
+  "1606635": {
+    "fileID": 9002082,
+    "fileName": "origins-1.11.10.1.jar",
+    "sha1": "ce40a7be6a3ddc75372172de49cc285edec9b4fe",
+    "url": "https://edge.forgecdn.net/files/9002/82/origins-1.11.10.1.jar"
+  },
+  "1621796": {
+    "fileID": 8827906,
+    "fileName": "Enhanced-Celestials-2-Core-NeoForge-1.21.1-2.0.3.3.jar",
+    "sha1": "e98332a46972dd89bbb472395687af72ef988c9a",
+    "url": "https://edge.forgecdn.net/files/8827/906/Enhanced-Celestials-2-Core-NeoForge-1.21.1-2.0.3.3.jar"
+  },
+  "1621820": {
+    "fileID": 8798105,
+    "fileName": "Enhanced-Celestials-2-Default-Lunar-Events-NeoForge-1.21.1-2.0.1.3.jar",
+    "sha1": "6b11db7910353d7f9cec7a6c125ae6199e354567",
+    "url": "https://edge.forgecdn.net/files/8798/105/Enhanced-Celestials-2-Default-Lunar-Events-NeoForge-1.21.1-2.0.1.3.jar"
+  },
+  "1621851": {
+    "fileID": 8798107,
+    "fileName": "Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.3.jar",
+    "sha1": "c17d15c2bf260382e5fbc0e5d56a4abb51c9a5c7",
+    "url": "https://edge.forgecdn.net/files/8798/107/Enhanced-Celestials-2-Shaders-NeoForge-1.21.1-2.0.0.3.jar"
+  },
+  "1654531": {
+    "fileID": 8746555,
+    "fileName": "cbcaeronauticsmissiles-0.2.0.jar",
+    "sha1": "0c6c2322d038bb97a1abfb99d1cba6134fc783f5",
+    "url": "https://edge.forgecdn.net/files/8746/555/cbcaeronauticsmissiles-0.2.0.jar"
+  },
+  "1667826": {
+    "fileID": 9061663,
+    "fileName": "ChaosMoon2-1.21.1-NeoForge-1.0.2.jar",
+    "sha1": "00144fea7838248b6f73a3a7a38b79cc72e2095f",
+    "url": "https://edge.forgecdn.net/files/9061/663/ChaosMoon2-1.21.1-NeoForge-1.0.2.jar"
+  },
+  "1691834": {
+    "fileID": 8861262,
+    "fileName": "aeronautics_blast_physics-0.1.0.jar",
+    "sha1": "57bfb23f39e3381ba7b178db3a6af0e8d3d1834b",
+    "url": "https://edge.forgecdn.net/files/8861/262/aeronautics_blast_physics-0.1.0.jar"
+  },
+  "1700303": {
+    "fileID": 8991286,
+    "fileName": "skilltree-1.21.1-1.0.3.jar",
+    "sha1": "06b3b248486e39dd5c006e5a456b9ec5cd77646d",
+    "url": "https://edge.forgecdn.net/files/8991/286/skilltree-1.21.1-1.0.3.jar"
+  }
+}

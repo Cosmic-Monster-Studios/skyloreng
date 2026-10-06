@@ -1,0 +1,145 @@
+{
+  "_comment": "CurseForge mods left out of the dedicated server pack (client-only). Players still get them from the client pack.",
+  "clientOnly": [
+    {
+      "projectID": 394468,
+      "name": "Sodium",
+      "reason": "renderer"
+    },
+    {
+      "projectID": 455508,
+      "name": "Iris Shaders",
+      "reason": "shader loader"
+    },
+    {
+      "projectID": 686911,
+      "name": "ImmediatelyFast",
+      "reason": "rendering optimisation"
+    },
+    {
+      "projectID": 448233,
+      "name": "Entity Culling",
+      "reason": "rendering optimisation"
+    },
+    {
+      "projectID": 568563,
+      "name": "Entity Texture Features",
+      "reason": "entity textures"
+    },
+    {
+      "projectID": 1621851,
+      "name": "Enhanced Celestials 2: Shader Support",
+      "reason": "shader hooks for Iris"
+    },
+    {
+      "projectID": 433760,
+      "name": "Not Enough Animations",
+      "reason": "player animations, client only"
+    },
+    {
+      "projectID": 407206,
+      "name": "Chat Heads",
+      "reason": "chat UI"
+    },
+    {
+      "projectID": 297038,
+      "name": "CraftPresence",
+      "reason": "Discord rich presence"
+    },
+    {
+      "projectID": 1056812,
+      "name": "UniLib",
+      "reason": "library used only by CraftPresence"
+    },
+    {
+      "projectID": 60089,
+      "name": "Mouse Tweaks",
+      "reason": "inventory mouse handling"
+    },
+    {
+      "projectID": 250398,
+      "name": "Controlling",
+      "reason": "keybind search screen"
+    },
+    {
+      "projectID": 858542,
+      "name": "Searchables",
+      "reason": "library used only by Controlling"
+    },
+    {
+      "projectID": 532127,
+      "name": "Legendary Tooltips",
+      "reason": "tooltip rendering"
+    },
+    {
+      "projectID": 638111,
+      "name": "Prism",
+      "reason": "tooltip colour library"
+    },
+    {
+      "projectID": 520110,
+      "name": "Iceberg",
+      "reason": "client UI library (Legendary Tooltips, Item Borders, Highlighter, Equipment Compare, Advancement Plaques)"
+    },
+    {
+      "projectID": 513769,
+      "name": "Item Borders",
+      "reason": "inventory rendering"
+    },
+    {
+      "projectID": 521590,
+      "name": "Item Highlighter",
+      "reason": "inventory rendering"
+    },
+    {
+      "projectID": 502561,
+      "name": "Equipment Compare",
+      "reason": "tooltip comparison"
+    },
+    {
+      "projectID": 499826,
+      "name": "Advancement Plaques",
+      "reason": "advancement toasts"
+    },
+    {
+      "projectID": 272515,
+      "name": "Better Advancements",
+      "reason": "advancement screen"
+    },
+    {
+      "projectID": 250419,
+      "name": "Enchantment Descriptions",
+      "reason": "tooltips"
+    },
+    {
+      "projectID": 363363,
+      "name": "Extreme Sound Muffler",
+      "reason": "client sound volume"
+    },
+    {
+      "projectID": 1015155,
+      "name": "Traveler's Titles",
+      "reason": "on-screen biome titles"
+    },
+    {
+      "projectID": 1340029,
+      "name": "EZ Actions",
+      "reason": "radial action menu (keybinds)"
+    },
+    {
+      "projectID": 1510842,
+      "name": "Born in Chaos Jade compat",
+      "reason": "Jade tooltip addon"
+    },
+    {
+      "projectID": 240630,
+      "name": "Just Enough Resources",
+      "reason": "recipe-viewer info pages"
+    },
+    {
+      "projectID": 508933,
+      "name": "Distant Horizons",
+      "reason": "LOD renderer; server-side LOD generation is optional and not configured"
+    }
+  ]
+}

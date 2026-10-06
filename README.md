@@ -21,6 +21,8 @@ scripts/
   sync-to-dev.mjs           # deploy repo → local Dev instance
   generate-cf-manifest.mjs  # rebuild manifest.json from the live Dev instance
   build-cf-zip.mjs          # build dist/Skylore-<version>.zip for CurseForge import
+  build-server-pack.mjs     # build dist/Skylore-Server-<version>.zip for a dedicated server
+server/             # server pack templates, client-only mod list, mod download lock
 local-mods/         # NOT in git — first-party jars (QuestQueen, Islands, …)
 ```
 
@@ -71,3 +73,15 @@ node scripts/sync-to-dev.mjs
 ```
 
 Set `SKYLORE_PACK_VERSION=0.1.0` (for example) when regenerating for a release; without it the version is `0.1.21.1-dev+<date>`.
+
+## Build a dedicated server pack
+
+```bash
+node scripts/build-server-pack.mjs
+# also bundle the CurseForge jars so the server needs no mod downloads:
+SKYLORE_SERVER_JARS="/mnt/storage/CF/Instances/Skylore Dev 1.21/mods" node scripts/build-server-pack.mjs
+```
+
+This writes `dist/Skylore-Server-<version>.zip`: the start scripts and installer from `server/`, the server-side overrides (`config`, `defaultconfigs`, `kubejs` without `client_scripts`, `patchouli_books`), the first-party jars from `local-mods/`, and `skylore-mods.tsv`, which lists every mod in `manifest.json` except the client-only ones in `server/client-only.json`. On the server, `start.sh` / `start.bat` runs `java Install.java` once to install NeoForge and download those mods (SHA-1 checked), then starts the server. See `server/README.md` for the server owner's steps.
+
+`server/mods.lock.json` holds each mod's file name, SHA-1 and download URL. The script refreshes it from the Dev instance's `minecraftinstance.json` when it is present (`SKYLORE_DEV_INSTANCE` overrides the path); commit the refreshed lock with the manifest. When a mod is added to the pack, decide whether it belongs in `server/client-only.json`.
