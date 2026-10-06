@@ -78,10 +78,10 @@ Set `SKYLORE_PACK_VERSION=0.1.0` (for example) when regenerating for a release; 
 
 ```bash
 node scripts/build-server-pack.mjs
-# also bundle the CurseForge jars so the server needs no mod downloads:
-SKYLORE_SERVER_JARS="/mnt/storage/CF/Instances/Skylore Dev 1.21/mods" node scripts/build-server-pack.mjs
+# CurseForge jars somewhere other than the Dev instance's mods/:
+SKYLORE_SERVER_JARS=/path/to/jars node scripts/build-server-pack.mjs
 ```
 
-This writes `dist/Skylore-Server-<version>.zip`: the start scripts and installer from `server/`, the server-side overrides (`config`, `defaultconfigs`, `kubejs` without `client_scripts`, `patchouli_books`), the first-party jars from `local-mods/`, and `skylore-mods.tsv`, which lists every mod in `manifest.json` except the client-only ones in `server/client-only.json`. On the server, `start.sh` / `start.bat` runs `java Install.java` once to install NeoForge and download those mods (SHA-1 checked), then starts the server. See `server/README.md` for the server owner's steps.
+This writes `dist/Skylore-Server-<version>.zip`, a self-contained server: the start scripts and installer from `server/`, the server-side overrides (`config`, `defaultconfigs`, `kubejs` without `client_scripts`, `patchouli_books`), the first-party jars from `local-mods/`, and every CurseForge mod in `manifest.json` except the client-only ones in `server/client-only.json`. The CurseForge jars are copied from the Dev instance's `mods/` (`SKYLORE_SERVER_JARS` overrides the path). On the server, `start.sh` / `start.bat` runs `java Install.java` once to install NeoForge, then starts the server. `skylore-mods.tsv` lists each mod's hash and download URL, so the installer can re-download a missing jar. See `server/README.md` for the server owner's steps.
 
 `server/mods.lock.json` holds each mod's file name, SHA-1 and download URL. The script refreshes it from the Dev instance's `minecraftinstance.json` when it is present (`SKYLORE_DEV_INSTANCE` overrides the path); commit the refreshed lock with the manifest. When a mod is added to the pack, decide whether it belongs in `server/client-only.json`.

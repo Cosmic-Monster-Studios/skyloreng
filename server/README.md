@@ -7,13 +7,11 @@ Minecraft 1.21.1 · NeoForge (version in `skylore-pack.properties`) · Java 21
 1. Install **Java 21** (64-bit) on the server, for example Eclipse Temurin 21.
 2. Unzip this pack into an empty folder.
 3. Run `./start.sh` on Linux/macOS or `start.bat` on Windows.
-   The first run calls `java Install.java`, which:
-   - downloads the NeoForge installer from maven.neoforged.net and installs the server,
-   - downloads the CurseForge mods listed in `skylore-mods.tsv` into `mods/` (SHA-1 checked).
-   It needs internet access to maven.neoforged.net, Mojang's download servers (the NeoForge
-   installer fetches the vanilla server and libraries), edge.forgecdn.net and www.curseforge.com.
-   If a download fails, fix the network issue and run `java Install.java` again; finished
-   downloads are kept.
+   Every mod is already in `mods/`; no CurseForge app is needed. The first run calls
+   `java Install.java`, which installs the NeoForge server. That step needs internet access to
+   maven.neoforged.net and Mojang's download servers (for the vanilla server and libraries).
+   It also checks every jar in `mods/` against `skylore-mods.tsv` and re-downloads any that are
+   missing, so it can repair a damaged `mods/` folder.
 4. The script stops and asks you to accept the Minecraft EULA. Read https://aka.ms/MinecraftEULA,
    set `eula=true` in `eula.txt`, and run the start script again.
 5. Connect with the Skylore client pack of the **same version** from CurseForge.
@@ -34,8 +32,7 @@ Minecraft 1.21.1 · NeoForge (version in `skylore-pack.properties`) · Java 21
    (re-add any extra server-only mods you put there yourself).
 3. Unzip the new pack over the folder. Keep `world/` and `eula.txt`; if you changed
    `server.properties`, keep your copy instead of the one in the zip.
-4. Run the start script. It re-runs the installer because `skylore-mods.tsv` is newer, and
-   downloads the mods again.
+4. Run the start script. It re-runs the installer because `skylore-mods.tsv` is newer.
 
 ## What is not on the server
 

@@ -4,15 +4,16 @@
  *
  * The zip holds the server templates from server/ (start scripts, installer, JVM args,
  * server.properties, README), the server-relevant overrides (config, defaultconfigs, kubejs,
- * patchouli_books), the first-party jars from local-mods/, and skylore-mods.tsv: every
- * CurseForge mod in manifest.json except the client-only ones in server/client-only.json.
- * On the server, `java Install.java` (run by start.sh / start.bat) installs NeoForge and
- * downloads those mods with SHA-1 checks.
+ * patchouli_books), the first-party jars, and every CurseForge mod in manifest.json except the
+ * client-only ones in server/client-only.json. CurseForge jars are copied from SKYLORE_SERVER_JARS
+ * (default: the Dev instance's mods/) after a SHA-1 check, so the server needs no CurseForge app.
+ * skylore-mods.tsv lists them too: on the server, `java Install.java` (run by start.sh / start.bat)
+ * installs NeoForge and re-downloads any listed mod that is missing.
  *
  * Usage:
  *   node scripts/build-server-pack.mjs
  *   SKYLORE_LOCAL_MODS=/path/to/jars node scripts/build-server-pack.mjs
- *   SKYLORE_SERVER_JARS=/path/to/instance/mods node scripts/build-server-pack.mjs   # bundle CF jars too
+ *   SKYLORE_SERVER_JARS=/path/to/jars node scripts/build-server-pack.mjs
  *
  * server/mods.lock.json (file names, SHA-1s, download URLs) is refreshed from the Dev instance's
  * minecraftinstance.json when SKYLORE_DEV_INSTANCE (default: the local Dev path) has one; otherwise
@@ -31,7 +32,8 @@ const SERVER = path.join(REPO, 'server');
 const LOCK = path.join(SERVER, 'mods.lock.json');
 const LOCAL_MODS = process.env.SKYLORE_LOCAL_MODS || path.join(REPO, 'local-mods');
 const DEV_INSTANCE = process.env.SKYLORE_DEV_INSTANCE || '/mnt/storage/CF/Instances/Skylore Dev 1.21';
-const SERVER_JARS = process.env.SKYLORE_SERVER_JARS || '';
+// CurseForge jars to bundle into mods/; defaults to the Dev instance's mods/ when it exists.
+const SERVER_JARS = process.env.SKYLORE_SERVER_JARS || path.join(DEV_INSTANCE, 'mods');
 const EXCLUDE_JAR_SUBSTR = ['marionette'];
 // overrides/ folders the server needs; shaderpacks, minemenu and resourcepacks are client-only.
 const SERVER_OVERRIDES = ['config', 'defaultconfigs', 'kubejs', 'patchouli_books'];
@@ -98,6 +100,8 @@ const sha1Of = (file) => crypto.createHash('sha1').update(fs.readFileSync(file))
 const rows = [];
 const dropped = [];
 const unverified = [];
+const notBundled = [];
+const differs = [];
 let bundled = 0;
 for (const f of manifest.files) {
   if (clientOnly.has(f.projectID)) {
@@ -107,16 +111,21 @@ for (const f of manifest.files) {
   const l = lock[f.projectID]?.fileID === f.fileID ? lock[f.projectID] : {};
   const fileName = l.fileName || `cf-${f.projectID}-${f.fileID}.jar`;
   const fallback = `https://www.curseforge.com/api/v1/mods/${f.projectID}/files/${f.fileID}/download`;
-  const sha1 = l.sha1 || '-';
-  if (sha1 === '-') unverified.push(fileName);
-  rows.push([sha1, fileName, l.url || fallback, fallback].join('\t'));
-  if (SERVER_JARS) {
-    const jar = path.join(SERVER_JARS, fileName);
-    if (fs.existsSync(jar) && (sha1 === '-' || sha1Of(jar) === sha1)) {
-      fs.copyFileSync(jar, path.join(modsDir, fileName));
-      bundled++;
-    }
+  let sha1 = l.sha1 || '-';
+  const jar = path.join(SERVER_JARS, fileName);
+  if (fs.existsSync(jar)) {
+    // Bundle the jar the Dev instance runs. When it differs from the CurseForge file, list the
+    // bundled jar's hash so the installer keeps it instead of replacing it.
+    const actual = sha1Of(jar);
+    if (sha1 !== '-' && actual !== sha1) differs.push(fileName);
+    sha1 = actual;
+    fs.copyFileSync(jar, path.join(modsDir, fileName));
+    bundled++;
+  } else {
+    notBundled.push(fileName);
+    if (sha1 === '-') unverified.push(fileName);
   }
+  rows.push([sha1, fileName, l.url || fallback, fallback].join('\t'));
 }
 fs.writeFileSync(
   path.join(stage, 'skylore-mods.tsv'),
@@ -135,5 +144,11 @@ fs.rmSync(stage, { recursive: true, force: true });
 
 console.log(`dropped ${dropped.length} client-only mods: ${dropped.join(', ')}`);
 if (unverified.length) console.log(`no SHA-1 in lock for: ${unverified.join(', ')}`);
-if (SERVER_JARS) console.log(`bundled ${bundled}/${rows.length} CurseForge jars from ${SERVER_JARS}`);
+if (!fs.existsSync(SERVER_JARS)) {
+  console.warn(`no jars at ${SERVER_JARS}; the server will download all ${rows.length} CurseForge mods on first start`);
+} else {
+  console.log(`bundled ${bundled}/${rows.length} CurseForge jars from ${SERVER_JARS}`);
+  if (notBundled.length) console.warn(`not found, server will download: ${notBundled.join(', ')}`);
+  if (differs.length) console.warn(`bundled jar differs from the CurseForge file: ${differs.join(', ')}`);
+}
 console.log(`wrote ${path.relative(REPO, out)} (NeoForge ${neoVersion}, ${rows.length} CurseForge mods, ${localJars.length} local jars)`);
