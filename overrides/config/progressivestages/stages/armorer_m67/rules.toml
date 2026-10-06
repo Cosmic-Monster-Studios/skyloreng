@@ -1,9 +1,7 @@
-# TACZ registers every gun and every round as ONE item carrying a data component, so there is no
-# `tacz:m67` item to lock - the old entry named nothing and gated nothing. `tacz:ammo` is the real
-# item every TACZ weapon loads, so the armorer license now holds the ammunition instead.
-# Verified with `give @s tacz:ammo 1` on Skylore Dev 1.21; see tools/check-stage-locks.mjs.
+# TACZ registers every gun and every round as ONE item (`tacz:ammo` / `tacz:modern_kinetic_gun`)
+# with a data component for the real id. Locking `tacz:ammo` here gated ALL rounds, including the
+# first-join Yas Queen energy cells and the Crash Landing bed-reward ammo. Keep this stage as the
+# Armorer epiphany flag; do not lock the shared ammo item. Per-round gating needs component selectors.
 [items]
-locked = [
-	"tacz:ammo"
-]
+locked = []
 always_unlocked = []

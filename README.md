@@ -20,6 +20,7 @@ overrides/          # applied onto the instance after CF downloads mods
 scripts/
   sync-to-dev.mjs           # deploy repo → local Dev instance
   generate-cf-manifest.mjs  # rebuild manifest.json from the live Dev instance
+  build-cf-zip.mjs          # build dist/Skylore-<version>.zip for CurseForge import
 local-mods/         # NOT in git — first-party jars (QuestQueen, Islands, …)
 ```
 
@@ -48,12 +49,17 @@ Override with `SKYLORE_DEV_INSTANCE=/path/to/instance`.
 
 4. Push to GitHub when ready (`main` is the CurseForge-format pack only — no jars).
 
-## Import as a CurseForge pack zip
+## Build a CurseForge pack zip
 
-1. Zip the repo root so `manifest.json` and `overrides/` are at the top level of the zip (do not include `local-mods/` or `.git`).
-2. CurseForge App → create/import from zip.
-3. CurseForge downloads every mod in `manifest.json`, then applies `overrides/`.
-4. Manually add first-party jars from your machine’s `local-mods/` into the new instance `mods/` folder (or run `sync-to-dev.mjs` against that instance).
+```bash
+node scripts/build-cf-zip.mjs
+# jars somewhere other than local-mods/:
+SKYLORE_LOCAL_MODS=/path/to/jars node scripts/build-cf-zip.mjs
+```
+
+This writes `dist/Skylore-<version>.zip` with `manifest.json`, `modlist.html` and `overrides/` at the top level, and copies the first-party jars from `local-mods/` into `overrides/mods/` (Marionette and other test jars are skipped). Import it with CurseForge App → Create Custom Profile → Import; CurseForge downloads every mod in `manifest.json`, then applies `overrides/`.
+
+A zip with bundled jars imports fine in the app, but a public CurseForge upload only accepts mods that are on CurseForge, so each first-party mod has to be published there and added to `manifest.json` before the pack itself can be uploaded.
 
 ## Refresh the mod manifest from Dev
 
@@ -63,3 +69,5 @@ After changing mods in the CurseForge App on Dev:
 node scripts/generate-cf-manifest.mjs
 node scripts/sync-to-dev.mjs
 ```
+
+Set `SKYLORE_PACK_VERSION=0.1.0` (for example) when regenerating for a release; without it the version is `0.1.21.1-dev+<date>`.

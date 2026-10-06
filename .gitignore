@@ -18,7 +18,7 @@ dynamic-data-pack-cache/
 dynamic-resource-pack-cache/
 moonlight-global-datapacks/
 schematics/
-easy_npc/
+/easy_npc/
 # Instance mods folder at repo root only — not overrides/mods/
 /mods/
 options.txt
@@ -80,3 +80,4 @@ tools/
 marionette-out/
 marionette/
 marionette-neoforge-*-share/
+dist/

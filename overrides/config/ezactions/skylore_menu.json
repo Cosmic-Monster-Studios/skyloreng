@@ -13,14 +13,14 @@
     }
   },
   {
-    "id": "skylore_notes",
-    "title": "Profession Skills",
-    "note": "Epiphany profession trees",
+    "id": "skylore_skill_tree",
+    "title": "Skill Tree",
+    "note": "Passive Skill Tree",
     "icon": "minecraft:experience_bottle",
     "locked": true,
     "action": {
       "type": "KEY",
-      "name": "key.epiphany.open_ui",
+      "name": "key.display_skill_tree",
       "toggle": false,
       "mode": "AUTO"
     }
@@ -102,7 +102,7 @@
       {
         "id": "skylore_guideme",
         "title": "GuideME",
-        "note": "AE2 guide",
+        "note": "Open guide for held/hovered item",
         "icon": "ae2:guide",
         "locked": true,
         "action": {
@@ -220,7 +220,7 @@
         "locked": true,
         "action": {
           "type": "KEY",
-          "name": "key.iris.keybind.reload",
+          "name": "iris.keybind.reload",
           "toggle": false,
           "mode": "AUTO"
         }
@@ -233,7 +233,7 @@
         "locked": true,
         "action": {
           "type": "KEY",
-          "name": "key.iris.keybind.shaderPackSelection",
+          "name": "iris.keybind.shaderPackSelection",
           "toggle": false,
           "mode": "AUTO"
         }
@@ -300,6 +300,19 @@
             }
           },
           {
+            "id": "skylore_admin_flight_20",
+            "title": "Flight x20",
+            "note": "Pehkui creative flight scale",
+            "icon": "minecraft:elytra",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "scale set pehkui:flight 20 @s",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
             "id": "skylore_admin_flight_reset",
             "title": "Flight Reset",
             "note": "Reset pehkui:flight",
@@ -324,6 +337,32 @@
               "delayTicks": 0,
               "cycleCommands": false
             }
+          },
+          {
+            "id": "skylore_admin_day",
+            "title": "Day",
+            "note": "time set day",
+            "icon": "minecraft:sunflower",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "time set day",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_admin_clear_weather",
+            "title": "Clear Weather",
+            "note": "weather clear",
+            "icon": "minecraft:water_bucket",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "weather clear",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
           }
         ]
       }
@@ -332,25 +371,12 @@
   {
     "id": "skylore_character",
     "title": "Character",
-    "note": "Origin, profession skills, curios, paraglider",
+    "note": "Origin, curios, advancements, paraglider",
     "icon": "origins:orb_of_origin",
     "hideFromMainRadial": false,
     "bundleKeybindEnabled": false,
     "locked": true,
     "children": [
-      {
-        "id": "skylore_crew_build",
-        "title": "Profession Skills",
-        "note": "Epiphany profession trees",
-        "icon": "minecraft:experience_bottle",
-        "locked": true,
-        "action": {
-          "type": "KEY",
-          "name": "key.epiphany.open_ui",
-          "toggle": false,
-          "mode": "AUTO"
-        }
-      },
       {
         "id": "skylore_origin",
         "title": "Origin",

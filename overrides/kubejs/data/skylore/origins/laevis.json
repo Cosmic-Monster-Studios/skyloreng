@@ -8,5 +8,5 @@
   "order": 7,
   "impact": 2,
   "name": "Laevis",
-  "description": "Teknari who walked away from the corporation and found Atmos instead. You put glow berries in your blood until the night had to negotiate. Sunlight makes you a giant. Darkness folds you small. The Calyx would like you to believe the berries are a gift. They are a leash with excellent flavor."
+  "description": "Teknari who walked away from the corporation and found Atmos instead. You put glow berries in your blood until the night had to negotiate. Sunlight makes you a giant. Darkness folds you small. The Calyx would like you to believe the berries are a gift. They are a leash with excellent flavor.\n\nAbilities:\nSolar Engine - In direct sun: harder hits and a Regen pulse.\nSky Habit - Less fall damage; faster while glide-flying in daylight.\nNocturnal Ebb - Night and deep dark slow you and cut your damage.\n\nStats:\n+ In sun: +4 attack damage + Regen pulse; -40% fall damage; +12% speed while glide-flying in day\n- At night / deep dark: stacking Slowness + -25% damage dealt"
 }

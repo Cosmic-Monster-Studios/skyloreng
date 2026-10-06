@@ -2,11 +2,12 @@
   "powers": [
     "skylore:tenebris_shadow_cloak",
     "skylore:tenebris_void_affinity",
-    "skylore:tenebris_photophobia"
+    "skylore:tenebris_photophobia",
+    "skylore:tenebris_unbecoming_overlay"
   ],
   "icon": "minecraft:wither_skeleton_skull",
   "order": 6,
   "impact": 3,
   "name": "Tenebris",
-  "description": "The spore that refused to share. Where Enoki became a choir, you became a solo. Dark arts are not a hobby; they are your original language. Press your primary ability to step sideways out of the world for a breath — untouchable, and unable to touch. Light is an argument you are currently losing."
+  "description": "The spore that refused to share. Where Enoki became a choir, you became a solo. Dark arts are not a hobby; they are your original language. Press your primary ability to step sideways out of the world for a breath, untouchable, and unable to touch. Light is an argument you are currently losing.\n\nAbilities:\nUnbecoming - Primary ability: briefly near-invulnerable but almost unable to act.\nNight's Own - Night vision; darkness boosts your damage and feeds you.\nPhotophobia - Bright light weakens your hits and drains hunger.\n\nStats:\n+ Night vision; in dark: +35% damage dealt + saturation pulse\n+ Primary ability: 4s near-invuln but Weakness X + Mining Fatigue V; 18s cooldown\n- In bright light: -30% damage dealt + heavy hunger drain"
 }

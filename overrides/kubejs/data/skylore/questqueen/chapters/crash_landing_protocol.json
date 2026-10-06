@@ -12,7 +12,7 @@
     {
       "id": "confirm_the_crash",
       "title": "Confirm the Crash",
-      "description": "You hit Atmos.\n\nThe capsule is gone. Take the kelp, torches, and compass - eat, light the dark, and get your bearings.",
+      "description": "You hit Atmos.\n\nThe capsule is gone. Take the kelp, torches, and compass - eat, light the dark, and get your bearings.\n\nPress ` (grave key, left of 1) for the AR Menu. Press R to reload a held gun.",
       "icon": {
         "item": "minecraft:compass"
       },

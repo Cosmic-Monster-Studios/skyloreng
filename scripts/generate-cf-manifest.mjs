@@ -4,6 +4,9 @@
  * Also resolves known CF orphans (BoP, GlitchCore, TrashSlot) onto NeoForge 1.21.1 file IDs.
  *
  * Usage: node scripts/generate-cf-manifest.mjs
+ *        SKYLORE_PACK_VERSION=0.1.0 node scripts/generate-cf-manifest.mjs
+ * Pack version defaults to 0.1.21.1-dev+<date>. If the CF API is unreachable, force-resolved
+ * mods keep the pins already in manifest.json.
  * Writes: /repo/manifest.json, /repo/modlist.html
  *
  * Shaders/resource packs stay in overrides/ — never in manifest files[].
@@ -31,12 +34,31 @@ const SKIP_FILENAME_SUBSTR = [
   'moremobvariants',
 ];
 
+/**
+ * Forge/NeoForge twin projects the CF app lists alongside the NeoForge-only project for the
+ * same jar (YUNG's Better Strongholds, YUNG's Better Dungeons, TerraBlender). Keep the NeoForge ones.
+ */
+const SKIP_PROJECT_IDS = new Set([465575, 510089, 563928]);
+
 /** CF project slugs that must be on the manifest even if missing from installedAddons */
 const FORCE_RESOLVE = [
-  { slug: 'biomes-o-plenty', wantName: /BiomesOPlenty/i },
-  { slug: 'glitchcore', wantName: /GlitchCore/i },
-  { slug: 'trashslot', wantName: /trashslot/i },
+  { slug: 'biomes-o-plenty', projectID: 220318, name: "Biomes O' Plenty", wantName: /BiomesOPlenty/i },
+  { slug: 'glitchcore', projectID: 955399, name: 'GlitchCore', wantName: /GlitchCore/i },
+  { slug: 'trashslot', projectID: 235577, name: 'TrashSlot', wantName: /trashslot/i },
 ];
+
+/** Previous pin for a force-resolved mod, used when the CF API cannot be reached. */
+function previousPin(entry) {
+  const prior = JSON.parse(fs.readFileSync(path.join(REPO, 'manifest.json'), 'utf8'));
+  const hit = (prior.files || []).find((f) => f.projectID === entry.projectID);
+  if (!hit) throw new Error(`CF API unreachable and no previous pin for ${entry.slug}`);
+  return {
+    projectID: hit.projectID,
+    fileID: hit.fileID,
+    name: entry.name,
+    fileName: onDiskPrefer(entry.wantName) || entry.slug,
+  };
+}
 
 async function cfGet(pathname) {
   const res = await fetch(`${API}${pathname}`, {
@@ -119,15 +141,18 @@ function disabledOnDisk() {
   return names;
 }
 
-function shouldSkipAddon(addon, disabled) {
+function shouldSkipAddon(addon, disabled, onDisk) {
   const fn = (addon.fileNameOnDisk || addon.installedFile?.fileName || '').toLowerCase();
   if (!fn) return true;
   // Only jars belong in manifest.files — shaders/zips live under overrides/.
   if (!fn.endsWith('.jar')) return true;
   if (disabled.has(fn)) return true;
   if (SKIP_FILENAME_SUBSTR.some((s) => fn.includes(s))) return true;
+  // The CF app keeps removed mods in installedAddons; ship only jars still in mods/.
+  if (!onDisk.has(fn)) return true;
   const pid = addon.addonID || addon.projectID;
   if (!pid) return true;
+  if (SKIP_PROJECT_IDS.has(pid)) return true;
   const fid = addon.installedFile?.id || addon.fileID;
   if (!fid) return true;
   return false;
@@ -146,12 +171,13 @@ async function main() {
   const loaderId = loader.name || `neoforge-${loader.forgeVersion}`;
   const gameVersion = inst.gameVersion || '1.21.1';
   const disabled = disabledOnDisk();
+  const onDisk = new Set(fs.readdirSync(MODS).map((n) => n.toLowerCase()));
 
   const byProject = new Map();
   const modlist = [];
 
   for (const addon of inst.installedAddons || []) {
-    if (shouldSkipAddon(addon, disabled)) continue;
+    if (shouldSkipAddon(addon, disabled, onDisk)) continue;
     const projectID = addon.addonID || addon.projectID;
     const fileID = addon.installedFile.id;
     const fileName = addon.fileNameOnDisk || addon.installedFile.fileName;
@@ -160,9 +186,16 @@ async function main() {
   }
 
   const resolvedExtra = [];
-  for (const { slug, wantName } of FORCE_RESOLVE) {
+  for (const entry of FORCE_RESOLVE) {
+    const { slug, wantName } = entry;
     const prefer = onDiskPrefer(wantName);
-    const hit = await resolveSlug(slug, prefer);
+    let hit;
+    try {
+      hit = await resolveSlug(slug, prefer);
+    } catch (err) {
+      hit = previousPin(entry);
+      console.warn(`kept previous pin for ${slug} (${err.message})`);
+    }
     byProject.set(hit.projectID, {
       projectID: hit.projectID,
       fileID: hit.fileID,
@@ -190,7 +223,7 @@ async function main() {
     manifestType: 'minecraftModpack',
     manifestVersion: 1,
     name: 'Skylore',
-    version: `0.1.21.1-dev+${stamp}`,
+    version: process.env.SKYLORE_PACK_VERSION || `0.1.21.1-dev+${stamp}`,
     author: 'Skylore',
     overrides: 'overrides',
     files,

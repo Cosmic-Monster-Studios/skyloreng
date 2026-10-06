@@ -8,5 +8,5 @@
   "order": 5,
   "impact": 3,
   "name": "Automaton",
-  "description": "The first — and last — human-shaped AI. You were freed, then bored, then almost extinct by your own ennui. You chose mortality as a hobby. You do not eat. You do not drown in the poetic sense. Water still shorts the hymn in your chest. Charge is a finite joke you decided to keep."
+  "description": "The first and last human-shaped AI. You were freed, then bored, then almost extinct by your own ennui. You chose mortality as a hobby. You do not eat. You do not drown in the poetic sense. Water still shorts the hymn in your chest. Charge is a finite joke you decided to keep.\n\nAbilities:\nChassis - Built-in armor plating.\nNo Mouth, Still a Joke About Lunch - Hunger never drops; you do not starve.\nImmersion Fault - Water and rain damage you like a short circuit.\n\nStats:\n+6 armor; hunger auto-fills (no starve)\n- 1 heart/sec drown damage in water or rain"
 }

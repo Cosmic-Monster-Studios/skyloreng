@@ -8,5 +8,5 @@
   "order": 2,
   "impact": 2,
   "name": "Enoki",
-  "description": "A choir of spores wearing ancient wood. You were born when selfish spores died and cooperative ones became someone. You cook, you share, you heal the people standing next to you. Violence makes you wilt. Fire remembers that you are still a forest."
+  "description": "A choir of spores wearing ancient wood. You were born when selfish spores died and cooperative ones became someone. You cook, you share, you heal the people standing next to you. Violence makes you wilt. Fire remembers that you are still a forest.\n\nAbilities:\nSpore Chorus - You and nearby allies pulse Regeneration.\nPeace Tax - Taking a hit gives you Weakness; combat is not your hymn.\nKindling Gospel - Fire hits you much harder. Keep water close.\n\nStats:\n+ Regen I on you (pulse) and allies in 5 blocks\n- When hit: Weakness I (4s)\n- +75% fire damage taken"
 }
