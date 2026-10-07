@@ -2,14 +2,14 @@
 
 ## 0.1.0 (2026-10-06)
 
-First CurseForge build. NeoForge 21.1.252, Minecraft 1.21.1, 243 CurseForge mods plus 9 bundled jars.
+First CurseForge build. NeoForge 21.1.252, Minecraft 1.21.1, 247 CurseForge mods plus 9 bundled jars.
 
 ### Modpack
 
-- Mod list rebuilt from the Skylore Dev instance (243 CurseForge mods, was 246).
+- Mod list rebuilt from the Skylore Dev instance (247 CurseForge mods, was 246).
 - JEI replaced by EMI, with Too Many Recipe Viewers bundled so JEI-only mods keep their recipe pages.
 - Removed Healing Campfire, Open Loader, LDLib and SpectrumJEI.
-- Added Create Aeronautics: Toolgun and Bug's Life.
+- Added Create Aeronautics: Toolgun, Bug's Life, Nether Descent, Oh The Biomes We've Gone, Oh The Trees You'll Grow and Voxy Server Side.
 - Pinned YUNG's Better Dungeons, YUNG's Better Strongholds and TerraBlender to their NeoForge projects, so CurseForge doesn't install two copies.
 - Updated 27 mods, including Ars Nouveau 5.13.3, Spectrum 1.12.9, Modern Industrialization 2.5.9, TaCZ hotfix r7, TaCZ Turrets 3.0.0, Easy NPC 7.14.0, Neo Vitae 1.1.32, ProgressiveStages 3.0.6 and the Sophisticated Storage, Core and Backpacks set.
 - Bliss shaders now ship in the pack's files instead of the mod list.

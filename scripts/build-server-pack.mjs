@@ -127,6 +127,15 @@ for (const f of manifest.files) {
   }
   rows.push([sha1, fileName, l.url || fallback, fallback].join('\t'));
 }
+// Jars on Dev that neither manifest.json, local-mods/ nor client-only.json account for: players
+// wouldn't get them either, so they belong in the manifest (regenerate it), not only on the server.
+const clientOnlyFiles = new Set([...clientOnly.keys()].map((id) => lock[id]?.fileName).filter(Boolean));
+const accounted = new Set([...fs.readdirSync(modsDir), ...clientOnlyFiles]);
+const unaccounted = fs.existsSync(SERVER_JARS)
+  ? fs.readdirSync(SERVER_JARS).filter(
+      (n) => n.endsWith('.jar') && !accounted.has(n) && !EXCLUDE_JAR_SUBSTR.some((s) => n.toLowerCase().includes(s)),
+    )
+  : [];
 fs.writeFileSync(
   path.join(stage, 'skylore-mods.tsv'),
   `# sha1\tfile name\tdownload url\tfallback url  (sha1 "-" = not verified)\n${rows.join('\n')}\n`,
@@ -150,5 +159,6 @@ if (!fs.existsSync(SERVER_JARS)) {
   console.log(`bundled ${bundled}/${rows.length} CurseForge jars from ${SERVER_JARS}`);
   if (notBundled.length) console.warn(`not found, server will download: ${notBundled.join(', ')}`);
   if (differs.length) console.warn(`bundled jar differs from the CurseForge file: ${differs.join(', ')}`);
+  if (unaccounted.length) console.warn(`WARNING: on Dev but not in manifest.json or client-only.json: ${unaccounted.join(', ')}`);
 }
 console.log(`wrote ${path.relative(REPO, out)} (NeoForge ${neoVersion}, ${rows.length} CurseForge mods, ${localJars.length} local jars)`);
