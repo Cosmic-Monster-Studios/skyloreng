@@ -28,6 +28,8 @@ const UA = 'Mozilla/5.0 SkylorePack/1.21.1 (manifest-gen)';
 const SKIP_FILENAME_SUBSTR = [
   'chunky',
   'createimmersivetacz',
+  // Dropped from the pack on 2026-10-09.
+  'distanthorizons',
   'extra towers',
   'extratowers',
   'marionette',
