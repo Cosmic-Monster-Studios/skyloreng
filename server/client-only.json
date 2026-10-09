@@ -42,16 +42,6 @@
       "reason": "chat UI"
     },
     {
-      "projectID": 297038,
-      "name": "CraftPresence",
-      "reason": "Discord rich presence"
-    },
-    {
-      "projectID": 1056812,
-      "name": "UniLib",
-      "reason": "library used only by CraftPresence"
-    },
-    {
       "projectID": 60089,
       "name": "Mouse Tweaks",
       "reason": "inventory mouse handling"

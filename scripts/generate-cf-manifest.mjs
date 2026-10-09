@@ -30,6 +30,8 @@ const SKIP_FILENAME_SUBSTR = [
   'createimmersivetacz',
   // Dropped from the pack on 2026-10-09.
   'distanthorizons',
+  'craftpresence',
+  'unilib',
   'extra towers',
   'extratowers',
   'marionette',
