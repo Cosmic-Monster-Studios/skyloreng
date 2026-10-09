@@ -5,7 +5,7 @@
  *
  * Usage: node scripts/generate-cf-manifest.mjs
  *        SKYLORE_PACK_VERSION=0.1.0 node scripts/generate-cf-manifest.mjs
- * Pack version defaults to 0.1.21.1-dev+<date>. If the CF API is unreachable, force-resolved
+ * Pack version defaults to the one already in manifest.json. If the CF API is unreachable, force-resolved
  * mods keep the pins already in manifest.json.
  * Writes: /repo/manifest.json, /repo/modlist.html
  *
@@ -45,6 +45,8 @@ const FORCE_RESOLVE = [
   { slug: 'biomes-o-plenty', projectID: 220318, name: "Biomes O' Plenty", wantName: /BiomesOPlenty/i },
   { slug: 'glitchcore', projectID: 955399, name: 'GlitchCore', wantName: /GlitchCore/i },
   { slug: 'trashslot', projectID: 235577, name: 'TrashSlot', wantName: /trashslot/i },
+  // Ships the pack-default keybinds (overrides/config/defaultoptions/keybindings.txt).
+  { slug: 'default-options', projectID: 232131, name: 'Default Options', wantName: /defaultoptions/i },
 ];
 
 /** Previous pin for a force-resolved mod, used when the CF API cannot be reached. */
@@ -214,7 +216,7 @@ async function main() {
   }
 
   const files = [...byProject.values()].sort((a, b) => a.projectID - b.projectID);
-  const stamp = new Date().toISOString().slice(0, 10);
+  const prior = JSON.parse(fs.readFileSync(path.join(REPO, 'manifest.json'), 'utf8'));
   const manifest = {
     minecraft: {
       version: gameVersion,
@@ -223,7 +225,7 @@ async function main() {
     manifestType: 'minecraftModpack',
     manifestVersion: 1,
     name: 'Skylore',
-    version: process.env.SKYLORE_PACK_VERSION || `0.1.21.1-dev+${stamp}`,
+    version: process.env.SKYLORE_PACK_VERSION || prior.version,
     author: 'Skylore',
     overrides: 'overrides',
     files,

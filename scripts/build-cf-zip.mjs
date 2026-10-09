@@ -9,19 +9,35 @@
  * Writes: dist/Skylore-<manifest version>.zip (needs the `zip` command)
  *
  * Test-only jars (Marionette) are never packed.
+ * Pack-default keybinds are refreshed from the Dev instance first (scripts/export-keybinds.mjs),
+ * and the build stops if ` is bound to anything but the AR Menu or Default Options is missing.
  */
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { checkKeybinds, exportKeybinds } from './export-keybinds.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(__dirname, '..');
 const LOCAL_MODS = process.env.SKYLORE_LOCAL_MODS || path.join(REPO, 'local-mods');
 const EXCLUDE_JAR_SUBSTR = ['marionette'];
 
+const DEFAULT_OPTIONS_PROJECT = 232131;
+
 const manifest = JSON.parse(fs.readFileSync(path.join(REPO, 'manifest.json'), 'utf8'));
+if (!manifest.files.some((f) => f.projectID === DEFAULT_OPTIONS_PROJECT)) {
+  console.error('manifest.json is missing Default Options (CF 232131); pack keybinds would not apply');
+  process.exit(1);
+}
+try {
+  exportKeybinds();
+  checkKeybinds();
+} catch (err) {
+  console.error(err.message);
+  process.exit(1);
+}
 const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'skylore-zip-'));
 
 fs.copyFileSync(path.join(REPO, 'manifest.json'), path.join(stage, 'manifest.json'));

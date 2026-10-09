@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Skylore",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Skylore",
   "overrides": "overrides",
   "files": [
@@ -43,6 +43,11 @@
     {
       "projectID": 231484,
       "fileID": 8404453,
+      "required": true
+    },
+    {
+      "projectID": 232131,
+      "fileID": 8498229,
       "required": true
     },
     {
@@ -816,6 +821,11 @@
       "required": true
     },
     {
+      "projectID": 962544,
+      "fileID": 9062891,
+      "required": true
+    },
+    {
       "projectID": 973620,
       "fileID": 8536224,
       "required": true
@@ -898,6 +908,11 @@
     {
       "projectID": 1068418,
       "fileID": 9039325,
+      "required": true
+    },
+    {
+      "projectID": 1070751,
+      "fileID": 9064021,
       "required": true
     },
     {
@@ -1033,6 +1048,11 @@
     {
       "projectID": 1353465,
       "fileID": 8387504,
+      "required": true
+    },
+    {
+      "projectID": 1357097,
+      "fileID": 8995104,
       "required": true
     },
     {
@@ -1191,6 +1211,11 @@
       "required": true
     },
     {
+      "projectID": 1591852,
+      "fileID": 8753475,
+      "required": true
+    },
+    {
       "projectID": 1606635,
       "fileID": 9002082,
       "required": true
@@ -1228,26 +1253,6 @@
     {
       "projectID": 1700303,
       "fileID": 8991286,
-      "required": true
-    },
-    {
-      "projectID": 1357097,
-      "fileID": 8995104,
-      "required": true
-    },
-    {
-      "projectID": 1070751,
-      "fileID": 9064021,
-      "required": true
-    },
-    {
-      "projectID": 962544,
-      "fileID": 9062891,
-      "required": true
-    },
-    {
-      "projectID": 1591852,
-      "fileID": 8753475,
       "required": true
     }
   ]

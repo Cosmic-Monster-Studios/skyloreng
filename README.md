@@ -21,6 +21,7 @@ scripts/
   sync-to-dev.mjs           # deploy repo → local Dev instance
   generate-cf-manifest.mjs  # rebuild manifest.json from the live Dev instance
   build-cf-zip.mjs          # build dist/Skylore-<version>.zip for CurseForge import
+  export-keybinds.mjs       # pack-default keybinds from Dev's options.txt
   build-server-pack.mjs     # build dist/Skylore-Server-<version>.zip for a dedicated server
 server/             # server pack templates, client-only mod list, mod download lock
 local-mods/         # NOT in git — first-party jars (QuestQueen, Islands, …)
@@ -51,6 +52,19 @@ Override with `SKYLORE_DEV_INSTANCE=/path/to/instance`.
 
 4. Push to GitHub when ready (`main` is the CurseForge-format pack only — no jars).
 
+## Keybinds
+
+The pack's default keybinds ship in `overrides/config/defaultoptions/keybindings.txt` and are applied by the Default Options mod (in `manifest.json`). Each line becomes that keybind's default, so a new player gets it on first launch, Controls → Reset uses it, and on a pack update it moves any keybind the player hasn't changed. Keybinds a player has rebound are never touched. A bare `options.txt` in overrides is deliberately not used: CurseForge would overwrite every player's settings with it on each update.
+
+Set the binds you want in the Dev instance, then:
+
+```bash
+node scripts/export-keybinds.mjs          # copy Dev's options.txt keybinds into the file
+node scripts/export-keybinds.mjs --check  # validate only
+```
+
+The ` (grave) key belongs to the AR Menu (EZ Actions, `key.ezactions.open`). The export rebinds the AR Menu to ` if it moved and unbinds anything else on `, and `build-cf-zip.mjs` runs the export (when Dev is present) and refuses to build if the rule is broken or Default Options is missing from the manifest.
+
 ## Build a CurseForge pack zip
 
 ```bash
@@ -72,7 +86,7 @@ node scripts/generate-cf-manifest.mjs
 node scripts/sync-to-dev.mjs
 ```
 
-Set `SKYLORE_PACK_VERSION=0.1.0` (for example) when regenerating for a release; without it the version is `0.1.21.1-dev+<date>`.
+Set `SKYLORE_PACK_VERSION=0.1.1` (for example) when regenerating for a release; without it the version already in `manifest.json` is kept.
 
 ## Build a dedicated server pack
 

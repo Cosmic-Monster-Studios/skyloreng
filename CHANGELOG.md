@@ -1,5 +1,11 @@
 # Skylore changelog
 
+## 0.1.1 (2026-10-09)
+
+Test build. 248 CurseForge mods plus 9 bundled jars.
+
+- Pack keybinds now ship as defaults through the new Default Options mod. ` (grave) opens the AR Menu and nothing else is bound to it; your own rebinds are kept on updates.
+
 ## 0.1.0 (2026-10-06)
 
 First CurseForge build. NeoForge 21.1.252, Minecraft 1.21.1, 247 CurseForge mods plus 9 bundled jars.

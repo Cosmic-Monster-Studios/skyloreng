@@ -140,6 +140,11 @@
       "projectID": 508933,
       "name": "Distant Horizons",
       "reason": "LOD renderer; server-side LOD generation is optional and not configured"
+    },
+    {
+      "projectID": 232131,
+      "name": "Default Options",
+      "reason": "pack-default keybinds, client only"
     }
   ]
 }
