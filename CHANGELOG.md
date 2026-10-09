@@ -2,9 +2,10 @@
 
 ## 0.1.1 (2026-10-09)
 
-Test build. 248 CurseForge mods plus 9 bundled jars.
+Test build. 248 CurseForge mods plus 10 bundled jars.
 
 - Pack keybinds now ship as defaults through the new Default Options mod. ` (grave) opens the AR Menu and nothing else is bound to it; your own rebinds are kept on updates.
+- Added Skylore Structures 0.1.0. It loads but adds no structures yet; its structures will ship in later versions.
 
 ## 0.1.0 (2026-10-06)
 
