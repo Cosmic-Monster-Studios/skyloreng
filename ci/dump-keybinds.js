@@ -9,5 +9,6 @@ function skyloreDumpKeys(when) {
   }
   console.info('SKYKEY-DONE')
 }
-ClientEvents.tick(event => skyloreDumpKeys('tick'))
+// ClientEvents.tick only fires in a world; the NeoForge tick also fires on the title screen.
+NativeEvents.onEvent('net.neoforged.neoforge.client.event.ClientTickEvent$Post', event => skyloreDumpKeys('tick'))
 ClientEvents.loggedIn(event => skyloreDumpKeys('login'))
