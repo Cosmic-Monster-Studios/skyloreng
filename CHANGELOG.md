@@ -9,7 +9,7 @@ Test build. 245 CurseForge mods plus 10 bundled jars.
 - Removed Distant Horizons.
 - Quest Queen 1.1.214: works with the StageLock stage mod (the renamed Progression mod, with ProgressiveStages still supported), plus the web editor, quest logic and book fixes from the 2026-10-08 test pass.
 - Skylore Islands (still 1.0.65, rebuilt from the latest code): structure support legs no longer hang below structures into open void, worldgen and fluid ticks are faster, and crash island leases, respawns and the world seed lifecycle are fixed.
-- Added Skylore Structures 0.1.0, built from its GitHub repo. That repo only has the starter code so far, so the structures themselves are not in this build yet.
+- Added Skylore Structures 0.1.0: 31 structures (Survivor Shelter, Crashed Main Ship, Relay Tower, Void Altar and more) placed with terrain checks, with lectern journals and loot.
 
 ## 0.1.0 (2026-10-06)
 
