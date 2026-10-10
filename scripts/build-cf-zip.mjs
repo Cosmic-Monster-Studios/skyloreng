@@ -11,6 +11,7 @@
  * Test-only jars (Marionette) are never packed.
  * Pack-default keybinds are refreshed from the Dev instance first (scripts/export-keybinds.mjs),
  * and the build stops if ` is bound to anything but the AR Menu or Default Options is missing.
+ * Every AR Menu submenu gets a Back slice (scripts/ezactions-back-buttons.mjs).
  */
 import fs from 'node:fs';
 import os from 'node:os';
@@ -18,6 +19,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { checkKeybinds, exportKeybinds } from './export-keybinds.mjs';
+import { ensureBackButtons } from './ezactions-back-buttons.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(__dirname, '..');
@@ -34,6 +36,7 @@ if (!manifest.files.some((f) => f.projectID === DEFAULT_OPTIONS_PROJECT)) {
 try {
   exportKeybinds();
   checkKeybinds();
+  for (const f of ensureBackButtons()) console.log(`added AR Menu Back slices to ${f}`);
 } catch (err) {
   console.error(err.message);
   process.exit(1);

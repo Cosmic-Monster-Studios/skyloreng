@@ -35,6 +35,19 @@
     "locked": true,
     "children": [
       {
+        "id": "skylore_back__skylore_gear",
+        "title": "Back",
+        "note": "Back to the AR Menu",
+        "icon": "minecraft:arrow",
+        "locked": true,
+        "action": {
+          "type": "COMMAND",
+          "command": "skylore_radial_back",
+          "delayTicks": 0,
+          "cycleCommands": false
+        }
+      },
+      {
         "id": "skylore_tempad",
         "title": "Tempad",
         "note": "Saved locations",
@@ -124,6 +137,19 @@
     "locked": true,
     "children": [
       {
+        "id": "skylore_back__skylore_world",
+        "title": "Back",
+        "note": "Back to the AR Menu",
+        "icon": "minecraft:arrow",
+        "locked": true,
+        "action": {
+          "type": "COMMAND",
+          "command": "skylore_radial_back",
+          "delayTicks": 0,
+          "cycleCommands": false
+        }
+      },
+      {
         "id": "skylore_teams",
         "title": "Teams",
         "note": "FTB Teams",
@@ -187,6 +213,19 @@
     "locked": true,
     "children": [
       {
+        "id": "skylore_back__skylore_settings",
+        "title": "Back",
+        "note": "Back to the AR Menu",
+        "icon": "minecraft:arrow",
+        "locked": true,
+        "action": {
+          "type": "COMMAND",
+          "command": "skylore_radial_back",
+          "delayTicks": 0,
+          "cycleCommands": false
+        }
+      },
+      {
         "id": "skylore_muffler",
         "title": "Sound Muffler",
         "note": "Extreme Sound Muffler",
@@ -247,6 +286,19 @@
         "bundleKeybindEnabled": false,
         "locked": true,
         "children": [
+          {
+            "id": "skylore_back__skylore_admin",
+            "title": "Back",
+            "note": "Back to Settings",
+            "icon": "minecraft:arrow",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "skylore_radial_back skylore_settings",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
           {
             "id": "skylore_admin_wheel",
             "title": "Admin Wheel",
@@ -377,6 +429,19 @@
     "bundleKeybindEnabled": false,
     "locked": true,
     "children": [
+      {
+        "id": "skylore_back__skylore_character",
+        "title": "Back",
+        "note": "Back to the AR Menu",
+        "icon": "minecraft:arrow",
+        "locked": true,
+        "action": {
+          "type": "COMMAND",
+          "command": "skylore_radial_back",
+          "delayTicks": 0,
+          "cycleCommands": false
+        }
+      },
       {
         "id": "skylore_origin",
         "title": "Origin",

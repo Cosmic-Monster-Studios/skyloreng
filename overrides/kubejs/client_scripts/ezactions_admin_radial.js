@@ -5,6 +5,12 @@ const Commands = Java.loadClass('net.minecraft.commands.Commands')
 
 const ADMIN_RADIAL_JSON = JSON.stringify([
 	{
+		id: 'tmp_back',
+		title: 'Back',
+		icon: 'minecraft:arrow',
+		action: { type: 'COMMAND', command: 'skylore_radial_back skylore_admin', delayTicks: 0, cycleCommands: false }
+	},
+	{
 		id: 'tmp_creative',
 		title: 'Creative',
 		icon: 'minecraft:grass_block',
