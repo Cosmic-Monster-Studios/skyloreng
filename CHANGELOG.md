@@ -5,6 +5,8 @@
 Test build. 245 CurseForge mods plus 10 bundled jars.
 
 - Pack keybinds now ship as defaults through the new Default Options mod. ` (grave) opens the AR Menu and nothing else is bound to it; your own rebinds are kept on updates.
+- Keybind clean-up: R is only reload, and no two keybinds clash anymore. Menus that fought over keys (shader packs, skill tree, origin, curios, radio, Cyber Eyes and more) are unbound and opened from the AR Menu. Armor, curio and spell abilities moved to Alt+key; tool, vehicle and camera controls moved to Ctrl+key. Full list in KEYBINDS-0.1.1.md.
+- AR Menu: every submenu has a Back button, plus new slices for the Ars Nouveau spell book, Toggle Shaders, the Mekanism and Neo Vitae HUDs, Physics Goggles and Butchery masks.
 - Removed CraftPresence (and UniLib, its library). It opened its settings on ` alongside the AR Menu.
 - Removed Distant Horizons.
 - Quest Queen 1.1.214: works with the StageLock stage mod (the renamed Progression mod, with ProgressiveStages still supported), plus the web editor, quest logic and book fixes from the 2026-10-08 test pass.
