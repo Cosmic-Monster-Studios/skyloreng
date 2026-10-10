@@ -1,0 +1,87 @@
+# Skylore pack keybind rules, applied on top of the Dev instance's binds by scripts/export-keybinds.mjs.
+# Format: key_<name>:<key>[:SHIFT|CONTROL|ALT]  (key.keyboard.unknown = unbound).
+# Built 2026-10-10 from every keybind the packaged client registers (CI: .github/workflows/keybind-dump.yml).
+# Rules: ` is only the AR Menu, R is only TACZ reload, and no two keys clash.
+# Shift, Ctrl, Alt, mouse buttons, W/S and Space stay shared: mods use them as hold keys on purpose.
+# Unbound menus are opened from the AR Menu instead.
+
+# Unbound: opened from the AR Menu
+key_iris.keybind.reload:key.keyboard.unknown
+key_iris.keybind.shaderPackSelection:key.keyboard.unknown
+key_iris.keybind.toggleShaders:key.keyboard.unknown
+key_key.ad_astra.open_radio:key.keyboard.unknown
+key_key.ars_nouveau.open_book:key.keyboard.unknown
+key_key.butchery.evokermaskpress:key.keyboard.unknown
+key_key.butchery.pillagernosepress:key.keyboard.unknown
+key_key.butchery.vindicatornosepress:key.keyboard.unknown
+key_key.createthrusters.physics_goggles.diagram_interactive_mode:key.keyboard.unknown
+key_key.createthrusters.physics_goggles.edit_overlays_mode:key.keyboard.unknown
+key_key.createthrusters.physics_goggles.toggle_diagram:key.keyboard.unknown
+key_key.createthrusters.physics_goggles.toggle_force_gizmo:key.keyboard.unknown
+key_key.curios.open.desc:key.keyboard.unknown
+key_key.cyber_ware_port.menu:key.keyboard.unknown
+key_key.display_skill_tree:key.keyboard.unknown
+key_key.jade.config:key.keyboard.unknown
+key_key.mekanism.key_hud:key.keyboard.unknown
+key_key.neovitae.edit_hud:key.keyboard.unknown
+key_key.origins.view_origin:key.keyboard.unknown
+
+# Unbound: dev or creative-only
+key_key.kubejs.kubedex:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.simplytooltips.capture_gif:key.keyboard.unknown
+
+# Moved to Alt+key: armor, curio and spell abilities
+key_key.ad_astra.toggle_suit_flight:key.keyboard.f:ALT
+key_key.aeronautics_curios_compat.remote_use:key.keyboard.u:ALT
+key_key.ars_nouveau.head_curio_hotkey:key.keyboard.p:ALT
+key_key.ars_nouveau.selection_hud:key.keyboard.i:ALT
+key_key.cataclysm.ability:key.keyboard.e:ALT
+key_key.cataclysm.boots_ability:key.keyboard.n:ALT
+key_key.cataclysm.chestplate_ability:key.keyboard.y:ALT
+key_key.cataclysm.helmet_ability:key.keyboard.h:ALT
+key_key.industrialization_overdrive.terminal_mode_switch:key.keyboard.o:ALT
+key_key.irons_spellbooks.spell_wheel:key.keyboard.c:ALT
+key_key.irons_spellbooks.spellbook_cast:key.keyboard.v:ALT
+key_key.mekanism.chest_mode:key.keyboard.g:ALT
+key_key.mekanism.feet_mode:key.keyboard.b:ALT
+key_key.mekanism.head_mode:key.keyboard.k:ALT
+key_key.mekanism.legs_mode:key.keyboard.j:ALT
+key_key.modern_industrialization.toggle_3x3:key.keyboard.m:ALT
+key_key.modern_industrialization.toggle_flight:key.keyboard.l:ALT
+key_key.skydock.cruise:key.keyboard.s:ALT
+key_key.skydock.release:key.keyboard.d:ALT
+key_key.skydock.zoom_in:key.keyboard.equal:ALT
+key_key.skydock.zoom_out:key.keyboard.minus:ALT
+key_supplementaries.keybind.quiver:key.keyboard.q:ALT
+
+# Moved to Ctrl+key: tool, vehicle and camera controls
+key_create_radar.key.binocular.use:key.keyboard.v:CONTROL
+key_key.buildinggadgets2.anchor:key.keyboard.h:CONTROL
+key_key.buildinggadgets2.range:key.keyboard.y:CONTROL
+key_key.buildinggadgets2.settings_menu:key.keyboard.g:CONTROL
+key_key.buildinggadgets2.undo:key.keyboard.u:CONTROL
+key_key.create_aeronautics_toolgun.open_menu:key.keyboard.t:CONTROL
+key_key.create_aeronautics_toolgun.rotate_magnetic_object:key.keyboard.o:CONTROL
+key_key.createbigcannons.pitch_mode:key.keyboard.j:CONTROL
+key_key.immersive_aircraft.boost:key.keyboard.b:CONTROL
+key_key.immersive_aircraft.dismount:key.keyboard.d:CONTROL
+key_key.securitycraft.cameraActivateNightVision:key.keyboard.n:CONTROL
+key_key.securitycraft.cameraEmitRedstone:key.keyboard.e:CONTROL
+key_key.securitycraft.cameraZoomIn:key.keyboard.equal:CONTROL
+key_key.securitycraft.cameraZoomOut:key.keyboard.minus:CONTROL
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:CONTROL
+key_key.tacz.fire_select.desc:key.keyboard.f:CONTROL
+key_key.tacz.zoom.desc:key.keyboard.z:CONTROL
+key_simulated.keyinfo.rotate_mode:key.keyboard.m:CONTROL
+
+# Moved to a free key
+key_key.ars_nouveau.next_slot:key.keyboard.right
+key_key.ars_nouveau.previous_slot:key.keyboard.left
+key_key.augment.zoom:key.keyboard.semicolon
+key_key.guideme.guide:key.keyboard.home
+key_key.origins.secondary_active:key.keyboard.x
+key_key.refinedstorage.focus_search_bar:key.keyboard.insert
+key_key.simplytooltips.cycle_tab:key.keyboard.apostrophe
+key_key.taczaddon.switch_gun.desc:key.keyboard.end

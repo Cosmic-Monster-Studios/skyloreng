@@ -8,6 +8,7 @@ function skyloreDumpKeys(when) {
     console.info(`SKYKEY|${when}|${k.getName()}|${k.getCategory()}|${k.getDefaultKey().getName()}|${k.getDefaultKeyModifier()}|${k.getKey().getName()}|${k.getKeyModifier()}|${k.getKeyConflictContext()}`)
   }
   console.info('SKYKEY-DONE')
+  Client.stop() // the run only needs the title screen
 }
 // ClientEvents.tick only fires in a world; the NeoForge tick also fires on the title screen.
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.ClientTickEvent$Post', event => skyloreDumpKeys('tick'))

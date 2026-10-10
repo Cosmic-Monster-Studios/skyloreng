@@ -124,6 +124,82 @@
           "toggle": false,
           "mode": "AUTO"
         }
+      },
+      {
+        "id": "skylore_goggles",
+        "title": "Goggles",
+        "note": "Physics goggles overlays",
+        "icon": "minecraft:spyglass",
+        "hideFromMainRadial": false,
+        "bundleKeybindEnabled": false,
+        "locked": true,
+        "children": [
+          {
+            "id": "skylore_back__skylore_goggles",
+            "title": "Back",
+            "note": "Back to Gear",
+            "icon": "minecraft:arrow",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "skylore_radial_back skylore_gear",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_goggles_forces",
+            "title": "Force Gizmo",
+            "note": "Toggle force gizmo",
+            "icon": "minecraft:compass",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.createthrusters.physics_goggles.toggle_force_gizmo",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "skylore_goggles_diagram",
+            "title": "Diagram",
+            "note": "Toggle diagram",
+            "icon": "minecraft:map",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.createthrusters.physics_goggles.toggle_diagram",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "skylore_goggles_interactive",
+            "title": "Interactive Diagram",
+            "note": "Diagram interactive mode",
+            "icon": "minecraft:lever",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.createthrusters.physics_goggles.diagram_interactive_mode",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "skylore_goggles_overlays",
+            "title": "Edit Overlays",
+            "note": "Edit overlays mode",
+            "icon": "minecraft:writable_book",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.createthrusters.physics_goggles.edit_overlays_mode",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          }
+        ]
       }
     ]
   },
@@ -417,6 +493,45 @@
             }
           }
         ]
+      },
+      {
+        "id": "skylore_toggle_shaders",
+        "title": "Toggle Shaders",
+        "note": "Shaders on or off",
+        "icon": "minecraft:glass",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "iris.keybind.toggleShaders",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_mek_hud",
+        "title": "Mek HUD",
+        "note": "Mekanism HUD on or off",
+        "icon": "mekanism:hdpe_sheet",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.mekanism.key_hud",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_neovitae_hud",
+        "title": "Neo Vitae HUD",
+        "note": "Edit the Neo Vitae HUD",
+        "icon": "minecraft:redstone",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.neovitae.edit_hud",
+          "toggle": false,
+          "mode": "AUTO"
+        }
       }
     ]
   },
@@ -493,6 +608,82 @@
           "toggle": false,
           "mode": "AUTO"
         }
+      },
+      {
+        "id": "skylore_ars_book",
+        "title": "Spell Book",
+        "note": "Ars Nouveau spell book",
+        "icon": "ars_nouveau:novice_spell_book",
+        "locked": true,
+        "action": {
+          "type": "KEY",
+          "name": "key.ars_nouveau.open_book",
+          "toggle": false,
+          "mode": "AUTO"
+        }
+      },
+      {
+        "id": "skylore_masks",
+        "title": "Masks",
+        "note": "Butchery mask abilities",
+        "icon": "minecraft:carved_pumpkin",
+        "hideFromMainRadial": false,
+        "bundleKeybindEnabled": false,
+        "locked": true,
+        "children": [
+          {
+            "id": "skylore_back__skylore_masks",
+            "title": "Back",
+            "note": "Back to Character",
+            "icon": "minecraft:arrow",
+            "locked": true,
+            "action": {
+              "type": "COMMAND",
+              "command": "skylore_radial_back skylore_character",
+              "delayTicks": 0,
+              "cycleCommands": false
+            }
+          },
+          {
+            "id": "skylore_mask_evoker",
+            "title": "Evoker Mask",
+            "note": "Use the evoker mask",
+            "icon": "minecraft:totem_of_undying",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.butchery.evokermaskpress",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "skylore_mask_pillager",
+            "title": "Pillager Nose",
+            "note": "Use the pillager nose",
+            "icon": "minecraft:crossbow",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.butchery.pillagernosepress",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
+            "id": "skylore_mask_vindicator",
+            "title": "Vindicator Nose",
+            "note": "Use the vindicator nose",
+            "icon": "minecraft:iron_axe",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.butchery.vindicatornosepress",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          }
+        ]
       }
     ]
   },

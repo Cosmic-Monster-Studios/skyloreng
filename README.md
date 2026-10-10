@@ -63,7 +63,11 @@ node scripts/export-keybinds.mjs          # copy Dev's options.txt keybinds into
 node scripts/export-keybinds.mjs --check  # validate only
 ```
 
-The ` (grave) key belongs to the AR Menu (EZ Actions, `key.ezactions.open`). The export rebinds the AR Menu to ` if it moved and unbinds anything else on `, and `build-cf-zip.mjs` runs the export (when Dev is present) and refuses to build if the rule is broken or Default Options is missing from the manifest.
+The ` (grave) key belongs to the AR Menu (EZ Actions, `key.ezactions.open`) and R belongs to TACZ reload. `keybinds/rules.txt` holds the pack's conflict fixes (menus unbound and opened from the AR Menu, abilities on Alt+key, tool and vehicle controls on Ctrl+key); the export applies it on top of Dev's binds, then unbinds anything else on ` or R. `build-cf-zip.mjs` runs the export (when Dev is present) and refuses to build if a rule is broken or Default Options is missing from the manifest.
+
+To check for clashes after adding mods, run the **Keybind dump** workflow. It launches the packaged zip from the `ci-pack` branch in GitHub Actions and writes every registered keybind to `keybind-dump/keybinds.txt` on the `ci-reports` branch.
+
+Every AR Menu submenu starts with a Back slice (`scripts/ezactions-back-buttons.mjs`, also run by the build); `/skylore_radial_back` in `kubejs/client_scripts/ezactions_back.js` does the navigation.
 
 ## Build a CurseForge pack zip
 

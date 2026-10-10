@@ -57,13 +57,14 @@ jobs:
           distribution: temurin
       - name: Run the client
         continue-on-error: true
-        timeout-minutes: 40
+        timeout-minutes: 25
         uses: headlesshq/mc-runtime-test@4.5.2
         with:
           mc: 1.21.1
           modloader: neoforge
           regex: .*neoforge.*
-          mc-runtime-test: neoforge
+          # No world join: ci/dump-keybinds.js quits from the title screen once it has logged the keys.
+          mc-runtime-test: none
           java: 21
           headlessmc-command: '--jvm "-Djava.awt.headless=true"'
       - name: Collect keybinds
