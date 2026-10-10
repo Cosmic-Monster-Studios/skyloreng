@@ -1,0 +1,88 @@
+# Launches the packaged Skylore client zip headless (MC-Runtime-Test) and lists every keybind
+# with its default, so key conflicts can be found without a Minecraft install.
+# The zip comes from the ci-pack branch (Skylore-*.zip); results go to the ci-reports branch.
+name: Keybind dump
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/keybind-dump.yml', 'ci/**']
+
+permissions:
+  contents: write
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the pack zip
+        run: |
+          git fetch --depth 1 origin ci-pack
+          git archive origin/ci-pack | tar -x -C "$RUNNER_TEMP"
+          ls -l "$RUNNER_TEMP"
+      - name: Stage the pack into run/
+        run: |
+          set -euo pipefail
+          zip=$(ls "$RUNNER_TEMP"/Skylore-*.zip | head -1)
+          mkdir -p run/mods unpack dl
+          unzip -q "$zip" -d unpack
+          cp -r unpack/overrides/. run/
+          python3 - <<'PY' > dl/list.txt
+          import json
+          for f in json.load(open('unpack/manifest.json'))['files']:
+              print(f"{f['projectID']} {f['fileID']}")
+          PY
+          fetch() {
+            url="https://www.curseforge.com/api/v1/mods/$1/files/$2/download"
+            eff=$(curl -fsSL --retry 4 -o "dl/$2.bin" -w '%{url_effective}' "$url") || { echo "FAILED $1 $2"; return 0; }
+            name=$(python3 -c 'import sys,urllib.parse,os;print(urllib.parse.unquote(os.path.basename(urllib.parse.urlparse(sys.argv[1]).path)))' "$eff")
+            mv "dl/$2.bin" "dl/$name"
+          }
+          export -f fetch
+          xargs -P 8 -L 1 bash -c 'fetch "$0" "$1"' < dl/list.txt | tee dl/failed.txt
+          for f in dl/*; do
+            case "$f" in *.jar) mv "$f" run/mods/ ;; esac
+          done
+          echo "mods: $(ls run/mods | wc -l)"
+          mkdir -p run/kubejs/client_scripts
+          cp ci/dump-keybinds.js run/kubejs/client_scripts/zz_ci_dump_keybinds.js
+      - uses: actions/setup-java@v4
+        with:
+          java-version: 21
+          distribution: temurin
+      - name: Run the client
+        continue-on-error: true
+        timeout-minutes: 40
+        uses: headlesshq/mc-runtime-test@4.5.2
+        with:
+          mc: 1.21.1
+          modloader: neoforge
+          regex: .*neoforge.*
+          mc-runtime-test: neoforge
+          java: 21
+          headlessmc-command: '--jvm "-Djava.awt.headless=true -Xmx10G"'
+      - name: Collect keybinds
+        if: always()
+        run: |
+          mkdir -p report
+          grep -rh 'SKYKEY|' run/logs | sed 's/.*SKYKEY|//' | sort -u > report/keybinds.txt || true
+          wc -l report/keybinds.txt
+          ls run/mods > report/mods.txt
+          cp dl/failed.txt report/ 2>/dev/null || true
+          tail -n 300 run/logs/latest.log > report/latest-tail.log 2>/dev/null || true
+          cp run/logs/kubejs/client.log report/ 2>/dev/null || true
+          ls run/crash-reports 2>/dev/null && cp run/crash-reports/* report/ || true
+      - name: Publish report
+        if: always()
+        run: |
+          src="$GITHUB_SHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mv report "$RUNNER_TEMP/report"
+          git reset -q --hard
+          if git fetch -q origin ci-reports; then git checkout -q -B ci-reports origin/ci-reports; else git checkout -q --orphan ci-reports && git rm -rqf . ; fi
+          rm -rf keybind-dump && mkdir keybind-dump && cp -r "$RUNNER_TEMP/report/." keybind-dump/
+          echo "$src" > keybind-dump/COMMIT
+          git add -A keybind-dump && git commit -qm "Keybind dump from ${src::7}" && git push -q origin ci-reports
