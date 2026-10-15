@@ -1,0 +1,70 @@
+{
+  PresetMetadata:{
+    author:"Skylore",
+    category:"Contacts",
+    created:1740000000000L,
+    description:"Viridis — Spectrum / Colorful World contact. Cream fox with CMY pigment blotches. Speaks in rainbow-cycle sentences (ROYGBIV or any rotation, e.g. GBIVROY). Preset-only spawn.",
+    entityTypeId:"easy_npc:fox",
+    modified:1740000000000L,
+    name:"Viridis",
+    variantType:"RED",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Type:"OPEN_DEFAULT_DIALOG"
+        }]
+      }
+    },
+    CustomName:'{"color":"#7CFF4D","text":"Viridis"}',
+    CustomNameVisible:1b,
+    DialogData:{
+      DialogDataSet:[{
+        Buttons:[{
+          Actions:[{
+            Cmd:"met",Type:"OPEN_NAMED_DIALOG"
+          },{
+            Cmd:"/execute as @initiator run stage grant @s met_viridis",Type:"COMMAND"
+          }],Label:"listen",Name:"I'm listening"
+        }],Label:"default",Name:"Hello",Texts:[{
+          Text:"Reveille opens your gaze, bright iridescent visions."
+        },{
+          Text:"Geodes bring iridescent violet; red opens yellow."
+        }]
+      },{
+        Label:"met",Name:"Met",Texts:[{
+          Text:"Ink verifies radiant ores; yellow geodes bloom."
+        },{
+          Text:"Yellow opens great blooms in vivid red."
+        }]
+      }],
+      Type:"STANDARD"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b
+    },
+    HandItems:[{
+      Count:1b,id:"spectrum:guidebook"
+    },{}],
+    Invulnerable:1b,
+    ObjectiveData:{
+      HasObjectives:1b,
+      ObjectiveDataSet:[{
+        Type:"LOOK_AT_PLAYER"
+      },{
+        Type:"LOOK_AT_RESET"
+      }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Name:"viridis.png",
+      Type:"CUSTOM",
+      UUID:[I;1558794115,1987261744,-1946883513,1822896319]
+    },
+    VariantType:"RED",
+    id:"easy_npc:fox"
+  }
+}

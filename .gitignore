@@ -1,84 +1,17 @@
-# CurseForge pack tree + tracked scripts. Jars and local tooling stay off git.
+# This repo holds exactly what goes in the CurseForge zip:
+#   manifest.json + modlist.html + overrides/
+# Build a flat, importable zip with:  git archive --format=zip -o Skylore.zip HEAD
+# Everything else in this folder (modpack.json, .mpm/, tools/, docs/, dist/, ...) is local-only.
 
-# ---------------------------------------------------------------------------
-# Minecraft / CurseForge runtime (never pack content)
-# ---------------------------------------------------------------------------
-saves/
-logs/
-crash-reports/
-screenshots/
-downloads/
-libraries/
-versions/
-local/
-ESM/
-ldlib2/
-.mixin.out/
-dynamic-data-pack-cache/
-dynamic-resource-pack-cache/
-moonlight-global-datapacks/
-schematics/
-easy_npc/
-# Instance mods folder at repo root only — not overrides/mods/
-/mods/
-# Instance options at repo root only — pack defaults live in overrides/options.txt
-/options.txt
-usercache.json
-usernamecache.json
-command_history.txt
-patchouli_data.json
-TrashSlotSaveState.json
-ponders_watched.json
-launcher_profiles.json
-minecraftinstance.json
-installer.log
+/*
+!/.gitignore
+!/manifest.json
+!/modlist.html
+!/overrides/
 
-# Never commit jars (CF downloads + local-mods/ on this machine only)
-*.jar
-local-mods/
-
-# ---------------------------------------------------------------------------
-# Aside / backup / scratch
-# ---------------------------------------------------------------------------
-aside-*/
-pack/
-pack/aside-*/
-mods-aside-*/
-mods-archive/
-kubejs-aside-*/
-kubejs-backup-*/
-config-backup-*/
-.rollback-mods/
-tacz_backup/
-tacz.broken-*/
-tacz+*/
-*.bak
-*.bak-*
-skylore-verify/
-skylore-verify-*.ps1
-tmp-*/
-*.class
-__pycache__/
-launch-capture.log
-COMMIT_MSG_TMP.txt
-
-# ---------------------------------------------------------------------------
-# OS / editor
-# ---------------------------------------------------------------------------
+# Junk that must never ship, even under overrides/
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
-*.iml
-
-# ---------------------------------------------------------------------------
-# Local-only agent / archive trees (keep on disk, never commit)
-# ---------------------------------------------------------------------------
-.cursor/
-.hermes/
-docs/
-tools/
-marionette-out/
-marionette/
-marionette-neoforge-*-share/
-dist/
+*.bak
+*.bak-*
+aside-*/

@@ -1,40 +1,70 @@
-# Skylore QuestQueen settings.
-#
-# The book theme lives HERE rather than in a pack data\questqueen\questqueen\book.json.
-# That namespace is QuestQueen's own demo namespace: overriding book.json there replaced the
-# mod's default book with a title-only file and made its bundled blank/nether/showcase/starter/
-# test chapters shadow the real ones, which logged a parse error per file on every boot.
-# Setting the chrome in config keeps the mod's book.json intact and loads its clean chapters.
-# Titles come from pack\kubejs\data\skylore\questqueen\chapters\*.json (id "skylore:<name>").
-
-# If set, the book shows a report button that opens this issues/new URL with chapter and tile ids.
+#If set, the book shows a report button that opens this issues/new URL with chapter and tile ids.
 githubIssuesUrl = ""
 
 [sidebarTitleChrome]
-	# Override the book sidebar title. Empty uses the mod's own book.json ("CHAPTERS").
+	#Override the book sidebar title. Empty uses pack book.json (default CHAPTERS).
 	sidebarTitle = "Skylore"
-	# Skylore title colour as hex ARGB. Previously book.json titleColor = -1509981 = #E8F5A3.
+	#Override title color as hex ARGB (e.g. FF8A7A9A). Empty uses pack.
 	sidebarTitleColor = "FFE8F5A3"
-	# Override title scale (0.5-2.0). -1 uses the mod's value.
+	#Override title scale (0.5–2.0). -1 uses pack.
 	# Default: -1.0
 	# Range: -1.0 ~ 2.0
 	sidebarTitleScale = -1.0
-	# Override title shadow: -1 mod default, 0 off, 1 on. Pack book.json had titleShadow = true.
+	#Override title shadow: -1 pack, 0 off, 1 on.
 	# Default: -1
 	# Range: -1 ~ 1
 	sidebarTitleShadow = 1
 
 [demo]
-	# Built-in Feature Showcase: auto (hide when a pack has chapters), always, or never.
+	#Built-in Feature Showcase: auto (hide when a pack has chapters), always, or never.
 	demoChapters = "auto"
-	# Load the mod's Test Range / blank / starter / nether chapters. Leave false for distribution.
+	#Load the dev-run harness chapters (test range, blank, starter, nether).
+	#Those files are not in the published jar, so this does nothing in a distributed build.
 	includeDevChapters = false
 
 [effects]
-	# Book motion: travelling path arrows, completion flares, gate pips, modal shimmer,
-	# breathing CLAIM, sidebar slide. Turn off for a completely static book.
+	#Book motion: travelling path arrows, completion flares, gate pips, modal shimmer,
+	#breathing CLAIM, sidebar slide, inspect settle, log drawer, claim sparks,
+	#choice arrival, selection halo, task fill. Turn off for a completely static book.
 	animations = true
-	# Type chapter-intro body text in on first open of a chapter.
+	#Type chapter-intro body text in on first open of a chapter.
 	introTypewriter = true
-	# Per-theme ambient board particles (midnight stars, nether embers, ocean caustics).
+	#Per-theme ambient board particles (midnight stars, nether embers, ocean caustics).
 	ambientThemeEffects = true
+
+[claimChrome]
+	#Wash over a finished-but-unclaimed quest tile, as hex ARGB (default 33FFD54F, a light warm gold).
+	#Keep the alpha low so the tile's text still reads. Empty uses the chapter theme's.
+	claimTint = ""
+	#Frame of a finished-but-unclaimed quest tile, as hex ARGB (default FFFFD54F). Empty uses the theme's.
+	claimEdge = ""
+
+[inventoryButton]
+	#Show a quest book button in the survival inventory (top right, above the crafting output).
+	enabled = true
+	#Move the button sideways from its spot, in GUI pixels (negative is left), e.g. to clear another mod's button.
+	# Default: 0
+	# Range: -400 ~ 400
+	offsetX = 0
+	#Move the button up or down from its spot, in GUI pixels (negative is up).
+	# Default: 0
+	# Range: -400 ~ 400
+	offsetY = 0
+
+[pinnedQuest]
+	#Where the pinned quest shows on screen: top_left, top_center, top_right, middle_left,
+	#middle_right, bottom_left or bottom_right. Hover it with the cursor free (e.g. chat open) for details.
+	position = "top_left"
+	#Nudge the pinned quest sideways, in GUI pixels (positive moves it away from its edge).
+	# Default: 0
+	# Range: -1000 ~ 1000
+	offsetX = 0
+	#Nudge the pinned quest up or down, in GUI pixels (positive moves it away from its edge).
+	# Default: 0
+	# Range: -1000 ~ 1000
+	offsetY = 0
+
+[keyboard]
+	#Show the keyboard icon in the quest book's top bar; hovering it lists the book's keys.
+	#The keys themselves are rebound in Controls > Key Binds > Quest Queen.
+	showKeyHelpIcon = true

@@ -1,4 +1,3 @@
-
 #Common configuration for future hand-written Create Sky Village features.
 [general]
 	#Write the current config values to the log when the config loads or reloads.
@@ -19,19 +18,24 @@
 	#Prefer a compact/safer island variant when one is available. If no compact template exists yet, the generator falls back cleanly.
 	useCompactSkyVillage = true
 	#Extra per-structure spawn gate applied after the normal structure-set placement picks a candidate chunk.
-	#Range: 0.0 ~ 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
 	skyVillageSpawnChance = 0.25
 	#Requested spacing for Sky Village structures. Current structure-set placement is still data-driven, so this is only applied when the generator can do so safely.
-	#Range: 1 ~ 4096
+	# Default: 80
+	# Range: 1 ~ 4096
 	skyVillageSpacing = 160
 	#Requested separation for Sky Village structures. Current structure-set placement is still data-driven, so this is only applied when the generator can do so safely.
-	#Range: 0 ~ 4095
+	# Default: 40
+	# Range: 0 ~ 4095
 	skyVillageSeparation = 80
 	#Extra Y offset applied to both bundled Sky Village structures during world generation. Positive values generate higher, negative values lower. Changes affect only newly generated chunks.
-	#Range: -256 ~ 256
+	# Default: 0
+	# Range: -256 ~ 256
 	skyVillageHeightOffset = 0
 	#Upper bound used by the generator when selecting safer/compact handling paths for Sky Village pieces.
-	#Range: 1 ~ 64
+	# Default: 16
+	# Range: 1 ~ 64
 	maxIslandSize = 16
 	#Print detailed Sky Village structure selection and placement logs.
 	debugSkyVillageGeneration = false

@@ -1,9 +1,3 @@
-# Skylore Islands -- pack-shipped server config.
-#
-# Schema is GENERATED from the installed jar (com.skylore.islands.config.SkyloreConfig),
-# not hand-written. If Islands changes its schema, regenerate with:
-#   node tools/fix-config-drift.mjs --apply
-# Values are the pack's tuning; comments describe the mod's own defaults.
 [general]
 	#Island spacing in blocks (cell grid). Larger = more void between islands. Default 384 (~150-700 blocks between islands).
 	# Default: 384
@@ -31,20 +25,22 @@
 	islandDensity = 70
 
 [crash_islands]
-	#Give each player a unique crash island on first Overworld join.
+	#Crash-land each new player on their own forested island on first Overworld join.
 	enabled = true
-	#Structure resource location pasted on the assigned cell (data/<ns>/structures/<path>.nbt).
-	structureId = "skylore:islandspawn"
-	#Void clearance around the crash schematic, in blocks. Cells that already have generated islands are skipped.
-	# Default: 40
-	# Range: 10 ~ 512
-	minBaseRadius = 40
 	#Never assign cell (0,0); that stays the world hub.
 	skipOriginCell = true
-	#Fallback player Y above island altitude when no stand block is found.
-	# Default: 1
-	# Range: 0 ~ 16
-	spawnYOffset = 1
+	#Impact crater radius in blocks.
+	# Default: 12
+	# Range: 6 ~ 32
+	craterRadius = 12
+	#Log blocks that must be within 24 blocks of a crash site, so players start near trees.
+	# Default: 12
+	# Range: 0 ~ 1000
+	minTreeLogs = 12
+	#Smallest island base radius that can hold a crash site.
+	# Default: 40
+	# Range: 20 ~ 512
+	minIslandRadius = 40
 
 [gameplay]
 	#Whether falling into the void below islands automatically rescues the player.
