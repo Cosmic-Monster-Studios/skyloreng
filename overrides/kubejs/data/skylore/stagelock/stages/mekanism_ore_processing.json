@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_ore_processing",
+  "display_name": "Mekanism: Ore Processing",
+  "icon": "minecraft:book",
+  "requires": [
+    "mekanism_steel_machines"
+  ]
+}

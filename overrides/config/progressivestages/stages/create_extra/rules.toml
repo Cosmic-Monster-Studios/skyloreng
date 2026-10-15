@@ -1,9 +1,0 @@
-[items]
-locked = [
-	"createaddition:electric_motor",
-	"createaddition:alternator",
-	"createaddition:rolling_mill",
-	"createaddition:modular_accumulator",
-	"createaddition:capacitor"
-]
-always_unlocked = []

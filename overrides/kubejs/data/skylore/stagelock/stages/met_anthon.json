@@ -1,0 +1,8 @@
+{
+  "id": "met_anthon",
+  "display_name": "Contact: Anthon",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established"
+  ]
+}

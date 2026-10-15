@@ -1,0 +1,8 @@
+{
+  "id": "spellbooks_scroll_forging",
+  "display_name": "Spellbooks: Scroll Forging",
+  "icon": "minecraft:book",
+  "requires": [
+    "spellbooks_ink"
+  ]
+}

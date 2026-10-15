@@ -3,13 +3,13 @@
   "title": "Act V: Cosmic Crossroads",
   "order": 400,
   "icon": {
-    "item": "minecraft:nether_star",
+    "item": "minecraft:dragon_egg",
     "glyph": "star"
   },
-  "theme": "nether_scar",
+  "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act V: Cosmic Crossroads\n## The fork in the sky\n{#C4A35A}Cataclysm bosses, then a choice.{/#}\n\nEarth Spirit or Calyx. The book will not pick for you."
+    "body": "# Act V: Cosmic Crossroads\n## The fork in the sky\n{#C4A35A}Survival Log, final volume. The binder ran out of pages a long time ago.{/#}\n\nAtmos is a farm. The Calyx tends it. The Earth Spirit, the Ender Dragon, keeps bringing you back, and it wants the farm gone.\n\nProve you are ready, open the door at the end of the world, and choose. The book will not pick for you."
   },
   "hide_until_unlocked": true,
   "unlock": {

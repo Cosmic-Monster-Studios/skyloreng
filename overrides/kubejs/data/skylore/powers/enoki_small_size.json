@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:self_action_when_hit",
   "cooldown": 40,
   "hud_render": {

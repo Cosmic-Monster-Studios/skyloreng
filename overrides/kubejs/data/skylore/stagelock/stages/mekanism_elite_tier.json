@@ -1,0 +1,9 @@
+{
+  "id": "mekanism_elite_tier",
+  "display_name": "Mekanism: Elite Tier",
+  "icon": "mekanism:elite_control_circuit",
+  "requires": [
+    "mekanism_advanced_tier",
+    "automaton_network"
+  ]
+}

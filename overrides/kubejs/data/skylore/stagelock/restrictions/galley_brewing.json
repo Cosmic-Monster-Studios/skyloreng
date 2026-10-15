@@ -1,0 +1,16 @@
+{
+  "type": "stagelock:item",
+  "requires": "galley_brewing",
+  "items": [
+    "brewinandchewin:keg",
+    "brewinandchewin:heating_cask",
+    "brewinandchewin:ice_crate"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

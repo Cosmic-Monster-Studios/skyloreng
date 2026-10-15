@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
   "lift": {
     "type": "origins:conditioned_attribute",
@@ -12,8 +13,12 @@
     "condition": {
       "type": "origins:and",
       "conditions": [
-        { "type": "origins:daytime" },
-        { "type": "origins:fall_flying" }
+        {
+          "type": "origins:daytime"
+        },
+        {
+          "type": "origins:fall_flying"
+        }
       ]
     }
   },

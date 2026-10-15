@@ -1,7 +1,0 @@
-[items]
-locked = [
-	"modern_industrialization:assembler",
-	"modern_industrialization:electric_packer",
-	"modern_industrialization:electric_unpacker"
-]
-always_unlocked = []

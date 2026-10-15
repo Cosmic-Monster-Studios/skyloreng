@@ -1,0 +1,21 @@
+{
+  "type": "stagelock:item",
+  "requires": "create_item_logistics",
+  "items": [
+    "create:belt_connector",
+    "create:depot",
+    "create:andesite_funnel",
+    "create:brass_funnel",
+    "create:chute",
+    "create:smart_chute",
+    "create:andesite_tunnel",
+    "create:brass_tunnel"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

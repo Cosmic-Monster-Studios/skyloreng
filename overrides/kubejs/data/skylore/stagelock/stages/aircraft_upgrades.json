@@ -1,0 +1,8 @@
+{
+  "id": "aircraft_upgrades",
+  "display_name": "Aircraft: Upgrades & Heavy Frames",
+  "icon": "minecraft:book",
+  "requires": [
+    "aircraft_frames"
+  ]
+}

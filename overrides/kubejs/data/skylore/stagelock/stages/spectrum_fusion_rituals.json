@@ -1,0 +1,8 @@
+{
+  "id": "spectrum_fusion_rituals",
+  "display_name": "Spectrum: Fusion Rituals",
+  "icon": "spectrum:fusion_shrine_basalt",
+  "requires": [
+    "spectrum_ink_and_paint"
+  ]
+}

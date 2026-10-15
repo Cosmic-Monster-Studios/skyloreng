@@ -1,95 +1,69 @@
 {
   "id": "skylore:forbidden_knowledge",
-  "title": "Church of Ender Spellbooks",
-  "order": 203,
+  "title": "John's Spellbooks",
+  "order": 202,
   "icon": {
     "item": "irons_spellbooks:iron_spell_book"
   },
   "theme": "end_chorus",
-  "grid_width": 11,
-  "grid_height": 10,
+  "grid_width": 6,
+  "grid_height": 9,
   "tiles": [
     {
-      "id": "craft_an_inscription_table",
-      "title": "Craft an Inscription Table",
-      "description": "Church of Ender. John binds ink to paper here, not in a crafting grid.",
+      "id": "inscription_table",
+      "title": "Inscription Table",
+      "description": "John binds ink to paper at an {item:irons_spellbooks:inscription_table} Inscription Table, not in a crafting grid. Craft one.\n\n\"Walk in the light of the earth spirit.\"\n\n**Now craftable:** the Alchemist Cauldron and better ink.",
       "icon": {
         "item": "irons_spellbooks:inscription_table"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:inscription_table",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "scrolls": [
-        "skylore:forbidden_knowledge_craft_an_inscription_table"
-      ]
-    },
-    {
-      "id": "gate_ink",
- "title": "GATE - Ink",
- "description": "Now craftable: Alchemist Cauldron, Uncommon Ink, Rare Ink\n\nThis GATE opens ink tiers - you promote ink in a cauldron, not a crafting grid.",
-      "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:alchemist_cauldron",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/inscription_table"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "iss_ink"
+          "stage": "spellbooks_ink"
+        },
+        {
+          "type": "item",
+          "item": "irons_spellbooks:common_ink",
+          "count": 4
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_violet_catechism\"] 1"
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         },
         {
           "type": "toast",
- "message": "GATE - Ink"
+          "message": "CLEARANCE: Ink"
         }
-      ]
+      ],
+      "scrolls": [
+        "skylore:forbidden_knowledge_craft_an_inscription_table"
+      ],
+      "pos": {
+        "x": 1,
+        "y": 4
+      }
     },
     {
-      "id": "craft_an_alchemist_cauldron",
-      "title": "Craft an Alchemist Cauldron",
-      "description": "Craft an Alchemist Cauldron. Water, ingredients, and time turn common ink into uncommon. John drinks tea, not this.",
+      "id": "alchemist_cauldron",
+      "title": "Alchemist Cauldron",
+      "description": "Craft an {item:irons_spellbooks:alchemist_cauldron} Alchemist Cauldron. Water, ingredients, and time turn common ink into uncommon. John drinks tea, not this.",
       "icon": {
         "item": "irons_spellbooks:alchemist_cauldron"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:alchemist_cauldron",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/alchemist_cauldron"
         }
       ],
       "rewards": [
@@ -102,59 +76,29 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "collect_common_ink",
-      "title": "Collect Common Ink",
-      "description": "Collect 8 Common Ink. You spend it on every scroll, so farm more from cobwebs, amethyst, or whatever the islands restocked.",
-      "icon": {
-        "item": "irons_spellbooks:common_ink"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:common_ink",
-          "count": 8
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 80
-        }
-      ]
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
     },
     {
-      "id": "gate_scroll_forge",
- "title": "GATE - Scroll Forge",
- "description": "Now craftable: Scroll Forge\n\nThis GATE opens the Scroll Forge - the table binds, the forge prints.",
+      "id": "uncommon_ink",
+      "title": "Uncommon Ink",
+      "description": "Promote common ink to uncommon in the cauldron.\n\nInk tiers are how John measures devotion.\n\n**Now craftable:** the Scroll Forge.",
       "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
+        "item": "irons_spellbooks:uncommon_ink"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:scroll_forge",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/uncommon_ink"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "iss_scroll"
-        },
-        {
-          "type": "stage",
-          "stage": "church_of_ender"
+          "stage": "spellbooks_scroll_forging"
         },
         {
           "type": "xp",
@@ -162,128 +106,103 @@
         },
         {
           "type": "toast",
- "message": "GATE - Scroll Forge"
+          "message": "CLEARANCE: Scroll Forge"
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      }
     },
     {
-      "id": "craft_a_scroll_forge",
-      "title": "Craft a Scroll Forge",
-      "description": "Craft a Scroll Forge: ink, paper, and a school. Take the scroll to the Inscription Table with a spellbook to slot the spell.",
+      "id": "scroll_forge",
+      "title": "Scroll Forge",
+      "description": "Craft a {item:irons_spellbooks:scroll_forge} Scroll Forge: ink, paper, and a school. Take the scroll to the Inscription Table with a spellbook to slot the spell.\n\nThe Church of Ender considers you a member now, whether you asked or not.\n\n**Now craftable:** school upgrade orbs.\n\nThe Automaton network has heard of you.",
       "icon": {
         "item": "irons_spellbooks:scroll_forge"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:scroll_forge",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "craft_a_starter_spellbook",
-      "title": "Craft a Starter Spellbook",
-      "description": "Craft a Copper or Iron Spellbook, bind a scroll at the table, and cast. Missing mana means you wait.\n\nAny one of the listed pieces completes this beat.",
-      "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "craft_a_starter_spellbook_or_copper_spell_book",
-      "title": "Copper Spellbook",
-      "description": "A copper spellbook is the first book worth carrying. Cheap to bind, and it will hold the starter glyphs without sulking.\n\nJohn calls it “adequate”. From a man who owns eleven, that is praise.",
-      "icon": {
-        "item": "irons_spellbooks:copper_spell_book"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:copper_spell_book",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_a_starter_spellbook_or_iron_spell_book",
-      "title": "Iron Spellbook",
-      "description": "The iron spellbook holds more than copper and does not fall apart mid-incantation, which is a quality one learns to value.\n\nBind the copper one first anyway. Books are how you learn which books you wanted.",
-      "icon": {
-        "item": "irons_spellbooks:iron_spell_book"
-      },
-      "pos": {
-        "x": 6,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:iron_spell_book",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "gate_grimoires",
- "title": "GATE - Grimoires",
- "description": "Now craftable: Gold / Diamond / Netherite Spellbooks, Arcane Anvil\n\nThis GATE opens better books and the Arcane Anvil - ordinary anvils will not upgrade this gear.",
-      "icon": {
-        "glyph": "book"
-      },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:gold_spell_book",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/scroll_forge"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "iss_book"
+          "stage": "spellbooks_school_upgrades"
+        },
+        {
+          "type": "stage",
+          "stage": "church_of_ender"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_arcanus_history\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        },
+        {
+          "type": "toast",
+          "message": "Church of Ender: Accepted"
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 4
+      }
+    },
+    {
+      "id": "field_casting",
+      "title": "Field Casting",
+      "description": "Equip a spellbook with a scroll in it and cast.\n\nMissing mana means you wait. John would like you to arrive quietly.",
+      "icon": {
+        "item": "irons_spellbooks:iron_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_equip"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 4
+      }
+    },
+    {
+      "id": "iron_spell_book",
+      "title": "Iron Spellbook",
+      "description": "Craft an iron spellbook. It holds more than copper and does not fall apart mid-incantation.\n\n**Now craftable:** gold, diamond and netherite books, and the Arcane Anvil.",
+      "icon": {
+        "item": "irons_spellbooks:iron_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_iron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "spellbooks_grimoires"
         },
         {
           "type": "xp",
@@ -291,26 +210,25 @@
         },
         {
           "type": "toast",
- "message": "GATE - Grimoires"
+          "message": "CLEARANCE: Grimoires"
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 5
+      }
     },
     {
-      "id": "craft_an_arcane_anvil",
-      "title": "Craft an Arcane Anvil",
-      "description": "Craft an Arcane Anvil to upgrade scroll tier and fuse gear. John will nod, then flinch.",
+      "id": "arcane_anvil",
+      "title": "Arcane Anvil",
+      "description": "Craft an {item:irons_spellbooks:arcane_anvil} Arcane Anvil to upgrade scroll tier and fuse gear. John will nod, then flinch.",
       "icon": {
         "item": "irons_spellbooks:arcane_anvil"
       },
-      "pos": {
-        "x": 9,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:arcane_anvil",
-          "count": 1
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_arcane_anvil"
         }
       ],
       "rewards": [
@@ -323,22 +241,23 @@
           "type": "xp",
           "amount": 300
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 5
+      }
     },
     {
-      "id": "craft_an_advanced_spellbook",
-      "title": "Craft an Advanced Spellbook",
-      "description": "Craft a Gold, Diamond, or Netherite Spellbook. More slots, more mana, more spells at once.\n\nAny one of the listed pieces completes this beat.",
+      "id": "advanced_spellbook",
+      "title": "Grimoire",
+      "description": "Craft a gold, diamond, or netherite spellbook. More slots, more mana, more spells at once.\n\nJohn owns a netherite one. He will not let you hold it.",
       "icon": {
-        "glyph": "chest"
-      },
-      "pos": {
-        "x": 10,
-        "y": 1
+        "item": "irons_spellbooks:diamond_spell_book"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/grimoire"
         }
       ],
       "rewards": [
@@ -350,117 +269,23 @@
           "type": "xp",
           "amount": 600
         }
-      ]
-    },
-    {
-      "id": "craft_an_advanced_spellbook_or_diamond_spell_book",
-      "title": "Diamond Spellbook",
-      "description": "The diamond spellbook holds a real arsenal without complaining. This is where a Beryl stops being a tourist.",
-      "icon": {
-        "item": "irons_spellbooks:diamond_spell_book"
-      },
-      "pos": {
-        "x": 9,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:diamond_spell_book",
-          "count": 1
-        }
       ],
-      "rewards": []
-    },
-    {
-      "id": "craft_an_advanced_spellbook_or_netherite_spell_book",
-      "title": "Netherite Spellbook",
-      "description": "The netherite spellbook is the end of the line and it knows it. Expensive, heavy, and worth every scrap.\n\nJohn owns one. He will not let you hold it.",
-      "icon": {
-        "item": "irons_spellbooks:netherite_spell_book"
-      },
       "pos": {
-        "x": 9,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:netherite_spell_book",
-          "count": 1
-        }
-      ],
-      "rewards": []
+        "x": 5,
+        "y": 6
+      }
     },
     {
-      "id": "craft_an_advanced_spellbook_or_gold_spell_book",
-      "title": "Gold Spellbook",
-      "description": "The gold spellbook is the middle child: better than iron, cheaper than diamond, and quietly the sensible purchase.",
-      "icon": {
-        "item": "irons_spellbooks:gold_spell_book"
-      },
-      "pos": {
-        "x": 9,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:gold_spell_book",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "gate_schools",
- "title": "GATE - Schools",
-      "description": "Now craftable: School Upgrade Orbs\n\nThis GATE opens spell schools you can use now; ice and evocation can wait.",
-      "icon": {
-        "glyph": "hammer"
-      },
-      "pos": {
-        "x": 6,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:upgrade_orb",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "iss_school"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
- "message": "GATE - Schools"
-        }
-      ]
-    },
-    {
-      "id": "find_an_ender_rune",
-      "title": "Find an Ender Rune",
- "description": "Ender.\n\nHold an Ender Rune. Teleport, recall, and portal sit on this school - the Church of Ender's color.",
+      "id": "ender_rune",
+      "title": "Ender Rune",
+      "description": "Hold an {item:irons_spellbooks:ender_rune} Ender Rune. Teleport, recall, and portal sit on this school, the Church of Ender's own color.",
       "icon": {
         "item": "irons_spellbooks:ender_rune"
       },
-      "pos": {
-        "x": 7,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:ender_rune",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/ender_rune"
         }
       ],
       "rewards": [
@@ -468,47 +293,23 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "cast_an_ender_spell",
-      "title": "Cast an Ender Spell",
-      "description": "Cast a teleport, recall, or portal once. John would like you to arrive quietly.",
-      "icon": {
-        "glyph": "shield"
-      },
-      "pos": {
-        "x": 8,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
     },
     {
-      "id": "find_a_holy_rune",
-      "title": "Find a Holy Rune",
- "description": "Holy.\n\nHold a Holy Rune. Heal and wisp keep a group standing - the Enoki version of a church.",
+      "id": "holy_rune",
+      "title": "Holy Rune",
+      "description": "Hold a {item:irons_spellbooks:holy_rune} Holy Rune. Heal and wisp keep a group standing. It is the Enoki version of a church.",
       "icon": {
         "item": "irons_spellbooks:holy_rune"
       },
-      "pos": {
-        "x": 7,
-        "y": 3
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:holy_rune",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/holy_rune"
         }
       ],
       "rewards": [
@@ -516,143 +317,51 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "cast_a_holy_spell",
-      "title": "Cast a Holy Spell",
-      "description": "Cast a heal or a wisp. The point is to keep someone up.",
-      "icon": {
-        "glyph": "sword"
-      },
-      "pos": {
-        "x": 8,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
     },
     {
-      "id": "find_a_fire_rune",
-      "title": "Find a Fire Rune",
-      "description": "Fire.\n\nHold a Fire Rune. Use it on enemies, not dinner. The Enoki already filed that complaint.",
+      "id": "fire_and_lightning",
+      "title": "Fire and Lightning Runes",
+      "description": "Hold a {item:irons_spellbooks:fire_rune} Fire Rune and a {item:irons_spellbooks:lightning_rune} Lightning Rune. Use them on enemies, not dinner, and keep them off the machines.",
       "icon": {
         "item": "irons_spellbooks:fire_rune"
       },
-      "pos": {
-        "x": 7,
-        "y": 4
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:fire_rune",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/fire_rune"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/lightning_rune"
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "cast_a_fire_spell",
-      "title": "Cast a Fire Spell",
-      "description": "Cast a fireball or a scorch. Aim away from the kitchen.",
-      "icon": {
-        "glyph": "map"
-      },
-      "pos": {
-        "x": 8,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
+          "amount": 200
         }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "find_a_lightning_rune",
-      "title": "Find a Lightning Rune",
-      "description": "Lightning.\n\nHold a Lightning Rune. Bolts and chain lightning. Keep it off the machines.",
-      "icon": {
-        "item": "irons_spellbooks:lightning_rune"
-      },
       "pos": {
-        "x": 7,
-        "y": 5
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:lightning_rune",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
+        "x": 5,
+        "y": 7
+      }
     },
     {
-      "id": "cast_a_lightning_spell",
-      "title": "Cast a Lightning Spell",
-      "description": "Cast chain lightning or a bolt once. Fast damage when melee is a bad idea.",
-      "icon": {
-        "glyph": "flame"
-      },
-      "pos": {
-        "x": 8,
-        "y": 5
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "find_a_nature_rune",
-      "title": "Find a Nature Rune",
- "description": "Nature.\n\nHold a Nature Rune. Roots, oakskin, bloom - Enoki pots with a spell attached.",
+      "id": "nature_rune",
+      "title": "Nature Rune",
+      "description": "Hold a {item:irons_spellbooks:nature_rune} Nature Rune. Roots, oakskin, bloom: Enoki pots with a spell attached.",
       "icon": {
         "item": "irons_spellbooks:nature_rune"
       },
-      "pos": {
-        "x": 7,
-        "y": 6
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "irons_spellbooks:nature_rune",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/nature_rune"
         }
       ],
       "rewards": [
@@ -660,45 +369,23 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "cast_a_nature_spell",
-      "title": "Cast a Nature Spell",
-      "description": "Cast oakskin, root, or a bloom. Grow first, fight second.",
-      "icon": {
-        "glyph": "pickaxe"
-      },
-      "pos": {
-        "x": 8,
-        "y": 6
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
     },
     {
-      "id": "find_a_blood_or_eldritch_manuscript",
-      "title": "Find a Blood or Eldritch Manuscript",
-      "description": "Blood. Eldritch.\n\nHold a Blood Rune or an Eldritch Manuscript. Both schools hurt people and do not belong at dinner.\n\nAny one of the listed pieces completes this beat.",
+      "id": "blood_or_eldritch",
+      "title": "Blood or Eldritch",
+      "description": "*Optional.* Hold a {item:irons_spellbooks:blood_rune} Blood Rune or an {item:irons_spellbooks:eldritch_manuscript} Eldritch Manuscript.\n\nBoth schools hurt people and do not belong at dinner. The Enoki will leave the table.",
       "icon": {
-        "glyph": "bread"
-      },
-      "pos": {
-        "x": 8,
-        "y": 7
+        "item": "irons_spellbooks:blood_rune"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/blood_or_eldritch"
         }
       ],
       "rewards": [
@@ -706,299 +393,139 @@
           "type": "xp",
           "amount": 180
         }
-      ]
-    },
-    {
-      "id": "find_a_blood_or_eldritch_manuscript_or_blood_rune",
-      "title": "Blood Rune",
-      "description": "A blood rune is enchantment ink with a bad reputation. It pushes an affix past where the Academy would prefer it stopped.\n\nFound in the darker loot, which is where most useful things are.",
-      "icon": {
-        "item": "irons_spellbooks:blood_rune"
-      },
-      "pos": {
-        "x": 7,
-        "y": 7
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:blood_rune",
-          "count": 1
-        }
       ],
-      "rewards": []
-    },
-    {
-      "id": "find_a_blood_or_eldritch_manuscript_or_eldritch_manuscript",
-      "title": "Eldritch Manuscript",
-      "description": "An eldritch manuscript is what the Church of Ender hands out instead of explaining the void.\n\nIt will make your gear better and your notes stranger.",
-      "icon": {
-        "item": "irons_spellbooks:eldritch_manuscript"
-      },
       "pos": {
-        "x": 7,
+        "x": 5,
         "y": 8
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "irons_spellbooks:eldritch_manuscript",
-          "count": 1
-        }
-      ],
-      "rewards": []
+      }
     },
     {
-      "id": "cast_a_blood_or_eldritch_spell",
-      "title": "Cast a Blood or Eldritch Spell",
-      "description": "Cast a blood slash or an eldritch hex once. The Enoki will leave the table if you do this at dinner.",
+      "id": "crystal_observatory",
+      "title": "The Observatory",
+      "description": "*Optional.* Find a crystal watchtower. Beryl architecture is all angles and static.\n\n\"Oh, excuse me. You scared me.\" Beryl build where the sky is closest to the Earth Spirit.",
       "icon": {
-        "glyph": "flask"
-      },
-      "pos": {
-        "x": 9,
-        "y": 5
+        "item": "minecraft:amethyst_cluster"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/crystal_watchtower"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
-          "amount": 150
+          "amount": 250
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 5
+      }
     },
     {
-      "id": "collect_end_stone",
-      "title": "Collect End Stone",
-      "description": "Collect 8 end stone. John wants you near the Church's stone without shouting about it.",
+      "id": "static_deacon",
+      "title": "Case File: The Static Deacon",
+      "description": "Optional, if you ever find a Church of Ender undercroft. Defeat the Static Deacon.\n\nIt heals off the consecrated endstone floor. Deny it the floor. John would prefer you not tell him about this.",
       "icon": {
         "item": "minecraft:end_stone"
       },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:end_stone",
-          "count": 8
+          "type": "advancement",
+          "advancement": "skylore_bosses:static_deacon/deacon_silenced"
         }
       ],
       "rewards": [
         {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "optional_cast_blood_or_eldritch",
-      "title": "Optional: Cast Blood or Eldritch",
-      "description": "Cast a blood or eldritch spell once, away from the Enoki kitchen. Optional, and they will notice if you are not careful.",
-      "icon": {
-        "glyph": "rocket"
-      },
-      "pos": {
-        "x": 7,
-        "y": 9
-      },
-      "tasks": [
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
         {
-          "type": "checkmark"
+          "type": "xp",
+          "amount": 1500
         }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
+      "locked_style": "outline",
+      "pos": {
+        "x": 3,
+        "y": 5
+      }
     }
   ],
   "links": [
     {
-      "from": "craft_an_inscription_table",
-      "to": "gate_ink",
+      "from": "inscription_table",
+      "to": "alchemist_cauldron",
       "gate": "and"
     },
     {
-      "from": "gate_ink",
-      "to": "craft_an_alchemist_cauldron",
+      "from": "alchemist_cauldron",
+      "to": "uncommon_ink",
       "gate": "and"
     },
     {
-      "from": "gate_ink",
-      "to": "collect_common_ink",
+      "from": "uncommon_ink",
+      "to": "scroll_forge",
       "gate": "and"
     },
     {
-      "from": "craft_an_alchemist_cauldron",
-      "to": "gate_scroll_forge",
+      "from": "scroll_forge",
+      "to": "field_casting",
       "gate": "and"
     },
     {
-      "from": "collect_common_ink",
-      "to": "gate_scroll_forge",
+      "from": "uncommon_ink",
+      "to": "iron_spell_book",
       "gate": "and"
     },
     {
-      "from": "gate_scroll_forge",
-      "to": "craft_a_scroll_forge",
+      "from": "iron_spell_book",
+      "to": "arcane_anvil",
       "gate": "and"
     },
     {
-      "from": "craft_a_scroll_forge",
-      "to": "craft_a_starter_spellbook_or_copper_spell_book",
+      "from": "iron_spell_book",
+      "to": "advanced_spellbook",
       "gate": "and"
     },
     {
-      "from": "craft_a_starter_spellbook_or_copper_spell_book",
-      "to": "craft_a_starter_spellbook",
-      "gate": "or"
-    },
-    {
-      "from": "craft_a_scroll_forge",
-      "to": "craft_a_starter_spellbook_or_iron_spell_book",
+      "from": "scroll_forge",
+      "to": "ender_rune",
       "gate": "and"
     },
     {
-      "from": "craft_a_starter_spellbook_or_iron_spell_book",
-      "to": "craft_a_starter_spellbook",
-      "gate": "or"
-    },
-    {
-      "from": "craft_a_starter_spellbook",
-      "to": "gate_grimoires",
+      "from": "scroll_forge",
+      "to": "holy_rune",
       "gate": "and"
     },
     {
-      "from": "gate_grimoires",
-      "to": "craft_an_arcane_anvil",
+      "from": "scroll_forge",
+      "to": "fire_and_lightning",
       "gate": "and"
     },
     {
-      "from": "gate_grimoires",
-      "to": "craft_an_advanced_spellbook_or_diamond_spell_book",
+      "from": "scroll_forge",
+      "to": "nature_rune",
       "gate": "and"
     },
     {
-      "from": "craft_an_advanced_spellbook_or_diamond_spell_book",
-      "to": "craft_an_advanced_spellbook",
-      "gate": "or"
-    },
-    {
-      "from": "gate_grimoires",
-      "to": "craft_an_advanced_spellbook_or_netherite_spell_book",
+      "from": "scroll_forge",
+      "to": "blood_or_eldritch",
       "gate": "and"
     },
     {
-      "from": "craft_an_advanced_spellbook_or_netherite_spell_book",
-      "to": "craft_an_advanced_spellbook",
-      "gate": "or"
-    },
-    {
-      "from": "gate_grimoires",
-      "to": "craft_an_advanced_spellbook_or_gold_spell_book",
+      "from": "inscription_table",
+      "to": "crystal_observatory",
       "gate": "and"
     },
     {
-      "from": "craft_an_advanced_spellbook_or_gold_spell_book",
-      "to": "craft_an_advanced_spellbook",
-      "gate": "or"
-    },
-    {
-      "from": "craft_a_scroll_forge",
-      "to": "gate_schools",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_an_ender_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_an_ender_rune",
-      "to": "cast_an_ender_spell",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_holy_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_holy_rune",
-      "to": "cast_a_holy_spell",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_fire_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_fire_rune",
-      "to": "cast_a_fire_spell",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_lightning_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_lightning_rune",
-      "to": "cast_a_lightning_spell",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_nature_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_nature_rune",
-      "to": "cast_a_nature_spell",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_blood_or_eldritch_manuscript_or_blood_rune",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_blood_or_eldritch_manuscript_or_blood_rune",
-      "to": "find_a_blood_or_eldritch_manuscript",
-      "gate": "or"
-    },
-    {
-      "from": "gate_schools",
-      "to": "find_a_blood_or_eldritch_manuscript_or_eldritch_manuscript",
-      "gate": "and"
-    },
-    {
-      "from": "find_a_blood_or_eldritch_manuscript_or_eldritch_manuscript",
-      "to": "find_a_blood_or_eldritch_manuscript",
-      "gate": "or"
-    },
-    {
-      "from": "find_a_blood_or_eldritch_manuscript",
-      "to": "cast_a_blood_or_eldritch_spell",
-      "gate": "and"
-    },
-    {
-      "from": "craft_an_inscription_table",
-      "to": "collect_end_stone",
-      "gate": "and"
-    },
-    {
-      "from": "gate_schools",
-      "to": "optional_cast_blood_or_eldritch",
+      "from": "crystal_observatory",
+      "to": "static_deacon",
       "gate": "and"
     }
   ],
@@ -1008,7 +535,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "ars_nouveau_t1"
+        "id": "met_john"
       }
     ]
   }

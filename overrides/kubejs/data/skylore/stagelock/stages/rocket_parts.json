@@ -1,0 +1,8 @@
+{
+  "id": "rocket_parts",
+  "display_name": "Rocketry: Rocket Parts",
+  "icon": "minecraft:book",
+  "requires": [
+    "firearms_license"
+  ]
+}

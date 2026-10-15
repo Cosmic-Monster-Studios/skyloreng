@@ -1,0 +1,19 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_chemistry",
+  "items": [
+    "mekanism:electrolytic_separator",
+    "mekanism:chemical_oxidizer",
+    "mekanism:pressurized_reaction_chamber",
+    "mekanism:basic_chemical_tank",
+    "mekanismgenerators:gas_burning_generator",
+    "mekanismgenerators:bio_generator"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

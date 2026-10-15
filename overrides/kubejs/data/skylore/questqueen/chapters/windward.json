@@ -1,30 +1,25 @@
 {
   "id": "skylore:windward",
   "title": "Windward",
-  "order": 2,
+  "order": 12,
   "icon": {
     "item": "skydock:scout_dock_controller"
   },
   "theme": "paper_scroll",
-  "grid_width": 6,
-  "grid_height": 4,
+  "grid_width": 9,
+  "grid_height": 6,
   "tiles": [
     {
-      "id": "build_the_scout_dock",
-      "title": "Build the Scout Dock",
-      "description": "Wire, iron, and one compass you will never see again. That is an entire shipyard.\n\nA Dock Controller is where a hull becomes a ship. Set it down, build around it, and the dock decides whether what you made is a vessel or a pile.\n\nThe Academy is legally required to state that a flying machine without a dock is a projectile.",
+      "id": "ships_papers",
+      "title": "Ship's Papers",
+      "description": "Requisition a {item:minecraft:phantom_membrane} phantom membrane.\n\nLift cells begin by apologizing to a ghost. The Academy will not authorize a shipyard until you can prove you have one.\n\n**Now craftable:** the Scout Dock and its parts.",
       "icon": {
-        "item": "skydock:scout_dock_controller"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "minecraft:phantom_membrane"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:scout_dock_controller",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/phantom_membrane"
         }
       ],
       "rewards": [
@@ -33,35 +28,58 @@
           "stage": "skydock_scout"
         },
         {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Scout Dock"
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      }
+    },
+    {
+      "id": "build_the_scout_dock",
+      "title": "Scout Dock",
+      "description": "Wire, iron, and one compass you will never see again. That is an entire shipyard.\n\nA Dock Controller is where a hull becomes a ship. Set it down, build around it, and the dock decides whether what you made is a vessel or a pile.\n\nThe Academy is legally required to state that a flying machine without a dock is a projectile.",
+      "icon": {
+        "item": "skydock:scout_dock_controller"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scout_dock_controller"
+        }
+      ],
+      "rewards": [
+        {
           "type": "loot",
           "table": "skylore:rewards/t1"
         },
         {
           "type": "xp",
           "amount": 200
-        },
-        {
-          "type": "toast",
- "message": "GATE - Scout Dock"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
     },
     {
       "id": "cut_a_helm",
-      "title": "Cut a Helm",
-      "description": "Two sticks and a plank, plus the compass you now regret giving the dock.\n\nWithout a helm your ship has opinions but no steering. With one, the opinions become yours.\n\nSteering is the difference between a voyage and a weather event.",
+      "title": "Helm",
+      "description": "Two sticks, a plank, and a compass.\n\nWithout a {item:skydock:helm} helm your ship has opinions but no steering. With one, the opinions become yours.\n\nSteering is the difference between a voyage and a weather event.",
       "icon": {
         "item": "skydock:helm"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:helm",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/helm"
         }
       ],
       "rewards": [
@@ -69,24 +87,23 @@
           "type": "xp",
           "amount": 120
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
     },
     {
       "id": "weigh_it_down",
-      "title": "Weigh It Down",
-      "description": "Ballast is a heavy thing you put low so the ship stops showing you its belly.\n\nEvery hull wants to roll. Ballast is the argument against.\n\nThe Academy calls this 'stability'. Sailors call it 'not drowning'.",
+      "title": "Ballast",
+      "description": "{item:skydock:ballast} Ballast is a heavy thing you put low so the ship stops showing you its belly.\n\nEvery hull wants to roll. Ballast is the argument against.\n\nThe Academy calls this 'stability'. Sailors call it 'not drowning'.",
       "icon": {
         "item": "skydock:ballast"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:ballast",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/ballast_4"
         }
       ],
       "rewards": [
@@ -94,24 +111,23 @@
           "type": "xp",
           "amount": 120
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
       "id": "lift_cells",
       "title": "Lift Cells",
-      "description": "Wool, string, and a phantom membrane. The only recipe on Atmos that begins by apologising to a ghost.\n\nOne cell will not lift a hull. Four will not lift a loaded one. Count before you commit, then add one more than you think you need.",
+      "description": "Wool, string, and a phantom membrane. The only recipe on Atmos that begins by apologizing to a ghost.\n\nOne cell will not lift a hull. Four will not lift a loaded one. Count before you commit, then add one more than you think you need.",
       "icon": {
         "item": "skydock:lift_cell"
       },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:lift_cell",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/lift_cell_4"
         }
       ],
       "rewards": [
@@ -123,24 +139,23 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 5
+      }
     },
     {
       "id": "brass_engine",
-      "title": "Fit the Brass Engine",
+      "title": "Brass Engine",
       "description": "A furnace, some iron, some copper, some redstone. It is a steam engine with opinions about brass.\n\nThe engine is what makes the dock mean something. No engine, no ship, no story worth the ink.",
       "icon": {
         "item": "skydock:engine"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:engine",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/skydock_engine"
         }
       ],
       "rewards": [
@@ -148,18 +163,18 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
       "id": "first_flight",
       "title": "Take Her Up",
-      "description": "Board, take the helm, and leave the ground on purpose for the first time.\n\nPress the release key to leave the seat. If you forget it, you will learn it at altitude, which is the traditional method.\n\nThe crash was not your fault. This one would be.",
+      "description": "Board, take the helm, and leave the ground on purpose for the first time.\n\nPress the release key to leave the seat. If you forget it, you will learn it at altitude, which is the traditional method.\n\nThe crash was not your fault. This one would be.\n\n**Now craftable:** the Brig Dock.",
       "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
+        "glyph": "rocket"
       },
       "tasks": [
         {
@@ -167,6 +182,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "skydock_brig"
+        },
         {
           "type": "loot",
           "table": "skylore:rewards/t2"
@@ -179,62 +198,23 @@
           "type": "toast",
           "message": "Certified airworthy. Mostly."
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
     },
     {
       "id": "brig_dock",
-      "title": "The Brig Dock",
+      "title": "Brig Dock",
       "description": "Iron blocks and copper blocks, and suddenly your little scout is a hauler.\n\nA Brig carries cargo, which means it carries consequence. Every kilo you load is a kilo the lift cells have to argue with.",
       "icon": {
         "item": "skydock:brig_dock_controller"
       },
-      "pos": {
-        "x": 1,
-        "y": 3
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:brig_dock_controller",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "skydock_brig"
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        },
-        {
-          "type": "toast",
- "message": "GATE - Brig Dock"
-        }
-      ]
-    },
-    {
-      "id": "compound_engine_and_clamps",
-      "title": "Compound Engine and Mooring Clamps",
-      "description": "A stronger engine and a clamp that holds your ship where you left it, which is a courtesy to everyone including you.\n\nAn unmoored ship is just a rumour with a hull.",
-      "icon": {
-        "item": "skydock:engine_reinforced"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "skydock:engine_reinforced",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "skydock:mooring_clamp",
-          "count": 2
+          "type": "advancement",
+          "advancement": "skylore:logged/brig_dock_controller"
         }
       ],
       "rewards": [
@@ -246,24 +226,54 @@
           "type": "xp",
           "amount": 250
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
     },
     {
-      "id": "cruiser_dock",
-      "title": "The Cruiser Dock",
-      "description": "Diamonds and gold blocks. The Academy's requisition office has stopped answering your letters.\n\nA Cruiser is the first hull that looks like it was built rather than assembled. It is also the first one that can carry a crew seat without complaint.",
+      "id": "compound_engine_and_clamps",
+      "title": "Compound Engine and Clamps",
+      "description": "A stronger engine and a clamp that holds your ship where you left it, which is a courtesy to everyone including you.\n\nAn unmoored ship is just a rumor with a hull.",
       "icon": {
-        "item": "skydock:cruiser_dock_controller"
-      },
-      "pos": {
-        "x": 3,
-        "y": 3
+        "item": "skydock:engine_reinforced"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:cruiser_dock_controller",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/engine_reinforced"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/mooring_clamp_2"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 4
+      }
+    },
+    {
+      "id": "cargo_run",
+      "title": "Cargo Run",
+      "description": "Fly the brig loaded, between two islands, and land it moored.\n\nA brig carries cargo, which means it carries consequence.\n\n**Now craftable:** the Cruiser Dock.",
+      "icon": {
+        "item": "minecraft:chest"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
         }
       ],
       "rewards": [
@@ -273,30 +283,29 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 300
         },
         {
           "type": "toast",
- "message": "GATE - Cruiser Dock"
+          "message": "CLEARANCE: Cruiser Dock"
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
     },
     {
-      "id": "turbine_engine",
-      "title": "Turbine Engine",
-      "description": "Blaze rods and a diamond. Finally, an engine that sounds expensive, because it is.\n\nKeep the blaze rods away from the lift cells. Wool is flammable and the Academy has a form for that.",
+      "id": "cruiser_dock",
+      "title": "Cruiser Dock",
+      "description": "Diamonds and gold blocks. The Academy's requisition office has stopped answering your letters.\n\nA Cruiser is the first hull that looks like it was built rather than assembled. It is also the first one that can carry a crew seat without complaint.",
       "icon": {
-        "item": "skydock:engine_turbine"
-      },
-      "pos": {
-        "x": 4,
-        "y": 3
+        "item": "skydock:cruiser_dock_controller"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:engine_turbine",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/cruiser_dock_controller"
         }
       ],
       "rewards": [
@@ -306,26 +315,49 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 400
         }
-      ]
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
     },
     {
-      "id": "dreadnought_dock",
-      "title": "The Dreadnought Dock",
-      "description": "A nether star. You killed a Wither for a shipyard permit.\n\nThe Dreadnought is what the Academy means when it says 'vessel'. Everything before this was a raft with ambition.",
+      "id": "signal_flag",
+      "title": "Run Up a Flag",
+      "description": "A {item:skydock:signal_flag} signal flag is how you tell another ship something without shouting across four hundred meters of nothing.\n\nOn Atmos, shouting across four hundred meters of nothing is how you attract things that fly.",
       "icon": {
-        "item": "skydock:dreadnought_dock_controller"
-      },
-      "pos": {
-        "x": 5,
-        "y": 3
+        "item": "skydock:signal_flag"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:dreadnought_dock_controller",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/signal_flag"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 4
+      }
+    },
+    {
+      "id": "turbine_engine",
+      "title": "Turbine Engine",
+      "description": "Blaze rods and a diamond. Finally, an engine that sounds expensive, because it is.\n\nKeep the blaze rods away from the lift cells. Wool is flammable and the Academy has a form for that.\n\nBlaze rods mean Ignis.\n\n**Now craftable:** the Dreadnought Dock.",
+      "icon": {
+        "item": "skydock:engine_turbine"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/engine_turbine"
         }
       ],
       "rewards": [
@@ -335,56 +367,299 @@
         },
         {
           "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Dreadnought Dock"
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 3
+      }
+    },
+    {
+      "id": "dreadnought_dock",
+      "title": "Dreadnought Dock",
+      "description": "A nether star. You killed a Wither for a shipyard permit.\n\nThe Dreadnought is what the Academy means when it says 'vessel'. Everything before this was a raft with ambition.",
+      "icon": {
+        "item": "skydock:dreadnought_dock_controller"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/dreadnought_dock_controller"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
           "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
           "amount": 600
-        },
-        {
-          "type": "toast",
- "message": "GATE - Dreadnought Dock"
         }
-      ]
+      ],
+      "pos": {
+        "x": 8,
+        "y": 3
+      }
     },
     {
-      "id": "signal_flag",
-      "title": "Run Up a Flag",
-      "description": "A signal flag is how you tell another ship something without shouting across four hundred metres of nothing.\n\nOn Atmos, shouting across four hundred metres of nothing is how you attract things that fly.",
+      "id": "noven_s_annex",
+      "title": "Noven's Annex",
+      "description": "Noven has opinions about flying. Create: Aeronautics bolts a propeller to whatever you already built and lets the sky file its objections.\n\nOnce Noven's floor is running, craft a Create propeller-ready shaft rig: an {item:create:encased_fan} encased fan.\n\n**Now craftable:** levitite, propellers, bearings, and control desks.",
       "icon": {
-        "item": "skydock:signal_flag"
-      },
-      "pos": {
-        "x": 6,
-        "y": 3
+        "item": "aeronautics:levitite"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "skydock:signal_flag",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/encased_fan"
         }
       ],
       "rewards": [
         {
+          "type": "stage",
+          "stage": "aeronautics_contraptions"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
           "type": "xp",
           "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Aeronautics"
         }
-      ]
+      ],
+      "required_stage": "create_rotational_power",
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "levitite_and_propellers",
+      "title": "Levitite and Propellers",
+      "description": "Levitite is a stone that refuses to take gravity personally. Blend it, cast it, and pair it with an andesite propeller.\n\nThe Academy maintains this is the same discipline as Skydock. The Academy has never flown either one.",
+      "icon": {
+        "item": "aeronautics:levitite"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/levitite"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/andesite_propeller"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 350
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "gyroscopic_bearing",
+      "title": "Gyroscopic Bearing",
+      "description": "A propeller that points wherever you point it. This is the part that turns a flying machine into a flying machine you can aim.\n\nWithout it you have built a kite with a work ethic.",
+      "icon": {
+        "item": "aeronautics:gyroscopic_propeller_bearing"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/gyroscopic_propeller_bearing"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/control_desk"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "aeronautics_control"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "flight_weaponised",
+      "title": "Flight, Weaponized",
+      "description": "Servos, {item:aeronauticscovers:cover} covers, and a joystick that makes the whole thing stop being a vehicle and start being a decision.\n\nYou have a warship. The Academy has a form for that too, and this one is longer.",
+      "icon": {
+        "item": "aeroworks:stepper_servo"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cover_2"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/stepper_servo_2"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 2
+      }
     }
   ],
   "links": [
-    { "from": "build_the_scout_dock", "to": "cut_a_helm", "gate": "and" },
-    { "from": "cut_a_helm", "to": "weigh_it_down", "gate": "and" },
-    { "from": "weigh_it_down", "to": "lift_cells", "gate": "and" },
-    { "from": "lift_cells", "to": "brass_engine", "gate": "and" },
-    { "from": "brass_engine", "to": "first_flight", "gate": "and" },
-    { "from": "first_flight", "to": "brig_dock", "gate": "and" },
-    { "from": "brig_dock", "to": "compound_engine_and_clamps", "gate": "and" },
-    { "from": "compound_engine_and_clamps", "to": "cruiser_dock", "gate": "and" },
-    { "from": "cruiser_dock", "to": "turbine_engine", "gate": "and" },
-    { "from": "turbine_engine", "to": "dreadnought_dock", "gate": "and" },
-    { "from": "dreadnought_dock", "to": "signal_flag", "gate": "and" }
+    {
+      "from": "ships_papers",
+      "to": "build_the_scout_dock",
+      "gate": "and"
+    },
+    {
+      "from": "ships_papers",
+      "to": "cut_a_helm",
+      "gate": "and"
+    },
+    {
+      "from": "ships_papers",
+      "to": "weigh_it_down",
+      "gate": "and"
+    },
+    {
+      "from": "ships_papers",
+      "to": "lift_cells",
+      "gate": "and"
+    },
+    {
+      "from": "ships_papers",
+      "to": "brass_engine",
+      "gate": "and"
+    },
+    {
+      "from": "build_the_scout_dock",
+      "to": "first_flight",
+      "gate": "and"
+    },
+    {
+      "from": "cut_a_helm",
+      "to": "first_flight",
+      "gate": "and"
+    },
+    {
+      "from": "weigh_it_down",
+      "to": "first_flight",
+      "gate": "and"
+    },
+    {
+      "from": "lift_cells",
+      "to": "first_flight",
+      "gate": "and"
+    },
+    {
+      "from": "brass_engine",
+      "to": "first_flight",
+      "gate": "and"
+    },
+    {
+      "from": "first_flight",
+      "to": "brig_dock",
+      "gate": "and"
+    },
+    {
+      "from": "first_flight",
+      "to": "compound_engine_and_clamps",
+      "gate": "and"
+    },
+    {
+      "from": "brig_dock",
+      "to": "cargo_run",
+      "gate": "and"
+    },
+    {
+      "from": "compound_engine_and_clamps",
+      "to": "cargo_run",
+      "gate": "and"
+    },
+    {
+      "from": "cargo_run",
+      "to": "cruiser_dock",
+      "gate": "and"
+    },
+    {
+      "from": "cargo_run",
+      "to": "signal_flag",
+      "gate": "and"
+    },
+    {
+      "from": "cruiser_dock",
+      "to": "turbine_engine",
+      "gate": "and"
+    },
+    {
+      "from": "turbine_engine",
+      "to": "dreadnought_dock",
+      "gate": "and"
+    },
+    {
+      "from": "first_flight",
+      "to": "noven_s_annex",
+      "gate": "and"
+    },
+    {
+      "from": "noven_s_annex",
+      "to": "levitite_and_propellers",
+      "gate": "and"
+    },
+    {
+      "from": "levitite_and_propellers",
+      "to": "gyroscopic_bearing",
+      "gate": "and"
+    },
+    {
+      "from": "gyroscopic_bearing",
+      "to": "flight_weaponised",
+      "gate": "and"
+    }
   ],
   "parent": "skylore:act_i",
   "unlock": {
@@ -392,7 +667,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "academy_airframe"
+        "id": "aircraft_parts"
       }
     ]
   }

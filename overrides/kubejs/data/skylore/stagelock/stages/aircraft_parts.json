@@ -1,0 +1,8 @@
+{
+  "id": "aircraft_parts",
+  "display_name": "Aircraft: Engine Parts",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established"
+  ]
+}

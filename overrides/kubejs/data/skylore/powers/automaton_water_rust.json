@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:damage_over_time",
   "interval": 20,
   "damage": 2,
@@ -12,7 +13,9 @@
         "comparison": ">",
         "compare_to": 0.0
       },
-      { "type": "origins:in_rain" }
+      {
+        "type": "origins:in_rain"
+      }
     ]
   },
   "name": "Immersion Fault",

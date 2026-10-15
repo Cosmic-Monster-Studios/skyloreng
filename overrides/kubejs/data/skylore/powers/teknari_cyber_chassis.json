@@ -1,5 +1,7 @@
 {
+  "loading_priority": 10,
   "type": "origins:attribute",
+  "update_health": true,
   "modifier": {
     "attribute": "minecraft:generic.max_health",
     "operation": "addition",

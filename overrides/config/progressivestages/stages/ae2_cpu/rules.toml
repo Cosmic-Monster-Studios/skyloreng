@@ -1,8 +1,0 @@
-[items]
-locked = [
-	"ae2:energy_acceptor",
-	"ae2:controller",
-	"ae2:dense_energy_cell",
-	"ae2:energy_cell"
-]
-always_unlocked = []

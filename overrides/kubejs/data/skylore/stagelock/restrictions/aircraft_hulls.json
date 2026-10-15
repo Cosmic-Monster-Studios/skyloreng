@@ -1,0 +1,19 @@
+{
+  "type": "stagelock:item",
+  "requires": "aircraft_hulls",
+  "items": [
+    "immersive_aircraft:hull",
+    "immersive_aircraft:hull_reinforcement",
+    "immersive_aircraft:enhanced_propeller",
+    "immersive_aircraft:steel_boiler",
+    "immersive_aircraft:eco_engine",
+    "immersive_aircraft:nether_engine"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

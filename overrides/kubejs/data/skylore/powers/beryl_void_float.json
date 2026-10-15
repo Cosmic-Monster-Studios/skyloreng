@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
   "feather": {
     "type": "origins:action_over_time",

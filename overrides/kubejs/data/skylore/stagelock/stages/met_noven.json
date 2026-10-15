@@ -1,0 +1,8 @@
+{
+  "id": "met_noven",
+  "display_name": "Contact: Noven the Third",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established"
+  ]
+}

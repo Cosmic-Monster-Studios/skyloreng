@@ -1,40 +1,31 @@
 {
   "id": "skylore:botanical_awakening",
-  "title": "Botany Pots and Hydroponics",
-  "order": 202,
+  "title": "Windowsill Farm",
+  "order": 6,
   "icon": {
     "item": "botanypots:terracotta_hopper_botany_pot"
   },
   "theme": "verdant_grove",
   "grid_width": 7,
-  "grid_height": 3,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "craft_a_botany_pot",
-      "title": "Craft a Botany Pot",
-      "description": "Enoki hydroponics. A terracotta botany pot grows a crop without a field. Soil and seed go in; you harvest the top.",
+      "title": "Botany Pot",
+      "description": "Enoki hydroponics. A terracotta {item:botanypots:terracotta_botany_pot} botany pot grows a crop without a field. Soil and seed go in; you harvest the top.",
       "icon": {
         "item": "botanypots:terracotta_botany_pot"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "botanypots:terracotta_botany_pot",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/terracotta_botany_pot"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
@@ -43,115 +34,111 @@
       ],
       "scrolls": [
         "skylore:botanical_awakening_craft_a_botany_pot"
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
     },
     {
-      "id": "gate_hopper_pots",
- "title": "GATE - Hopper Pots",
-      "description": "Now craftable: Hopper Botany Pots\n\nHopper pots dump crops into a chest so you stop harvesting by hand.",
+      "id": "make_rich_soil",
+      "title": "Rich Soil",
+      "description": "Compost leftovers in a Farmer's Delight bin and harvest 8 {item:farmersdelight:rich_soil} Rich Soil. It speeds pots and fields when island dirt runs out.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
+        "item": "farmersdelight:rich_soil"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "botanypots:terracotta_hopper_botany_pot",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/rich_soil_8"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "enoki_hydroponics",
+      "title": "Enoki Hydroponics",
+      "description": "Harvest a crop out of a pot instead of a field.\n\nThe Enoki filed their approval in triplicate.\n\n**Now craftable:** Hopper {item:botanypots:terracotta_botany_pot} Botany Pots.\n\nThey dump crops into a chest so you stop harvesting by hand.",
+      "icon": {
+        "item": "botanypots:terracotta_botany_pot"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wheat_16"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "enoki_botany"
+          "stage": "hydroponics_automation"
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         },
         {
           "type": "toast",
- "message": "GATE - Hopper Pots"
+          "message": "CLEARANCE: Hopper Pots"
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     },
     {
-      "id": "craft_a_hopper_botany_pot",
-      "title": "Craft a Hopper Botany Pot",
-      "description": "Place a Hopper Botany Pot over a chest with soil and a seed. Crops drop in on their own, so the farm keeps running while you cook.",
+      "id": "hopper_botany_pot",
+      "title": "Hopper Botany Pot",
+      "description": "Place a {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pot over a chest with soil and a seed. Crops drop in on their own, so the farm keeps running while you cook.",
       "icon": {
         "item": "botanypots:terracotta_hopper_botany_pot"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "botanypots:terracotta_hopper_botany_pot",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/terracotta_hopper_botany_pot"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
           "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "make_rich_soil",
-      "title": "Make Rich Soil",
-      "description": "Compost leftovers in a Farmer's Delight bin and harvest 8 Rich Soil. It speeds pots and fields when island dirt runs out.",
-      "icon": {
-        "item": "farmersdelight:rich_soil"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "farmersdelight:rich_soil",
-          "count": 8
         }
       ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "grow_64_oak_logs",
-      "title": "Grow 64 Oak Logs",
-      "description": "Grow oak in a hopper pot on rich soil until you have 64 logs. Island trees are finite. The pot is not.",
-      "icon": {
-        "item": "minecraft:oak_log"
-      },
       "pos": {
         "x": 4,
         "y": 1
+      }
+    },
+    {
+      "id": "grow_64_oak_logs",
+      "title": "Grow a Forest in a Pot",
+      "description": "Grow a sapling in a hopper pot on rich soil until you have 64 logs. Island trees are finite. The pot is not.",
+      "icon": {
+        "item": "minecraft:oak_log"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:oak_log",
-          "count": 64
+          "type": "advancement",
+          "advancement": "skylore:logged/logs_64"
         }
       ],
       "rewards": [
@@ -164,24 +151,47 @@
           "type": "xp",
           "amount": 300
         }
-      ]
-    },
-    {
-      "id": "make_bio_fuel",
-      "title": "Make Bio-Fuel",
-      "description": "Crush leftover crops in a Mekanism crusher for 16 Bio-Fuel. The Enoki asked for fuel you can grow instead of dig.",
-      "icon": {
-        "item": "mekanism:bio_fuel"
-      },
+      ],
       "pos": {
         "x": 5,
         "y": 1
+      }
+    },
+    {
+      "id": "grow_glow_berries",
+      "title": "Grow Glow Berries",
+      "description": "Grow {item:minecraft:glow_berries} glow berries in a pot until you have sixteen.\n\nThey light the farm and double as food. The Laevis eat nothing else, which is either a diet or a warning.",
+      "icon": {
+        "item": "minecraft:glow_berries"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "mekanism:bio_fuel",
-          "count": 16
+          "type": "advancement",
+          "advancement": "skylore:logged/glow_berries_16"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "make_bio_fuel",
+      "title": "Bio-Fuel",
+      "description": "Crush leftover crops in a Mekanism crusher for Bio-Fuel.\n\nThe Enoki once healed a whole Teknari planet and asked for one thing in return: a power source you can grow instead of dig. This is it.",
+      "icon": {
+        "item": "mekanism:bio_fuel"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/bio_fuel_16"
         }
       ],
       "rewards": [
@@ -194,145 +204,53 @@
           "type": "xp",
           "amount": 400
         }
-      ]
-    },
-    {
-      "id": "grow_glow_berries",
-      "title": "Grow Glow Berries",
-      "description": "Grow 16 glow berries in a pot. They light the farm and double as food.",
-      "icon": {
-        "item": "minecraft:glow_berries"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:glow_berries",
-          "count": 16
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "gate_living_magic",
- "title": "GATE - Field Notebook",
- "description": "The pots are Enoki. Color in stone is Colorful World - xenomineralogy, not hydroponics. This GATE does not open hopper pots.",
-      "icon": {
-        "glyph": "book"
-      },
+      "required_stage": "mekanism_ore_processing",
       "pos": {
         "x": 6,
         "y": 1
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
- "message": "GATE - Field Notebook"
-        }
-      ]
-    },
-    {
-      "id": "cook_roast_chicken",
-      "title": "Cook Roast Chicken",
-      "description": "Cook a roast chicken. The Enoki do not eat alone if they can help it.",
-      "icon": {
-        "item": "farmersdelight:roast_chicken"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "farmersdelight:roast_chicken",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      }
     }
   ],
   "links": [
     {
       "from": "craft_a_botany_pot",
-      "to": "gate_hopper_pots",
-      "gate": "and"
-    },
-    {
-      "from": "gate_hopper_pots",
-      "to": "craft_a_hopper_botany_pot",
-      "gate": "and"
-    },
-    {
-      "from": "gate_hopper_pots",
       "to": "make_rich_soil",
       "gate": "and"
     },
     {
-      "from": "craft_a_hopper_botany_pot",
+      "from": "make_rich_soil",
+      "to": "enoki_hydroponics",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_hydroponics",
+      "to": "hopper_botany_pot",
+      "gate": "and"
+    },
+    {
+      "from": "hopper_botany_pot",
       "to": "grow_64_oak_logs",
       "gate": "and"
     },
     {
-      "from": "make_rich_soil",
-      "to": "grow_64_oak_logs",
+      "from": "hopper_botany_pot",
+      "to": "grow_glow_berries",
       "gate": "and"
     },
     {
       "from": "grow_64_oak_logs",
       "to": "make_bio_fuel",
       "gate": "and"
-    },
-    {
-      "from": "grow_64_oak_logs",
-      "to": "grow_glow_berries",
-      "gate": "and"
-    },
-    {
-      "from": "make_bio_fuel",
-      "to": "gate_living_magic",
-      "gate": "and"
-    },
-    {
-      "from": "grow_glow_berries",
-      "to": "gate_living_magic",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_botany_pot",
-      "to": "cook_roast_chicken",
-      "gate": "and"
     }
   ],
-  "parent": "skylore:act_iii",
+  "parent": "skylore:act_i",
   "unlock": {
     "op": "and",
     "conditions": [
       {
         "type": "stage",
-        "id": "enoki_botany"
+        "id": "galley_crops_and_feasts"
       }
     ]
   }

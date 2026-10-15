@@ -1,0 +1,39 @@
+{
+  "loading_priority": 10,
+  "type": "origins:multiple",
+  "no_mend": {
+    "type": "origins:disable_regen",
+    "condition": {
+      "type": "origins:exposed_to_sun"
+    }
+  },
+  "sluggish": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:slowness",
+        "duration": 30,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": true
+      }
+    },
+    "condition": {
+      "type": "origins:exposed_to_sun"
+    }
+  },
+  "kindling": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.5
+    },
+    "damage_condition": {
+      "type": "origins:fire"
+    }
+  },
+  "name": "Sun-Scorched",
+  "description": "Under open sun you slow down and stop healing on your own. Your body is old wood: fire hurts half again as much."
+}

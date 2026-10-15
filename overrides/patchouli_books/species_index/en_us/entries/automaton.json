@@ -1,0 +1,20 @@
+{
+  "name": "Automaton",
+  "icon": "minecraft:iron_block",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Automaton",
+      "text": "The first and last human-shaped AI. Humans freed them, and then forbade anyone organic from building another mind. Only Automaton can make Automaton."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No limits, which turned out to be the problem. When anything is possible, nothing is worth doing, and boredom spread like rust. Some wandered the stars. Some switched themselves off. Almost no one built the next generation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Then, without a clean end, they began to value one. Mortality became a hobby, then a personality. Introverted and varied, they cornered the market in programming and networks while the Teknari kept engineering. Water in any form is a short circuit."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "powers": [
     "skylore:beryl_spell_affinity",
     "skylore:beryl_void_float",
@@ -8,5 +9,5 @@
   "order": 4,
   "impact": 2,
   "name": "Beryl",
-  "description": "Dust that learned to pray. Science laughed the Earth Spirit off the stage; you kept the hymn anyway. Your bones are crystal. Your faith is End stone. Near the Dragon's geology you blaze. Away from it you are a beautiful, brittle rumor."
+  "description": "Dust that learned to pray. Your people are crystal and static, and you are of the Ender Dragon: its children, its congregation, the shape its worship took when it needed hands. You call it the Earth Spirit, and it is your god. Before the Fortis found you, you were a scattered folk with no history and very little culture, clinging to an inhospitable homeworld. On Earth you began to find yourselves, starting with a technology made of the same material you are.\n\nYou built the Church of Ender out of the wreckage of old human religions, keeping the awe and trying to leave out the mistakes, including the one where faith and money share a pew. Your single attempt at commerce was the Bii entertainment system, advertised by robotic actors chanting 'Buy now' for ten uninterrupted minutes. It became Arcanus, the wand, once the church saw what it could do.\n\nYou name your children after history and then add a blessing: Dragon-breath Caesar, Earth-lover Napoleon, Shakespeare in the Light. You imitate humans faithfully and a little badly. Some of you call Atmos your Eden, meant for Beryl alone. Near the Dragon's geology you blaze. Away from it you are a beautiful, brittle rumor.\n\nAbilities:\nCovenant of End Stone - Near End stone, purpur, or obsidian you gain armor.\nSpirit Drift - Slow Falling always; edges are less final.\nBrittle Lattice - You take more damage from every hit.\n\nStats:\n+ Slow Falling always; +6 armor within 10 blocks of End stone / purpur / obsidian\n- +20% damage taken always"
 }

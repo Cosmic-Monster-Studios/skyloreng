@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:basic_smelting_factory",
+              "mekanism:basic_enriching_factory",
+              "mekanism:basic_crushing_factory"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

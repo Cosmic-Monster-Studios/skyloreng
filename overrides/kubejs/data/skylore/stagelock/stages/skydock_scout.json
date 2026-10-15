@@ -1,0 +1,9 @@
+{
+  "id": "skydock_scout",
+  "display_name": "Skydock: Scout Ships",
+  "description": "First airship. An iron frame, a compass, and a hopeful engine.",
+  "icon": "skydock:scout_dock_controller",
+  "requires": [
+    "aircraft_parts"
+  ]
+}

@@ -1,8 +1,0 @@
-[items]
-locked = [
-	"mekanismgenerators:wind_generator",
-	"mekanismgenerators:advanced_solar_generator",
-	"mekanism:basic_energy_cube",
-	"mekanism:chargepad"
-]
-always_unlocked = []

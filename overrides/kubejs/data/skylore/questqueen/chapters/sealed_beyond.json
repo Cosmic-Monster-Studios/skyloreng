@@ -1,92 +1,20 @@
 {
   "id": "skylore:sealed_beyond",
   "title": "Sealed Beyond",
-  "order": 403,
+  "order": 402,
   "icon": {
     "item": "minecraft:nether_star"
   },
   "theme": "nether_scar",
-  "locked_style": "outline",
-  "grid_width": 5,
-  "grid_height": 3,
+  "grid_width": 6,
+  "grid_height": 5,
   "tiles": [
     {
-      "id": "defeat_netherite_monstrosity",
-      "title": "Defeat the Wither",
-      "description": "Defeat the Wither in the Nether and take a Nether Star. This sealed-beyond scar fight replaces the removed Cataclysm Netherite Monstrosity encounter.",
+      "id": "readiness_review",
+      "title": "Readiness Review",
+      "description": "The Academy's last protocol is a readiness review: three trials before anyone opens the door at the end of the world.\n\nThey are in any order. The Earth Spirit is not one of them. What you do about the dragon is a choice, not a test.",
       "icon": {
-        "item": "minecraft:nether_star"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:nether_star",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t5"
-        },
-        {
-          "type": "stage",
-          "stage": "sealed_beyond_slayer"
-        },
-        {
-          "type": "xp",
-          "amount": 1500
-        }
-      ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:ignis_ascent/unlock_gate_tier_1_rocket"
-      }
-    },
-    {
-      "id": "defeat_ignis_cataclysm_boss",
-      "title": "Claim Netherite Prestige",
-      "description": "Forge or obtain a Netherite Ingot after clearing a Nether fortress. Replaces the removed Cataclysm Ignis boss step (not the Ad Astra Ignis world).",
-      "icon": {
-        "item": "minecraft:netherite_ingot"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:netherite_ingot",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "minecraft:netherite_ingot",
-          "count": 4
-        },
-        {
-          "type": "xp",
-          "amount": 2000
-        }
-      ]
-    },
-    {
-      "id": "defeat_harbinger_optional",
-      "title": "Defeat Harbinger (Optional)",
-      "description": "Slay the Harbinger if you want its loot. This fight is optional and is not required for the Crossroads.",
-      "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
+        "glyph": "shield"
       },
       "tasks": [
         {
@@ -96,26 +24,86 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 1800
+          "amount": 200
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
     },
     {
-      "id": "defeat_the_leviathan",
-      "title": "Claim the Ocean Monument",
-      "description": "Conquer an Ocean Monument and take a Heart of the Sea. Replaces the removed Cataclysm Leviathan encounter under the islands.",
+      "id": "defeat_the_wither",
+      "title": "The Wither",
+      "description": "Summon and defeat the Wither. Take its star.\n\nIf Anthon already has one, he will not give it back. Make another.",
       "icon": {
-        "item": "minecraft:heart_of_the_sea"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
+        "item": "minecraft:nether_star"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:heart_of_the_sea",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/nether_star"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "readiness_trials"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "netherite",
+      "title": "Netherite",
+      "description": "Forge a {item:minecraft:netherite_ingot} netherite ingot from Ignis debris.\n\nThe heaviest thing you can carry that still helps you fly.",
+      "icon": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/netherite_ingot"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:netherite_scrap",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "postmortal",
+      "title": "Postmortal",
+      "description": "Use a {item:minecraft:totem_of_undying} totem of undying.\n\nThe Earth Spirit has been bringing you back for the whole log. A totem is the only other thing on Atmos that does it, and it only works once. Notice the difference.",
+      "icon": {
+        "item": "minecraft:totem_of_undying"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/totem_of_undying"
         }
       ],
       "rewards": [
@@ -125,69 +113,67 @@
         },
         {
           "type": "xp",
-          "amount": 2000
+          "amount": 1500
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
-      "id": "defeat_the_earth_spirit",
-      "title": "Defeat the Earth Spirit",
- "description": "Defeat the Ender Dragon - the Earth Spirit - and take the Dragon Egg. That fight opens the Crossroads, where you choose what to do with the parasite and this world.",
+      "id": "harbinger",
+      "title": "The Harbinger (Optional)",
+      "description": "*Optional.* Slay the Harbinger if you find its factory. Not required for the Crossroads.",
       "icon": {
-        "item": "minecraft:dragon_egg"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
+        "item": "minecraft:redstone_block"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:dragon_egg",
-          "count": 1
+          "type": "advancement",
+          "advancement": "cataclysm:kill_harbinger"
         }
       ],
       "rewards": [
         {
-          "type": "item",
-          "item": "minecraft:dragon_head",
-          "count": 1
+          "type": "stage",
+          "stage": "harbinger_slain"
         },
         {
-          "type": "stage",
-          "stage": "cosmic_crossroads"
+          "type": "loot",
+          "table": "skylore:rewards/t5"
         },
         {
           "type": "xp",
-          "amount": 5000
+          "amount": 1800
         }
-      ]
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
     }
   ],
   "links": [
     {
-      "from": "defeat_netherite_monstrosity",
-      "to": "defeat_ignis_cataclysm_boss",
+      "from": "readiness_review",
+      "to": "defeat_the_wither",
       "gate": "and"
     },
     {
-      "from": "defeat_ignis_cataclysm_boss",
-      "to": "defeat_harbinger_optional",
+      "from": "readiness_review",
+      "to": "netherite",
       "gate": "and"
     },
     {
-      "from": "defeat_netherite_monstrosity",
-      "to": "defeat_the_leviathan",
+      "from": "readiness_review",
+      "to": "postmortal",
       "gate": "and"
     },
     {
-      "from": "defeat_ignis_cataclysm_boss",
-      "to": "defeat_the_leviathan",
-      "gate": "and"
-    },
-    {
-      "from": "defeat_the_leviathan",
-      "to": "defeat_the_earth_spirit",
+      "from": "readiness_review",
+      "to": "harbinger",
       "gate": "and"
     }
   ],

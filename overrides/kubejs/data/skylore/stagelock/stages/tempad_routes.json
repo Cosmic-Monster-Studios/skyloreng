@@ -1,0 +1,9 @@
+{
+  "id": "tempad_routes",
+  "display_name": "Anthon's Tempad Routes",
+  "icon": "minecraft:book",
+  "requires": [
+    "met_anthon",
+    "church_of_ender"
+  ]
+}

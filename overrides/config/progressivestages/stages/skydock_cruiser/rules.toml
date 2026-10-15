@@ -1,7 +1,0 @@
-[items]
-locked = [
-	"skydock:cruiser_dock_controller",
-	"skydock:engine_turbine",
-	"skydock:signal_flag"
-]
-always_unlocked = []

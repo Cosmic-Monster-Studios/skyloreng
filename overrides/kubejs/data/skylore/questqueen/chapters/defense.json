@@ -1,24 +1,47 @@
 {
   "id": "skylore:defense",
-  "title": "Defend Camp",
-  "order": 11,
+  "title": "Hold the Line",
+  "order": 8,
   "icon": {
     "item": "minecraft:shield"
   },
   "theme": "paper_scroll",
-  "grid_width": 5,
-  "grid_height": 3,
+  "grid_width": 9,
+  "grid_height": 5,
   "tiles": [
     {
-      "id": "craft_a_shield",
-      "title": "Craft a Shield",
-      "description": "Craft a shield and hold right-click to block. The first night already happened; this is for the next one.",
+      "id": "perimeter_orders",
+      "title": "Perimeter Orders",
+      "description": "This is the perimeter. The first night already happened; this is for every night after it, which the Academy notes are getting worse.\n\nTwo lanes: what you carry, and what you build.",
       "icon": {
         "item": "minecraft:shield"
       },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_camp_defense_manual\"] 1"
+        }
+      ],
       "pos": {
         "x": 1,
-        "y": 1
+        "y": 2
+      }
+    },
+    {
+      "id": "craft_a_shield",
+      "title": "Shield",
+      "description": "Craft a {item:minecraft:shield} shield and hold right-click to block. The first night already happened; this is for the next one.",
+      "icon": {
+        "item": "minecraft:shield"
       },
       "tasks": [
         {
@@ -32,105 +55,27 @@
           "type": "xp",
           "amount": 50
         }
-      ]
-    },
-    {
-      "id": "get_the_securitycraft_manual",
-      "title": "Get the SecurityCraft Manual",
-      "description": "Get the SecurityCraft manual and read it. Cameras, lasers, and keypads are in the Fortify chapter once you know the tools.",
-      "icon": {
-        "item": "securitycraft:sc_manual"
-      },
+      ],
       "pos": {
         "x": 2,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "securitycraft:sc_manual",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 40
-        }
-      ]
+        "y": 2
+      }
     },
     {
-      "id": "craft_an_iron_chestplate",
-      "title": "Craft an Iron Chestplate",
-      "description": "Craft and wear an iron chestplate. Night spawns hit harder after the first night.",
+      "id": "iron_suit",
+      "title": "Iron, Head to Toe",
+      "description": "Craft and wear iron armor. Night spawns hit harder after the first night, and the protocol would like you to keep your organs.",
       "icon": {
         "item": "minecraft:iron_chestplate"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:iron_chestplate",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 60
-        }
-      ]
-    },
-    {
-      "id": "craft_a_bow_and_arrows",
-      "title": "Craft a Bow and Arrows",
-      "description": "Craft a bow and hold sixteen arrows. Range keeps hostiles off the camp door.",
-      "icon": {
-        "item": "minecraft:bow"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:bow",
-          "count": 1
+          "type": "advancement",
+          "advancement": "minecraft:story/obtain_armor"
         },
         {
-          "type": "obtain",
-          "item": "minecraft:arrow",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "minecraft:arrow",
-          "count": 16
-        }
-      ]
-    },
-    {
-      "id": "kill_5_more_hostiles",
-      "title": "Kill 5 More Hostiles",
-      "description": "Kill five more hostiles around camp. Fortify has cameras if you want the perimeter watched as well as cleared.",
-      "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "kill",
-          "tag": "skylore:hostiles",
-          "count": 5
+          "type": "advancement",
+          "advancement": "minecraft:story/iron_tools"
         }
       ],
       "rewards": [
@@ -138,47 +83,52 @@
           "type": "xp",
           "amount": 80
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
     },
     {
-      "id": "place_32_fences",
-      "title": "Place 32 Fences",
-      "description": "Optional fence line.\n\nPlace thirty-two fences around camp. A gated wall keeps night spawns out of the work area.",
+      "id": "bow_and_arrows",
+      "title": "Bow and Arrows",
+      "description": "Craft a {item:minecraft:bow} bow and shoot something with it. Range keeps hostiles off the camp door.",
       "icon": {
-        "item": "minecraft:oak_fence"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
+        "item": "minecraft:bow"
       },
       "tasks": [
         {
-          "type": "item_tag",
-          "tag": "minecraft:fences",
-          "count": 32
+          "type": "advancement",
+          "advancement": "minecraft:adventure/shoot_arrow"
         }
       ],
       "rewards": [
         {
+          "type": "item",
+          "item": "minecraft:arrow",
+          "count": 16
+        },
+        {
           "type": "xp",
-          "amount": 100
+          "amount": 80
         }
-      ]
-    },
-    {
-      "id": "survive_a_chaos_night",
-      "title": "Survive a Chaos Night",
-      "description": "Born in Chaos adds nastier things to the dark, and the Chaos Moon brings them out together. Hold the camp until sunrise, then click.",
-      "icon": {
-        "item": "minecraft:clock"
-      },
+      ],
       "pos": {
         "x": 4,
         "y": 2
+      }
+    },
+    {
+      "id": "deflect",
+      "title": "Not Today",
+      "description": "Block a projectile with your {item:minecraft:shield} shield. The shield is not decorative, whatever the Academy's uniform guide implies.",
+      "icon": {
+        "item": "minecraft:shield"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "minecraft:story/deflect_arrow"
         }
       ],
       "rewards": [
@@ -188,44 +138,365 @@
         },
         {
           "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "sc_manual",
+      "title": "SecurityCraft Manual",
+      "description": "Get the {item:securitycraft:sc_manual} SecurityCraft manual and read it. Everything in the build lane is in that book.",
+      "icon": {
+        "item": "securitycraft:sc_manual"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sc_manual"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "motion_light",
+      "title": "Motion Light",
+      "description": "Craft a {item:securitycraft:motion_activated_light} motion-activated light and install it on the perimeter. Night movers trip it so you can see them coming.",
+      "icon": {
+        "item": "securitycraft:motion_activated_light"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/motion_light_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "laser_block",
+      "title": "Laser Fence",
+      "description": "Craft a {item:securitycraft:laser_block} laser block and pair two to make a beam. Crossing the beam trips your security.",
+      "icon": {
+        "item": "securitycraft:laser_block"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/laser_block_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "block_reinforcer",
+      "title": "Block Reinforcer",
+      "description": "Craft a level-1 block reinforcer and right-click ordinary blocks. Reinforced walls take more to break.",
+      "icon": {
+        "item": "securitycraft:universal_block_reinforcer_lvl1"
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "securitycraft:universal_block_reinforcer_lvl1",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "security_camera",
+      "title": "Security Camera",
+      "description": "Craft a {item:securitycraft:security_camera} security camera and watch the approaches. Hostiles show up on the feed.",
+      "icon": {
+        "item": "securitycraft:security_camera"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/security_camera_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
+    },
+    {
+      "id": "keypad",
+      "title": "Keypad",
+      "description": "Craft a {item:securitycraft:keypad} keypad and put a code on a door. Write the code down.",
+      "icon": {
+        "item": "securitycraft:keypad"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/keypad_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 4
+      }
+    },
+    {
+      "id": "portable_radar",
+      "title": "Portable Radar",
+      "description": "See them before they see the camp. Carry it. A radar in a chest is a rumor.",
+      "icon": {
+        "item": "securitycraft:portable_radar"
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "securitycraft:portable_radar",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "sentry",
+      "title": "Sentry",
+      "description": "Craft a {item:securitycraft:sentry} sentry, arm it, and set who it should ignore. It covers the perimeter while you are inside.",
+      "icon": {
+        "item": "securitycraft:sentry"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sentry"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 7,
+        "y": 2
+      }
+    },
+    {
+      "id": "trophy_system",
+      "title": "Trophy System",
+      "description": "Shoots down what a sentry ignores. Read the manual for the recipe.",
+      "icon": {
+        "item": "securitycraft:trophy_system"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/trophy_system_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 2
+      }
+    },
+    {
+      "id": "survive_a_chaos_night",
+      "title": "Survive a Chaos Night",
+      "description": "Survival Log, addendum. The moon came up the wrong color and everything in the dark came out together.\n\nBorn in Chaos and the Chaos Moon are Atmos turning up the pressure. Hold the camp until sunrise, then claim this.\n\nThe Academy promised rescue in a week. The planet appears to have read the same memo and set its own deadline.",
+      "icon": {
+        "glyph": "skull"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
-      "from": "craft_a_shield",
-      "to": "get_the_securitycraft_manual",
-      "gate": "and"
-    },
-    {
-      "from": "get_the_securitycraft_manual",
-      "to": "craft_an_iron_chestplate",
-      "gate": "and"
-    },
-    {
-      "from": "get_the_securitycraft_manual",
-      "to": "craft_a_bow_and_arrows",
-      "gate": "and"
-    },
-    {
-      "from": "craft_an_iron_chestplate",
-      "to": "kill_5_more_hostiles",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_bow_and_arrows",
-      "to": "kill_5_more_hostiles",
+      "from": "perimeter_orders",
+      "to": "craft_a_shield",
       "gate": "and"
     },
     {
       "from": "craft_a_shield",
-      "to": "place_32_fences",
+      "to": "iron_suit",
       "gate": "and"
     },
     {
-      "from": "kill_5_more_hostiles",
+      "from": "iron_suit",
+      "to": "bow_and_arrows",
+      "gate": "and"
+    },
+    {
+      "from": "bow_and_arrows",
+      "to": "deflect",
+      "gate": "and"
+    },
+    {
+      "from": "perimeter_orders",
+      "to": "sc_manual",
+      "gate": "and"
+    },
+    {
+      "from": "sc_manual",
+      "to": "motion_light",
+      "gate": "and"
+    },
+    {
+      "from": "motion_light",
+      "to": "laser_block",
+      "gate": "and"
+    },
+    {
+      "from": "laser_block",
+      "to": "block_reinforcer",
+      "gate": "and"
+    },
+    {
+      "from": "block_reinforcer",
+      "to": "security_camera",
+      "gate": "and"
+    },
+    {
+      "from": "block_reinforcer",
+      "to": "keypad",
+      "gate": "and"
+    },
+    {
+      "from": "block_reinforcer",
+      "to": "portable_radar",
+      "gate": "and"
+    },
+    {
+      "from": "portable_radar",
+      "to": "sentry",
+      "gate": "and"
+    },
+    {
+      "from": "sentry",
+      "to": "trophy_system",
+      "gate": "and"
+    },
+    {
+      "from": "deflect",
+      "to": "survive_a_chaos_night",
+      "gate": "and"
+    },
+    {
+      "from": "motion_light",
       "to": "survive_a_chaos_night",
       "gate": "and"
     }

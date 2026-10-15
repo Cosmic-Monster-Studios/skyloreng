@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "skydock_scout",
+  "items": [
+    "skydock:scout_dock_controller",
+    "skydock:helm",
+    "skydock:engine",
+    "skydock:lift_cell",
+    "skydock:ballast"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

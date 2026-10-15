@@ -1,24 +1,20 @@
 {
   "id": "skylore:crash_landing_protocol",
-  "title": "Crash Landing Protocol",
+  "title": "Crash Landing",
   "order": 1,
   "icon": {
     "item": "mekanism:industrial_alarm"
   },
   "theme": "paper_scroll",
-  "grid_width": 12,
-  "grid_height": 5,
+  "grid_width": 10,
+  "grid_height": 6,
   "tiles": [
     {
-      "id": "confirm_the_crash",
-      "title": "Confirm the Crash",
-      "description": "You hit Atmos.\n\nThe capsule is gone. Take the kelp, torches, and compass - eat, light the dark, and get your bearings.",
+      "id": "confirm_survival",
+      "title": "Confirm Survival",
+      "description": "*Survival Log, Day 1.* You hit Atmos and the capsule did not. The Academy Fleet Survival Protocol is now in effect.\n\n## How the binder works\n- Seven orders run left to right along the middle of this page. Each one opens the next.\n- Anything you already did is logged the moment its order opens, so do not wait on the binder.\n- The notes above and below the orders are optional. They point at gear and tricks worth knowing.\n\n**Next order:** Water From Air.",
       "icon": {
         "item": "minecraft:compass"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
       },
       "tasks": [
         {
@@ -43,412 +39,28 @@
         {
           "type": "xp",
           "amount": 50
-        }
-      ]
-    },
-    {
-      "id": "walk_the_island",
-      "title": "Walk the Island",
-      "description": "Walk about 50 meters. These islands have edges - learn yours before you run.",
-      "icon": {
-        "item": "minecraft:leather_boots"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
-      "tasks": [
+        },
         {
-          "type": "stat",
-          "stat": "minecraft:walk_one_cm",
-          "count": 5000
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:academy_primer\"] 1"
         }
       ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ]
-    },
-    {
-      "id": "craft_a_crafting_table",
-      "title": "Craft a Crafting Table",
-      "description": "Craft a crafting table from four planks. Everything else starts here.",
-      "icon": {
-        "item": "minecraft:crafting_table"
-      },
       "pos": {
-        "x": 3,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:crafting_table",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ]
-    },
-    {
-      "id": "make_wooden_tools",
-      "title": "Make Wooden Tools",
-      "description": "Craft a wooden pickaxe and axe. Stone is next; you need wood to get there.",
-      "icon": {
-        "item": "minecraft:wooden_pickaxe"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:wooden_pickaxe",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:wooden_axe",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 75
-        }
-      ]
-    },
-    {
-      "id": "gather_wood_stone_and_dirt",
-      "title": "Gather Wood, Stone, and Dirt",
-      "description": "Collect 16 logs, 32 cobblestone, and 16 dirt. You will spend these faster than they grow back.",
-      "icon": {
-        "item": "minecraft:oak_log"
-      },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "item_tag",
-          "tag": "minecraft:logs",
-          "count": 16
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:cobblestone",
-          "count": 32
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:dirt",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "make_stone_tools",
-      "title": "Make Stone Tools",
-      "description": "Craft a stone pickaxe, axe, and sword. Night is coming and wood will not cut it.",
-      "icon": {
-        "item": "minecraft:stone_pickaxe"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:stone_pickaxe",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:stone_axe",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:stone_sword",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "minecraft:charcoal",
-          "count": 8
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "sleep_in_a_bed",
-      "title": "Sleep in a Bed",
-      "description": "Place a bed and sleep. On Atmos you respawn here - this is your camp. The sidearm and 32 rounds are Academy issue. Save them for things that shoot back.",
-      "icon": {
-        "item": "minecraft:red_bed"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "stat",
-          "stat": "minecraft:sleep_in_bed",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "tacz:modern_kinetic_gun",
-          "count": 1
-        },
-        {
-          "type": "item",
-          "item": "tacz:ammo",
-          "count": 32
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "reach_level_5",
-      "title": "Reach Level 5",
-      "description": "Reach experience level 5, then press O and spend a skill point. That lattice is how you get stronger.",
-      "icon": {
-        "item": "minecraft:experience_bottle"
-      },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "xp_levels",
-          "levels": 5
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "craft_a_paraglider",
-      "title": "Craft a Paraglider",
-      "description": "Craft a paraglider. Bridging will not cross the cloud sea. This will.",
-      "icon": {
-        "item": "paraglider:paraglider"
-      },
-      "pos": {
-        "x": 10,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "paraglider:paraglider",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "paraglider:stamina_vessel",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
-    },
-    {
-      "id": "glide_100_meters",
-      "title": "Glide 100 Meters",
-      "description": "Glide 100 meters. Once you can leave camp, you can actually use it.",
-      "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 11,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "stat",
-          "stat": "minecraft:fly_one_cm",
-          "count": 10000
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "paraglider:heart_container",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 350
-        }
-      ]
-    },
-    {
-      "id": "collect_saplings_and_sticks",
-      "title": "Collect Saplings and Sticks",
-      "description": "Gather 4 saplings and 16 sticks. Islands have finite trees. Plant more than you cut.",
-      "icon": {
-        "item": "minecraft:stick"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "item_tag",
-          "tag": "minecraft:saplings",
-          "count": 4
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:stick",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ]
-    },
-    {
-      "id": "make_charcoal",
-      "title": "Make Charcoal",
-      "description": "Build a furnace and smelt logs into 8 charcoal. Faster than hunting coal on a cliff face.",
-      "icon": {
-        "item": "minecraft:charcoal"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:charcoal",
-          "count": 8
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 75
-        }
-      ]
-    },
-    {
-      "id": "build_a_campfire",
-      "title": "Build a Campfire",
-      "description": "Craft a campfire. Cooked food lasts longer than raw kelp, and standing beside a lit campfire slowly heals you.",
-      "icon": {
-        "item": "minecraft:campfire"
-      },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:campfire",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "grow_wheat",
-      "title": "Grow Wheat",
-      "description": "Craft a stone hoe and harvest 8 wheat. Till next to the condenser's water. Right-click harvest works on ripe crops.",
-      "icon": {
-        "item": "minecraft:stone_hoe"
-      },
-      "pos": {
-        "x": 4,
+        "x": 1,
         "y": 3
+      }
+    },
+    {
+      "id": "catch_the_skys_water",
+      "title": "Water From Air",
+      "description": "**Survival Order 1 of 7.** Build a {item:watercondenser:watercondenser} Water Condenser and set it under open sky.\n\n## Recipe (crafting table)\n- Top row: {item:minecraft:stick} {item:minecraft:oak_leaves} {item:minecraft:stick} stick, any leaves, stick\n- Middle: {item:minecraft:oak_log} any log\n- Bottom: {item:minecraft:oak_planks} any planks\n\nAtmos has no rivers, no rain you can catch in a hole, and no ocean below the edge. Water comes out of the air or it does not come at all. The condenser is all wood, so build it first; it fills while you do everything else.\n\n**Next order:** Strip the Wreck.",
+      "icon": {
+        "item": "watercondenser:watercondenser"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:stone_hoe",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:wheat",
-          "count": 8
+          "type": "advancement",
+          "advancement": "skylore:logged/watercondenser"
         }
       ],
       "rewards": [
@@ -460,217 +72,27 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "forage_berries",
-      "title": "Forage Berries",
-      "description": "Gather 16 sweet berries or glow berries. Both fill hunger. Glow berries matter later - for now, just eat.\n\nAny one of the listed pieces completes this beat.",
-      "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 6,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "forage_berries_or_sweet_berries",
-      "title": "Sweet Berries",
-      "description": "Sweet berries grow on the island’s shaded faces. Small, tart, and the first thing on Atmos that does not need cooking.\n\nThey also keep. That matters more than the taste.",
-      "icon": {
-        "item": "minecraft:sweet_berries"
-      },
-      "pos": {
-        "x": 6,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:sweet_berries",
-          "count": 16
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "forage_berries_or_glow_berries",
-      "title": "Glow Berries",
-      "description": "Glow berries grow in the dark places and light their own little corner of it.\n\nEveryone tells you not to trust berries that glow. Everyone also eats them. File both facts.",
-      "icon": {
-        "item": "minecraft:glow_berries"
-      },
-      "pos": {
-        "x": 7,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:glow_berries",
-          "count": 16
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "feathers_and_string",
-      "title": "Feathers and String",
-      "description": "Collect 8 feathers and 8 string. You need both for the paraglider.",
-      "icon": {
-        "item": "minecraft:feather"
-      },
-      "pos": {
-        "x": 9,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:feather",
-          "count": 8
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:string",
-          "count": 8
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "craft_16_torches",
-      "title": "Craft 16 Torches",
-      "description": "Craft 16 torches and light the camp. Hostiles spawn in the dark.",
-      "icon": {
-        "item": "minecraft:torch"
-      },
       "pos": {
         "x": 2,
         "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:torch",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ]
+      }
     },
     {
-      "id": "craft_4_chests",
-      "title": "Craft 4 Chests",
-      "description": "Craft 4 chests and store your gear. The void keeps what you drop off the edge.",
+      "id": "acquire_hardware",
+      "title": "Strip the Wreck",
+      "description": "**Survival Order 2 of 7.** Make stone tools and smelt your first {item:minecraft:iron_ingot} iron.\n\nThe capsule broke up, but its {item:ae2:sky_stone_chest} sky-stone lockers held. Open every one:\n- {item:minecraft:raw_iron} raw iron, {item:minecraft:raw_copper} copper and {item:minecraft:raw_gold} gold\n- {item:create:raw_zinc} zinc and {item:minecraft:coal} coal\n- a pair of {item:create:goggles} engineer's goggles\n\nYour island's ore is thin and it does not grow back. Spend the wreck's iron on a {item:minecraft:bucket} bucket before anything shiny.\n\n**Next order:** Fire and Water.",
       "icon": {
-        "item": "minecraft:chest"
-      },
-      "pos": {
-        "x": 3,
-        "y": 3
+        "item": "ae2:sky_stone_chest"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:chest",
-          "count": 4
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
+          "type": "advancement",
+          "advancement": "minecraft:story/upgrade_tools"
         },
         {
-          "type": "xp",
-          "amount": 75
-        }
-      ]
-    },
-    {
-      "id": "fence_the_edge",
-      "title": "Fence the Edge",
-      "description": "Place 32 fences along the drop. Wind and a short sprint are enough to lose a night's work.",
-      "icon": {
-        "item": "minecraft:oak_fence"
-      },
-      "pos": {
-        "x": 3,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "item_tag",
-          "tag": "minecraft:fences",
-          "count": 32
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "iron_then_copper",
-      "title": "Iron, Then Copper",
-      "description": "Smelt 8 iron and 8 copper. You will want a shield and better tools before the next island.",
-      "icon": {
-        "item": "minecraft:iron_ingot"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:iron_ingot",
-          "count": 8
-        },
-        {
-          "type": "obtain",
-          "item": "minecraft:copper_ingot",
-          "count": 8
+          "type": "advancement",
+          "advancement": "minecraft:story/smelt_iron"
         }
       ],
       "rewards": [
@@ -683,53 +105,108 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
     },
     {
-      "id": "craft_a_bucket",
-      "title": "Craft a Bucket",
-      "description": "Craft an iron bucket. Water, farms, and later obsidian all start here.",
+      "id": "water_secured",
+      "title": "Fire and Water",
+      "description": "**Survival Order 3 of 7.** Fill a {item:minecraft:water_bucket} bucket at the condenser and light a {item:minecraft:campfire} campfire.\n\nA bucket to the condenser is drinking water, crop water and, later, steam. The campfire cooks what you catch and warms whoever stands next to it. The Academy considers this the moment you stopped crashing and started living here.\n\n**Now open:** Mess Hall (with a camp) and Cast a Line.\n\n**Next order:** Bedroll.",
       "icon": {
-        "item": "minecraft:bucket"
-      },
-      "pos": {
-        "x": 6,
-        "y": 2
+        "item": "minecraft:water_bucket"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:bucket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/water_bucket"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/campfire"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "water_secured"
+        },
         {
           "type": "loot",
           "table": "skylore:rewards/t1"
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "SURVIVAL LOG: Water Secured"
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
     },
     {
-      "id": "clear_10_hostiles",
-      "title": "Clear 10 Hostiles",
-      "description": "Ten hostiles.\n\nKill 10 hostiles. When the night stops owning you, camp holds. The backpack is for the next island.",
+      "id": "sweet_dreams",
+      "title": "Bedroll",
+      "description": "**Survival Order 4 of 7.** Sleep in a {item:minecraft:red_bed} bed and put a {item:minecraft:chest} chest beside it.\n\nOn Atmos you wake where you last slept, which matters more here than the binder admits. The chest is because the void keeps whatever you drop near the edge. The sidearm and 32 rounds are Academy issue. Save them for things that shoot back.\n\n**Next order:** Hold the Edge.",
       "icon": {
-        "item": "minecraft:stone_sword"
-      },
-      "pos": {
-        "x": 8,
-        "y": 2
+        "item": "minecraft:red_bed"
       },
       "tasks": [
         {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/sleep_in_bed"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/storage"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s tacz:modern_kinetic_gun[minecraft:custom_data={GunId:\"tacz:glock_17\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:17,HasBulletInBarrel:1b}] 1"
+        },
+        {
+          "type": "command",
+          "command": "give @s tacz:ammo[minecraft:custom_data={AmmoId:\"tacz:9mm\"}] 32"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "night_patrol",
+      "title": "Hold the Edge",
+      "description": "**Survival Order 5 of 7.** Light the camp, fence the drop, then clear five hostiles.\n\nThings here spawn in the dark and appear where nothing was a moment ago. {item:minecraft:torch} Torches keep the camp yours; a fence keeps a short sprint from becoming a long fall. Kills count once this order is open.\n\n**Now open:** Field Medicine, Hold the Line, and Canvas and Heat.\n\nThe backpack is for the next island.\n\n**Next order:** Leave the Island.",
+      "icon": {
+        "item": "minecraft:oak_fence"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/light_the_camp"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fence_the_edge"
+        },
+        {
           "type": "kill",
           "tag": "skylore:hostiles",
-          "count": 10
+          "count": 5
         }
       ],
       "rewards": [
@@ -745,90 +222,157 @@
         {
           "type": "xp",
           "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "SURVIVAL LOG: Camp Established"
         }
-      ]
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
     },
     {
-      "id": "gate_armory",
-      "title": "GATE - Armory",
-      "description": "Now craftable: Gun Smith Table\n\nCamp is secure. The gunsmith table is now legal - craft your own guns instead of relying on the Academy sidearm.",
+      "id": "paraglider",
+      "title": "Leave the Island",
+      "description": "**Survival Order 6 of 7.** Craft a {item:paraglider:paraglider} paraglider and glide 100 meters.\n\nYour island will run out of trees and ore long before you run out of needs. Other islands have what yours lacks, and the paraglider is the cheapest way across: sprint off a ledge, land on purpose. Glide distance counts once this order is open.\n\nIf you miss, the currents below the clouds tend to throw you back. Tend to.\n\n**Next order:** Distress Call.",
       "icon": {
-        "item": "tacz:gun_smith_table"
+        "item": "paraglider:paraglider"
       },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/paraglider"
+        },
+        {
+          "type": "stat",
+          "stat": "minecraft:fly_one_cm",
+          "count": 10000
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:stamina_vessel",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "paraglider:heart_container",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 3
+      }
+    },
+    {
+      "id": "distress_call",
+      "title": "Distress Call",
+      "description": "**Survival Order 7 of 7.** Light a signal fire: a {item:minecraft:campfire} campfire on a {item:minecraft:hay_block} hay bale, so the smoke climbs high.\n\nThe protocol's last order is the oldest one: make yourself visible and wait for rescue. A signal fire is the only transmitter you can build from a field and a log.",
+      "icon": {
+        "item": "minecraft:hay_block"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/signal_fire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 3
+      }
+    },
+    {
+      "id": "no_reply",
+      "title": "No Reply",
+      "description": "*Survival Log, Day ?.* The smoke went up. Nothing came down.\n\nThe binder has a page for when nobody answers. It is blank. The nights are getting louder, and things on this island appear where nothing was a moment ago.\n\nNew orders, self-issued: survey the islands, find whoever else is here, and build something that flies. Pieces of Atmos and Names Worth Knowing are open.",
+      "icon": {
+        "glyph": "flag"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        },
+        {
+          "type": "toast",
+          "message": "Survival Log: No Reply"
+        }
+      ],
       "pos": {
         "x": 9,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "tacz:gun_smith_table",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "tacz_authorized"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        },
-        {
-          "type": "toast",
-          "message": "GATE - Armory"
-        }
-      ]
-    },
-    {
-      "id": "craft_a_water_condenser",
-      "title": "Catch the Sky's Water",
-      "description": "Atmos has no rivers, so the water has to come out of the air. Craft a Water Condenser: a log, planks, leaves and two sticks. Set it under open sky and it fills on its own.\n\nRight-click it with a bucket to draw water.",
-      "icon": {
-        "item": "watercondenser:watercondenser"
-      },
-      "pos": {
-        "x": 5,
         "y": 3
+      }
+    },
+    {
+      "id": "read_the_binder",
+      "title": "Read the Binder",
+      "description": "*Optional.* The Academy issued you a heads-up display and nobody read the manual. Short version:\n\n- **`** (grave, left of 1) opens the AR Menu: quests, map, gear.\n- **R** over an item shows its recipe in EMI; **U** shows what it is used in. Skip the wiki.\n- Jade tells you what you are looking at, and how far along a machine is.\n- **O** opens the skill tree. The Origins key shows what your species can do.\n- **R** also reloads a held gun.",
+      "icon": {
+        "item": "minecraft:book"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "watercondenser:watercondenser",
-          "count": 1
+          "type": "checkmark"
         }
       ],
       "rewards": [
         {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
           "type": "xp",
-          "amount": 100
+          "amount": 50
         }
-      ]
-    },
-    {
-      "id": "fill_a_bucket_of_water",
-      "title": "Fill a Bucket",
-      "description": "Put a bucket to the condenser and wait for it to fill. Farms, cauldrons and every boiler on the islands start with this bucket.",
-      "icon": {
-        "item": "minecraft:water_bucket"
-      },
+      ],
       "pos": {
-        "x": 5,
-        "y": 4
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "varied_diet",
+      "title": "Varied Diet",
+      "description": "*Optional.* Eat five different foods.\n\nSpice of Life is in effect: every food you have never eaten before counts toward more maximum health. Eating the same kelp forever keeps you alive and nothing else. The {item:solcarrot:food_book} Food Book tracks what you have tried.",
+      "icon": {
+        "item": "minecraft:baked_potato"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:water_bucket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/varied_diet"
         }
       ],
       "rewards": [
+        {
+          "type": "item",
+          "item": "solcarrot:food_book",
+          "count": 1
+        },
         {
           "type": "loot",
           "table": "skylore:rewards/t1"
@@ -837,57 +381,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "gate_water_secured",
-      "title": "GATE - Water Secured",
-      "description": "Now unlocked: kitchens, botany pots and steam machines.\n\nKeep three buckets of water on hand. Water is no longer a rumour, and anything that needs a steady supply can now be built.",
-      "icon": {
-        "item": "minecraft:water_bucket"
-      },
+      ],
       "pos": {
         "x": 4,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:water_bucket",
-          "count": 3
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "water_secured"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        },
-        {
-          "type": "toast",
-          "message": "GATE - Water Secured"
-        }
-      ]
+        "y": 2
+      }
     },
     {
-      "id": "craft_a_sophisticated_chest",
-      "title": "Craft a Sophisticated Chest",
-      "description": "Sophisticated Storage chests take upgrades and label themselves. Optional, but worth it once the camp grows.",
+      "id": "sophisticated_chest",
+      "title": "Pack Rat",
+      "description": "*Optional.* Place a Sophisticated Storage chest.\n\nThey take upgrades, sort themselves and label themselves. Sophisticated Backpacks work the same way on your back. Worth it once the camp grows past one chest.",
       "icon": {
         "item": "sophisticatedstorage:chest"
       },
-      "pos": {
-        "x": 2,
-        "y": 4
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "sophisticatedstorage:chest",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/chest"
         }
       ],
       "rewards": [
@@ -899,158 +409,404 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "armory_clearance",
+      "title": "Armory Clearance",
+      "description": "*Optional.* Wear a piece of iron armor.\n\nYou are dressed for the next fight, so the Academy quartermaster (you) approves the Gun Smith Table.\n\n**Now craftable:** Gun Smith Table.\n\nOpens Ignis Ascent.",
+      "icon": {
+        "item": "minecraft:iron_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:story/obtain_armor"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "firearms_license"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Armory"
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "gunsmith_table",
+      "title": "Gun Smith Table",
+      "description": "Craft the {item:tacz:gun_smith_table} Gun Smith Table and build your own guns instead of nursing the Academy sidearm.\n\nThe table is legal now. Ammunition is still a moral position.",
+      "icon": {
+        "item": "tacz:gun_smith_table"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/gun_smith_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s tacz:ammo[minecraft:custom_data={AmmoId:\"tacz:9mm\"}] 32"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "rope_bridge",
+      "title": "Rope Bridge",
+      "description": "*Optional.* Craft a rope-bridge builder.\n\nA bad jump over open air will kill you. A rope will not. Mostly. For short gaps, the Bridging mod lets you place blocks out ahead of you while you walk, and climbable ropes get you down a cliff face to the ore underneath.",
+      "icon": {
+        "item": "ropebridge:bridge_builder"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/bridge_builder"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 2
+      }
+    },
+    {
+      "id": "field_training",
+      "title": "Field Training",
+      "description": "Reach experience level 5. Nothing is spent.\n\nLevels earn skill points. The Academy calls this 'professional development'. Everyone else calls it getting stronger.",
+      "icon": {
+        "item": "minecraft:experience_bottle"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:story/survivor_5"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 4
+      }
+    },
+    {
+      "id": "spend_a_skill_point",
+      "title": "Spend a Skill Point",
+      "description": "Press O to open the skill tree and learn your first skill.\n\nEach crew role (pilot, navigator, engineer, geologist, doctor, chef, captain, botanist) starts from a node you unlock by crafting that role's tool. Pick the job you are already doing.",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/skill_tree_first"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
+    },
+    {
+      "id": "specialist",
+      "title": "Specialist",
+      "description": "Learn ten skills.\n\nThe Academy trained generalists. Atmos rewards people who are very good at one thing and passable at the rest. Notables and keystones sit deeper in each tree, so plan a route.",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/skill_tree_ten"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      }
+    },
+    {
+      "id": "a_seedy_place",
+      "title": "Grow Something",
+      "description": "*Optional.* Plant a {item:minecraft:oak_sapling} sapling and harvest {item:minecraft:wheat} wheat.\n\nIslands have finite trees. The protocol's position on deforestation is one sentence: plant more than you cut. {item:minecraft:wheat_seeds} Seeds drop from grass; plant them next to the condenser's water. Right-click harvests ripe crops.",
+      "icon": {
+        "item": "minecraft:wheat"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/replant"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wheat"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:bone_meal",
+          "count": 16
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 4
+      }
+    },
+    {
+      "id": "the_same_bed",
+      "title": "The Same Bed",
+      "description": "*Survival Log, addendum.* You died. You woke up in your bed.\n\nThe protocol has no page for this. The Academy has a form for 'unexplained continuity of crew', and it has never been filled in before. Something on Atmos does not want you gone.\n\nYou are going to find out what. For now: be grateful, and keep the bed somewhere safe.",
+      "icon": {
+        "glyph": "skull"
+      },
+      "tasks": [
+        {
+          "type": "trigger",
+          "trigger": "first_respawn"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "hidden_until": {
+        "type": "trigger",
+        "id": "first_respawn"
+      },
+      "pos": {
+        "x": 5,
+        "y": 4
+      }
+    },
+    {
+      "id": "pulled_back",
+      "title": "Pulled Back",
+      "description": "*Survival Log, addendum.* You fell off the world and the world caught you.\n\nBelow the cloud layer the currents turned you around and put you back on solid ground. The Academy's physics department declined to comment.\n\nDo not treat it as a safety net. Treat it as a mystery with a very good attendance record.",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "trigger",
+          "trigger": "void_rescue"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "hidden_until": {
+        "type": "trigger",
+        "id": "void_rescue"
+      },
+      "pos": {
+        "x": 6,
+        "y": 4
+      }
+    },
+    {
+      "id": "pathfinder",
+      "title": "Pathfinder",
+      "description": "*Optional.* Craft a {item:naturescompass:naturescompass} Nature's Compass or an {item:explorerscompass:explorerscompass} Explorer's Compass.\n\nAtmos was assembled, not grown: biomes and ruins sit next to each other with no reason you can see. A Nature's Compass points at a biome; an Explorer's Compass points at a structure. Pick a heading before you jump.",
+      "icon": {
+        "item": "naturescompass:naturescompass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/compass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 4
+      }
     }
   ],
   "links": [
     {
-      "from": "confirm_the_crash",
-      "to": "walk_the_island",
+      "from": "confirm_survival",
+      "to": "catch_the_skys_water",
       "gate": "and"
     },
     {
-      "from": "walk_the_island",
-      "to": "craft_a_crafting_table",
+      "from": "catch_the_skys_water",
+      "to": "acquire_hardware",
       "gate": "and"
     },
     {
-      "from": "craft_a_crafting_table",
-      "to": "make_wooden_tools",
+      "from": "acquire_hardware",
+      "to": "water_secured",
       "gate": "and"
     },
     {
-      "from": "make_wooden_tools",
-      "to": "gather_wood_stone_and_dirt",
+      "from": "water_secured",
+      "to": "sweet_dreams",
       "gate": "and"
     },
     {
-      "from": "gather_wood_stone_and_dirt",
-      "to": "make_stone_tools",
+      "from": "sweet_dreams",
+      "to": "night_patrol",
       "gate": "and"
     },
     {
-      "from": "make_stone_tools",
-      "to": "sleep_in_a_bed",
+      "from": "night_patrol",
+      "to": "paraglider",
       "gate": "and"
     },
     {
-      "from": "sleep_in_a_bed",
-      "to": "reach_level_5",
+      "from": "paraglider",
+      "to": "distress_call",
       "gate": "and"
     },
     {
-      "from": "feathers_and_string",
-      "to": "craft_a_paraglider",
+      "from": "distress_call",
+      "to": "no_reply",
       "gate": "and"
     },
     {
-      "from": "craft_a_paraglider",
-      "to": "glide_100_meters",
+      "from": "confirm_survival",
+      "to": "read_the_binder",
       "gate": "and"
     },
     {
-      "from": "confirm_the_crash",
-      "to": "collect_saplings_and_sticks",
+      "from": "confirm_survival",
+      "to": "field_training",
       "gate": "and"
     },
     {
-      "from": "collect_saplings_and_sticks",
-      "to": "make_charcoal",
+      "from": "field_training",
+      "to": "spend_a_skill_point",
       "gate": "and"
     },
     {
-      "from": "make_charcoal",
-      "to": "build_a_campfire",
+      "from": "spend_a_skill_point",
+      "to": "specialist",
       "gate": "and"
     },
     {
-      "from": "build_a_campfire",
-      "to": "forage_berries_or_sweet_berries",
+      "from": "water_secured",
+      "to": "varied_diet",
       "gate": "and"
     },
     {
-      "from": "forage_berries_or_sweet_berries",
-      "to": "forage_berries",
-      "gate": "or"
-    },
-    {
-      "from": "build_a_campfire",
-      "to": "forage_berries_or_glow_berries",
+      "from": "water_secured",
+      "to": "a_seedy_place",
       "gate": "and"
     },
     {
-      "from": "forage_berries_or_glow_berries",
-      "to": "forage_berries",
-      "gate": "or"
-    },
-    {
-      "from": "reach_level_5",
-      "to": "feathers_and_string",
+      "from": "sweet_dreams",
+      "to": "sophisticated_chest",
       "gate": "and"
     },
     {
-      "from": "confirm_the_crash",
-      "to": "craft_16_torches",
+      "from": "night_patrol",
+      "to": "armory_clearance",
       "gate": "and"
     },
     {
-      "from": "craft_16_torches",
-      "to": "craft_4_chests",
+      "from": "armory_clearance",
+      "to": "gunsmith_table",
       "gate": "and"
     },
     {
-      "from": "craft_4_chests",
-      "to": "fence_the_edge",
+      "from": "paraglider",
+      "to": "rope_bridge",
       "gate": "and"
     },
     {
-      "from": "gather_wood_stone_and_dirt",
-      "to": "iron_then_copper",
-      "gate": "and"
-    },
-    {
-      "from": "iron_then_copper",
-      "to": "craft_a_bucket",
-      "gate": "and"
-    },
-    {
-      "from": "sleep_in_a_bed",
-      "to": "clear_10_hostiles",
-      "gate": "and"
-    },
-    {
-      "from": "clear_10_hostiles",
-      "to": "gate_armory",
-      "gate": "and"
-    },
-    {
-      "from": "build_a_campfire",
-      "to": "craft_a_water_condenser",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_water_condenser",
-      "to": "fill_a_bucket_of_water",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_bucket",
-      "to": "fill_a_bucket_of_water",
-      "gate": "and"
-    },
-    {
-      "from": "fill_a_bucket_of_water",
-      "to": "gate_water_secured",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_water_condenser",
-      "to": "grow_wheat",
-      "gate": "and"
-    },
-    {
-      "from": "craft_4_chests",
-      "to": "craft_a_sophisticated_chest",
+      "from": "paraglider",
+      "to": "pathfinder",
       "gate": "and"
     }
   ],

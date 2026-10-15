@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "immersive_aircraft:industrial_gears",
+              "immersive_aircraft:sturdy_pipes",
+              "immersive_aircraft:improved_landing_gear"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

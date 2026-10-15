@@ -1,0 +1,8 @@
+{
+  "id": "cosmic_crossroads",
+  "display_name": "The Crossroads",
+  "icon": "minecraft:book",
+  "requires": [
+    "end_gateway"
+  ]
+}

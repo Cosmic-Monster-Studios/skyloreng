@@ -1,0 +1,8 @@
+{
+  "id": "hydroponics_automation",
+  "display_name": "Hydroponics: Automated Pots",
+  "icon": "minecraft:book",
+  "requires": [
+    "galley_crops_and_feasts"
+  ]
+}

@@ -1,9 +1,0 @@
-[items]
-locked = [
-	"mekanism:enrichment_chamber",
-	"mekanism:crusher",
-	"mekanism:energized_smelter",
-	"mekanism:purification_chamber",
-	"mekanism:osmium_compressor"
-]
-always_unlocked = []

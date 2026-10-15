@@ -1,52 +1,80 @@
 {
   "id": "skylore:ignis_ascent",
   "title": "Ignis Ascent",
-  "order": 9,
+  "order": 13,
   "icon": {
     "item": "ad_astra:tier_1_rocket"
   },
   "theme": "nether_scar",
-  "grid_width": 9,
-  "grid_height": 3,
+  "grid_width": 7,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "portals_stay_dark",
       "title": "Portals Stay Dark",
-      "description": "Obsidian frames will not light. Ruined portals stay dead. Ignis is the Nether; the only way in is a Tier 1 Ad Astra rocket.",
+      "description": "{item:minecraft:obsidian} Obsidian frames will not light. Ruined portals stay dead. Ignis is the Nether; the only way in is a Tier 1 Ad Astra rocket.",
       "icon": {
         "item": "minecraft:obsidian"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
       },
       "tasks": [
         {
           "type": "checkmark"
         }
       ],
-      "rewards": [],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:crash_landing_protocol/iron_then_copper"
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
       }
     },
     {
-      "id": "craft_nasa_workbench",
-      "title": "Craft NASA Workbench",
- "description": "Craft a NASA Workbench from steel plates and a steel block. Vanilla portals stay locked; a Tier 1 rocket is how you reach Ignis - the Nether.",
+      "id": "rocketry_clearance",
+      "title": "Rocketry Clearance",
+      "description": "Stockpile sixteen Ad Astra {item:ad_astra:steel_ingot} steel ingots. Blast an iron ingot in a furnace, or alloy iron and coal in an Etrionic Blast Furnace.\n\nSteel is the Academy's proof you are serious.\n\n**Now craftable:** the rocket engine, tank, fin, and nose cone.",
       "icon": {
-        "item": "ad_astra:nasa_workbench"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
+        "item": "ad_astra:steel_ingot"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ad_astra:nasa_workbench",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/steel_ingot_16"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "rocket_parts"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Rocket Parts"
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "nasa_workbench",
+      "title": "NASA Workbench",
+      "description": "Craft a {item:ad_astra:nasa_workbench} NASA Workbench from steel plates and a steel block. Vanilla portals stay locked; a Tier 1 rocket is how you reach Ignis, the Nether.",
+      "icon": {
+        "item": "ad_astra:nasa_workbench"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/nasa_workbench"
         }
       ],
       "rewards": [
@@ -54,167 +82,99 @@
           "type": "xp",
           "amount": 200
         }
-      ]
-    },
-    {
-      "id": "craft_16_steel_ingots",
-      "title": "Craft 16 Steel Ingots",
-      "description": "Smelt iron into 16 Ad Astra steel. Blast an iron ingot in a furnace, or alloy iron and coal in an Etrionic Blast Furnace. You need steel before the NASA Workbench.",
-      "icon": {
-        "item": "ad_astra:steel_ingot"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ad_astra:steel_ingot",
-          "count": 16
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "unlock_gate_ad_astra_t1",
-      "title": "Unlock GATE: Ad Astra T1",
-      "description": "Now craftable: Engine, tank, fin, nose cone band.\n\nThese are rocket parts, not a rocket. Each one is its own bench recipe and each one is checked at assembly.\n\nThe tank holds the fuel, so a bigger tank is a longer burn. Do not start with the nose cone.",
-      "icon": {
-        "glyph": "key"
-      },
       "pos": {
-        "x": 4,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ad_astra:steel_engine",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "ad_astra_t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
+        "x": 3,
+        "y": 2
+      }
     },
     {
-      "id": "craft_steel_engine",
-      "title": "Craft Steel Engine",
-      "description": "Craft a Steel Engine. This is rocket hardware, not the Cataclysm boss named Ignis in Sealed Beyond.",
+      "id": "rocket_parts",
+      "title": "Rocket Parts",
+      "description": "Craft a {item:ad_astra:steel_engine} steel engine, a rocket tank, a fin, and a nose cone.\n\nThese are rocket parts, not a rocket. The tank holds the fuel, so a bigger tank is a longer burn.\n\n**Now craftable:** the Tier 1 rocket, launch pad and fuel refinery.",
       "icon": {
         "item": "ad_astra:steel_engine"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ad_astra:steel_engine",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "craft_tank_fin_and_nose_cone",
-      "title": "Craft Tank, Fin, and Nose Cone",
-      "description": "Craft a Rocket Tank, Rocket Fin, and Nose Cone. Hold all three before you assemble the rocket.",
-      "icon": {
-        "item": "ad_astra:steel_tank"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ad_astra:steel_tank",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/steel_engine"
         },
         {
-          "type": "obtain",
-          "item": "ad_astra:rocket_fin",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/steel_tank"
         },
         {
-          "type": "obtain",
-          "item": "ad_astra:rocket_nose_cone",
-          "count": 1
-        }
-      ],
-      "rewards": [
+          "type": "advancement",
+          "advancement": "skylore:logged/rocket_fin"
+        },
         {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "unlock_gate_tier_1_rocket",
-      "title": "Unlock GATE: Tier 1 Rocket",
-      "description": "Now craftable: Tier 1 Rocket\n\nThis GATE unlocks the Tier 1 Rocket; assemble it at the NASA Workbench and fuel it.",
-      "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ad_astra:tier_1_rocket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/rocket_nose_cone"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "ad_astra_rocket"
+          "stage": "rocket_launch"
         },
         {
           "type": "xp",
           "amount": 300
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Tier 1 Rocket"
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
     },
     {
-      "id": "craft_tier_1_rocket",
-      "title": "Craft Tier 1 Rocket",
-      "description": "Craft a Tier 1 Rocket and launch toward Ignis. That is the Nether, not Mars. Portals stay locked. Oil plus a refinery is the cheap fuel; five coal blocks, two lava buckets, and two iron also make one fuel bucket.",
+      "id": "launch_site",
+      "title": "Launch Site",
+      "description": "Craft a {item:ad_astra:launch_pad} launch pad and fuel. Oil plus a refinery is the cheap fuel; five coal blocks, two lava buckets and two iron also make a bucket.",
       "icon": {
-        "item": "ad_astra:tier_1_rocket"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
+        "item": "ad_astra:launch_pad"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ad_astra:tier_1_rocket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/launch_pad"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fuel_bucket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "tier_1_rocket",
+      "title": "Tier 1 Rocket",
+      "description": "Craft a {item:ad_astra:tier_1_rocket} Tier 1 Rocket and launch toward Ignis. That is the Nether, not Mars. Portals stay locked. Oil plus a refinery is the cheap fuel; five coal blocks, two lava buckets, and two iron also make one fuel bucket.",
+      "icon": {
+        "item": "ad_astra:tier_1_rocket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/tier_1_rocket"
         }
       ],
       "rewards": [
@@ -222,47 +182,83 @@
           "type": "xp",
           "amount": 400
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
     },
     {
-      "id": "land_on_ignis_once",
-      "title": "Land on Ignis Once",
-      "description": "Reach Ignis once. It is the Nether: lava, quartz, no space suit. The Earth Spirit still owns respawn.",
+      "id": "land_on_ignis",
+      "title": "Land on Ignis",
+      "description": "Survival Log, Ignis. Lava, quartz, no space suit required.\n\nIgnis is what everyone else calls the Nether. The Earth Spirit still owns respawn here. Die and you wake in the same bed, a long way up.",
       "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 8,
-        "y": 1
+        "item": "minecraft:netherrack"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "minecraft:story/enter_the_nether"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 500
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_what_ignis_was\"] 1"
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
     },
     {
-      "id": "mine_4_ostrum_ingots",
-      "title": "Mine 4 Ostrum Ingots",
-      "description": "Mine ostrum on Ignis islands and smelt 4 ingots. Tempad cannot skip the rocket gate.",
+      "id": "blaze_rod",
+      "title": "Blaze Rod",
+      "description": "Take a {item:minecraft:blaze_rod} blaze rod from a blaze.\n\nNoven's brass needs a superheated mixer and the turbine engine needs blaze rods. Everything warm in Act II starts here.",
       "icon": {
-        "item": "ad_astra:ostrum_ingot"
-      },
-      "pos": {
-        "x": 8,
-        "y": 2
+        "item": "minecraft:blaze_rod"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ad_astra:ostrum_ingot",
-          "count": 4
+          "type": "advancement",
+          "advancement": "minecraft:nether/obtain_blaze_rod"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "ostrum",
+      "title": "Ostrum",
+      "description": "Mine ostrum on Ignis islands and smelt 4 ingots.",
+      "icon": {
+        "item": "ad_astra:ostrum_ingot"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ostrum_ingot_4"
         }
       ],
       "rewards": [
@@ -270,59 +266,100 @@
           "type": "item",
           "item": "ad_astra:ostrum_ingot",
           "count": 8
+        },
+        {
+          "type": "xp",
+          "amount": 300
         }
-      ]
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
+    },
+    {
+      "id": "fortress",
+      "title": "A Fortress in the Fire",
+      "description": "Find a Nether fortress.\n\nSomebody built this, too. On Atmos, somebody built everything.",
+      "icon": {
+        "item": "minecraft:nether_bricks"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:nether/find_fortress"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
-      "from": "craft_16_steel_ingots",
-      "to": "craft_nasa_workbench",
-      "gate": "and"
-    },
-    {
-      "from": "craft_nasa_workbench",
-      "to": "unlock_gate_ad_astra_t1",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_ad_astra_t1",
-      "to": "craft_steel_engine",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_ad_astra_t1",
-      "to": "craft_tank_fin_and_nose_cone",
-      "gate": "and"
-    },
-    {
-      "from": "craft_steel_engine",
-      "to": "unlock_gate_tier_1_rocket",
-      "gate": "and"
-    },
-    {
-      "from": "craft_tank_fin_and_nose_cone",
-      "to": "unlock_gate_tier_1_rocket",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_tier_1_rocket",
-      "to": "craft_tier_1_rocket",
-      "gate": "and"
-    },
-    {
-      "from": "craft_tier_1_rocket",
-      "to": "land_on_ignis_once",
-      "gate": "and"
-    },
-    {
-      "from": "land_on_ignis_once",
-      "to": "mine_4_ostrum_ingots",
-      "gate": "and"
-    },
-    {
       "from": "portals_stay_dark",
-      "to": "craft_16_steel_ingots",
+      "to": "rocketry_clearance",
+      "gate": "and"
+    },
+    {
+      "from": "rocketry_clearance",
+      "to": "nasa_workbench",
+      "gate": "and"
+    },
+    {
+      "from": "rocketry_clearance",
+      "to": "rocket_parts",
+      "gate": "and"
+    },
+    {
+      "from": "rocket_parts",
+      "to": "launch_site",
+      "gate": "and"
+    },
+    {
+      "from": "nasa_workbench",
+      "to": "tier_1_rocket",
+      "gate": "and"
+    },
+    {
+      "from": "rocket_parts",
+      "to": "tier_1_rocket",
+      "gate": "and"
+    },
+    {
+      "from": "tier_1_rocket",
+      "to": "land_on_ignis",
+      "gate": "and"
+    },
+    {
+      "from": "launch_site",
+      "to": "land_on_ignis",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_ignis",
+      "to": "blaze_rod",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_ignis",
+      "to": "ostrum",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_ignis",
+      "to": "fortress",
       "gate": "and"
     }
   ],
@@ -332,7 +369,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "ad_astra_rocket"
+        "id": "firearms_license"
       }
     ]
   }

@@ -1,0 +1,9 @@
+{
+  "id": "create_electricity",
+  "display_name": "Create: Electricity",
+  "description": "Motors, alternators and rolling mills. Rotation, but with wires.",
+  "icon": "createaddition:electric_motor",
+  "requires": [
+    "create_rotational_power"
+  ]
+}

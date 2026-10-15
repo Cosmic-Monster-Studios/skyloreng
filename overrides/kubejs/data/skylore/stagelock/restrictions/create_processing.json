@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "create_processing",
+  "items": [
+    "create:millstone",
+    "create:mechanical_press",
+    "create:mechanical_mixer",
+    "create:mechanical_saw",
+    "create:mechanical_drill"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

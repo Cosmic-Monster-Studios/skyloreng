@@ -1,0 +1,8 @@
+{
+  "id": "create_item_logistics",
+  "display_name": "Create: Item Logistics",
+  "icon": "minecraft:book",
+  "requires": [
+    "create_processing"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:item_storage_cell_1k"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,42 +1,72 @@
 {
   "id": "skylore:ordnance",
   "title": "Ordnance",
-  "order": 305,
+  "order": 308,
   "icon": {
     "item": "createbigcannons:autocannon_cartridge"
   },
   "theme": "ember_forge",
-  "grid_width": 5,
-  "grid_height": 3,
+  "grid_width": 9,
+  "grid_height": 4,
   "tiles": [
     {
-      "id": "create_electrics",
+      "id": "copper_wire",
       "title": "Rotation, But With Wires",
-      "description": "Create Crafts & Additions adds the one thing rotation was missing: electricity. Motors turn power into spin, alternators turn spin back into power.\n\nIf you have ever wanted a windmill that charges a battery instead of a gearbox, this is the chapter where that becomes a legal building.\n\nThe Academy's position is that electricity is 'just rotation with extra steps'. The Academy's position is also that the crash was 'a landing'.",
+      "description": "Roll {item:createaddition:copper_wire} copper wire and wind a spool.\n\nIf you have ever wanted a windmill that charges a battery instead of a gearbox, this is the chapter where that becomes a legal building.\n\nThe Academy's position is that electricity is 'just rotation with extra steps'. The Academy's position is also that the crash was 'a landing'.\n\n**Now craftable:** motors, alternators, the rolling mill, accumulators.",
       "icon": {
-        "item": "createaddition:electric_motor"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "createaddition:copper_spool"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createaddition:electric_motor",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/copper_wire"
         },
         {
-          "type": "obtain",
-          "item": "createaddition:alternator",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/copper_spool"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "create_extra"
+          "stage": "create_electricity"
         },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Create Electrics"
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "motor_and_alternator",
+      "title": "Motor and Alternator",
+      "description": "Motors turn power into spin; {item:createaddition:alternator} alternators turn spin back into power.",
+      "icon": {
+        "item": "createaddition:electric_motor"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/electric_motor"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/alternator"
+        }
+      ],
+      "rewards": [
         {
           "type": "loot",
           "table": "skylore:rewards/t3"
@@ -44,29 +74,24 @@
         {
           "type": "xp",
           "amount": 300
-        },
-        {
-          "type": "toast",
- "message": "GATE - Create Electrics"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
       "id": "rolling_mill",
-      "title": "The Rolling Mill",
+      "title": "Rolling Mill",
       "description": "Rods and wires, rolled instead of hammered. Half the parts in this chapter assume you have one, and all of them will lie about it if asked.",
       "icon": {
         "item": "createaddition:rolling_mill"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createaddition:rolling_mill",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/rolling_mill"
         }
       ],
       "rewards": [
@@ -78,24 +103,23 @@
           "type": "xp",
           "amount": 250
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     },
     {
       "id": "accumulate",
       "title": "Accumulate",
-      "description": "An Accumulator stores the electricity so you do not have to use it the instant you make it. Civilisation is mostly storage.\n\nBuild a modular one if you have the copper. The small one is a battery with a hobby.",
+      "description": "An {item:createaddition:modular_accumulator} Accumulator stores the electricity so you do not have to use it the instant you make it. Civilization is mostly storage.\n\nBuild a modular one if you have the copper. The small one is a battery with a hobby.",
       "icon": {
-        "item": "createaddition:accumulator"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
+        "item": "createaddition:modular_accumulator"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createaddition:accumulator",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/modular_accumulator"
         }
       ],
       "rewards": [
@@ -103,36 +127,63 @@
           "type": "xp",
           "amount": 250
         }
-      ]
-    },
-    {
-      "id": "cannon_works",
-      "title": "A Foundry, Not a Workshop",
-      "description": "Create Big Cannons does not do small. You will be casting barrels in moulds and pouring bronze, which is a polite word for a very loud hobby.\n\nThe cannon crafting wand is the tool. Everything else is the argument.\n\nNoven would like it on the record that a corporate security division is 'just a department'. This chapter is that department.",
-      "icon": {
-        "item": "createbigcannons:cannon_crafting_wand"
-      },
+      ],
       "pos": {
         "x": 4,
         "y": 1
+      }
+    },
+    {
+      "id": "security_division",
+      "title": "Security Division",
+      "description": "The surge is coming. Infected things drop out of nowhere more often now, and the Chaos Moon is no longer an event. It is a schedule.\n\nNoven would like it on the record that a corporate security division is 'just a department'. Set up a foundry floor with a working {item:createaddition:modular_accumulator} accumulator.\n\n**Now craftable:** Create Big Cannons.",
+      "icon": {
+        "item": "createbigcannons:cannon_crafting_wand"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createbigcannons:cannon_crafting_wand",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "createbigcannons:bronze_ingot",
-          "count": 16
+          "type": "advancement",
+          "advancement": "skylore:logged/modular_accumulator"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "ordnance"
+          "stage": "create_artillery"
         },
+        {
+          "type": "xp",
+          "amount": 300
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Ordnance"
+        }
+      ],
+      "required_stage": "mekanism_steel_machines",
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "cannon_works",
+      "title": "A Foundry, Not a Workshop",
+      "description": "Create Big Cannons does not do small. You will be casting barrels in molds and pouring bronze, which is a polite word for a very loud hobby.\n\nThe {item:createbigcannons:cannon_crafting_wand} cannon crafting wand is the tool. Everything else is the argument.\n\nNoven would like it on the record that a corporate security division is 'just a department'. This chapter is that department.",
+      "icon": {
+        "item": "createbigcannons:cannon_crafting_wand"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cannon_crafting_wand"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/bronze_ingot_16"
+        }
+      ],
+      "rewards": [
         {
           "type": "loot",
           "table": "skylore:rewards/t4"
@@ -140,12 +191,12 @@
         {
           "type": "xp",
           "amount": 500
-        },
-        {
-          "type": "toast",
- "message": "GATE - Ordnance"
         }
-      ]
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
     },
     {
       "id": "autocannon_round",
@@ -154,15 +205,10 @@
       "icon": {
         "item": "createbigcannons:autocannon_cartridge"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createbigcannons:autocannon_cartridge",
-          "count": 8
+          "type": "advancement",
+          "advancement": "skylore:logged/autocannon_cartridge_8"
         }
       ],
       "rewards": [
@@ -174,24 +220,23 @@
           "type": "xp",
           "amount": 350
         }
-      ]
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
     },
     {
       "id": "ap_round",
-      "title": "Armour Piercing",
+      "title": "Armor Piercing",
       "description": "An AP round is what you build when something has decided to be difficult about it.\n\nThe Academy's guidance on the topic is one sentence: 'aim'.",
       "icon": {
         "item": "createbigcannons:ap_autocannon_round"
       },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "createbigcannons:ap_autocannon_round",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/ap_autocannon_round_4"
         }
       ],
       "rewards": [
@@ -203,203 +248,49 @@
           "type": "xp",
           "amount": 450
         }
-      ]
-    },
-    {
-      "id": "aeronautics_frame",
-      "title": "A Different Sort of Flying",
- "description": "Skydock builds a ship. Create: Aeronautics physics a contraption - you bolt a propeller to whatever you already had and let the sky file its objections.\n\nLevitite is the trick: a stone that refuses to take gravity personally. Blend it, cast it, and your machine stops being scenery.\n\nThe Academy maintains these are the same discipline. The Academy has never flown either one.",
-      "icon": {
-        "item": "aeronautics:levitite"
-      },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "aeronautics:levitite",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "aeronautics:andesite_propeller",
-          "count": 1
-        }
       ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "aero_basic"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 350
-        },
-        {
-          "type": "toast",
- "message": "GATE - Aeronautics Frame"
-        }
-      ]
-    },
-    {
-      "id": "gyroscopic_bearing",
-      "title": "Gyroscopic Propeller Bearing",
-      "description": "A propeller that points wherever you point it. This is the part that turns a flying machine into a flying machine you can aim.\n\nWithout it you have built a kite with a work ethic.",
-      "icon": {
-        "item": "aeronautics:gyroscopic_propeller_bearing"
-      },
       "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "aeronautics:gyroscopic_propeller_bearing",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "aeroworks:control_desk",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 400
-        }
-      ]
-    },
-    {
-      "id": "craft_a_create_airframe_or_economy_plane",
-      "title": "Economy Plane",
-      "description": "The Economy Plane is the cheap way into fixed-wing flight. Small, thrifty, and about as safe as the name suggests.\n\nIt is still faster than walking off the island, which is the only benchmark that matters.",
-      "icon": {
-        "item": "man_of_many_planes:economy_plane"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "man_of_many_planes:economy_plane",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_a_create_airframe_or_scarlet_biplane",
-      "title": "Scarlet Biplane",
-      "description": "The Scarlet Biplane is the pretty one. Two wings, one pilot, and a turning circle that will introduce you to several islands you had not planned to visit.",
-      "icon": {
-        "item": "man_of_many_planes:scarlet_biplane"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "man_of_many_planes:scarlet_biplane",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_a_create_airframe",
-      "title": "Craft a Create Airframe",
-      "description": "Craft an Economy Plane or Scarlet Biplane. Noven, the Create engineer among the named contacts, left those frames in the annex.\n\nAny one of the listed pieces completes this beat.",
-      "icon": {
-        "glyph": "sword"
-      },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
-    },
-    {
-      "id": "flight_ordinance",
-      "title": "Flight, Weaponised",
-      "description": "Servos, covers, and a joystick that makes the whole thing stop being a vehicle and start being a decision.\n\nYou have a warship. The Academy has a form for that too, and this one is longer.",
-      "icon": {
-        "item": "aeronauticscovers:cover"
-      },
-      "pos": {
-        "x": 1,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "aeronauticscovers:cover",
-          "count": 2
-        },
-        {
-          "type": "obtain",
-          "item": "aeroworks:stepper_servo",
-          "count": 2
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "aero_advanced"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 500
-        },
-        {
-          "type": "toast",
- "message": "GATE - Flight Ordnance"
-        }
-      ]
+        "x": 8,
+        "y": 1
+      }
     }
   ],
   "links": [
-    { "from": "create_electrics", "to": "rolling_mill", "gate": "and" },
-    { "from": "rolling_mill", "to": "accumulate", "gate": "and" },
-    { "from": "accumulate", "to": "cannon_works", "gate": "and" },
-    { "from": "cannon_works", "to": "autocannon_round", "gate": "and" },
-    { "from": "autocannon_round", "to": "ap_round", "gate": "and" },
-    { "from": "cannon_works", "to": "aeronautics_frame", "gate": "and" },
-    { "from": "aeronautics_frame", "to": "gyroscopic_bearing", "gate": "and" },
-    { "from": "gyroscopic_bearing", "to": "craft_a_create_airframe_or_economy_plane", "gate": "and" },
-    { "from": "gyroscopic_bearing", "to": "craft_a_create_airframe_or_scarlet_biplane", "gate": "and" },
-    { "from": "craft_a_create_airframe_or_economy_plane", "to": "craft_a_create_airframe", "gate": "or" },
-    { "from": "craft_a_create_airframe_or_scarlet_biplane", "to": "craft_a_create_airframe", "gate": "or" },
-    { "from": "craft_a_create_airframe", "to": "flight_ordinance", "gate": "and" }
+    {
+      "from": "copper_wire",
+      "to": "motor_and_alternator",
+      "gate": "and"
+    },
+    {
+      "from": "motor_and_alternator",
+      "to": "rolling_mill",
+      "gate": "and"
+    },
+    {
+      "from": "rolling_mill",
+      "to": "accumulate",
+      "gate": "and"
+    },
+    {
+      "from": "accumulate",
+      "to": "security_division",
+      "gate": "and"
+    },
+    {
+      "from": "security_division",
+      "to": "cannon_works",
+      "gate": "and"
+    },
+    {
+      "from": "cannon_works",
+      "to": "autocannon_round",
+      "gate": "and"
+    },
+    {
+      "from": "autocannon_round",
+      "to": "ap_round",
+      "gate": "and"
+    }
   ],
   "parent": "skylore:act_iv",
   "unlock": {
@@ -407,7 +298,11 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "ae2_io"
+        "id": "church_of_ender"
+      },
+      {
+        "type": "stage",
+        "id": "teknari_engineering"
       }
     ]
   }

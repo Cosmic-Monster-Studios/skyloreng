@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
   "small": {
     "type": "origins:stacking_status_effect",
@@ -19,7 +20,9 @@
           "type": "origins:and",
           "inverted": true,
           "conditions": [
-            { "type": "origins:daytime" }
+            {
+              "type": "origins:daytime"
+            }
           ]
         },
         {

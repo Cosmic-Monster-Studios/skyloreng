@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "natures": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "naturescompass:naturescompass"
+          }
+        ]
+      }
+    },
+    "explorers": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "explorerscompass:explorerscompass"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "natures",
+      "explorers"
+    ]
+  ]
+}

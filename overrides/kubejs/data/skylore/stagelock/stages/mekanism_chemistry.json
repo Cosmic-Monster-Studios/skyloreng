@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_chemistry",
+  "display_name": "Mekanism: Chemistry",
+  "icon": "minecraft:book",
+  "requires": [
+    "mekanism_factories"
+  ]
+}

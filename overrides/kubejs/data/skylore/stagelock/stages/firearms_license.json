@@ -1,0 +1,8 @@
+{
+  "id": "firearms_license",
+  "display_name": "Firearms License",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanismtools:steel_sword",
+              "mekanismtools:osmium_sword",
+              "mekanismtools:refined_obsidian_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "loading_priority": 10,
+  "type": "origins:active_self",
+  "cooldown": 400,
+  "hud_render": {
+    "should_render": true,
+    "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_01.png",
+    "bar_index": 5
+  },
+  "key": {
+    "key": "key.origins.primary_active"
+  },
+  "entity_action": {
+    "type": "origins:execute_command",
+    "command": "skylore_siphon"
+  },
+  "name": "Spore Siphon",
+  "description": "Primary ability. Loose a cloud of your own spores: everything hostile within 6 blocks withers a little, and what you take from them heals you. 20 second cooldown."
+}

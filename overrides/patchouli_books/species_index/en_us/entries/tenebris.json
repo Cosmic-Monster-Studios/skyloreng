@@ -1,0 +1,20 @@
+{
+  "name": "Tenebris",
+  "icon": "minecraft:wither_skeleton_skull",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Tenebris",
+      "text": "The spore that refused to share. Every Enoki began as a swarm that learned to cooperate. The Tenebris began as the one that did not, a single spore that fought for itself through rare and immense natural power, and won."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They wear the same ancient wood as the Enoki, blackened like burnt oak, with mycelium the gray of ash and old bruises. Solid dark eyes, a faint violet glint, and an expression of patient disinterest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They reject Enoki culture and magic on principle. Dark arts are not a hobby; they are the original language. Few in number, and most prefer it. Darkness is food. Light is an argument they are currently losing."
+    }
+  ]
+}

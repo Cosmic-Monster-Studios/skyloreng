@@ -1,0 +1,22 @@
+{
+  "loading_priority": 10,
+  "type": "origins:multiple",
+  "darksight": {
+    "type": "origins:night_vision",
+    "strength": 1.0
+  },
+  "ambush": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.15
+    },
+    "condition": {
+      "type": "origins:brightness",
+      "comparison": "<=",
+      "compare_to": 0.35
+    }
+  },
+  "name": "Night Hunter",
+  "description": "You see in the dark and you strike harder from it. The swarm hid from the night. You were born in it."
+}

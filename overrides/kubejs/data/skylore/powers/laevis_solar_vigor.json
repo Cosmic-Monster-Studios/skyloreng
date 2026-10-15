@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
   "sun_hit": {
     "type": "origins:conditioned_attribute",
@@ -12,8 +13,12 @@
     "condition": {
       "type": "origins:and",
       "conditions": [
-        { "type": "origins:daytime" },
-        { "type": "origins:exposed_to_sun" }
+        {
+          "type": "origins:daytime"
+        },
+        {
+          "type": "origins:exposed_to_sun"
+        }
       ]
     }
   },
@@ -33,8 +38,12 @@
     "condition": {
       "type": "origins:and",
       "conditions": [
-        { "type": "origins:daytime" },
-        { "type": "origins:exposed_to_sun" }
+        {
+          "type": "origins:daytime"
+        },
+        {
+          "type": "origins:exposed_to_sun"
+        }
       ]
     }
   },

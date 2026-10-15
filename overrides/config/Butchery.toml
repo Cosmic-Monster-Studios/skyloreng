@@ -1,6 +1,8 @@
 [General]
 	#Give the butchers guide on first join.
 	"First Join Book" = false
+	#Sends a message to the player when first joining a world.
+	"Welcome Message" = false
 	#Show GUI hints when looking at carcasses.
 	"Show Hints" = true
 	#Enable to have carcasses drop with ONLY cleavers. Disable to have carcasses drop no matter what kills the mob.

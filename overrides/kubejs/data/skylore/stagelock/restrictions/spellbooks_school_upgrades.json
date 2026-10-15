@@ -1,0 +1,21 @@
+{
+  "type": "stagelock:item",
+  "requires": "spellbooks_school_upgrades",
+  "items": [
+    "irons_spellbooks:upgrade_orb",
+    "irons_spellbooks:fire_upgrade_orb",
+    "irons_spellbooks:holy_upgrade_orb",
+    "irons_spellbooks:ender_upgrade_orb",
+    "irons_spellbooks:lightning_upgrade_orb",
+    "irons_spellbooks:blood_upgrade_orb",
+    "irons_spellbooks:nature_upgrade_orb",
+    "irons_spellbooks:eldritch_manuscript"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

@@ -1,0 +1,14 @@
+{
+  "loading_priority": 10,
+  "type": "origins:multiple",
+  "feast": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 20,
+    "entity_action": {
+      "type": "origins:heal",
+      "amount": 3
+    }
+  },
+  "name": "Lone Strain",
+  "description": "With no other player within 24 blocks you hit harder and slowly regenerate. Every kill feeds you. Company dulls the edge."
+}

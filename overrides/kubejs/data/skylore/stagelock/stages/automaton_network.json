@@ -1,0 +1,9 @@
+{
+  "id": "automaton_network",
+  "display_name": "Automaton Network: Online",
+  "icon": "minecraft:book",
+  "requires": [
+    "church_of_ender",
+    "teknari_engineering"
+  ]
+}

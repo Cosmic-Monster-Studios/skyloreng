@@ -5,7 +5,16 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Mycelium animating old wood. Born when selfish spores died. Chefs, alchemists, professional friends. Their planet was dying of sameness until Fortis taught it biodiversity. They heal the room. Fire does not negotiate. Tenebris is the family argument that left and learned magic."
+      "title": "Enoki",
+      "text": "Mycelium animating ancient wood. Born when a swarm of spores fought over one scrap of ground and the selfish ones died. The cooperative ones became a single someone, and then found a tree to wear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything is done in groups: school, work, music, supper. They found salt and pepper before they found tools. They favor magic over machines, they are kind by tradition, and they will help anyone, mostly because they want to feed them."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Their homeworld was dying of sameness until the Fortis brought biodiversity. They later healed the Teknari's ruined paradise with spores and asked only for clean power in return. Tall, tired, expressive when relaxed. Fire does not negotiate."
     }
   ]
 }

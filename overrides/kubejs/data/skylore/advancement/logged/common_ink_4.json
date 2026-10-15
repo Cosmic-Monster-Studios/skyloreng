@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "irons_spellbooks:common_ink",
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+[stages]
+	#How a stage's "requires" (from its definition) is handled when it is granted.
+	#GRANT_PARENTS also grants missing prerequisites; REFUSE skips the grant; IGNORE grants it anyway.
+	#Allowed Values: GRANT_PARENTS, REFUSE, IGNORE
+	dependencyMode = "REFUSE"
+	#When stage definitions exist: rules that mention an undefined stage are rejected (true) or only warned about (false).
+	strictStages = false
+	#Where team-scoped stages get team membership from.
+	#AUTO picks the best installed provider (FTB Teams if present), falling back to VANILLA scoreboard teams.
+	#Allowed Values: AUTO, FTBTEAMS, VANILLA, NONE
+	teamProvider = "AUTO"
+	#Stages given to fake players (machines, automation), as "<name or uuid>=stage1,stage2".
+	#Use "*=..." to set the stages for any fake player that has no explicit entry.
+	fakePlayers = []
+
+[bypass]
+	#Players in creative mode ignore all restrictions.
+	creativeBypass = true
+	#Players in spectator mode ignore all restrictions.
+	spectatorBypass = true
+	#Players with at least this permission level ignore all restrictions. 0 disables the bypass.
+	# Default: 0
+	# Range: 0 ~ 4
+	opBypassLevel = 0
+
+[items]
+	#What happens when a player mines while holding a tool they may not use (action "mine").
+	#BARE_HAND mines as if the hand were empty; DENY prevents breaking blocks at all.
+	#Allowed Values: BARE_HAND, DENY
+	restrictedToolMining = "BARE_HAND"
+
+[world]
+	#Players who log in inside a dimension they may not enter are moved to the world spawn.
+	evictOnLogin = true
+
+[recipes]
+	#Recipe gating for machines with no player present (furnaces, campfires, crafters).
+	#OWNER uses the stages of the player who placed the block; ALLOW never gates them; DENY always blocks locked recipes.
+	#Allowed Values: OWNER, ALLOW, DENY
+	automationPolicy = "OWNER"
+	#With automationPolicy = OWNER: what to do for machines nobody owns (placed before this mod, or by non-players).
+	#Allowed Values: ALLOW, DENY
+	unownedPolicy = "ALLOW"
+	#Recipe lookups made by other mods' machines and grids where no player or owner can be found.
+	#ALLOW keeps them working; DENY blocks every recipe that is locked by any rule.
+	#Allowed Values: ALLOW, DENY
+	contextlessPolicy = "ALLOW"
+
+[messages]
+	#Minimum ticks between repeated restriction messages to the same player.
+	# Default: 60
+	# Range: 0 ~ 1200
+	messageCooldownTicks = 60

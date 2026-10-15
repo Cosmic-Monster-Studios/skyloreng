@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_advanced_tier",
+  "display_name": "Mekanism: Advanced Tier",
+  "icon": "mekanism:advanced_control_circuit",
+  "requires": [
+    "mekanism_chemistry"
+  ]
+}

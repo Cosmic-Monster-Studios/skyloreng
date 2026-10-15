@@ -1,0 +1,20 @@
+{
+  "name": "Beryl",
+  "icon": "minecraft:end_stone",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Beryl",
+      "text": "Crystal and static, and children of the Ender Dragon, whom they call the Earth Spirit and worship as their god. The Fortis found them as a scattered people with little history on an inhospitable homeworld."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Church of Ender is their answer to the question of what to do after being saved: borrow the awe from old human religions and leave out the mistakes, including selling things. Their one product, the Bii entertainment system, was advertised by robots chanting 'Buy now' for ten minutes. It became Arcanus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They take names from history and then add a blessing: Dragon-breath Caesar, Earth-lover Napoleon, Shakespeare in the Light. Power near End stone. Some call Atmos their Eden."
+    }
+  ]
+}

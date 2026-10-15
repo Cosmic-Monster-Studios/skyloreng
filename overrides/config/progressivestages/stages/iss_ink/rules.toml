@@ -1,7 +1,0 @@
-[items]
-locked = [
-	"irons_spellbooks:alchemist_cauldron",
-	"irons_spellbooks:uncommon_ink",
-	"irons_spellbooks:rare_ink"
-]
-always_unlocked = []

@@ -1,0 +1,8 @@
+{
+  "id": "spectrum_pedestal_crafting",
+  "display_name": "Spectrum: Pedestal Crafting",
+  "icon": "spectrum:pedestal_basic_amethyst",
+  "requires": [
+    "met_viridis"
+  ]
+}

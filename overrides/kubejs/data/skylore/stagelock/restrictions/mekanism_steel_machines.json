@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_steel_machines",
+  "items": [
+    "mekanism:steel_casing",
+    "mekanism:energized_smelter",
+    "mekanismgenerators:heat_generator",
+    "mekanismgenerators:solar_generator"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

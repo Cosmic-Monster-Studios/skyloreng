@@ -1,0 +1,19 @@
+{
+  "type": "stagelock:item",
+  "requires": "aircraft_frames",
+  "items": [
+    "immersive_aircraft:airship",
+    "immersive_aircraft:biplane",
+    "immersive_aircraft:gyrodyne",
+    "immersive_aircraft:quadrocopter",
+    "man_of_many_planes:economy_plane",
+    "man_of_many_planes:scarlet_biplane"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

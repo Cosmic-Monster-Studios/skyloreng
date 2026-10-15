@@ -5,7 +5,16 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Cyborgs who watched 1950s Earth television and decided that was a civilization. Chrome for longevity, not glory. They learn fast, bruise easy, and will sell you a laser that also tans. Noven the Third is their myth of a ten-year-old CEO. Do not ask about Main Asset. The chickens own it now."
+      "title": "Teknari",
+      "text": "Cyborgs who caught 1950s Earth television and decided that was a civilization. Engineering is virtue, profit is love, and cyan is the corporate color."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They did not become machines to be stronger. They did it to live longer beside the things they own, to keep the lawn pristine and the stock price rising. Noven the Third ran the company at ten and had finished his ambitions by twenty."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Their world, Main Asset, was terraformed into one tropical equator and promptly collapsed. They tried to diversify the portfolio by launching horses and chickens at it. The Fortis and the Enoki helped clean up. The chickens own it now."
     }
   ]
 }

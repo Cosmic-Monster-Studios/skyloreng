@@ -4,20 +4,24 @@
   "order": 200,
   "icon": {
     "item": "minecraft:ender_eye",
-    "glyph": "flame"
+    "glyph": "book"
   },
-  "theme": "end_chorus",
+  "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act III: Church of Ender\n## The altar that drinks\n{#C4A35A}Viridis, John's books, and Vitae's stone.{/#}\n\nColor, ink, and blood. The Earth Spirit is a sermon, not a portal."
+    "body": "# Act III: Church of Ender\n## The Earth Spirit, and what it is not\n{#C4A35A}Survival Log. A Beryl wizard and a colorful fox have opinions about the sky.{/#}\n\nThe Beryl call Atmos their Eden and the Ender Dragon their Earth Spirit. John the Woken will teach you their ink. Viridis will teach you color. The Enoki will teach you magic you cook with, and Amanita will teach you the kind you do not.\n\nSomewhere between the sermons and the glow-berry fields is the truth about the farm."
   },
   "hide_until_unlocked": true,
   "unlock": {
-    "op": "and",
+    "op": "or",
     "conditions": [
       {
         "type": "stage",
-        "id": "create_kinetic"
+        "id": "met_john"
+      },
+      {
+        "type": "stage",
+        "id": "met_viridis"
       }
     ]
   }

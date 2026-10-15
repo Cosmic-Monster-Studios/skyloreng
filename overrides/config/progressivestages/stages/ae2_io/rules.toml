@@ -1,9 +1,0 @@
-[items]
-locked = [
-	"ae2:import_bus",
-	"ae2:export_bus",
-	"ae2:storage_bus",
-	"ae2:interface",
-	"ae2:pattern_provider"
-]
-always_unlocked = []

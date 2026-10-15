@@ -1,12 +1,13 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
-  "stride": {
+  "heavy_frame": {
     "type": "origins:attribute",
     "modifier": {
       "attribute": "minecraft:generic.movement_speed",
       "operation": "multiply_base",
-      "value": 0.08,
-      "name": "Fortis water-wind"
+      "value": -0.08,
+      "name": "Fortis heavy frame"
     }
   },
   "rooted": {
@@ -19,5 +20,5 @@
     }
   },
   "name": "Four Pillars",
-  "description": "Fire is passion. Earth is diversity. Water is the urge to go look. Wind is the refusal to leave anyone behind. The slogan still moves your feet."
+  "description": "Fire is passion. Earth is diversity. Water is the urge to go look. Wind is the refusal to leave anyone behind. The creed roots you; two meters of muscle does not sprint."
 }

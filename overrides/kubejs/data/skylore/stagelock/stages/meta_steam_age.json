@@ -1,0 +1,10 @@
+{
+  "id": "meta_steam_age",
+  "display_name": "Meta Industries: Steam Age",
+  "description": "Bronze boilers and steam machines.",
+  "icon": "modern_industrialization:bronze_boiler",
+  "requires": [
+    "create_processing",
+    "water_secured"
+  ]
+}

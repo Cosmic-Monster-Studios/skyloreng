@@ -1,0 +1,20 @@
+{
+  "name": "Laevis",
+  "icon": "minecraft:glow_berries",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Laevis",
+      "text": "Teknari who walked away. Their ancestors looked at chrome and profit and decided technology was not going to save them. They left before the Teknari ever met the Fortis, with no plan except 'somewhere organic', and found Atmos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "There they found the glow berry, and put it in their blood a little at a time until the night had to negotiate. Over generations they grew taller than any human and strong in the sun."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tanned by a sun they chase, with a faint amber glow in the veins that deepens at dusk. Sunlight makes them giants. Darkness folds them small. Warm, slow, and suspicious of anything with a battery."
+    }
+  ]
+}

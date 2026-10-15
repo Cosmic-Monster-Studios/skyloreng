@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "spectrum_fusion_rituals",
+  "items": [
+    "spectrum:fusion_shrine_basalt",
+    "spectrum:fusion_shrine_calcite",
+    "spectrum:cinderhearth",
+    "spectrum:crystal_apothecary"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

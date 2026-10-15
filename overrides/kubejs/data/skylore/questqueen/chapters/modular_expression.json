@@ -6,31 +6,26 @@
     "item": "ae2:controller"
   },
   "theme": "copper_circuit",
-  "grid_width": 12,
+  "grid_width": 8,
   "grid_height": 4,
   "tiles": [
     {
-      "id": "craft_an_inscriber",
-      "title": "Craft an Inscriber",
-      "description": "Craft an Inscriber to print AE2 processors. Presses come from meteorites; silicon goes in the bottom slot, the printed plate in the middle, and a processor comes out.",
+      "id": "inscriber",
+      "title": "Inscriber",
+      "description": "Craft an {item:ae2:inscriber} Inscriber to print AE2 processors. Presses come from meteorites; silicon goes in the bottom slot, the printed plate in the middle, and a processor comes out.\n\nKeep the water bucket away from the Automaton who explains this to you. They short-circuit, and they are tired of saying so.",
       "icon": {
         "item": "ae2:inscriber"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:inscriber",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/inscriber"
         }
       ],
       "rewards": [
         {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_programming_guild_handbook\"] 1"
         },
         {
           "type": "loot",
@@ -41,40 +36,37 @@
           "amount": 200
         }
       ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:smoke_and_steel/gate_factories"
+      "pos": {
+        "x": 1,
+        "y": 1
       }
     },
     {
-      "id": "craft_4_of_each_processor",
-      "title": "Craft 4 of Each Processor",
-      "description": "Craft 4 calculation (certus), 4 engineering (diamond), and 4 logic (gold) processors. Each needs printed silicon in the Inscriber's bottom slot; these chips run the Automaton network (AE2 programmers).",
+      "id": "processors",
+      "title": "Processors",
+      "description": "Craft 4 calculation (certus), 4 engineering (diamond), and 4 logic (gold) processors. Each needs printed silicon in the Inscriber's bottom slot; these chips run the Automaton network (AE2 programmers).\n\n**Now craftable:** the Energy Acceptor, ME Controller, and energy cells.",
       "icon": {
-        "item": "ae2:calculation_processor"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
+        "item": "ae2:logic_processor"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:calculation_processor",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/calculation_processor_4"
         },
         {
-          "type": "obtain",
-          "item": "ae2:engineering_processor",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/engineering_processor_4"
         },
         {
-          "type": "obtain",
-          "item": "ae2:logic_processor",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/logic_processor_4"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "ae2_network_core"
+        },
         {
           "type": "item",
           "item": "ae2:fluix_crystal",
@@ -83,115 +75,39 @@
         {
           "type": "xp",
           "amount": 250
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Controller"
         }
-      ]
-    },
-    {
-      "id": "craft_16_fluix_crystals",
-      "title": "Craft 16 Fluix Crystals",
-      "description": "Drop charged certus, nether quartz, and redstone in water to grow 16 fluix crystals. You need them for cables and the controller.",
-      "icon": {
-        "item": "ae2:fluix_crystal"
-      },
+      ],
       "pos": {
         "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:fluix_crystal",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "unlock_gate_controller",
-      "title": "Unlock GATE: Controller",
-      "description": "Now craftable: Energy Acceptor, ME Controller, Energy Cells\n\nThis GATE unlocks the controller and power parts now that you have processors and fluix.",
-      "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 3,
         "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:energy_acceptor",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "ae2_cpu"
-        },
-        {
-          "type": "stage",
-          "stage": "automaton_network"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
+      }
     },
     {
-      "id": "craft_energy_acceptor",
-      "title": "Craft Energy Acceptor",
-      "description": "Place an Energy Acceptor on a cable to convert FE into AE energy. If the network is red, it has no power.",
-      "icon": {
-        "item": "ae2:energy_acceptor"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:energy_acceptor",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "craft_me_controller",
-      "title": "Craft ME Controller",
-      "description": "Place the ME Controller in the center and run fluix cables from its faces. Each face is 32 channels; the rest of the Automaton network hangs off those cables.",
+      "id": "controller",
+      "title": "ME Controller",
+      "description": "Place the {item:ae2:controller} ME Controller in the center and run fluix cables from its faces. Each face is 32 channels; the rest of the Automaton network hangs off those cables.\n\n**Now craftable:** the ME Drive and storage cells.",
       "icon": {
         "item": "ae2:controller"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:controller",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/energy_acceptor"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/controller"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "ae2_storage"
+        },
         {
           "type": "loot",
           "table": "skylore:rewards/t4"
@@ -199,62 +115,39 @@
         {
           "type": "xp",
           "amount": 350
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Drive"
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     },
     {
-      "id": "unlock_gate_drive",
-      "title": "Unlock GATE: Drive",
-      "description": "Now craftable: ME Drive, Storage Cells, Cell Housing\n\nThis GATE unlocks the drive and storage cells; start with 1k.",
+      "id": "drive_and_cell",
+      "title": "Drive and 1k Cell",
+      "description": "Craft an {item:ae2:drive} ME Drive and a 1k storage cell, then insert the cell. Items on the network become stored data you can pull back out.\n\n**Now craftable:** Import, Export and Storage buses, Interface, Pattern Provider.",
       "icon": {
         "item": "ae2:drive"
       },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:drive",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/drive"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/item_storage_cell_1k"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "ae2_drive"
+          "stage": "ae2_import_export"
         },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "craft_drive_and_1k_cell",
-      "title": "Craft Drive and 1k Cell",
-      "description": "Craft an ME Drive and a 1k storage cell, then insert the cell. Items on the network become stored data you can pull back out.",
-      "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:drive",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "ae2:item_storage_cell_1k",
-          "count": 1
-        }
-      ],
-      "rewards": [
         {
           "type": "item",
           "item": "ae2:item_storage_cell_1k",
@@ -263,199 +156,154 @@
         {
           "type": "xp",
           "amount": 500
-        }
-      ]
-    },
-    {
-      "id": "unlock_gate_buses",
-      "title": "Unlock GATE: Buses",
- "description": "Now craftable: Import Bus, Export Bus, Storage Bus, Interface, Pattern Provider.\n\nThis is how the network touches the world. Import pulls items in, Export pushes them out, the Storage Bus treats a chest as network storage, and the Interface is both ends at once.\n\nBuses attach to a cable and only work while the network has power - check the controller is lit before you blame the bus.",
-      "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:import_bus",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "ae2_io"
         },
         {
-          "type": "xp",
-          "amount": 150
+          "type": "toast",
+          "message": "CLEARANCE: Buses"
         }
       ],
       "scrolls": [
         "skylore:modular_expression_unlock_gate_buses"
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     },
     {
-      "id": "craft_import_bus",
-      "title": "Craft Import Bus",
-      "description": "Place an Import Bus on a chest or hopper and set a filter. The network only pulls what you allow.",
+      "id": "buses",
+      "title": "Buses",
+      "description": "Craft an Import Bus, an Export Bus, and a Storage Bus. Import pulls items in, Export pushes them out, the Storage Bus treats a chest as network storage.\n\n**Now craftable:** crafting units, terminals, the Molecular Assembler, wireless.",
       "icon": {
         "item": "ae2:import_bus"
       },
-      "pos": {
-        "x": 9,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:import_bus",
-          "count": 1
-        }
-      ],
-      "rewards": [
+          "type": "advancement",
+          "advancement": "skylore:logged/import_bus"
+        },
         {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "craft_export_bus",
-      "title": "Craft Export Bus",
-      "description": "Place an Export Bus on a machine. Crafting ingredients leave the network and enter that machine.",
-      "icon": {
-        "item": "ae2:export_bus"
-      },
-      "pos": {
-        "x": 9,
-        "y": 2
-      },
-      "tasks": [
+          "type": "advancement",
+          "advancement": "skylore:logged/export_bus"
+        },
         {
-          "type": "obtain",
-          "item": "ae2:export_bus",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "craft_storage_bus",
-      "title": "Craft Storage Bus",
-      "description": "Place a Storage Bus on an existing chest. The network treats that chest as extra storage without moving the items.",
-      "icon": {
-        "item": "ae2:storage_bus"
-      },
-      "pos": {
-        "x": 9,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:storage_bus",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "unlock_gate_patterns",
-      "title": "Unlock GATE: Patterns",
-      "description": "Now craftable: Crafting Unit, Crafting Terminal, Pattern Encoding, Molecular Assembler, Wireless Terminal.\n\nThis turns the network from storage into automation. You encode a pattern once, and the Assembler builds it on demand, forever, as long as the inputs are stocked.\n\nThe trap: a pattern is only as good as the inputs you give it. Encode a recipe that eats something you cannot farm, and you have automated a dead end.",
-      "icon": {
-        "item": "ae2:crafting_terminal"
-      },
-      "pos": {
-        "x": 10,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:crafting_unit",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/storage_bus"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "ae2_pattern"
+          "stage": "ae2_autocrafting"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Patterns"
+        }
+      ],
+      "scrolls": [
+        "skylore:modular_expression_unlock_gate_patterns"
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "autocrafting",
+      "title": "The Network Wants a Name",
+      "description": "Build autocrafting: a Pattern Provider, a {item:ae2:molecular_assembler} Molecular Assembler, and a crafting CPU. Encode a pattern and request the craft.\n\nThe trap: a pattern is only as good as the inputs you give it. Encode a recipe that eats something you cannot farm, and you have automated a dead end.\n\nThe Automaton call a network that crafts for you 'alive'. Act V is open.",
+      "icon": {
+        "item": "ae2:molecular_assembler"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/pattern_provider"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/molecular_assembler"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crafting_unit"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "automaton_network"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_automaton_on_boredom\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 800
+        },
+        {
+          "type": "toast",
+          "message": "Automaton Network: Online"
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "fluix",
+      "title": "Fluix Crystals",
+      "description": "Drop charged certus, nether quartz, and redstone in water to grow 16 {item:ae2:fluix_crystal} fluix crystals. You need them for cables and the controller.",
+      "icon": {
+        "item": "ae2:fluix_crystal"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fluix_crystal_16"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
           "amount": 200
         }
       ],
-      "scrolls": [
-        "skylore:modular_expression_unlock_gate_patterns"
-      ]
-    },
-    {
-      "id": "craft_pattern_provider_and_cpu",
-      "title": "Craft Pattern Provider and CPU",
-      "description": "Place a Pattern Provider, a Molecular Assembler, and a Crafting CPU of crafting units. Encode a pattern, then request the craft from the crafting terminal.",
-      "icon": {
-        "item": "ae2:pattern_provider"
-      },
       "pos": {
-        "x": 11,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "ae2:pattern_provider",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "ae2:crafting_unit",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
+        "x": 2,
+        "y": 2
+      }
     },
     {
-      "id": "craft_wireless_crafting_terminal",
-      "title": "Craft Wireless Crafting Terminal",
-      "description": "Craft a Wireless Crafting Terminal and a Wireless Access Point, then put the access point on a cable. You can open the Automaton network from anywhere in range.",
+      "id": "wireless_terminal",
+      "title": "Wireless Crafting Terminal",
+      "description": "Craft a {item:ae2:wireless_crafting_terminal} Wireless Crafting Terminal and a Wireless Access Point, then put the access point on a cable. You can open the Automaton network from anywhere in range.",
       "icon": {
         "item": "ae2:wireless_crafting_terminal"
       },
-      "pos": {
-        "x": 11,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "ae2:wireless_crafting_terminal",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/wireless_crafting_terminal"
         },
         {
-          "type": "obtain",
-          "item": "ae2:wireless_access_point",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/wireless_access_point"
         }
       ],
       "rewards": [
@@ -467,118 +315,81 @@
           "type": "xp",
           "amount": 1000
         }
-      ]
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
     },
     {
-      "id": "bring_a_water_bucket",
-      "title": "Bring a Water Bucket",
-      "description": "Bring a water bucket to the Inscriber. Fluix growth and silicon work need water; do not dump it on the controller.",
+      "id": "null_router",
+      "title": "Case File: Null Router",
+      "description": "Optional, if you ever open an Automaton vault. Defeat Null Router, the Unacked.\n\nAck the request queue; wet the chassis only during the window. It is a machine that was never told it could stop.",
       "icon": {
-        "item": "minecraft:water_bucket"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
+        "item": "minecraft:redstone_block"
       },
       "tasks": [
         {
-          "type": "submit",
-          "item": "minecraft:water_bucket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore_bosses:null_router/queue_zero"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
           "type": "xp",
-          "amount": 50
+          "amount": 1500
         }
-      ]
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
     }
   ],
   "links": [
     {
-      "from": "craft_an_inscriber",
-      "to": "craft_4_of_each_processor",
+      "from": "inscriber",
+      "to": "processors",
       "gate": "and"
     },
     {
-      "from": "craft_an_inscriber",
-      "to": "craft_16_fluix_crystals",
+      "from": "processors",
+      "to": "controller",
       "gate": "and"
     },
     {
-      "from": "craft_4_of_each_processor",
-      "to": "unlock_gate_controller",
+      "from": "controller",
+      "to": "drive_and_cell",
       "gate": "and"
     },
     {
-      "from": "craft_16_fluix_crystals",
-      "to": "unlock_gate_controller",
+      "from": "drive_and_cell",
+      "to": "buses",
       "gate": "and"
     },
     {
-      "from": "unlock_gate_controller",
-      "to": "craft_energy_acceptor",
+      "from": "buses",
+      "to": "autocrafting",
       "gate": "and"
     },
     {
-      "from": "craft_energy_acceptor",
-      "to": "craft_me_controller",
+      "from": "inscriber",
+      "to": "fluix",
       "gate": "and"
     },
     {
-      "from": "craft_me_controller",
-      "to": "unlock_gate_drive",
+      "from": "autocrafting",
+      "to": "wireless_terminal",
       "gate": "and"
     },
     {
-      "from": "unlock_gate_drive",
-      "to": "craft_drive_and_1k_cell",
-      "gate": "and"
-    },
-    {
-      "from": "craft_drive_and_1k_cell",
-      "to": "unlock_gate_buses",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_buses",
-      "to": "craft_import_bus",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_buses",
-      "to": "craft_export_bus",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_buses",
-      "to": "craft_storage_bus",
-      "gate": "and"
-    },
-    {
-      "from": "craft_import_bus",
-      "to": "unlock_gate_patterns",
-      "gate": "and"
-    },
-    {
-      "from": "craft_export_bus",
-      "to": "unlock_gate_patterns",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_patterns",
-      "to": "craft_pattern_provider_and_cpu",
-      "gate": "and"
-    },
-    {
-      "from": "unlock_gate_patterns",
-      "to": "craft_wireless_crafting_terminal",
-      "gate": "and"
-    },
-    {
-      "from": "craft_an_inscriber",
-      "to": "bring_a_water_bucket",
+      "from": "controller",
+      "to": "null_router",
       "gate": "and"
     }
   ],
@@ -588,7 +399,11 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "ae2_io"
+        "id": "church_of_ender"
+      },
+      {
+        "type": "stage",
+        "id": "teknari_engineering"
       }
     ]
   }

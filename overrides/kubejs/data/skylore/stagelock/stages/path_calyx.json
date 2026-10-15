@@ -1,0 +1,8 @@
+{
+  "id": "path_calyx",
+  "display_name": "Path of the Calyx",
+  "icon": "minecraft:book",
+  "requires": [
+    "atmos_truth"
+  ]
+}

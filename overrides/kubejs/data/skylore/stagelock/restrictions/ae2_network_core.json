@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "ae2_network_core",
+  "items": [
+    "ae2:energy_acceptor",
+    "ae2:controller",
+    "ae2:dense_energy_cell",
+    "ae2:energy_cell"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

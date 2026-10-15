@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "farmersdelight:cooked_rice"
+        }
+      }
+    }
+  }
+}

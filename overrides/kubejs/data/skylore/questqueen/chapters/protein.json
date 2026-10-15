@@ -1,83 +1,220 @@
 {
   "id": "skylore:protein",
-  "title": "Protein",
-  "order": 7,
+  "title": "Hang, Drain, Cut",
+  "order": 4,
   "icon": {
     "item": "butchery:oak_butchers_table"
   },
   "theme": "paper_scroll",
-  "grid_width": 10,
-  "grid_height": 7,
+  "grid_width": 7,
+  "grid_height": 4,
   "tiles": [
     {
-      "id": "get_the_butcher_s_guide",
-      "title": "Get the Butcher's Papers",
- "description": "Craft or find the Butcher's Papers and read them. Enoki does not call this cooking yet - hang, drain, cut, then cook.",
+      "id": "butchers_papers",
+      "title": "Butcher's Papers",
+      "description": "Craft or find the Butcher's Papers and read them. The Enoki do not call this cooking yet: hang, drain, cut, then cook.",
       "icon": {
         "item": "butchery:butchers_papers"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "butchery:butchers_papers",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/butchers_papers"
         }
       ],
       "rewards": [
         {
           "type": "xp",
           "amount": 50
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_salt_before_tools\"] 1"
         }
       ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:crash_landing_protocol/reach_level_5"
+      "pos": {
+        "x": 1,
+        "y": 2
       }
     },
     {
-      "id": "obtain_chain",
-      "title": "Hooks and Chain",
-      "description": "Hang the carcass. Chain, a hook, and a bone cleaver. Kill with the cleaver if you want a body instead of a mess of drops.",
+      "id": "butcher_table",
+      "title": "Butcher Table",
+      "description": "Craft an oak butcher's table. The block the rest of the line sits on. Place it before the tanks.",
       "icon": {
-        "item": "minecraft:chain"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
+        "item": "butchery:oak_butchers_table"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:chain",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "butchery:hook",
-          "count": 1
-        },
-        {
-          "type": "obtain",
-          "item": "butchery:bone_cleaver",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/oak_butchers_table"
         }
       ],
-      "rewards": []
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
-      "id": "obtain_skinning_knife",
-      "title": "Skinning Knife",
-      "description": "Take the hide without ruining the meat. Iron skinning knife. Read the guide first.",
+      "id": "hooks_and_cleaver",
+      "title": "Hooks and Cleaver",
+      "description": "Hang the carcass. A {item:butchery:hook} hook and a {item:butchery:bone_cleaver} bone cleaver. Kill with the cleaver if you want a body instead of a mess of drops.",
       "icon": {
-        "item": "butchery:iron_skinning_knife"
+        "item": "butchery:hook"
       },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/hook"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/bone_cleaver"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
       "pos": {
         "x": 3,
-        "y": 1
+        "y": 2
+      }
+    },
+    {
+      "id": "cow_carcass",
+      "title": "Cow Carcass",
+      "description": "Drop a {item:butchery:cow_carcass} cow carcass with the cleaver. Hang it, drain it, then cut. This is the Protein spine.",
+      "icon": {
+        "item": "butchery:cow_carcass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cow_carcass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "pig_carcass",
+      "title": "Pig Carcass",
+      "description": "A {item:butchery:pig_carcass} pig carcass works the same line. Enoki wants variety on the plate, not only beef.",
+      "icon": {
+        "item": "butchery:pig_carcass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/pig_carcass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "blood_grate",
+      "title": "Blood Grate",
+      "description": "Place a {item:butchery:blood_grate} blood grate under the hanging line. Blood has to go somewhere that is not island dirt.",
+      "icon": {
+        "item": "butchery:blood_grate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/blood_grate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "skin_rack",
+      "title": "Skin Rack and Salt",
+      "description": "Hang the hide on a rack and {item:butchery:salt} salt it. Dry hides do not smell like dinner if you skip nothing.",
+      "icon": {
+        "item": "butchery:skin_rack"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/skin_rack"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/butchery_salt"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "skinning_knife",
+      "title": "Skinning Knife",
+      "description": "Take the hide without ruining the meat. {item:butchery:iron_skinning_knife} Iron skinning knife. Read the guide first.",
+      "icon": {
+        "item": "butchery:iron_skinning_knife"
       },
       "tasks": [
         {
@@ -86,393 +223,23 @@
           "count": 1
         }
       ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_sulfuricacid",
-      "title": "Sulfuric Acid",
-      "description": "Bottle sulfuric acid for hides that will not come clean. Wear gloves. Enoki still wants the leather.",
-      "icon": {
-        "item": "butchery:bottle_of_sulfuric_acid"
-      },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:bottle_of_sulfuric_acid",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_butcherstable",
-      "title": "Butcher Table",
-      "description": "Craft an oak butcher's table. The block the rest of the line sits on. Place it before the tanks.",
-      "icon": {
-        "item": "butchery:oak_butchers_table"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:oak_butchers_table",
-          "count": 1
-        }
-      ],
       "rewards": [
         {
           "type": "xp",
           "amount": 80
         }
-      ]
-    },
-    {
-      "id": "obtain_bloodgratetank",
-      "title": "Blood Grate",
-      "description": "Place a blood grate under the hanging line. Blood has to go somewhere that is not island dirt.",
-      "icon": {
-        "item": "butchery:blood_grate"
-      },
+      ],
       "pos": {
-        "x": 3,
+        "x": 5,
         "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:blood_grate",
-          "count": 1
-        }
-      ],
-      "rewards": []
+      }
     },
     {
-      "id": "obtain_basin",
-      "title": "Butcher Basin",
-      "description": "Catch what the table does not. Keep runoff off the pad.",
-      "icon": {
-        "item": "butchery:basin"
-      },
-      "pos": {
-        "x": 3,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:basin",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_emptyskinrack",
-      "title": "Skin Rack",
-      "description": "Hang the hide on a rack and let the air do the work. Salt comes next; patience comes first.",
-      "icon": {
-        "item": "butchery:skin_rack"
-      },
-      "pos": {
-        "x": 3,
-        "y": 5
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:skin_rack",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_salt",
-      "title": "Salt",
-      "description": "Get salt for the rack. Dry hides do not smell like dinner if you skip this.",
-      "icon": {
-        "item": "butchery:salt"
-      },
-      "pos": {
-        "x": 4,
-        "y": 5
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:salt",
-          "count": 4
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_cow_carcass",
-      "title": "Cow Carcass",
-      "description": "Drop a cow carcass with the cleaver. Hang it, drain it, then cut. This is the Protein spine.",
-      "icon": {
-        "item": "butchery:cow_carcass"
-      },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:cow_carcass",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "obtain_pig_carcass",
-      "title": "Pig Carcass",
-      "description": "A pig carcass works the same line. Enoki wants variety on the plate, not only beef.",
-      "icon": {
-        "item": "butchery:pig_carcass"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:pig_carcass",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_iron_cleaver",
-      "title": "Iron Cleaver",
-      "description": "Upgrade to an iron cleaver. Bone was for the first animal. Iron is for the shop.",
-      "icon": {
-        "item": "butchery:iron_cleaver"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:iron_cleaver",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 80
-        }
-      ]
-    },
-    {
-      "id": "obtain_empty_meat_grinder",
-      "title": "Meat Grinder",
-      "description": "Craft a meat grinder. Protein that is not a steak still counts.",
-      "icon": {
-        "item": "butchery:meat_grinder"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:meat_grinder",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "obtain_sausagefillerattachment",
-      "title": "Sausage Attachment",
-      "description": "Fit the sausage attachment on the grinder. Stuffing is a station, not a joke.",
-      "icon": {
-        "item": "butchery:sausage_attachment"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:sausage_attachment",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_raw_mince",
-      "title": "Beef Mince",
-      "description": "Run beef through the grinder. Mince feeds sausages and the kitchen next door.",
-      "icon": {
-        "item": "butchery:raw_beef_mince"
-      },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:raw_beef_mince",
-          "count": 4
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 80
-        }
-      ]
-    },
-    {
-      "id": "obtain_raw_sausage",
-      "title": "Raw Sausage",
- "description": "Stuff a raw sausage. Hang it or cook it - Enoki will still check the color.",
-      "icon": {
-        "item": "butchery:raw_sausage"
-      },
-      "pos": {
-        "x": 9,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:raw_sausage",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "obtain_pestleandmortarblock",
-      "title": "Pestle and Mortar",
-      "description": "Bone meal and seasoning. The butcher book is not only knives.",
-      "icon": {
-        "item": "butchery:pestle_and_mortar"
-      },
-      "pos": {
-        "x": 6,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:pestle_and_mortar",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_spitroast",
-      "title": "Spit Rotisserie",
-      "description": "If the stove is busy, the wooden spit still turns. Campfire under, carcass on.",
-      "icon": {
-        "item": "butchery:wooden_spit_rotisserie"
-      },
-      "pos": {
-        "x": 5,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:wooden_spit_rotisserie",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 80
-        }
-      ]
-    },
-    {
-      "id": "obtain_sponge",
-      "title": "Butcher Sponge",
-      "description": "Wipe the table. The next carcass does not care that you were tired.",
-      "icon": {
-        "item": "butchery:sponge"
-      },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:sponge",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_rag",
-      "title": "Rag",
- "description": "The same job as the sponge, in a smaller package. Keep one in the apron - a clean station is a faster station.",
-      "icon": {
-        "item": "butchery:rag"
-      },
-      "pos": {
-        "x": 6,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:rag",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "obtain_apron",
+      "id": "apron",
       "title": "Butcher's Apron",
       "description": "Wear the apron. Protein stains do not wash out of Academy coats.",
       "icon": {
         "item": "butchery:butchers_apron_chestplate"
-      },
-      "pos": {
-        "x": 7,
-        "y": 3
       },
       "tasks": [
         {
@@ -486,23 +253,23 @@
           "type": "xp",
           "amount": 60
         }
-      ]
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
     },
     {
-      "id": "fd_bridge_knife",
-      "title": "Kitchen Knife",
- "description": "Craft a Farmer's Delight iron knife. The butcher line ends at the cutting board - Enoki's kitchen starts there.",
+      "id": "iron_cleaver",
+      "title": "Iron Cleaver",
+      "description": "Upgrade to an {item:butchery:iron_cleaver} iron cleaver. Bone was for the first animal. Iron is for the shop.",
       "icon": {
-        "item": "farmersdelight:iron_knife"
-      },
-      "pos": {
-        "x": 8,
-        "y": 3
+        "item": "butchery:iron_cleaver"
       },
       "tasks": [
         {
           "type": "obtain",
-          "item": "farmersdelight:iron_knife",
+          "item": "butchery:iron_cleaver",
           "count": 1
         }
       ],
@@ -511,143 +278,156 @@
           "type": "xp",
           "amount": 80
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     },
     {
-      "id": "fd_bridge_pot",
-      "title": "Cooking Pot",
-      "description": "Craft a cooking pot. Protein that left the grinder still has to become a meal. Open Cook and Eat if you have not.",
+      "id": "meat_grinder",
+      "title": "Meat Grinder",
+      "description": "Craft a {item:butchery:meat_grinder} meat grinder. Protein that is not a steak still counts.",
       "icon": {
-        "item": "farmersdelight:cooking_pot"
-      },
-      "pos": {
-        "x": 9,
-        "y": 3
+        "item": "butchery:meat_grinder"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "farmersdelight:cooking_pot",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/meat_grinder"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "sausage",
+      "title": "Sausage",
+      "description": "Fit the sausage attachment and stuff a {item:butchery:raw_sausage} raw sausage. Stuffing is a station, not a joke, and the Enoki will still check the color.",
+      "icon": {
+        "item": "butchery:raw_sausage"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/raw_sausage"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "spit_roast",
+      "title": "Spit Rotisserie",
+      "description": "If the stove is busy, the wooden spit still turns. Campfire under, carcass on.",
+      "icon": {
+        "item": "butchery:wooden_spit_rotisserie"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wooden_spit_rotisserie"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
-      "from": "get_the_butcher_s_guide",
-      "to": "obtain_chain",
+      "from": "butchers_papers",
+      "to": "butcher_table",
       "gate": "and"
     },
     {
-      "from": "obtain_chain",
-      "to": "obtain_skinning_knife",
+      "from": "butcher_table",
+      "to": "hooks_and_cleaver",
       "gate": "and"
     },
     {
-      "from": "obtain_chain",
-      "to": "obtain_sulfuricacid",
+      "from": "hooks_and_cleaver",
+      "to": "cow_carcass",
       "gate": "and"
     },
     {
-      "from": "get_the_butcher_s_guide",
-      "to": "obtain_butcherstable",
+      "from": "cow_carcass",
+      "to": "pig_carcass",
       "gate": "and"
     },
     {
-      "from": "obtain_butcherstable",
-      "to": "obtain_bloodgratetank",
+      "from": "butcher_table",
+      "to": "blood_grate",
       "gate": "and"
     },
     {
-      "from": "obtain_bloodgratetank",
-      "to": "obtain_basin",
+      "from": "blood_grate",
+      "to": "skin_rack",
       "gate": "and"
     },
     {
-      "from": "obtain_butcherstable",
-      "to": "obtain_emptyskinrack",
+      "from": "skin_rack",
+      "to": "skinning_knife",
       "gate": "and"
     },
     {
-      "from": "obtain_emptyskinrack",
-      "to": "obtain_salt",
+      "from": "skinning_knife",
+      "to": "apron",
       "gate": "and"
     },
     {
-      "from": "obtain_butcherstable",
-      "to": "obtain_cow_carcass",
+      "from": "hooks_and_cleaver",
+      "to": "iron_cleaver",
       "gate": "and"
     },
     {
-      "from": "obtain_cow_carcass",
-      "to": "obtain_pig_carcass",
+      "from": "iron_cleaver",
+      "to": "meat_grinder",
       "gate": "and"
     },
     {
-      "from": "obtain_skinning_knife",
-      "to": "obtain_iron_cleaver",
+      "from": "meat_grinder",
+      "to": "sausage",
       "gate": "and"
     },
     {
-      "from": "obtain_empty_meat_grinder",
-      "to": "obtain_sausagefillerattachment",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_sausagefillerattachment",
-      "to": "obtain_raw_mince",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_raw_mince",
-      "to": "obtain_raw_sausage",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_basin",
-      "to": "obtain_pestleandmortarblock",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_basin",
-      "to": "obtain_spitroast",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_sponge",
-      "to": "obtain_rag",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_butcherstable",
-      "to": "obtain_apron",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_raw_sausage",
-      "to": "fd_bridge_knife",
-      "gate": "and"
-    },
-    {
-      "from": "fd_bridge_knife",
-      "to": "fd_bridge_pot",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_iron_cleaver",
-      "to": "obtain_sponge",
-      "gate": "and"
-    },
-    {
-      "from": "obtain_sponge",
-      "to": "obtain_empty_meat_grinder",
+      "from": "butcher_table",
+      "to": "spit_roast",
       "gate": "and"
     }
   ],
@@ -657,7 +437,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "kitchen_established"
+        "id": "galley_crops_and_feasts"
       }
     ]
   }

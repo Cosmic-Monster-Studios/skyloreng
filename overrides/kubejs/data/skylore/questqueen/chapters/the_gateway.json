@@ -1,72 +1,60 @@
 {
   "id": "skylore:the_gateway",
-  "title": "The Void Gateways and Dimensional Anchors",
-  "order": 402,
+  "title": "The Gateway",
+  "order": 403,
   "icon": {
     "item": "waystones:warp_stone"
   },
   "theme": "end_chorus",
-  "locked_style": "outline",
-  "grid_width": 4,
-  "grid_height": 3,
+  "grid_width": 6,
+  "grid_height": 4,
   "tiles": [
     {
-      "id": "quantum_waystone_anchoring",
-      "title": "Quantum Waystone Anchoring",
- "description": "[POCKET WARP: WAYSTONE ANCHORING]\n\nThe gate does not take you anywhere new. It makes somewhere old reachable again - one Waystone per island you actually use, and the walk between them stops being the journey.\n\nThe trap: an anchor you never named is a return trip you have to swim.",
+      "id": "twelve_eyes",
+      "title": "Twelve Eyes",
+      "description": "Twelve eyes of ender.\n\nThe Beryl call them prayers. The eyes just point.\n\n**Now open:** the way to the End.",
       "icon": {
-        "item": "waystones:waystone"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "minecraft:ender_eye"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "waystones:waystone",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/ender_eye_12"
         }
       ],
       "rewards": [
         {
-          "type": "item",
-          "item": "waystones:warp_stone",
-          "count": 1
-        },
-        {
           "type": "stage",
-          "stage": "void_gateway"
+          "stage": "end_gateway"
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 500
+        },
+        {
+          "type": "toast",
+          "message": "The Gateway"
         }
       ],
       "scrolls": [
-        "skylore:the_gateway_quantum_waystone_anchoring"
+        "skylore:the_gateway_the_eyes_of_ender_dimensional_rift"
       ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:modular_expression/unlock_gate_controller"
+      "pos": {
+        "x": 1,
+        "y": 1
       }
     },
     {
-      "id": "emergency_recall_scrolls",
-      "title": "Emergency Recall Scrolls",
-      "description": "[POCKET WARP: WARP DUST AND SCROLLS]\n\nA Recall Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
+      "id": "find_the_stronghold",
+      "title": "Find the Stronghold",
+      "description": "Throw an eye and follow it to the stronghold.\n\nSomebody built a door to the Earth Spirit's home and then hid it under an island. On Atmos, somebody built everything.",
       "icon": {
-        "item": "waystones:warp_scroll"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
+        "item": "minecraft:end_portal_frame"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "waystones:warp_scroll",
-          "count": 4
+          "type": "advancement",
+          "advancement": "skylore:logged/stronghold"
         }
       ],
       "rewards": [
@@ -76,70 +64,32 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 500
         }
       ],
-      "scrolls": [
-        "skylore:the_gateway_emergency_recall_scrolls"
-      ]
-    },
-    {
-      "id": "point_to_point_warp_plates",
-      "title": "Point-to-Point Warp Plates",
- "description": "[INTERSTELLAR COMMUNION: WARP PLATES]\n\nWarp Plates link two fixed points. Not a network, not a map - a door with a door on the other end.\n\nAttune the shard before you place the plate, or you have built a very expensive tile.",
-      "icon": {
-        "item": "waystones:warp_plate"
-      },
       "pos": {
         "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "waystones:warp_plate",
-          "count": 2
-        },
-        {
-          "type": "obtain",
-          "item": "waystones:attuned_shard",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "waystones:attuned_shard",
-          "count": 4
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ],
-      "scrolls": [
-        "skylore:the_gateway_point_to_point_warp_plates"
-      ]
+        "y": 1
+      }
     },
     {
-      "id": "the_eyes_of_ender_dimensional_rift",
-      "title": "The Eyes of Ender Dimensional Rift",
-      "description": "[INTERSTELLAR CONVERGENCE: THE END PORTAL]\n\nTwelve Eyes of Ender. The Earth Spirit is behind that door, and the Earth Spirit has been waiting for you specifically.\n\nTake a totem. Take two. The Academy’s survival rate on this step is described in the primer as “noted”.",
+      "id": "through_the_door",
+      "title": "Through the Door",
+      "description": "Enter the End.\n\nThe Earth Spirit is behind that door, and it has been waiting for you specifically. If you die in there, you wake in your own bed. That is the anomaly paying off. The Crossroads is open.",
       "icon": {
-        "item": "minecraft:ender_eye"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
+        "item": "minecraft:end_stone"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:ender_eye",
-          "count": 12
+          "type": "advancement",
+          "advancement": "minecraft:story/enter_the_end"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "cosmic_crossroads"
+        },
         {
           "type": "item",
           "item": "minecraft:totem_of_undying",
@@ -147,33 +97,28 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 1000
+        },
+        {
+          "type": "toast",
+          "message": "The Crossroads"
         }
       ],
-      "scrolls": [
-        "skylore:the_gateway_the_eyes_of_ender_dimensional_rift"
-      ]
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
-      "from": "quantum_waystone_anchoring",
-      "to": "emergency_recall_scrolls",
+      "from": "twelve_eyes",
+      "to": "find_the_stronghold",
       "gate": "and"
     },
     {
-      "from": "quantum_waystone_anchoring",
-      "to": "point_to_point_warp_plates",
-      "gate": "and"
-    },
-    {
-      "from": "emergency_recall_scrolls",
-      "to": "the_eyes_of_ender_dimensional_rift",
-      "gate": "and"
-    },
-    {
-      "from": "point_to_point_warp_plates",
-      "to": "the_eyes_of_ender_dimensional_rift",
+      "from": "find_the_stronghold",
+      "to": "through_the_door",
       "gate": "and"
     }
   ],
@@ -186,5 +131,6 @@
         "id": "automaton_network"
       }
     ]
-  }
+  },
+  "locked_style": "outline"
 }

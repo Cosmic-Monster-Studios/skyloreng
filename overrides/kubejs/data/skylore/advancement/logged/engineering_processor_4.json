@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:engineering_processor",
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    }
+  }
+}

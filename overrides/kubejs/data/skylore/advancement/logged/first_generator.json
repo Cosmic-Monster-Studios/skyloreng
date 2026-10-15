@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanismgenerators:heat_generator",
+              "mekanismgenerators:solar_generator"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

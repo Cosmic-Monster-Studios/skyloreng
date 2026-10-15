@@ -1,7 +1,9 @@
 {
+  "loading_priority": 10,
   "type": "origins:multiple",
   "health": {
     "type": "origins:attribute",
+    "update_health": true,
     "modifier": {
       "attribute": "minecraft:generic.max_health",
       "operation": "addition",
@@ -19,5 +21,12 @@
     }
   },
   "name": "Gene-Bulk",
-  "description": "Fortis gene-craft packed extra heart, extra hit. You were built to outlast exile, famine, and the people who tried to contain you."
+  "description": "Fortis gene-craft packed extra heart, extra hit, and arms that move stone like it owes them money. You were built to outlast exile, famine, and the people who tried to contain you.",
+  "excavator": {
+    "type": "origins:modify_break_speed",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.3
+    }
+  }
 }

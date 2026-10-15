@@ -1,4 +1,4 @@
-// Origin pick -> ProgressiveStages species flag + advancement. One sync path.
+// Origin pick -> StageLock species stage + advancement. One sync path.
 
 const ORIGIN_SYNC = {
 	'skylore:fortis': {
@@ -137,8 +137,8 @@ if (typeof OriginsEvents !== 'undefined') {
 
 PlayerEvents.loggedIn(event => {
 	const player = event.player
-	if (player.stages && !player.stages.has('survivor_tier_1')) {
-		player.stages.add('survivor_tier_1')
+	if (player.stages && !player.stages.has('crash_survivor')) {
+		player.stages.add('crash_survivor')
 	}
 	syncSpecies(player, true)
 })
@@ -164,7 +164,7 @@ ServerEvents.commandRegistry(event => {
 					player.stages.getAll().forEach(st => player.tell(Text.aqua(' -> ' + st)))
 				}
 			} catch (e) {
-				player.tell(Text.gray('ProgressiveStages API not ready: ' + e))
+				player.tell(Text.gray('StageLock API not ready: ' + e))
 			}
 			player.tell(Text.gray(`Origin: ${detectOrigin(player) || 'unselected'}`))
 			return 1
@@ -172,4 +172,4 @@ ServerEvents.commandRegistry(event => {
 	)
 })
 
-console.info('[Skylore] origin_stages: ProgressiveStages species sync')
+console.info('[Skylore] origin_stages: StageLock species sync')

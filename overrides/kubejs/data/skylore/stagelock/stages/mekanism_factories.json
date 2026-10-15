@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_factories",
+  "display_name": "Mekanism: Factories",
+  "icon": "minecraft:book",
+  "requires": [
+    "mekanism_ore_processing"
+  ]
+}

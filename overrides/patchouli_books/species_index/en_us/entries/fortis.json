@@ -5,7 +5,16 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Gene-forged humans who exported the idea of Earth until it became a religion, a policy, and a marketing campaign. Strong. Clumsy. Four Pillars: passion, diversity, exploration, fellowship. They will try to fix Atmos by making it more like home. Atmos is not home."
+      "title": "Fortis",
+      "text": "Gene-forged humans who took up gene-craft after the machines were freed, and were cast out for it. They named themselves for strength in adversity and survived near-genocide, plague, famine and exile without raising a fist they did not have to."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Their answer to every exile was a door. Anyone outcast by anyone was welcome, and that acceptance fortified them until they were the dominant people of Earth.$(br2)$(bold)Four Pillars.$() Fire: passion. Earth: diversity. Water: exploration. Wind: fellowship."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Two meters of muscle, 136 kg on average, and the fine motor skills of a very friendly landslide. They exported the idea of Earth until it became a religion, a policy and a marketing campaign. They will try to fix Atmos by making it more like home. Atmos is not home."
     }
   ]
 }

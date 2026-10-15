@@ -1,0 +1,8 @@
+{
+  "id": "anthon_gadgets",
+  "display_name": "Anthon's Gadgets",
+  "icon": "minecraft:book",
+  "requires": [
+    "met_anthon"
+  ]
+}

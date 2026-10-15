@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "skydock_brig",
+  "items": [
+    "skydock:brig_dock_controller",
+    "skydock:engine_reinforced",
+    "skydock:mooring_clamp",
+    "skydock:seat"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

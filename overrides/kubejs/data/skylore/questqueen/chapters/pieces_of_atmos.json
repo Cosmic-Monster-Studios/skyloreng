@@ -1,111 +1,406 @@
 {
   "id": "skylore:pieces_of_atmos",
-  "title": "Survey the Islands",
+  "title": "Pieces of Atmos",
   "order": 9,
   "icon": {
-    "item": "minecraft:writable_book"
+    "item": "minecraft:filled_map"
   },
   "theme": "paper_scroll",
-  "grid_width": 3,
-  "grid_height": 4,
+  "grid_width": 8,
+  "grid_height": 9,
   "tiles": [
     {
-      "id": "note_the_island_layout",
-      "title": "Note the Island Layout",
- "description": "Walk the nearby islands and write down what does not match - jungle against ice, villages older than your crash. The layout is the first clue that Atmos is assembled, not grown.",
+      "id": "survey_orders",
+      "title": "Survey Orders",
+      "description": "Nobody answered, so the binder moves from 'wait' to 'look'.\n\nMap the wreckage, the people, and the ground. Write down what does not match: jungle against ice, villages older than your crash. The layout is the first clue that Atmos is assembled, not grown.",
       "icon": {
-        "item": "minecraft:writable_book"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "minecraft:map"
       },
       "tasks": [
         {
           "type": "checkmark"
         }
       ],
-      "rewards": []
-    },
-    {
-      "id": "find_a_field_guide",
-      "title": "Find a Field Guide",
-      "description": "Find a guidebook and read it. The Academy primer was wet; this one is dry field notes on Atmos.",
-      "icon": {
-        "item": "patchouli:guide_book"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
-      "tasks": [
+      "rewards": [
         {
-          "type": "obtain",
-          "item": "patchouli:guide_book",
-          "count": 1
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:gazetteer_of_atmos\"] 1"
         }
       ],
-      "rewards": []
-    },
-    {
-      "id": "find_a_village_bell",
-      "title": "Find a Village Bell",
-      "description": "Find a village and take a bell. The villagers were here long before the crash.",
-      "icon": {
-        "item": "minecraft:bell"
-      },
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:bell",
-          "count": 1
-        }
-      ],
-      "rewards": []
+      }
     },
     {
-      "id": "find_an_eye_of_ender",
-      "title": "Find an Eye of Ender",
- "description": "Find an eye of ender. The End is tied to the Earth Spirit - you will need this later.",
+      "id": "other_pods",
+      "title": "Other Pods",
+      "description": "Find another escape pod site.\n\nYou were not the only capsule that came down. Check every one you find for supplies, for logs, for anyone. The protocol does not let you skip this page.",
       "icon": {
-        "item": "minecraft:ender_eye"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
+        "item": "minecraft:iron_trapdoor"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:ender_eye",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/escape_pod_site"
         }
       ],
       "rewards": [
         {
-          "type": "stage",
-          "stage": "atmos_truth"
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "supply_drop",
+      "title": "Supply Drop",
+      "description": "Find a supply drop pod.\n\nSomebody up there is still dropping crates on Atmos. Meta Industries' drones, by the logo. Their tracking implant knows where everyone is to the millimetre; their delivery service apparently does not.",
+      "icon": {
+        "item": "minecraft:barrel"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/supply_drop_pod"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "survivor_shelter",
+      "title": "Survivor Shelter",
+      "description": "Find a survivor shelter.\n\nSomeone else ran this protocol before you. They got further than the signal fire. Read what they left.",
+      "icon": {
+        "item": "minecraft:red_bed"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/survivor_shelter"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "the_rest_of_the_ship",
+      "title": "The Rest of the Ship",
+      "description": "Optional, and far. Find the crashed main ship.\n\nYour capsule was the small part. The big part is out there somewhere, on an island nobody has charted, being very quiet.",
+      "icon": {
+        "item": "mekanism:industrial_alarm"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crashed_main_ship"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 500
+        }
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "a_village",
+      "title": "Villages Below the Clouds",
+      "description": "Find a village.\n\nThe villagers were here long before the crash. They have fields, {item:minecraft:bell} bells, and grudges older than your Academy.",
+      "icon": {
+        "item": "minecraft:bell"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/village"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "sky_village",
+      "title": "Villages Above",
+      "description": "Find a village built on a cloud: a Sky Village or the Highwind.\n\nCreate-flavored chests, engineers who never fell, and windmills that never stopped.",
+      "icon": {
+        "item": "minecraft:white_wool"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sky_village"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "what_a_deal",
+      "title": "What a Deal",
+      "description": "Trade with a villager.\n\nGeneral Order 1 forbids interference with native cultures. The native culture has a price list. File this under 'interference, inverse'.",
+      "icon": {
+        "item": "minecraft:emerald"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/trade"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "general_order_one",
+      "title": "General Order 1",
+      "description": "Survival Log, addendum. The 'natives' have been here for thousands of years.\n\nAcademy General Order 1: do not interfere with native cultures. The native cultures interfered with you first, and they want emeralds. Somebody brought every one of these people here. Nobody remembers arriving.",
+      "icon": {
+        "glyph": "speech"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "new_ground",
+      "title": "New Ground",
+      "description": "Stand in a biome that should not be next to yours: aspen, kousa, laurel, dunes, rainforest.\n\nFly until the trees change color. Then fly until they change again, which on Atmos is about a minute.",
+      "icon": {
+        "item": "atmospheric:aspen_log"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/new_ground"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "fungal_market",
+      "title": "Fungal Market",
+      "description": "Find a fungal market.\n\nAn Enoki trading post on a sky island, which means somebody brought mushrooms across the void and opened a shop. That is either faith or marketing. With the Enoki it is usually lunch.",
+      "icon": {
+        "item": "minecraft:red_mushroom"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fungal_market"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "relay_tower",
+      "title": "Relay Tower",
+      "description": "Find a relay tower.\n\nA transmitter, on Atmos, built by someone who also wanted to be heard. It is silent. Whoever was on the other end has stopped answering too.",
+      "icon": {
+        "item": "minecraft:lightning_rod"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/relay_tower"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "assembled_not_grown",
+      "title": "Assembled, Not Grown",
+      "description": "Survival Log, addendum. The islands do not fit together. They were put together.\n\nNothing grows ice next to jungle next to mushroom plain. Something arranged all of this (the life, the ruins, the people) the way a farmer arranges a field. Creatures still appear where nothing stood a moment ago.\n\nThe Academy has no form for 'harvested'. You are drafting one.",
+      "icon": {
+        "glyph": "map"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "find_an_eye_of_ender",
+      "title": "Eye of Ender",
+      "description": "Find or craft an {item:minecraft:ender_eye} eye of ender.\n\nThe End is tied to something everyone on Atmos calls the Earth Spirit. The Beryl pray to it. The eye just points. You will want this later.",
+      "icon": {
+        "item": "minecraft:ender_eye"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
     },
     {
       "id": "one_more_island",
       "title": "One More Island",
- "description": "You charted four things and signed the survey - and then the tide pulled back and left a fifth: a scrap of shore that was not on any map you wrote. It has a chest on it. It was not there yesterday.",
+      "description": "You charted four things and signed the survey. Then the tide pulled back and left a fifth: a scrap of shore that was not on any map you wrote. It has a chest on it. It was not there yesterday.",
       "icon": {
         "item": "minecraft:heart_of_the_sea"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
-      "hidden_until": {
-        "type": "chapter_complete",
-        "id": "skylore:pieces_of_atmos"
       },
       "tasks": [
         {
@@ -122,23 +417,298 @@
           "type": "xp",
           "amount": 500
         }
-      ]
+      ],
+      "hidden_until": {
+        "type": "quest_complete",
+        "id": "skylore:pieces_of_atmos/assembled_not_grown"
+      },
+      "pos": {
+        "x": 1,
+        "y": 4
+      }
+    },
+    {
+      "id": "scanner",
+      "title": "Survey Scanner",
+      "description": "Craft a Scannable {item:scannable:scanner} scanner and pulse it once.\n\nHostiles respawn between islands; a scan tells you what is actually here.\n\n**Now craftable:** scanner modules.",
+      "icon": {
+        "item": "scannable:scanner"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanner"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "survey_scanning"
+        },
+        {
+          "type": "item",
+          "item": "scannable:blank_module",
+          "count": 2
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Scanner Modules"
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
+    },
+    {
+      "id": "range_module",
+      "title": "Range Module",
+      "description": "Craft a Range Module to extend scan distance. Islands are small, but the next one is not always in view.",
+      "icon": {
+        "item": "scannable:range_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/range_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      }
+    },
+    {
+      "id": "ore_modules",
+      "title": "Ore Modules",
+      "description": "Craft a Common Ores and a Rare Ores module. Iron, copper, coal, osmium, diamonds: mine without guessing, and stop drilling the underside of your only island.",
+      "icon": {
+        "item": "scannable:rare_ores_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/common_ores_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/rare_ores_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 5
+      }
+    },
+    {
+      "id": "entity_modules",
+      "title": "Entity Modules",
+      "description": "Craft a Hostile and a Friendly Entity Module. One marks monsters through walls; the other marks villagers and animals so you stop missing them.",
+      "icon": {
+        "item": "scannable:hostile_entity_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/hostile_entity_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/friendly_entity_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 6
+      }
+    },
+    {
+      "id": "utility_modules",
+      "title": "Chest and Fluid Modules",
+      "description": "Craft a Chest Module and a Fluid Module. Loot the island before you leave it; find the water and lava the next protocols will ask for.",
+      "icon": {
+        "item": "scannable:chest_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/chest_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fluid_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 120
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 7
+      }
+    },
+    {
+      "id": "spyglass",
+      "title": "Spyglass",
+      "description": "Craft a {item:minecraft:spyglass} spyglass for gaps the scanner cannot reach. Nature's Compass and Explorer's Compass find structures and biomes for you once you craft them.",
+      "icon": {
+        "item": "minecraft:spyglass"
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "minecraft:spyglass",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 8
+      }
     }
   ],
   "links": [
     {
-      "from": "note_the_island_layout",
-      "to": "find_a_field_guide",
+      "from": "survey_orders",
+      "to": "other_pods",
       "gate": "and"
     },
     {
-      "from": "note_the_island_layout",
-      "to": "find_a_village_bell",
+      "from": "other_pods",
+      "to": "supply_drop",
       "gate": "and"
     },
     {
-      "from": "note_the_island_layout",
+      "from": "supply_drop",
+      "to": "survivor_shelter",
+      "gate": "and"
+    },
+    {
+      "from": "survivor_shelter",
+      "to": "the_rest_of_the_ship",
+      "gate": "and"
+    },
+    {
+      "from": "survey_orders",
+      "to": "a_village",
+      "gate": "and"
+    },
+    {
+      "from": "a_village",
+      "to": "sky_village",
+      "gate": "and"
+    },
+    {
+      "from": "sky_village",
+      "to": "what_a_deal",
+      "gate": "and"
+    },
+    {
+      "from": "what_a_deal",
+      "to": "general_order_one",
+      "gate": "and"
+    },
+    {
+      "from": "survey_orders",
+      "to": "new_ground",
+      "gate": "and"
+    },
+    {
+      "from": "new_ground",
+      "to": "fungal_market",
+      "gate": "and"
+    },
+    {
+      "from": "fungal_market",
+      "to": "relay_tower",
+      "gate": "and"
+    },
+    {
+      "from": "new_ground",
+      "to": "assembled_not_grown",
+      "gate": "and"
+    },
+    {
+      "from": "general_order_one",
+      "to": "assembled_not_grown",
+      "gate": "and"
+    },
+    {
+      "from": "assembled_not_grown",
       "to": "find_an_eye_of_ender",
+      "gate": "and"
+    },
+    {
+      "from": "survey_orders",
+      "to": "scanner",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "range_module",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "ore_modules",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "entity_modules",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "utility_modules",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "spyglass",
       "gate": "and"
     }
   ],
@@ -146,6 +716,10 @@
   "unlock": {
     "op": "and",
     "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:crash_landing_protocol/no_reply"
+      },
       {
         "type": "stage",
         "id": "camp_established"

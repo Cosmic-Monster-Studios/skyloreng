@@ -21,7 +21,8 @@ schematics/
 easy_npc/
 # Instance mods folder at repo root only — not overrides/mods/
 /mods/
-options.txt
+# Instance options at repo root only — pack defaults live in overrides/options.txt
+/options.txt
 usercache.json
 usernamecache.json
 command_history.txt
@@ -80,3 +81,4 @@ tools/
 marionette-out/
 marionette/
 marionette-neoforge-*-share/
+dist/

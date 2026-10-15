@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:glow_berries",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  }
+}

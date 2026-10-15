@@ -1,0 +1,8 @@
+{
+  "id": "ars_starter_glyphs",
+  "display_name": "Ars Nouveau: Starter Glyphs",
+  "icon": "minecraft:book",
+  "requires": [
+    "hydroponics_automation"
+  ]
+}

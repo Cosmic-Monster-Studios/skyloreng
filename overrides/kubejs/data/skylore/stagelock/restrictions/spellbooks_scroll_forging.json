@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "spellbooks_scroll_forging",
+  "items": [
+    "irons_spellbooks:scroll_forge"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

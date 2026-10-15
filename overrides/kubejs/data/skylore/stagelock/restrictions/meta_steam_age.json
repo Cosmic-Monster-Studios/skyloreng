@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": "meta_steam_age",
+  "items": [
+    "modern_industrialization:bronze_boiler",
+    "modern_industrialization:bronze_macerator",
+    "modern_industrialization:bronze_compressor",
+    "modern_industrialization:bronze_cutting_machine",
+    "modern_industrialization:bronze_furnace",
+    "modern_industrialization:bronze_mixer",
+    "modern_industrialization:bronze_water_pump"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

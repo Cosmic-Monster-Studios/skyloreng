@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "extended_industrialization:nano_quantum_saber",
+              "modern_industrialization:quantum_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

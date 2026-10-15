@@ -1,0 +1,8 @@
+{
+  "id": "aircraft_frames",
+  "display_name": "Aircraft: Flying Frames",
+  "icon": "minecraft:book",
+  "requires": [
+    "aircraft_hulls"
+  ]
+}

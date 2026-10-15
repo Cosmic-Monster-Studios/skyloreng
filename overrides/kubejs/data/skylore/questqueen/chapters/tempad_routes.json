@@ -1,84 +1,134 @@
 {
   "id": "skylore:tempad_routes",
-  "title": "Tempad Routes",
-  "order": 307,
+  "title": "Anthon's Routes",
+  "order": 306,
   "icon": {
     "item": "tempad:tempad"
   },
   "theme": "copper_circuit",
-  "grid_width": 7,
-  "grid_height": 2,
+  "grid_width": 6,
+  "grid_height": 4,
   "tiles": [
     {
-      "id": "start_tempad_routes",
-      "title": "Start Tempad Routes",
- "description": "Craft toward a Tempad so you can save teleport routes. It will not open a door into Ignis - that still needs a rocket.",
+      "id": "anthon_s_routes",
+      "title": "Anthon's Routes",
+      "description": "Anthon's real gadgets were never the jars. They were the doors.\n\n\"With all due respect, I am against dumb.\" He means walking. Place a {item:waystones:waystone} waystone on every island you actually use.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "waystones:waystone"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/waystone"
         }
       ],
       "rewards": [
         {
+          "type": "item",
+          "item": "waystones:warp_stone",
+          "count": 1
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_anthon_catalogue\"] 1"
+        },
+        {
           "type": "xp",
-          "amount": 100
+          "amount": 250
         }
-      ]
+      ],
+      "scrolls": [
+        "skylore:the_gateway_quantum_waystone_anchoring"
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
     },
     {
-      "id": "craft_a_tempad",
-      "title": "Craft a Tempad",
-      "description": "Craft a Tempad. It teleports you; AE2 wireless is for inventory.",
+      "id": "recall_scrolls",
+      "title": "Recall Scrolls",
+      "description": "A Recall Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
+      "icon": {
+        "item": "waystones:warp_scroll"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/warp_scroll_4"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_emergency_recall_scrolls"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "warp_plates",
+      "title": "Warp Plates",
+      "description": "{item:waystones:warp_plate} Warp Plates link two fixed points. Not a network, not a map: a door with a door on the other end.\n\nAttune the shard before you place the plate, or you have built a very expensive tile.",
+      "icon": {
+        "item": "waystones:warp_plate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/warp_plate_2"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/attuned_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "waystones:attuned_shard",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "scrolls": [
+        "skylore:the_gateway_point_to_point_warp_plates"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "tempad",
+      "title": "Tempad",
+      "description": "Craft a {item:tempad:tempad} Tempad. It teleports you; it does not move cargo, and it will not open a door into Ignis.\n\n**Now craftable:** location cards.",
       "icon": {
         "item": "tempad:tempad"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "tempad:tempad",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ]
-    },
-    {
-      "id": "gate_tempad",
- "title": "GATE - Tempad",
-      "description": "Now craftable: location cards and saved routes\n\nLocation cards and saved routes unlock next. Tempad jumps you; it does not replace island bridges for cargo.",
-      "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "tempad:location_card",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/tempad"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "tempad_basic"
+          "stage": "tempad_routes"
         },
         {
           "type": "xp",
@@ -86,26 +136,25 @@
         },
         {
           "type": "toast",
- "message": "GATE - Tempad"
+          "message": "CLEARANCE: Tempad Routes"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
-      "id": "craft_a_location_card",
-      "title": "Craft a Location Card",
- "description": "Craft a Location Card and right-click a block you trust. Name it for the room - slag pit, brass floor, camp.",
+      "id": "location_card",
+      "title": "Location Card",
+      "description": "Craft a {item:tempad:location_card} Location Card and right-click a block you trust. Name it for the room: slag pit, brass floor, camp.",
       "icon": {
         "item": "tempad:location_card"
       },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "tempad:location_card",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/location_card"
         }
       ],
       "rewards": [
@@ -113,80 +162,70 @@
           "type": "item",
           "item": "tempad:location_card",
           "count": 4
-        }
-      ]
-    },
-    {
-      "id": "save_two_tempad_routes",
-      "title": "Save Two Tempad Routes",
-      "description": "Save two routes, such as factory to camp and camp to balloon pad, then test both. If you land in a wall, pick a clearer block.",
-      "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
+        },
         {
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     },
     {
-      "id": "confirm_ignis_needs_a_rocket",
-      "title": "Confirm Ignis Needs a Rocket",
-      "description": "Tempad can hop other dimensions. Ignis is the Nether and still needs an Ad Astra rocket.",
+      "id": "two_routes",
+      "title": "Two Routes",
+      "description": "Save two routes, such as factory to camp and camp to balloon pad, then test both. If you land in a wall, pick a clearer block.",
       "icon": {
-        "glyph": "book"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
+        "item": "tempad:location_card"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/location_card_2"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
           "type": "xp",
-          "amount": 200
+          "amount": 300
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
-      "from": "start_tempad_routes",
-      "to": "craft_a_tempad",
+      "from": "anthon_s_routes",
+      "to": "recall_scrolls",
       "gate": "and"
     },
     {
-      "from": "craft_a_tempad",
-      "to": "gate_tempad",
+      "from": "anthon_s_routes",
+      "to": "warp_plates",
       "gate": "and"
     },
     {
-      "from": "gate_tempad",
-      "to": "craft_a_location_card",
+      "from": "anthon_s_routes",
+      "to": "tempad",
       "gate": "and"
     },
     {
-      "from": "craft_a_location_card",
-      "to": "save_two_tempad_routes",
+      "from": "tempad",
+      "to": "location_card",
       "gate": "and"
     },
     {
-      "from": "save_two_tempad_routes",
-      "to": "confirm_ignis_needs_a_rocket",
+      "from": "location_card",
+      "to": "two_routes",
       "gate": "and"
     }
   ],
@@ -196,7 +235,11 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "ae2_cpu"
+        "id": "met_anthon"
+      },
+      {
+        "type": "stage",
+        "id": "church_of_ender"
       }
     ]
   }

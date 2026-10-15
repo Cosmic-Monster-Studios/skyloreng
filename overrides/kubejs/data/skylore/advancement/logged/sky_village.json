@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "there": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "create_sky_village:skyvillage",
+                  "create_sky_village:highwind_village",
+                  "skyvillages:skyvillage"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "ars_starter_glyphs",
+  "items": [
+    "ars_nouveau:glyph_harm",
+    "ars_nouveau:glyph_ignite",
+    "ars_nouveau:glyph_light",
+    "ars_nouveau:glyph_bounce",
+    "ars_nouveau:glyph_amplify"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

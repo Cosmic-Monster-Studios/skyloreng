@@ -1,0 +1,8 @@
+{
+  "id": "rocket_launch",
+  "display_name": "Rocketry: Tier 1 Launch",
+  "icon": "minecraft:book",
+  "requires": [
+    "rocket_parts"
+  ]
+}

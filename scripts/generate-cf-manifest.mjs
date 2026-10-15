@@ -124,6 +124,10 @@ function shouldSkipAddon(addon, disabled) {
   if (!fn) return true;
   // Only jars belong in manifest.files — shaders/zips live under overrides/.
   if (!fn.endsWith('.jar')) return true;
+  // Stray Minecraft 26.x files (e.g. YUNG's 26.1.2 duplicates) make the launcher ask for MC 26.
+  const gv = addon.installedFile?.gameVersions || [];
+  if (gv.some((v) => /^26(\.|$)/.test(String(v))) && !gv.includes('1.21.1')) return true;
+  if (/[-_]26\.\d/.test(fn)) return true;
   if (disabled.has(fn)) return true;
   if (SKIP_FILENAME_SUBSTR.some((s) => fn.includes(s))) return true;
   const pid = addon.addonID || addon.projectID;
@@ -186,6 +190,7 @@ async function main() {
     minecraft: {
       version: gameVersion,
       modLoaders: [{ id: loaderId, primary: true }],
+      recommendedRam: 6144,
     },
     manifestType: 'minecraftModpack',
     manifestVersion: 1,

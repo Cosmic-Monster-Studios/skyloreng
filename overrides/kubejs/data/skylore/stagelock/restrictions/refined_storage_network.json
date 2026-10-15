@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": "refined_storage_network",
+  "items": [
+    "refinedstorage:importer",
+    "refinedstorage:exporter",
+    "refinedstorage:interface",
+    "refinedstorage:autocrafter",
+    "refinedstorage:pattern_grid",
+    "refinedstorage:wireless_transmitter",
+    "refinedstorage:external_storage"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

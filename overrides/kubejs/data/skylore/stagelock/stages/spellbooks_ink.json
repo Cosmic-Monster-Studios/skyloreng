@@ -1,0 +1,8 @@
+{
+  "id": "spellbooks_ink",
+  "display_name": "Spellbooks: Ink Brewing",
+  "icon": "minecraft:book",
+  "requires": [
+    "met_john"
+  ]
+}

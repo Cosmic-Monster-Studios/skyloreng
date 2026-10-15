@@ -1,0 +1,21 @@
+{
+  "type": "stagelock:item",
+  "requires": "survey_scanning",
+  "items": [
+    "scannable:entity_module",
+    "scannable:range_module",
+    "scannable:block_module",
+    "scannable:chest_module",
+    "scannable:common_ores_module",
+    "scannable:rare_ores_module",
+    "scannable:fluid_module",
+    "scannable:friendly_entity_module"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

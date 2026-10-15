@@ -1,0 +1,8 @@
+{
+  "id": "end_gateway",
+  "display_name": "The Gateway: End Access",
+  "icon": "minecraft:book",
+  "requires": [
+    "automaton_network"
+  ]
+}

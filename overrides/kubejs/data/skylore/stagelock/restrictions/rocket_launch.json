@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "rocket_launch",
+  "items": [
+    "ad_astra:tier_1_rocket",
+    "ad_astra:launch_pad",
+    "ad_astra:fuel_refinery",
+    "ad_astra:oxygen_distributor"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "stagelock:item",
+  "requires": "galley_crops_and_feasts",
+  "items": [
+    "croptopia:tomato",
+    "croptopia:lettuce",
+    "croptopia:corn",
+    "croptopia:cheeseburger",
+    "croptopia:beef_wellington",
+    "croptopia:pizza",
+    "farmersdelight:roast_chicken_block",
+    "farmersdelight:honey_glazed_ham_block",
+    "farmersdelight:shepherds_pie_block"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

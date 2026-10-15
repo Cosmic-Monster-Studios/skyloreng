@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_steel_machines",
+  "display_name": "Mekanism: Steel Machines",
+  "icon": "minecraft:book",
+  "requires": [
+    "met_noven"
+  ]
+}

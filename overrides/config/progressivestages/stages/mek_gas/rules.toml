@@ -1,8 +1,0 @@
-[items]
-locked = [
-	"mekanism:electrolytic_separator",
-	"mekanism:chemical_oxidizer",
-	"mekanism:pressurized_reaction_chamber",
-	"mekanism:basic_chemical_tank"
-]
-always_unlocked = []

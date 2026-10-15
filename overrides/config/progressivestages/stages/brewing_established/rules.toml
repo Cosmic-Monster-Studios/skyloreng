@@ -1,7 +1,0 @@
-[items]
-locked = [
-	"brewinandchewin:keg",
-	"brewinandchewin:heating_cask",
-	"brewinandchewin:ice_crate"
-]
-always_unlocked = []

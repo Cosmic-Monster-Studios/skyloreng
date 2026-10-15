@@ -1,8 +1,0 @@
-[items]
-locked = [
-	"ad_astra:tier_1_rocket",
-	"ad_astra:launch_pad",
-	"ad_astra:fuel_refinery",
-	"ad_astra:oxygen_distributor"
-]
-always_unlocked = []

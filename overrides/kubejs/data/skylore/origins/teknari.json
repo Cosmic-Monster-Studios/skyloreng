@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "powers": [
     "skylore:teknari_cyber_chassis",
     "skylore:teknari_overclocked",
@@ -8,5 +9,5 @@
   "order": 3,
   "impact": 2,
   "name": "Teknari",
-  "description": "Chrome-and-picket-fence cyborgs who fell in love with 1950s Earth broadcasts and never recovered. You did not become a machine to be stronger. You did it to live longer beside the things you own. You learn fast. You bruise easy. Profit is a love language."
+  "description": "Chrome-and-picket-fence cyborgs who fell in love with 1950s Earth broadcasts and never recovered. The first transmissions your people caught were nationwide television, with German engineering programs close behind, and you built a whole civilization on the lesson: engineering is virtue and profit is love. Cyan is your color because the corporation said so.\n\nYou did not become machines to be stronger. You did it to live longer beside the things you own, to keep the lawn pristine and the stock price rising for as long as one body can be made to last. Your founder, Noven the Third, ran the company at ten and had finished his ambitions by twenty. His modular armor, built so he would never have to stop for dinner, became the first graft. In time you took the company's name for your species.\n\nYour world, Main Asset, is a tropical belt you terraformed into a single equator, and the ecosystem collapsed on schedule. You tried to diversify the portfolio by launching horses and chickens at it. The Fortis and the Enoki helped clean that up. You still bruise easy, you still learn fast, and your machines occasionally fail QA to hit a deadline.\n\nAbilities:\nChrome Longevity - Grafts buy extra hearts, not extra punch.\nEngineering Mind - You gain XP much faster.\nDesk Body - Soft motors left; your melee hits for less.\n\nStats:\n+3 hearts, +40% XP gain\n-20% attack damage"
 }

@@ -1,0 +1,8 @@
+{
+  "id": "aircraft_hulls",
+  "display_name": "Aircraft: Hulls",
+  "icon": "minecraft:book",
+  "requires": [
+    "aircraft_parts"
+  ]
+}

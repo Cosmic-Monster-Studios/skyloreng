@@ -1,40 +1,25 @@
 {
   "id": "skylore:angling",
   "title": "Cast a Line",
-  "order": 13,
+  "order": 5,
   "icon": {
     "item": "minecraft:fishing_rod"
   },
   "theme": "paper_scroll",
   "grid_width": 6,
-  "grid_height": 2,
-  "parent": "skylore:act_i",
-  "unlock": {
-    "op": "and",
-    "conditions": [
-      {
-        "type": "stage",
-        "id": "water_secured"
-      }
-    ]
-  },
+  "grid_height": 4,
   "tiles": [
     {
       "id": "craft_a_fishing_rod",
-      "title": "Craft a Fishing Rod",
+      "title": "Fishing Rod",
       "description": "Fish are the one food the clouds never take back. Craft a rod.",
       "icon": {
         "item": "minecraft:fishing_rod"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:fishing_rod",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/fishing_rod"
         }
       ],
       "rewards": [
@@ -46,24 +31,51 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "fishy_business",
+      "title": "Fishy Business",
+      "description": "Catch a fish. Any fish. The clouds give some things back.",
+      "icon": {
+        "item": "minecraft:cod"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:husbandry/fishy_business"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
       "id": "mining_water",
       "title": "Mining Water",
-      "description": "Some pools glitter with ore. Fill a bucket of mining water and fish it.",
+      "description": "Some pools glitter with ore. Fill a bucket of mining water, pour it somewhere sensible, and fish it.",
       "icon": {
         "item": "fisharecool:mining_water_bucket"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "fisharecool:mining_water_bucket",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/mining_water_bucket"
         }
       ],
       "rewards": [
@@ -75,24 +87,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "catch_an_iron_fish",
-      "title": "Catch an Iron Fish",
-      "description": "It is a fish. It is also iron.",
-      "icon": {
-        "item": "fisharecool:iron_fish"
-      },
+      ],
       "pos": {
         "x": 3,
         "y": 1
+      }
+    },
+    {
+      "id": "catch_an_iron_fish",
+      "title": "Iron Fish",
+      "description": "It is a fish. It is also iron. Smelt it if you want the ingot, cook it if you want dinner. The protocol accepts both.",
+      "icon": {
+        "item": "fisharecool:iron_fish"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "fisharecool:iron_fish",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/iron_fish"
         }
       ],
       "rewards": [
@@ -104,53 +115,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "cook_an_iron_fish",
-      "title": "Cook an Iron Fish",
-      "description": "Smelt it and eat it.",
-      "icon": {
-        "item": "fisharecool:cooked_iron_fish"
-      },
+      ],
       "pos": {
         "x": 4,
         "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "fisharecool:cooked_iron_fish",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      }
     },
     {
       "id": "catch_a_gold_fish",
-      "title": "Catch a Gold Fish",
+      "title": "Gold Fish",
       "description": "Gold, with fins.",
       "icon": {
         "item": "fisharecool:gold_fish"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "fisharecool:gold_fish",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/gold_fish"
         }
       ],
       "rewards": [
@@ -162,24 +143,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
     },
     {
       "id": "catch_a_crab",
-      "title": "Catch a Crab",
-      "description": "Crab traps and shallow water.",
+      "title": "Crab",
+      "description": "{item:crabbersdelight:crab} Crab traps and shallow water. A crab is a fish that chose violence.",
       "icon": {
         "item": "crabbersdelight:crab"
       },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "crabbersdelight:crab",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/crab"
         }
       ],
       "rewards": [
@@ -191,24 +171,27 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "catch_shrimp",
-      "title": "Catch Shrimp",
-      "description": "Small, quick, delicious.",
-      "icon": {
-        "item": "crabbersdelight:shrimp"
-      },
+      ],
       "pos": {
         "x": 2,
         "y": 2
+      }
+    },
+    {
+      "id": "shellfish",
+      "title": "Shrimp and Clams",
+      "description": "Small, quick, delicious, and they keep turning up in the trap.",
+      "icon": {
+        "item": "crabbersdelight:shrimp"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "crabbersdelight:shrimp",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/shrimp"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/clam"
         }
       ],
       "rewards": [
@@ -220,36 +203,11 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "collect_a_clam",
-      "title": "Collect a Clam",
-      "description": "Shell first, dinner later.",
-      "icon": {
-        "item": "crabbersdelight:clam"
-      },
+      ],
       "pos": {
         "x": 3,
         "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "crabbersdelight:clam",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      }
     },
     {
       "id": "cook_crab_cakes",
@@ -258,56 +216,26 @@
       "icon": {
         "item": "crabbersdelight:crab_cakes"
       },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crab_cakes"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
       "pos": {
         "x": 4,
         "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "crabbersdelight:crab_cakes",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "cook_clam_chowder",
-      "title": "Clam Chowder",
-      "description": "Hot, thick, and water-dependent. Your condenser earns its keep.",
-      "icon": {
-        "item": "crabbersdelight:clam_chowder"
-      },
-      "pos": {
-        "x": 5,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "crabbersdelight:clam_chowder",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      }
     },
     {
       "id": "cook_seafood_gumbo",
@@ -316,15 +244,10 @@
       "icon": {
         "item": "crabbersdelight:seafood_gumbo"
       },
-      "pos": {
-        "x": 6,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "crabbersdelight:seafood_gumbo",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/seafood_gumbo"
         }
       ],
       "rewards": [
@@ -336,12 +259,21 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
     }
   ],
   "links": [
     {
       "from": "craft_a_fishing_rod",
+      "to": "fishy_business",
+      "gate": "and"
+    },
+    {
+      "from": "fishy_business",
       "to": "mining_water",
       "gate": "and"
     },
@@ -352,11 +284,6 @@
     },
     {
       "from": "catch_an_iron_fish",
-      "to": "cook_an_iron_fish",
-      "gate": "and"
-    },
-    {
-      "from": "cook_an_iron_fish",
       "to": "catch_a_gold_fish",
       "gate": "and"
     },
@@ -367,28 +294,28 @@
     },
     {
       "from": "catch_a_crab",
-      "to": "catch_shrimp",
+      "to": "shellfish",
       "gate": "and"
     },
     {
-      "from": "catch_shrimp",
-      "to": "collect_a_clam",
-      "gate": "and"
-    },
-    {
-      "from": "collect_a_clam",
+      "from": "shellfish",
       "to": "cook_crab_cakes",
       "gate": "and"
     },
     {
       "from": "cook_crab_cakes",
-      "to": "cook_clam_chowder",
-      "gate": "and"
-    },
-    {
-      "from": "cook_clam_chowder",
       "to": "cook_seafood_gumbo",
       "gate": "and"
     }
-  ]
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "water_secured"
+      }
+    ]
+  }
 }

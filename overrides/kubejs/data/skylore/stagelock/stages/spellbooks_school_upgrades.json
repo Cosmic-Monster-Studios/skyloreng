@@ -1,0 +1,8 @@
+{
+  "id": "spellbooks_school_upgrades",
+  "display_name": "Spellbooks: School Upgrades",
+  "icon": "minecraft:book",
+  "requires": [
+    "spellbooks_scroll_forging"
+  ]
+}

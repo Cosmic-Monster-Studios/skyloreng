@@ -1,0 +1,8 @@
+{
+  "id": "cyberware_implants",
+  "display_name": "Cyberware: Implants",
+  "icon": "minecraft:book",
+  "requires": [
+    "teknari_engineering"
+  ]
+}

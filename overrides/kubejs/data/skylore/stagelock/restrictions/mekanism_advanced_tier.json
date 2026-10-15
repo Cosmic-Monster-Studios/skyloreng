@@ -1,0 +1,34 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_advanced_tier",
+  "items": [
+    "mekanism:combiner",
+    "mekanism:chemical_injection_chamber",
+    "mekanism:purification_chamber",
+    "mekanism:precision_sawmill",
+    "mekanism:chemical_infuser",
+    "mekanism:chemical_washer",
+    "mekanism:chemical_crystallizer",
+    "mekanism:chemical_dissolution_chamber",
+    "mekanism:advanced_bin",
+    "mekanism:advanced_energy_cube",
+    "mekanism:advanced_induction_cell",
+    "mekanism:advanced_induction_provider",
+    "mekanism:advanced_smelting_factory",
+    "mekanism:advanced_enriching_factory",
+    "mekanism:advanced_crushing_factory",
+    "mekanism:advanced_compressing_factory",
+    "mekanism:advanced_combining_factory",
+    "mekanism:advanced_purifying_factory",
+    "mekanism:advanced_injecting_factory",
+    "mekanism:advanced_infusing_factory",
+    "mekanism:advanced_sawing_factory"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

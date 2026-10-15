@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "ae2_import_export",
+  "items": [
+    "ae2:import_bus",
+    "ae2:export_bus",
+    "ae2:storage_bus",
+    "ae2:interface",
+    "ae2:pattern_provider"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

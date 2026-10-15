@@ -1,0 +1,16 @@
+{
+  "type": "stagelock:item",
+  "requires": "spellbooks_ink",
+  "items": [
+    "irons_spellbooks:alchemist_cauldron",
+    "irons_spellbooks:uncommon_ink",
+    "irons_spellbooks:rare_ink"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

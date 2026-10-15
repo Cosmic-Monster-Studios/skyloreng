@@ -1,9 +1,0 @@
-[items]
-locked = [
-	"create:millstone",
-	"create:mechanical_press",
-	"create:mechanical_mixer",
-	"create:mechanical_saw",
-	"create:mechanical_drill"
-]
-always_unlocked = []

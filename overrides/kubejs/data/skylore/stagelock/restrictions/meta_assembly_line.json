@@ -1,0 +1,16 @@
+{
+  "type": "stagelock:item",
+  "requires": "meta_assembly_line",
+  "items": [
+    "modern_industrialization:assembler",
+    "modern_industrialization:electric_packer",
+    "modern_industrialization:electric_unpacker"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

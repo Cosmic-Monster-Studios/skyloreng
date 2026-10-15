@@ -1,0 +1,9 @@
+{
+  "id": "refined_storage_network",
+  "display_name": "Refined Storage: Network",
+  "icon": "refinedstorage:grid",
+  "requires": [
+    "church_of_ender",
+    "teknari_engineering"
+  ]
+}

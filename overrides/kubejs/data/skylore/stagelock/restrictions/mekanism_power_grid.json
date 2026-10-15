@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_power_grid",
+  "items": [
+    "mekanismgenerators:wind_generator",
+    "mekanismgenerators:advanced_solar_generator",
+    "mekanism:basic_energy_cube",
+    "mekanism:chargepad"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

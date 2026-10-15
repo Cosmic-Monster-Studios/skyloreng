@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_ultimate_tier",
+  "display_name": "Mekanism: Ultimate Tier",
+  "icon": "mekanism:ultimate_control_circuit",
+  "requires": [
+    "mekanism_elite_tier"
+  ]
+}

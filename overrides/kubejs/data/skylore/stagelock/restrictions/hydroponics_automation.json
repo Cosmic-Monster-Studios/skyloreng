@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "hydroponics_automation",
+  "items": [
+    "botanypots:terracotta_hopper_botany_pot"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

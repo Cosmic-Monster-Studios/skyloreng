@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "powers": [
     "skylore:fortis_genetic_superiority",
     "skylore:fortis_four_pillars",
@@ -8,5 +9,5 @@
   "order": 1,
   "impact": 2,
   "name": "Fortis",
-  "description": "Gene-forged heirs of Earth. The Four Pillars — Fire, Earth, Water, Wind — still live in your marrow. You work harder, heal faster, and outlast almost anyone. The catch: centuries of tinkering stole your fine motor grace. You are a hammer in a world that sometimes needs a needle."
+  "description": "Gene-forged heirs of Earth. Once you were a branch of humanity that took up gene-craft when the machines were freed and the old world ran out of ideas. The rest of humanity called it vanity and cast you out. You took the name Fortis, strength through adversity, and survived a near genocide, plague, famine and exile without raising a fist you did not have to. Your answer to every exile was a door: anyone cast out by anyone was welcome at your table. That acceptance is what fortified you, and in time it made you the dominant people of Earth.\n\nYou carry the Four Pillars like a spine. Fire: follow what you love. Earth: there is no best way to live, only yours. Water: go and find out. Wind: be there when someone needs you. You carried those words to the stars, and the idea of 'Earth' as a thing a world could become was your propaganda, and your gift.\n\nThe price is in the hands. Two meters of muscle and a century of tinkering stole your fine motor grace. You are a hammer in a world that sometimes needs a needle, and you have made peace with that. Mostly.\n\nAbilities:\nGene-Bulk - Extra hearts, harder hits and fast mining from gene-craft.\nFour Pillars - Knockback resistance from the old Earth creed, but a heavy, slow stride.\nClumsy Hands - Slower swings; fine work hates you.\n\nStats:\n+4 hearts, +2 attack damage, +30% mining speed, +0.25 knockback resistance\n-8% move speed, -18% attack speed"
 }

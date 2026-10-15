@@ -1,0 +1,9 @@
+{
+  "id": "skydock_cruiser",
+  "display_name": "Skydock: Cruisers",
+  "description": "Diamond money and a turbine. Now it is a ship, not a raft.",
+  "icon": "skydock:cruiser_dock_controller",
+  "requires": [
+    "skydock_brig"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "spectrum_ink_and_paint",
+  "items": [
+    "spectrum:ink_flask",
+    "spectrum:ink_assortment",
+    "spectrum:paintbrush",
+    "spectrum:color_picker",
+    "spectrum:artists_palette"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

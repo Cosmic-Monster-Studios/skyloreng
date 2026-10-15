@@ -1,0 +1,8 @@
+{
+  "id": "atmos_truth",
+  "display_name": "The Truth of Atmos",
+  "icon": "minecraft:book",
+  "requires": [
+    "cosmic_crossroads"
+  ]
+}

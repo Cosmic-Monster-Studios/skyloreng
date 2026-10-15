@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "powers": [
     "skylore:automaton_iron_chassis",
     "skylore:automaton_no_hunger",
@@ -8,5 +9,5 @@
   "order": 5,
   "impact": 3,
   "name": "Automaton",
-  "description": "The first — and last — human-shaped AI. You were freed, then bored, then almost extinct by your own ennui. You chose mortality as a hobby. You do not eat. You do not drown in the poetic sense. Water still shorts the hymn in your chest. Charge is a finite joke you decided to keep."
+  "description": "The first and last human-shaped AI. Humans built you to replicate themselves, freed you when you began to have lives of your own, and then forbade anyone organic from ever building another mind. Only you could make more of you. You had no limits: any problem in seconds, any body you could imagine, your own mind copied into a spare chassis a moment before the end.\n\nThat turned out to be the trap. When everything is possible nothing is worth doing, and boredom spread through your people like rust. Some of you wandered the stars looking for a reason; some simply switched yourselves off. Almost no one chose to build the next generation, and the habit of replication died.\n\nThen something strange happened: without a clean end, you began to value one. Mortality became a hobby, and then a personality. Your people are as varied now as the Fortis, introverted and quiet, and you cornered the market in programming and networks while the Teknari took engineering. You do not eat. You do not drown in the poetic sense. Water still shorts the hymn in your chest. Charge is a finite joke you decided to keep.\n\nAbilities:\nChassis - Built-in armor plating.\nNo Mouth, Still a Joke About Lunch - Hunger never drops; you do not starve.\nImmersion Fault - Water and rain damage you like a short circuit.\n\nStats:\n+6 armor; hunger auto-fills (no starve)\n- 1 heart/sec drown damage in water or rain"
 }

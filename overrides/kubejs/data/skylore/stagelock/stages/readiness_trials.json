@@ -1,0 +1,9 @@
+{
+  "id": "readiness_trials",
+  "display_name": "Readiness Trials: Wither",
+  "description": "Defeated the guardians of the sealed beyond.",
+  "icon": "minecraft:netherite_ingot",
+  "requires": [
+    "automaton_network"
+  ]
+}

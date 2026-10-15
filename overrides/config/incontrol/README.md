@@ -30,7 +30,7 @@ it, which is the sky-island failure mode.
 ## `phases.json` / `spawner.json`
 
 Both empty (`[]`). Phases would gate rules on game stages — worth revisiting now that
-ProgressiveStages owns progression, but nothing depends on them today.
+StageLock owns progression, but nothing depends on them today.
 
 ## Verifying
 

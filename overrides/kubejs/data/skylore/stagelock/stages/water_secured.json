@@ -1,0 +1,8 @@
+{
+  "id": "water_secured",
+  "display_name": "Water Secured",
+  "icon": "watercondenser:watercondenser",
+  "requires": [
+    "crash_survivor"
+  ]
+}

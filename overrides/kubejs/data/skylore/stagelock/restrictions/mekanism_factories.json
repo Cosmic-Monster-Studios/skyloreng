@@ -1,0 +1,23 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_factories",
+  "items": [
+    "mekanism:basic_smelting_factory",
+    "mekanism:basic_enriching_factory",
+    "mekanism:basic_crushing_factory",
+    "mekanism:basic_compressing_factory",
+    "mekanism:digital_miner",
+    "mekanism:basic_combining_factory",
+    "mekanism:basic_purifying_factory",
+    "mekanism:basic_injecting_factory",
+    "mekanism:basic_infusing_factory",
+    "mekanism:basic_sawing_factory"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

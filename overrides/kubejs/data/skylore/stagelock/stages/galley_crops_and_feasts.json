@@ -1,0 +1,9 @@
+{
+  "id": "galley_crops_and_feasts",
+  "display_name": "Galley: Crops & Feasts",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established",
+    "water_secured"
+  ]
+}

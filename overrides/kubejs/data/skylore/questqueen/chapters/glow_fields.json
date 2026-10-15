@@ -1,0 +1,221 @@
+{
+  "id": "skylore:glow_fields",
+  "title": "The Glow Fields",
+  "order": 207,
+  "icon": {
+    "item": "minecraft:glow_berries"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 6,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "infinite_light",
+      "title": "Infinite Light, Infinite Leash",
+      "description": "Find the Calyx notes, a field book that turns up in the deep loot of Atmos.\n\nThe Laevis are Teknari who refused the implants and left home before Noven was born. They found Atmos instead, and the glow berry with it. Strength in sunlight, light under the skin, and something they stopped naming.",
+      "icon": {
+        "item": "minecraft:glow_berries"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/calyx_notes"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_calyx_taxonomy\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "ledger_of_the_crop",
+      "title": "The Ledger of the Crop",
+      "description": "Read the Ledger of the Crop.\n\nThe Laevis know. Atmos is a farm, the islands are its fields, and something called the Calyx (Immortuos Calyx, the Parasite) has been tending it for longer than stars have had names. They know, and they chose the berries anyway.\n\nThe Calyx does not improve cognition. It edits the story you tell yourself.",
+      "icon": {
+        "item": "minecraft:writable_book"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_ledger_of_the_crop_ii\"] 1"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "the_accident_named",
+      "title": "The Accident, Named",
+      "description": "Survival Log, addendum. Write the rule down so you can say it out loud:\n\nInfection is an accident: the wound, the scratch, the spore you walked through. It is not a path, and nobody is chosen by it. The cure is cheap and common. Carry anti-parasitics before you need them, and calyxanide when you can make it.\n\nCraft an anti-parasitic to prove you have learned it.",
+      "icon": {
+        "item": "immortuoscalyx:anti_parasitic"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/anti_parasitic"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "immortuoscalyx:anti_parasitic",
+          "count": 2
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "the_cure_ladder",
+      "title": "The Cure Ladder",
+      "description": "Make {item:immortuoscalyx:calyxanide} calyxanide, the clean cure, the one that leaves no debt behind.\n\nDoctors make it better. Anyone can make it work. Nobody on Atmos is ever without a cure, whatever path they walk.",
+      "icon": {
+        "item": "immortuoscalyx:calyxanide"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/calyxanide"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "glow_harvest",
+      "title": "Glow Harvest",
+      "description": "Grow and stockpile sixty-four {item:minecraft:glow_berries} glow berries.\n\nThe Laevis eat nothing else. The berries burn with a light that never runs out, and somebody is already doing the math on that.",
+      "icon": {
+        "item": "minecraft:glow_berries"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/glow_berries_64"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "berry_futures",
+      "title": "Berry Futures",
+      "description": "Survival Log, addendum. A light source that never runs out is an energy source that never runs out.\n\nEvery engineer in the galaxy would kill for that. The thought arrived in your head fully formed and rather pleased with itself. File it, and notice who filed it.",
+      "icon": {
+        "glyph": "flask"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 250
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "infinite_light",
+      "to": "ledger_of_the_crop",
+      "gate": "and"
+    },
+    {
+      "from": "ledger_of_the_crop",
+      "to": "the_accident_named",
+      "gate": "and"
+    },
+    {
+      "from": "the_accident_named",
+      "to": "the_cure_ladder",
+      "gate": "and"
+    },
+    {
+      "from": "infinite_light",
+      "to": "glow_harvest",
+      "gate": "and"
+    },
+    {
+      "from": "glow_harvest",
+      "to": "berry_futures",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "or",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "met_john"
+      },
+      {
+        "type": "stage",
+        "id": "met_viridis"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "create_rotational_power",
+  "items": [
+    "create:encased_fan"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

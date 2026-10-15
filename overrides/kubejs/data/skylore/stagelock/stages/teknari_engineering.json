@@ -1,0 +1,8 @@
+{
+  "id": "teknari_engineering",
+  "display_name": "Teknari Engineering",
+  "icon": "minecraft:book",
+  "requires": [
+    "create_automated_assembly"
+  ]
+}

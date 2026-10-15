@@ -1,9 +1,0 @@
-[items]
-locked = [
-	"mekanism:basic_smelting_factory",
-	"mekanism:basic_enriching_factory",
-	"mekanism:basic_crushing_factory",
-	"mekanism:basic_compressing_factory",
-	"mekanism:digital_miner"
-]
-always_unlocked = []

@@ -1,0 +1,15 @@
+{
+  "type": "stagelock:item",
+  "requires": "skydock_dreadnought",
+  "items": [
+    "skydock:dreadnought_dock_controller",
+    "skydock:engine_aether"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

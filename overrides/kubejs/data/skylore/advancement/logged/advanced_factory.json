@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mekanism:advanced_smelting_factory",
+              "mekanism:advanced_enriching_factory",
+              "mekanism:advanced_crushing_factory",
+              "mekanism:advanced_compressing_factory",
+              "mekanism:advanced_combining_factory",
+              "mekanism:advanced_purifying_factory",
+              "mekanism:advanced_injecting_factory",
+              "mekanism:advanced_infusing_factory",
+              "mekanism:advanced_sawing_factory"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

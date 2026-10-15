@@ -1,0 +1,8 @@
+{
+  "id": "ae2_import_export",
+  "display_name": "AE2: Import & Export",
+  "icon": "minecraft:book",
+  "requires": [
+    "ae2_storage"
+  ]
+}

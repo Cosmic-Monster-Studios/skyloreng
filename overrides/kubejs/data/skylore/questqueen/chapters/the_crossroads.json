@@ -6,75 +6,15 @@
     "item": "minecraft:glow_berries"
   },
   "theme": "end_chorus",
-  "grid_width": 4,
-  "grid_height": 3,
+  "grid_width": 6,
+  "grid_height": 4,
   "tiles": [
-    {
-      "id": "collect_16_glow_berries",
-      "title": "Collect 16 Glow Berries",
-      "description": "Collect 16 glow berries before you pick an ending. Path of the Calyx uses them for bio-resonance; you do not have to use them yet.",
-      "icon": {
-        "item": "minecraft:glow_berries"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "minecraft:glow_berries",
-          "count": 16
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:botanical_awakening/grow_glow_berries"
-      }
-    },
-    {
-      "id": "reach_the_crossroads",
-      "title": "Reach the Crossroads",
-      "description": "Confirm you have machines and a way off the island. The two endings split from here.",
-      "icon": {
-        "item": "minecraft:compass"
-      },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:sealed_beyond/defeat_netherite_monstrosity"
-      }
-    },
     {
       "id": "hear_the_two_paths",
       "title": "Hear the Two Paths",
-      "description": "These islands are a farm restocked by Immortuos Calyx (the parasite); the Earth Spirit (Ender Dragon) keeps bringing you back. What follows is a stance, not a contract: neither path claims you or marks you, and infection stays an accident of the world \u2014 the same for every player. You can purge the parasite, or take the glow-berry Calyx path.",
+      "description": "These islands are a farm restocked by Immortuos Calyx, the Parasite. The Earth Spirit, the Ender Dragon, keeps bringing you back in the hope that you will end it.\n\nWhat follows is a stance, not a contract: neither path claims you or marks you, and infection stays an accident of the world, the same for every player.\n\nPurge the Parasite with the Earth Spirit, or take the glow-berry road and kill the Spirit that has been keeping you alive. Choose before you fight.",
       "icon": {
-        "item": "minecraft:ender_eye"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
+        "glyph": "star"
       },
       "tasks": [
         {
@@ -87,6 +27,10 @@
           "stage": "atmos_truth"
         },
         {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_dragon_and_stomach\"] 1"
+        },
+        {
           "type": "xp",
           "amount": 1000
         },
@@ -94,27 +38,29 @@
           "type": "choice",
           "options": [
             {
+              "type": "item",
               "item": "minecraft:ender_eye",
               "count": 1
             },
             {
+              "type": "item",
               "item": "minecraft:glow_berries",
               "count": 16
             }
           ]
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
     },
     {
       "id": "path_of_the_earth_spirit",
       "title": "Path of the Earth Spirit",
-      "description": "Choose Path of the Earth Spirit: purge Immortuos Calyx (the parasite) and bring a Nether Star. Its story, told as a stance: the parasite is not native \u2014 the Proto-World is its oldest mixing-ground; the Earth Spirit's crusade refuses the farm, anchoring your soul and bringing you back in hopes you will end it. Cost: you refuse the glow-berry road and stay to finish the farm.",
+      "description": "Offer the Earth Spirit a {item:minecraft:nether_star} Nether Star. Do not kill the dragon.\n\nThe Parasite is not native. The Proto-World is its oldest mixing ground, where it learned to blend every kind of life and then to keep them apart, like a farmer with fences. The Earth Spirit refuses the farm. It anchored your soul to Atmos and brought you back, every time, for this.\n\nCost: you refuse the glow-berry road and stay to finish the farm.",
       "icon": {
-        "item": "minecraft:dragon_head"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
+        "glyph": "shield"
       },
       "tasks": [
         {
@@ -129,6 +75,10 @@
           "stage": "path_spirit"
         },
         {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_four_pillars\"] 1"
+        },
+        {
           "type": "item",
           "item": "minecraft:netherite_sword",
           "count": 1
@@ -136,30 +86,94 @@
         {
           "type": "xp",
           "amount": 10000
+        },
+        {
+          "type": "toast",
+          "message": "Path of the Earth Spirit"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "proto_world",
+      "title": "The Proto-World",
+      "description": "Step inside the body the islands grew from.\n\nThe way in is not on any map the Academy owns. When you find it, the Calyx Bloom is at the heart.",
+      "icon": {
+        "item": "minecraft:crimson_nylium"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:matris_calyx/enter_proto_world"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "savior_of_atmos",
+      "title": "Savior of Atmos",
+      "description": "Sever the six appendages of Matris Calyx, the Parasite Mother, and destroy the Calyx Bloom.\n\nThe farm stops. Atmos keeps its people, and you keep living here, which, it turns out, was always the plan. Survival Log, closed.",
+      "icon": {
+        "item": "minecraft:dragon_head"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:matris_calyx/bloom_slain"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 20000
+        },
+        {
+          "type": "toast",
+          "message": "Savior of Atmos"
+        }
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     },
     {
       "id": "path_of_the_calyx",
       "title": "Path of the Calyx",
-      "description": "Choose Path of the Calyx: collect 64 glow berries to siphon glow-berry bio-resonance, and take the Dragon Egg after slaying the Earth Spirit. The descent is not contamination but consent \u2014 no mark, no claim: the parasite edits ambition, the story you tell yourself; the reasoning stays yours while the conclusions stop being. Cost: you take the parasite's crop and kill the being that has been bringing you back.",
+      "description": "Kill the Earth Spirit, with sixty-four {item:minecraft:glow_berries} glow berries in your pack.\n\nThe Calyx's light never runs out. The Laevis have lived on it for centuries. You decided the dragon's crusade is archaic and that the galaxy deserves an energy source that never ends.\n\nThe descent is not contamination but consent: no mark, no claim. The Parasite edits ambition; the reasoning stays yours while the conclusions stop being.\n\nCost: you take the Parasite's crop and kill the being that has been bringing you back.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
+        "glyph": "flask"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:glow_berries",
-          "count": 64
+          "type": "advancement",
+          "advancement": "minecraft:end/kill_dragon"
         },
         {
-          "type": "obtain",
-          "item": "minecraft:dragon_egg",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/glow_berries_64"
         }
       ],
       "rewards": [
@@ -175,25 +189,103 @@
         {
           "type": "xp",
           "amount": 10000
+        },
+        {
+          "type": "toast",
+          "message": "Path of the Calyx"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "the_egg",
+      "title": "The Egg",
+      "description": "Take the {item:minecraft:dragon_egg} dragon egg.\n\nIt is warm. It is the last thing the Earth Spirit made. You are going to put it somewhere safe, and you are going to tell yourself that was your idea.",
+      "icon": {
+        "item": "minecraft:dragon_egg"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:end/dragon_egg"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "berry_futures_realised",
+      "title": "Berry Futures, Realized",
+      "description": "Survival Log, final entry. The berries ship next quarter.\n\nEvery world gets a light that never goes out. It was the right call. You are sure it was the right call. You are fairly sure it was your call.",
+      "icon": {
+        "glyph": "flask"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 5000
+        },
+        {
+          "type": "toast",
+          "message": "The farm grows."
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
     }
   ],
   "links": [
-    {
-      "from": "reach_the_crossroads",
-      "to": "hear_the_two_paths",
-      "gate": "and"
-    },
     {
       "from": "hear_the_two_paths",
       "to": "path_of_the_earth_spirit",
       "gate": "xor"
     },
     {
+      "from": "path_of_the_earth_spirit",
+      "to": "proto_world",
+      "gate": "and"
+    },
+    {
+      "from": "proto_world",
+      "to": "savior_of_atmos",
+      "gate": "and"
+    },
+    {
       "from": "hear_the_two_paths",
       "to": "path_of_the_calyx",
       "gate": "xor"
+    },
+    {
+      "from": "path_of_the_calyx",
+      "to": "the_egg",
+      "gate": "and"
+    },
+    {
+      "from": "the_egg",
+      "to": "berry_futures_realised",
+      "gate": "and"
     }
   ],
   "parent": "skylore:act_v",

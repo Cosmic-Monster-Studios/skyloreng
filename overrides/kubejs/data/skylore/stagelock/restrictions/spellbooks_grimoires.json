@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "spellbooks_grimoires",
+  "items": [
+    "irons_spellbooks:gold_spell_book",
+    "irons_spellbooks:diamond_spell_book",
+    "irons_spellbooks:netherite_spell_book",
+    "irons_spellbooks:arcane_anvil"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

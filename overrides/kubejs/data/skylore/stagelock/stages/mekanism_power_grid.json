@@ -1,0 +1,8 @@
+{
+  "id": "mekanism_power_grid",
+  "display_name": "Mekanism: Power Grid",
+  "icon": "minecraft:book",
+  "requires": [
+    "mekanism_factories"
+  ]
+}

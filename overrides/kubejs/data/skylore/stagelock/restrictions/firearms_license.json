@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "firearms_license",
+  "items": [
+    "tacz:gun_smith_table"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "ars_source_magic",
+  "display_name": "Ars Nouveau: Source Magic",
+  "icon": "minecraft:book",
+  "requires": [
+    "ars_starter_glyphs"
+  ]
+}

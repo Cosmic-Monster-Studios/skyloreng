@@ -1,24 +1,20 @@
 {
   "id": "skylore:medical",
   "title": "Field Medicine",
-  "order": 8,
+  "order": 7,
   "icon": {
     "glyph": "flask"
   },
   "theme": "paper_scroll",
-  "grid_width": 6,
+  "grid_width": 8,
   "grid_height": 4,
   "tiles": [
     {
       "id": "medicine_reborn",
-      "title": "Medicine, Reborn",
- "description": "Medicine is items you carry and use now: wraps first, then pills, then needles. The chapter walks you up the shelf, one rung at a time - and past it, to the people who make medicine a profession.",
+      "title": "Field Medicine",
+      "description": "Medicine is items you carry and use now: wraps first, then pills, then needles. The chapter walks you up the shelf one rung at a time, and past it to the people who make medicine a profession.",
       "icon": {
-        "glyph": "flask"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "marbledsfirstaid:bandaid"
       },
       "tasks": [
         {
@@ -29,19 +25,23 @@
         {
           "type": "xp",
           "amount": 50
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_field_medicine\"] 1"
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
     },
     {
       "id": "first_wrap",
       "title": "Wrap a Wound",
-      "description": "Cloth and a steady hand beat a bare fist. The cheap band-aid is the first rung: carry a stack, because you will use more than you think. Next stop: the pills.",
+      "description": "Cloth and a steady hand beat a bare fist. The cheap {item:marbledsfirstaid:bandaid} band-aid is the first rung: carry a stack, because you will use more than you think. Next stop: the pills.",
       "icon": {
         "item": "marbledsfirstaid:bandaid"
-      },
-      "pos": {
-        "x": 2,
-        "y": 1
       },
       "tasks": [
         {
@@ -60,7 +60,11 @@
           "type": "xp",
           "amount": 75
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     },
     {
       "id": "quiet_the_pain",
@@ -69,15 +73,10 @@
       "icon": {
         "item": "marbledsfirstaid:pain_pills"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "marbledsfirstaid:pain_pills",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/pain_pills"
         }
       ],
       "rewards": [
@@ -85,24 +84,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
     },
     {
       "id": "the_needle",
       "title": "The Needle",
- "description": "Syringes act faster than anything you swallow. They cost more to make - that is the trade. Doctors make them sing; anyone can make them work.",
+      "description": "{item:marbledsfirstaid:syringe} Syringes act faster than anything you swallow. They cost more to make, and that is the trade. Doctors make them sing; anyone can make them work.",
       "icon": {
         "item": "marbledsfirstaid:syringe"
       },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "marbledsfirstaid:syringe",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/syringe"
         }
       ],
       "rewards": [
@@ -110,24 +108,107 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "dark_kit",
+      "title": "The Dark Kit",
+      "description": "The top of the shelf: the {item:marbledsfirstaid:medkit} medkit you hope you never need. Everything below this taught you to use it properly.\n\nThe needles past this point are the serious kit. Carry them for the crew, not just yourself.",
+      "icon": {
+        "item": "marbledsfirstaid:medkit"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/medkit"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "the_drop",
+      "title": "The Drop",
+      "description": "Craft a {item:marbledsfirstaid:morphine_syringe} morphine syringe.\n\nThe needle that buys minutes when minutes are all anyone has. Pain is data, not a leash, but sometimes the data can wait.",
+      "icon": {
+        "item": "marbledsfirstaid:morphine_syringe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/morphine_syringe"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "adrenaline",
+      "title": "Adrenaline",
+      "description": "Craft an {item:marbledsfirstaid:adrenaline_syringe} adrenaline syringe.\n\nFor the crew member who is down and still needs to walk home. A doctor makes these sing; anyone can make them work.",
+      "icon": {
+        "item": "marbledsfirstaid:adrenaline_syringe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/adrenaline_syringe"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
     },
     {
       "id": "find_the_clinic",
       "title": "Find the Clinic",
- "description": "There is a building that makes all of this easier. Beds that heal, machines that clean, rooms that smell like iodine. Build one, or commandeer one - then keep it stocked.",
+      "description": "There is a building that makes all of this easier. Beds that heal, machines that clean, rooms that smell like iodine. Build one or commandeer one, then keep it stocked.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 1,
-        "y": 2
+        "item": "hospitals:hospital_bed"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "hospitals:hospital_bed",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/hospital_bed"
         }
       ],
       "rewards": [
@@ -135,24 +216,23 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
       "id": "stock_the_ward",
       "title": "Stock the Ward",
-      "description": "One bed is a cot. Six are a clinic. Expand, then make the hard choices about where the good supplies live.",
+      "description": "Place {item:hospitals:hospital_bed} hospital beds until the ward holds a crew. Six is a clinic; one is a cot.\n\nThe protocol checks that you placed one. The crew checks the rest.",
       "icon": {
         "item": "hospitals:hospital_bed"
       },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "hospitals:hospital_bed",
-          "count": 6
+          "type": "advancement",
+          "advancement": "skylore:logged/hospital_bed_placed"
         }
       ],
       "rewards": [
@@ -160,7 +240,11 @@
           "type": "xp",
           "amount": 200
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
     },
     {
       "id": "blood_work",
@@ -169,15 +253,10 @@
       "icon": {
         "item": "hospitals:bloodbagempty"
       },
-      "pos": {
-        "x": 3,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "hospitals:bloodbagempty",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/bloodbagempty"
         }
       ],
       "rewards": [
@@ -185,112 +264,18 @@
           "type": "xp",
           "amount": 250
         }
-      ]
-    },
-    {
-      "id": "dark_kit",
-      "title": "The Dark Kit",
- "description": "The top of the shelf: the tools you hope you never need. Everything below this taught you to use them properly. Everything beyond - the perks, the licenses, the oaths - is only for the sworn.",
-      "icon": {
-        "item": "marbledsfirstaid:medkit"
-      },
+      ],
       "pos": {
         "x": 4,
         "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "marbledsfirstaid:medkit",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
-    },
-    {
-      "id": "clean_wrap_insight",
-      "title": "The Clean Wrap",
- "description": "A doctor is not a better healer - a faster, safer one. The Doctor tree opens the moment you craft a brewing stand: prove you can brew, and the profession unlocks. First insight: the clean wrap. Cheap to take, and your body simply holds more.",
-      "icon": {
-        "item": "marbledsfirstaid:bandaid"
-      },
-      "pos": {
-        "x": 1,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "pain_mute_insight",
-      "title": "Pain, Muted",
-      "description": "The second oath: pain is data, not a leash. Swear it and the flinch leaves your hands.",
-      "icon": {
-        "item": "marbledsfirstaid:pain_pills"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "morphine_drop_insight",
-      "title": "The Drop",
- "description": "The serious kit - locked until the profession tree recognizes you. Unlock the license, then learn the needle that buys minutes when minutes are all anyone has.",
-      "icon": {
-        "item": "marbledsfirstaid:morphine_syringe"
-      },
-      "pos": {
-        "x": 3,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
+      }
     },
     {
       "id": "the_parasite",
       "title": "The Parasite",
       "description": "Something out there is patient. The Calyx does not kill fast; it kills eventually, and it spreads to those who stand too close. Learn its stages. Learn the itch before the wound. A scanner tells you what your eyes cannot.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 4,
-        "y": 3
+        "item": "immortuoscalyx:health_scanner"
       },
       "tasks": [
         {
@@ -308,50 +293,18 @@
           "amount": 150
         }
       ],
-      "locked_style": "outline"
-    },
-    {
-      "id": "patient_zero",
-      "title": "The Itch",
- "description": "It starts small: an itch behind the eyes, a hunger that is not yours. The Calyx has found you. You do not need a doctor to survive this - the cures are cheap and the recipes common. Someone left supplies at your door.",
-      "icon": {
-        "item": "immortuoscalyx:anti_parasitic"
-      },
+      "locked_style": "outline",
       "pos": {
-        "x": 5,
+        "x": 2,
         "y": 3
-      },
-      "hidden_until": {
-        "type": "trigger",
-        "id": "calyx_itch"
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "immortuoscalyx:anti_parasitic",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
+      }
     },
     {
       "id": "treat_yourself",
       "title": "Treat Yourself",
- "description": "You do not need a doctor to live. Cures are cheap and the recipes are common - carry them BEFORE you need them. A self-treated patient is still a patient.",
+      "description": "You do not need a doctor to live. Cures are cheap and the recipes are common, so carry them BEFORE you need them. A self-treated patient is still a patient.",
       "icon": {
         "item": "immortuoscalyx:anti_parasitic"
-      },
-      "pos": {
-        "x": 1,
-        "y": 4
       },
       "tasks": [
         {
@@ -370,24 +323,23 @@
           "type": "xp",
           "amount": 200
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
     },
     {
       "id": "clean_cure",
       "title": "The Clean Cure",
- "description": "Rough medicine works. Good medicine works without the hangover. The oath buys you the version that leaves no debt behind - calyxanide, the cure that ends it cleanly.",
+      "description": "Rough medicine works. Good medicine works without the hangover. A real kit buys you the version that leaves no debt behind: {item:immortuoscalyx:calyxanide} calyxanide, the cure that ends it cleanly.",
       "icon": {
         "item": "immortuoscalyx:calyxanide"
       },
-      "pos": {
-        "x": 2,
-        "y": 4
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "immortuoscalyx:calyxanide",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/calyxanide"
         }
       ],
       "rewards": [
@@ -395,41 +347,18 @@
           "type": "xp",
           "amount": 250
         }
-      ]
-    },
-    {
-      "id": "ward_tent_insight",
-      "title": "The Ward",
-      "description": "Quarantine is a skill. Screen them at the door, treat the infected in one corner, and nobody else wakes up itching. The third oath.",
-      "icon": {
-        "item": "hospitals:hospital_bed"
-      },
-      "pos": {
-        "x": 3,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ]
-    },
-    {
-      "id": "miracle_worker_insight",
-      "title": "The Miracle Worker",
-      "description": "The top of the tree. What you can do now, others will call luck. It is not luck. It is the oath, kept.",
-      "icon": {
-        "item": "marbledsfirstaid:medkit"
-      },
       "pos": {
         "x": 4,
-        "y": 4
+        "y": 3
+      }
+    },
+    {
+      "id": "patient_zero",
+      "title": "The Itch",
+      "description": "It starts small: an itch behind the eyes, a hunger that is not yours. The Calyx has found you. You do not need a doctor to survive this. The cures are cheap and the recipes common. Someone left supplies at your door.",
+      "icon": {
+        "glyph": "skull"
       },
       "tasks": [
         {
@@ -438,10 +367,23 @@
       ],
       "rewards": [
         {
+          "type": "item",
+          "item": "immortuoscalyx:anti_parasitic",
+          "count": 1
+        },
+        {
           "type": "xp",
-          "amount": 500
+          "amount": 150
         }
-      ]
+      ],
+      "hidden_until": {
+        "type": "trigger",
+        "id": "calyx_itch"
+      },
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
     }
   ],
   "links": [
@@ -462,6 +404,21 @@
     },
     {
       "from": "the_needle",
+      "to": "dark_kit",
+      "gate": "and"
+    },
+    {
+      "from": "dark_kit",
+      "to": "the_drop",
+      "gate": "and"
+    },
+    {
+      "from": "the_drop",
+      "to": "adrenaline",
+      "gate": "and"
+    },
+    {
+      "from": "medicine_reborn",
       "to": "find_the_clinic",
       "gate": "and"
     },
@@ -476,27 +433,7 @@
       "gate": "and"
     },
     {
-      "from": "blood_work",
-      "to": "dark_kit",
-      "gate": "and"
-    },
-    {
-      "from": "dark_kit",
-      "to": "clean_wrap_insight",
-      "gate": "and"
-    },
-    {
-      "from": "clean_wrap_insight",
-      "to": "pain_mute_insight",
-      "gate": "and"
-    },
-    {
-      "from": "pain_mute_insight",
-      "to": "morphine_drop_insight",
-      "gate": "and"
-    },
-    {
-      "from": "morphine_drop_insight",
+      "from": "medicine_reborn",
       "to": "the_parasite",
       "gate": "and"
     },
@@ -509,16 +446,6 @@
       "from": "treat_yourself",
       "to": "clean_cure",
       "gate": "and"
-    },
-    {
-      "from": "clean_cure",
-      "to": "ward_tent_insight",
-      "gate": "and"
-    },
-    {
-      "from": "ward_tent_insight",
-      "to": "miracle_worker_insight",
-      "gate": "and"
     }
   ],
   "parent": "skylore:act_i",
@@ -527,7 +454,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "kitchen_established"
+        "id": "camp_established"
       }
     ]
   }

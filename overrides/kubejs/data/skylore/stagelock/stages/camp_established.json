@@ -1,0 +1,8 @@
+{
+  "id": "camp_established",
+  "display_name": "Camp Established",
+  "icon": "minecraft:book",
+  "requires": [
+    "crash_survivor"
+  ]
+}

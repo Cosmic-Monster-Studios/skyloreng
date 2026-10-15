@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "there": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": [
+                  "atmospheric:aspen_parkland",
+                  "atmospheric:kousa_jungle",
+                  "atmospheric:laurel_forest",
+                  "atmospheric:dunes",
+                  "atmospheric:rainforest",
+                  "atmospheric:scrubland",
+                  "atmospheric:grimwoods",
+                  "atmospheric:spiny_thicket",
+                  "atmospheric:hot_springs"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

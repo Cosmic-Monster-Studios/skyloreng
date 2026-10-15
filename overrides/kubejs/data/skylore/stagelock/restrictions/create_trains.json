@@ -1,0 +1,18 @@
+{
+  "type": "stagelock:item",
+  "requires": "create_trains",
+  "items": [
+    "create:track_station",
+    "create:controls",
+    "create:schedule",
+    "create:track_signal",
+    "create:track_observer"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

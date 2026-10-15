@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "aircraft_parts",
+  "items": [
+    "immersive_aircraft:boiler",
+    "immersive_aircraft:engine",
+    "immersive_aircraft:propeller",
+    "immersive_aircraft:sail"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "skydock_brig",
+  "display_name": "Skydock: Brig Haulers",
+  "description": "A hull that carries cargo instead of just a pilot.",
+  "icon": "skydock:brig_dock_controller",
+  "requires": [
+    "skydock_scout"
+  ]
+}

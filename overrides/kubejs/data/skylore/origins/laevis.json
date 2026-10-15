@@ -1,4 +1,5 @@
 {
+  "loading_priority": 10,
   "powers": [
     "skylore:laevis_solar_vigor",
     "skylore:laevis_glider_affinity",
@@ -8,5 +9,5 @@
   "order": 7,
   "impact": 2,
   "name": "Laevis",
-  "description": "Teknari who walked away from the corporation and found Atmos instead. You put glow berries in your blood until the night had to negotiate. Sunlight makes you a giant. Darkness folds you small. The Calyx would like you to believe the berries are a gift. They are a leash with excellent flavor."
+  "description": "Teknari who walked away from the corporation and found Atmos instead. Your ancestors looked at a civilization of chrome and profit and decided that technology was not going to be the savior of their people. They left before the Teknari ever met the Fortis, with no plan except 'somewhere organic', and instead they found Atmos.\n\nThere the Laevis found the glow berry. You put it in your blood a little at a time until the night had to negotiate, and over generations your people grew taller than any human and strong in the sun. Light feeds you. Darkness folds you small. Your culture is warm and slow and suspicious of anything with a battery.\n\nYou stand taller than a human, tanned by a sun you chase and tinted at the vein by the berries: a faint amber glow that deepens as the light fades. Your hair is sun-bleached, your face is open and squinting, and every one of you owns at least one very good hat.\n\nThe Calyx would like you to believe the berries are a gift. They are a leash with excellent flavor.\n\nAbilities:\nSolar Engine - In direct sun: harder hits and a Regen pulse.\nSky Habit - Less fall damage; faster while glide-flying in daylight.\nNocturnal Ebb - Night and deep dark slow you and cut your damage.\n\nStats:\n+ In sun: +4 attack damage + Regen pulse; -40% fall damage; +12% speed while glide-flying in day\n- At night / deep dark: stacking Slowness + -25% damage dealt"
 }

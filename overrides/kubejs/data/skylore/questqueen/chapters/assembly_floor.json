@@ -1,30 +1,56 @@
 {
   "id": "skylore:assembly_floor",
-  "title": "Assembly Floor",
+  "title": "Meta Industries Floor",
   "order": 105,
   "icon": {
     "item": "modern_industrialization:forge_hammer"
   },
   "theme": "ember_forge",
-  "grid_width": 14,
+  "grid_width": 12,
   "grid_height": 4,
   "tiles": [
     {
-      "id": "craft_a_forge_hammer",
-      "title": "Craft a Forge Hammer",
- "description": "Craft a Forge Hammer. Right-click it with ingots to punch plates, rods, rings, and bolts - the paperwork for every machine that follows.\n\nNoven calls this 'manual labour with a form number.'",
+      "id": "welcome_to_meta",
+      "title": "Welcome to Meta Industries",
+      "description": "A supply pod lands next to you with a jingle.\n\nMeta Industries: the company that sold a galaxy on 'coin culture', then implanted every citizen with a link to the Meta Industries Market. The implant tracks you to the millimetre. Galactic law says they may only share that with the drones that drop supplies. The drones are very punctual.\n\nThey would like you to build their machines. They are not Noven. Noven would like you to mention that.",
       "icon": {
         "item": "modern_industrialization:forge_hammer"
       },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_mim_terms\"] 1"
+        }
+      ],
       "pos": {
         "x": 1,
         "y": 1
+      }
+    },
+    {
+      "id": "forge_hammer",
+      "title": "Forge Hammer",
+      "description": "Craft a {item:modern_industrialization:forge_hammer} Forge Hammer. Right-click it with ingots to punch plates, rods, rings, and bolts: the paperwork for every machine that follows.\n\nMeta Industries calls this 'an onboarding experience'.",
+      "icon": {
+        "item": "modern_industrialization:forge_hammer"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:forge_hammer",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/forge_hammer"
         }
       ],
       "rewards": [
@@ -37,27 +63,22 @@
           "amount": 100
         }
       ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:novens_skyborn_engineering/gate_kinetic_processing"
-      }
-    },
-    {
-      "id": "punch_bronze_plates",
-      "title": "Punch Bronze Plates",
-      "description": "Make bronze (tin + copper), then hammer it into plates. Almost Unify will keep the metal names honest if Mekanism also claims them.\n\nSixteen plates. The boiler will ask for more, and it will not apologise.",
-      "icon": {
-        "item": "modern_industrialization:bronze_plate"
-      },
       "pos": {
         "x": 2,
         "y": 1
+      }
+    },
+    {
+      "id": "bronze_plates",
+      "title": "Bronze Plates",
+      "description": "Make bronze (tin + copper), then hammer it into plates. Almost Unify will keep the metal names honest if Mekanism also claims them.\n\nSixteen plates. The boiler will ask for more, and it will not apologize.",
+      "icon": {
+        "item": "modern_industrialization:bronze_plate"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:bronze_plate",
-          "count": 16
+          "type": "advancement",
+          "advancement": "skylore:logged/bronze_plate_16"
         }
       ],
       "rewards": [
@@ -70,27 +91,30 @@
           "type": "xp",
           "amount": 120
         }
-      ]
-    },
-    {
-      "id": "craft_a_coke_oven",
-      "title": "Craft a Coke Oven",
- "description": "Craft a Coke Oven and fire clay bricks. Coal in, coke out - steam steel and blast recipes expect it.\n\nIt smells like a policy decision.",
-      "icon": {
-        "item": "modern_industrialization:coke_oven"
-      },
+      ],
       "pos": {
         "x": 3,
         "y": 1
+      }
+    },
+    {
+      "id": "coke_oven",
+      "title": "Coke Oven",
+      "description": "Craft a {item:modern_industrialization:coke_oven} Coke Oven and fire clay bricks. Coal in, coke out. Steam steel and blast recipes expect it.\n\nIt smells like a policy decision.\n\n**Now craftable:** the steam line (boiler, macerator, compressor, cutting machine, furnace, mixer, water pump).",
+      "icon": {
+        "item": "modern_industrialization:coke_oven"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:coke_oven",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/coke_oven"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "meta_steam_age"
+        },
         {
           "type": "item",
           "item": "modern_industrialization:fire_clay_brick",
@@ -98,86 +122,57 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Steam Age"
         }
-      ]
-    },
-    {
-      "id": "gate_mi_steam",
- "title": "GATE - Steam Age",
-      "description": "Now craftable: Bronze Boiler, Bronze Macerator, Compressor, Cutting Machine, Furnace, Mixer, Water Pump.\n\nSteam is pressure with a schedule. The Bronze Boiler is the heart; the water pump keeps it from becoming a very expensive kettle.\n\nBuild the boiler first. Everything else is a client.",
-      "icon": {
-        "glyph": "key"
-      },
+      ],
       "pos": {
         "x": 4,
         "y": 1
+      }
+    },
+    {
+      "id": "bronze_boiler",
+      "title": "Bronze Boiler",
+      "description": "Pipe water into a {item:modern_industrialization:bronze_boiler} Bronze Boiler and burn solid fuel. Steam leaves through hatches, and mistimed piping is how islands learn about pressure.",
+      "icon": {
+        "item": "modern_industrialization:bronze_boiler"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:bronze_boiler",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/bronze_boiler"
         }
       ],
       "rewards": [
-        {
-          "type": "stage",
-          "stage": "mi_steam"
-        },
         {
           "type": "loot",
           "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
- "message": "GATE - Steam Age"
+          "amount": 150
         }
-      ]
-    },
-    {
-      "id": "craft_a_bronze_boiler",
-      "title": "Craft a Bronze Boiler",
- "description": "Pipe water into a Bronze Boiler and burn solid fuel. Steam leaves through hatches - mistimed piping is how islands learn about pressure.",
-      "icon": {
-        "item": "modern_industrialization:bronze_boiler"
-      },
+      ],
       "pos": {
         "x": 5,
         "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:bronze_boiler",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      }
     },
     {
-      "id": "craft_a_steam_machine",
-      "title": "Craft a Steam Machine",
-      "description": "Craft a Bronze Macerator or a Bronze Compressor and feed it steam. One machine proves the floor works.\n\nAny one of the listed pieces completes this beat.",
+      "id": "steam_machine",
+      "title": "Steam Machine",
+      "description": "Craft a {item:modern_industrialization:bronze_macerator} Bronze Macerator or a {item:modern_industrialization:bronze_compressor} Bronze Compressor and feed it steam. One machine proves the floor works.",
       "icon": {
-        "glyph": "book"
-      },
-      "pos": {
-        "x": 7,
-        "y": 1
+        "item": "modern_industrialization:bronze_macerator"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/mi_steam_machine"
         }
       ],
       "rewards": [
@@ -189,67 +184,30 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "craft_a_steam_machine_or_bronze_macerator",
-      "title": "Bronze Macerator",
-      "description": "A Bronze Macerator turns ore into dust under steam. Dust is how MI multiplies every vein you find on a floating rock.",
-      "icon": {
-        "item": "modern_industrialization:bronze_macerator"
-      },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:bronze_macerator",
-          "count": 1
-        }
       ],
-      "rewards": []
-    },
-    {
-      "id": "craft_a_steam_machine_or_bronze_compressor",
-      "title": "Bronze Compressor",
-      "description": "A Bronze Compressor packs plates and dust into denser shapes. When the hammer gets tired, this does not.",
-      "icon": {
-        "item": "modern_industrialization:bronze_compressor"
-      },
       "pos": {
         "x": 6,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:bronze_compressor",
-          "count": 1
-        }
-      ],
-      "rewards": []
+        "y": 1
+      }
     },
     {
-      "id": "craft_copper_cable",
-      "title": "Craft Copper Cable",
- "description": "Craft Copper Cable. MI moves energy as EU on cables - not Mekanism Universal Cable, not Create stress units.\n\nLabel the runs. Future-you will thank past-you, or file a complaint.",
+      "id": "copper_cable",
+      "title": "Copper Cable",
+      "description": "Craft {item:modern_industrialization:copper_cable} Copper Cable. MI moves energy as EU on its own cables, not Mekanism Universal Cable and not Create stress units.\n\nLabel the runs. Future-you will thank past-you, or file a complaint.\n\n**Now craftable:** the LV line (electric machines, the LV steam turbine and the diesel generator).",
       "icon": {
         "item": "modern_industrialization:copper_cable"
       },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:copper_cable",
-          "count": 16
+          "type": "advancement",
+          "advancement": "skylore:logged/copper_cable_16"
         }
       ],
       "rewards": [
+        {
+          "type": "stage",
+          "stage": "meta_electric_age"
+        },
         {
           "type": "item",
           "item": "modern_industrialization:copper_cable",
@@ -257,61 +215,29 @@
         },
         {
           "type": "xp",
-          "amount": 80
-        }
-      ]
-    },
-    {
-      "id": "gate_mi_electric",
- "title": "GATE - Electric Age",
- "description": "Now craftable: Electric Macerator and the rest of the LV line, LV Steam Turbine, LV Diesel Generator, Storage Unit.\n\nSteam made the parts. Electricity makes the shift schedule. Clear this gate and - once Mekanism factories are also done - the Power Grid stage can open.\n\nBuild the Electric Macerator. Dust never clocks out.",
-      "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 9,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:electric_macerator",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "mi_electric"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 250
+          "amount": 150
         },
         {
           "type": "toast",
- "message": "GATE - Electric Age"
+          "message": "CLEARANCE: Electric Age"
         }
-      ]
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
     },
     {
-      "id": "craft_lv_power",
-      "title": "Craft LV Power",
-      "description": "Craft an LV Steam Turbine or an LV Diesel Generator and cable it to your machines. EU in, dust out.\n\nAny one of the listed pieces completes this beat.",
+      "id": "lv_power",
+      "title": "LV Power",
+      "description": "Craft an {item:modern_industrialization:lv_steam_turbine} LV Steam Turbine or an {item:modern_industrialization:lv_diesel_generator} LV Diesel Generator and cable it to your machines. EU in, dust out.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 11,
-        "y": 1
+        "item": "modern_industrialization:lv_steam_turbine"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/mi_lv_power"
         }
       ],
       "rewards": [
@@ -324,95 +250,29 @@
           "type": "xp",
           "amount": 150
         }
-      ]
-    },
-    {
-      "id": "craft_lv_power_or_lv_steam_turbine",
-      "title": "LV Steam Turbine",
-      "description": "Pipe steam into an LV Steam Turbine. It turns boiler pressure into EU without asking Mekanism for permission.",
-      "icon": {
-        "item": "modern_industrialization:lv_steam_turbine"
-      },
+      ],
       "pos": {
-        "x": 10,
+        "x": 8,
         "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:lv_steam_turbine",
-          "count": 1
-        }
-      ],
-      "rewards": []
+      }
     },
     {
-      "id": "craft_lv_power_or_lv_diesel_generator",
-      "title": "LV Diesel Generator",
-      "description": "An LV Diesel Generator burns liquid fuel for EU. Useful when the boiler is busy arguing with the water pump.",
-      "icon": {
-        "item": "modern_industrialization:lv_diesel_generator"
-      },
-      "pos": {
-        "x": 10,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:lv_diesel_generator",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_an_electric_macerator",
-      "title": "Craft an Electric Macerator",
-      "description": "Place an Electric Macerator on copper cable. Same job as the bronze one, without the steam paperwork.",
+      "id": "electric_macerator",
+      "title": "Electric Macerator",
+      "description": "Place an {item:modern_industrialization:electric_macerator} Electric Macerator on copper cable. Same job as the bronze one, without the steam paperwork.\n\n**Now craftable:** Assembler, Electric Packer and Unpacker.",
       "icon": {
         "item": "modern_industrialization:electric_macerator"
       },
-      "pos": {
-        "x": 11,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:electric_macerator",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
-    },
-    {
-      "id": "gate_mi_assembly",
- "title": "GATE - Assembly",
-      "description": "Now craftable: Assembler, Electric Packer, Electric Unpacker.\n\nMass production is not optional on Noven's floor. The Assembler is the stamp that says the Teknari inventory system noticed you.\n\nBuild the Assembler. It does not unionise, does not sleep, and files no complaints.",
-      "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 12,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "modern_industrialization:assembler",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/electric_macerator"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "mi_assembly"
+          "stage": "meta_assembly_line"
         },
         {
           "type": "loot",
@@ -424,26 +284,25 @@
         },
         {
           "type": "toast",
- "message": "GATE - Assembly"
+          "message": "CLEARANCE: Assembly Line"
         }
-      ]
+      ],
+      "pos": {
+        "x": 8,
+        "y": 2
+      }
     },
     {
-      "id": "craft_an_assembler",
-      "title": "Craft an Assembler",
-      "description": "Feed the Assembler energy, items, and a recipe. It builds components while you are elsewhere on the island.\n\nNoven's preferred employee, permanently on the night shift.",
+      "id": "assembler",
+      "title": "Assembler",
+      "description": "Feed the {item:modern_industrialization:assembler} Assembler energy, items, and a recipe. It builds components while you are elsewhere on the island.\n\nMeta Industries' employee of the month, every month, permanently on the night shift.",
       "icon": {
         "item": "modern_industrialization:assembler"
       },
-      "pos": {
-        "x": 13,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "modern_industrialization:assembler",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/assembler"
         }
       ],
       "rewards": [
@@ -453,100 +312,191 @@
         },
         {
           "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 9,
+        "y": 2
+      }
+    },
+    {
+      "id": "steam_chainsaw",
+      "title": "Steam Chainsaw",
+      "description": "Build an Extended Industrialization {item:extended_industrialization:steam_chainsaw} steam chainsaw.\n\nMeta Industries markets it as \"forestry\". Everything on Atmos that has bark and teeth is about to learn otherwise.",
+      "icon": {
+        "item": "extended_industrialization:steam_chainsaw"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/steam_chainsaw"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
           "amount": 200
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "nano_saber",
+      "title": "Nano Saber",
+      "description": "Build a {item:extended_industrialization:nano_saber} Nano Saber and charge it.\n\nAn energy blade from the same supply catalog as the drones. The terms of service are longer than the blade.",
+      "icon": {
+        "item": "extended_industrialization:nano_saber"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/nano_saber"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 600
+        }
+      ],
+      "pos": {
+        "x": 10,
+        "y": 2
+      }
+    },
+    {
+      "id": "electric_chainsaw",
+      "title": "Electric Chainsaw",
+      "description": "Build an {item:extended_industrialization:electric_chainsaw} electric chainsaw. Quieter than steam, faster than steam, and it does not need you to feed it coal mid-swing.",
+      "icon": {
+        "item": "extended_industrialization:electric_chainsaw"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/electric_chainsaw"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 10,
+        "y": 3
+      }
+    },
+    {
+      "id": "quantum_blades",
+      "title": "Quantum Blades",
+      "description": "Build a Nano Quantum Saber or a Modern Industrialization {item:modern_industrialization:quantum_sword} Quantum Sword.\n\nThe top of the Meta Industries catalog. Noven would like it noted that he had lasers first.",
+      "icon": {
+        "item": "extended_industrialization:nano_quantum_saber"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/quantum_blade"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 2000
+        }
+      ],
+      "pos": {
+        "x": 11,
+        "y": 2
+      }
     }
   ],
   "links": [
     {
-      "from": "craft_a_forge_hammer",
-      "to": "punch_bronze_plates",
+      "from": "welcome_to_meta",
+      "to": "forge_hammer",
       "gate": "and"
     },
     {
-      "from": "punch_bronze_plates",
-      "to": "craft_a_coke_oven",
+      "from": "forge_hammer",
+      "to": "bronze_plates",
       "gate": "and"
     },
     {
-      "from": "craft_a_coke_oven",
-      "to": "gate_mi_steam",
+      "from": "bronze_plates",
+      "to": "coke_oven",
       "gate": "and"
     },
     {
-      "from": "gate_mi_steam",
-      "to": "craft_a_bronze_boiler",
+      "from": "coke_oven",
+      "to": "bronze_boiler",
       "gate": "and"
     },
     {
-      "from": "gate_mi_steam",
-      "to": "craft_a_steam_machine_or_bronze_macerator",
+      "from": "bronze_boiler",
+      "to": "steam_machine",
       "gate": "and"
     },
     {
-      "from": "gate_mi_steam",
-      "to": "craft_a_steam_machine_or_bronze_compressor",
+      "from": "steam_machine",
+      "to": "copper_cable",
       "gate": "and"
     },
     {
-      "from": "craft_a_steam_machine_or_bronze_macerator",
-      "to": "craft_a_steam_machine",
-      "gate": "or"
-    },
-    {
-      "from": "craft_a_steam_machine_or_bronze_compressor",
-      "to": "craft_a_steam_machine",
-      "gate": "or"
-    },
-    {
-      "from": "craft_a_steam_machine",
-      "to": "craft_copper_cable",
+      "from": "copper_cable",
+      "to": "lv_power",
       "gate": "and"
     },
     {
-      "from": "craft_copper_cable",
-      "to": "gate_mi_electric",
+      "from": "copper_cable",
+      "to": "electric_macerator",
       "gate": "and"
     },
     {
-      "from": "gate_mi_electric",
-      "to": "craft_lv_power_or_lv_steam_turbine",
+      "from": "electric_macerator",
+      "to": "assembler",
       "gate": "and"
     },
     {
-      "from": "gate_mi_electric",
-      "to": "craft_lv_power_or_lv_diesel_generator",
+      "from": "bronze_boiler",
+      "to": "steam_chainsaw",
       "gate": "and"
     },
     {
-      "from": "craft_lv_power_or_lv_steam_turbine",
-      "to": "craft_lv_power",
-      "gate": "or"
-    },
-    {
-      "from": "craft_lv_power_or_lv_diesel_generator",
-      "to": "craft_lv_power",
-      "gate": "or"
-    },
-    {
-      "from": "gate_mi_electric",
-      "to": "craft_an_electric_macerator",
+      "from": "assembler",
+      "to": "nano_saber",
       "gate": "and"
     },
     {
-      "from": "craft_lv_power",
-      "to": "gate_mi_assembly",
+      "from": "assembler",
+      "to": "electric_chainsaw",
       "gate": "and"
     },
     {
-      "from": "craft_an_electric_macerator",
-      "to": "gate_mi_assembly",
-      "gate": "and"
-    },
-    {
-      "from": "gate_mi_assembly",
-      "to": "craft_an_assembler",
+      "from": "nano_saber",
+      "to": "quantum_blades",
       "gate": "and"
     }
   ],
@@ -556,7 +506,11 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "create_process"
+        "id": "create_processing"
+      },
+      {
+        "type": "stage",
+        "id": "water_secured"
       }
     ]
   }

@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "aeroworks:stepper_servo",
+            "count": {
+              "min": 2
+            }
+          }
+        ]
+      }
+    }
+  }
+}

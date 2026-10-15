@@ -1,4 +1,4 @@
-// ProgressiveStages -> story advancement mirror.
+// StageLock -> story advancement mirror.
 //
 // All grants go through global.grantAdvancement (startup_scripts/skylore_globals.js), which is
 // what makes the 100-tick cadence below safe: it records each grant per player and returns early
@@ -6,16 +6,16 @@
 
 const STORY_STAGE_MIRROR = {
 	camp_established: 'skylore:story/camp_established',
-	academy_airframe: 'skylore:story/academy_clearance',
+	aircraft_parts: 'skylore:story/academy_clearance',
 	academy_clearance: 'skylore:story/academy_clearance',
 	survivor_5: 'skylore:story/survivor_5',
-	create_kinetic: 'skylore:story/act_ii_industry',
-	enoki_botany: 'skylore:story/act_iii_magic',
-	iss_ink: 'skylore:story/act_iii_magic',
-	ae2_cpu: 'skylore:story/act_iv_network',
+	create_rotational_power: 'skylore:story/act_ii_industry',
+	hydroponics_automation: 'skylore:story/act_iii_magic',
+	spellbooks_ink: 'skylore:story/act_iii_magic',
+	ae2_network_core: 'skylore:story/act_iv_network',
 	atmos_truth: 'skylore:story/atmos_truth',
-	path_spirit: 'skylore:story/path/spirit',
-	path_calyx: 'skylore:story/path/calyx',
+	path_spirit: 'skylore:path/spirit',
+	path_calyx: 'skylore:path/calyx',
 	met_anthon: 'skylore:npc/met_anthon',
 	met_noven: 'skylore:npc/met_noven',
 	met_john: 'skylore:npc/met_john',
@@ -46,9 +46,9 @@ function syncSurvivorFive(player) {
 
 PlayerEvents.tick(event => {
 	const player = event.player
-	if (!player || player.age % 100 !== 0) return
+	if (!player || player.tickCount % 100 !== 0) return
 	syncSurvivorFive(player)
 	mirrorHeldStages(player)
 })
 
-console.info('[Skylore] story_advancements: ProgressiveStages mirror loaded.')
+console.info('[Skylore] story_advancements: StageLock mirror loaded.')

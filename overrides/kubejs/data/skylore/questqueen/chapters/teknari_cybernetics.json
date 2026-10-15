@@ -1,28 +1,25 @@
 {
   "id": "skylore:teknari_cybernetics",
   "title": "Teknari Cybernetics",
-  "order": 105,
+  "order": 108,
   "icon": {
     "item": "cyber_ware_port:robo_surgeon"
   },
   "theme": "ember_forge",
-  "grid_width": 8,
-  "grid_height": 6,
+  "grid_width": 6,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "start_cybernetics",
-      "title": "Start Cybernetics",
- "description": "Teknari implants replace worn-out parts. Craft Neuropozyne first - without it, implants hurt.",
+      "title": "For the Good of All Teknari",
+      "description": "The Teknari did not become cyborgs to be stronger. They did it to live longer and keep their nice things. Noven would like you to join them, and has prepared a brochure.\n\nCraft {item:cyber_ware_port:neuropozyne} Neuropozyne first. Without it, implants hurt.",
       "icon": {
-        "glyph": "key"
-      },
-      "pos": {
-        "x": 1,
-        "y": 1
+        "item": "cyber_ware_port:neuropozyne"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/neuropozyne"
         }
       ],
       "rewards": [
@@ -33,83 +30,32 @@
         {
           "type": "xp",
           "amount": 100
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_main_asset_brochure\"] 1"
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
     },
     {
-      "id": "craft_a_robo_surgeon",
-      "title": "Craft a Robo-Surgeon",
-      "description": "Place the Robo-Surgeon directly above a Surgery Chamber, then right-click the chamber to lie down. It installs the implant.",
+      "id": "surgery",
+      "title": "Surgery Station",
+      "description": "Craft a Robo-Surgeon and a {item:cyber_ware_port:surgery_chamber} Surgery Chamber. The surgeon goes directly above the chamber; right-click the chamber to lie down.",
       "icon": {
         "item": "cyber_ware_port:robo_surgeon"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cyber_ware_port:robo_surgeon",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
+          "type": "advancement",
+          "advancement": "skylore:logged/robo_surgeon"
         },
         {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "craft_a_surgery_chamber",
-      "title": "Craft a Surgery Chamber",
-      "description": "Place the Surgery Chamber under the Robo-Surgeon. Together they are the install station.",
-      "icon": {
-        "item": "cyber_ware_port:surgery_chamber"
-      },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:surgery_chamber",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ]
-    },
-    {
-      "id": "craft_a_cyberware_workbench",
-      "title": "Craft a Cyberware Workbench",
- "description": "Craft implants and tear down mistakes at the Cyberware Workbench. Do not lie on it - that is the chamber.",
-      "icon": {
-        "item": "cyber_ware_port:cyberware_workbench"
-      },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:cyberware_workbench",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/surgery_chamber"
         }
       ],
       "rewards": [
@@ -121,57 +67,59 @@
           "type": "xp",
           "amount": 200
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
-      "id": "gate_implants",
- "title": "GATE - Implants",
-      "description": "Now craftable: Cybereyes, Cyber Legs, Cyber Arms, Dense Battery\n\nEyes, legs, arms, and a dense battery craft at the workbench. Keep Neuropozyne on you before surgery.",
+      "id": "cyberware_workbench",
+      "title": "Cyberware Workbench",
+      "description": "Craft implants and tear down mistakes at the {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench. Do not lie on it; that is the chamber.\n\n**Now craftable:** Cybereyes, Cyber Legs, Cyber Arms, Dense Battery.",
       "icon": {
-        "glyph": "star"
-      },
-      "pos": {
-        "x": 4,
-        "y": 1
+        "item": "cyber_ware_port:cyberware_workbench"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cyber_ware_port:cybereyes",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/cyberware_workbench"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "cyber_implants"
+          "stage": "cyberware_implants"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 200
         },
         {
           "type": "toast",
- "message": "GATE - Implants"
+          "message": "CLEARANCE: Implants"
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
     },
     {
-      "id": "craft_cybereyes",
-      "title": "Craft Cybereyes",
-      "description": "Craft Cybereyes and install them in the chamber. They add a HUD and zoom.",
+      "id": "cybereyes",
+      "title": "Cybereyes",
+      "description": "Craft {item:cyber_ware_port:cybereyes} Cybereyes and install them in the chamber. They add a HUD and zoom.",
       "icon": {
         "item": "cyber_ware_port:cybereyes"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cyber_ware_port:cybereyes",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/cybereyes"
         }
       ],
       "rewards": [
@@ -184,255 +132,27 @@
           "type": "xp",
           "amount": 250
         }
-      ]
-    },
-    {
-      "id": "craft_cyber_legs",
-      "title": "Craft Cyber Legs",
-      "description": "Craft a left or right cyber leg and install it in the chamber. Fall damage drops and jump height goes up.\n\nAny one of the listed pieces completes this beat.",
-      "icon": {
-        "glyph": "flag"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
       ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "cyber_ware_port:leg_upgrades_fall_damage",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
-    },
-    {
-      "id": "craft_cyber_legs_or_cyberlimbs_cyberleg_left",
-      "title": "Left Cyberleg",
-      "description": "The left cyberleg. You will notice it most on stairs, which Atmos has in the form of cliffs.",
-      "icon": {
-        "item": "cyber_ware_port:cyberlimbs_cyberleg_left"
-      },
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:cyberlimbs_cyberleg_left",
-          "count": 1
-        }
-      ],
-      "rewards": []
+      }
     },
     {
-      "id": "craft_cyber_legs_or_cyberlimbs_cyberleg_right",
-      "title": "Right Cyberleg",
-      "description": "The right cyberleg. Fit both, or spend the rest of the pack walking in a slow circle.",
-      "icon": {
-        "item": "cyber_ware_port:cyberlimbs_cyberleg_right"
-      },
-      "pos": {
-        "x": 5,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:cyberlimbs_cyberleg_right",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_cyber_arms",
-      "title": "Craft Cyber Arms",
-      "description": "Craft a left or right cyber arm and install it in the chamber. Reach and swing improve.\n\nAny one of the listed pieces completes this beat.",
-      "icon": {
-        "glyph": "book"
-      },
-      "pos": {
-        "x": 6,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "cyber_ware_port:hand_upgrades_mining",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ]
-    },
-    {
-      "id": "craft_cyber_arms_or_cyberlimbs_cyberarm_left",
-      "title": "Left Cyberarm",
-      "description": "The left cyberarm. Teknari marketing calls this “an investment in your personal infrastructure”.",
-      "icon": {
-        "item": "cyber_ware_port:cyberlimbs_cyberarm_left"
-      },
-      "pos": {
-        "x": 5,
-        "y": 4
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:cyberlimbs_cyberarm_left",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_cyber_arms_or_cyberlimbs_cyberarm_right",
-      "title": "Right Cyberarm",
-      "description": "The right cyberarm. Two of these and the Block of Massive Mass becomes a mild inconvenience.",
-      "icon": {
-        "item": "cyber_ware_port:cyberlimbs_cyberarm_right"
-      },
-      "pos": {
-        "x": 5,
-        "y": 5
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "cyber_ware_port:cyberlimbs_cyberarm_right",
-          "count": 1
-        }
-      ],
-      "rewards": []
-    },
-    {
-      "id": "craft_a_scanner",
-      "title": "Craft a Scanner",
-      "description": "Craft a Scanner, insert a blank module, and pulse. The HUD jack is the eyes; Identify keeps the handheld.",
-      "icon": {
-        "item": "cyber_ware_port:cybereye_upgrades_hudjack"
-      },
-      "pos": {
-        "x": 2,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "scannable:scanner",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "scannable:range_module",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ]
-    },
-    {
-      "id": "craft_a_rare_ore_module",
-      "title": "Craft a Rare Ore Module",
-      "description": "Craft a Rare Ore Module and insert it into the Scanner. It finds diamonds, ancient debris, and other rare ores.",
-      "icon": {
-        "item": "scannable:rare_ores_module"
-      },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "scannable:rare_ores_module",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "scannable:chest_module",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ]
-    },
-    {
-      "id": "craft_a_hostile_entity_module",
-      "title": "Craft a Hostile Entity Module",
-      "description": "Craft a Hostile Entity Module and insert it into the Scanner. It marks hostiles through walls before you walk in.",
-      "icon": {
-        "item": "scannable:hostile_entity_module"
-      },
-      "pos": {
-        "x": 1,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "scannable:hostile_entity_module",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "scannable:friendly_entity_module",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ]
-    },
-    {
-      "id": "craft_a_dense_battery_and_solar_skin",
-      "title": "Craft a Dense Battery and Solar Skin",
+      "id": "battery_and_skin",
+      "title": "Dense Battery and Solar Skin",
       "description": "Craft a Dense Battery and Solar Skin, then install both. The skin charges from sunlight so the battery lasts longer.",
       "icon": {
         "item": "cyber_ware_port:dense_battery"
       },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cyber_ware_port:dense_battery",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/dense_battery"
         },
         {
-          "type": "obtain",
-          "item": "cyber_ware_port:skin_upgrades_solar_skin",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/skin_upgrades_solar_skin"
         }
       ],
       "rewards": [
@@ -445,18 +165,76 @@
           "type": "xp",
           "amount": 500
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
     },
     {
-      "id": "wear_cyan_leather_armor",
-      "title": "Wear Cyan Leather Armor",
- "description": "Dye leather armor cyan and wear it. Optional vanity - Noven treats it as a uniform.",
+      "id": "cyber_legs",
+      "title": "Cyber Legs",
+      "description": "Craft a left or right cyber leg and install it in the chamber. Fall damage drops and jump height goes up.",
+      "icon": {
+        "item": "cyber_ware_port:cyberlimbs_cyberleg_left"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cyber_leg"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "cyber_ware_port:leg_upgrades_fall_damage",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "cyber_arms",
+      "title": "Cyber Arms",
+      "description": "Craft a left or right cyber arm and install it in the chamber. Reach and swing improve.",
+      "icon": {
+        "item": "cyber_ware_port:cyberlimbs_cyberarm_left"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cyber_arm"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "cyber_ware_port:hand_upgrades_mining",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "company_colours",
+      "title": "Company Colors",
+      "description": "Optional vanity. Dye leather armor Teknari cyan and wear it. Cyan is one of the corporation's marketing colors, and Noven treats it as a uniform.\n\nThe task checks the leather. The cyan is on your honor, which Noven does not believe in.",
       "icon": {
         "item": "minecraft:leather_chestplate"
-      },
-      "pos": {
-        "x": 2,
-        "y": 4
       },
       "tasks": [
         {
@@ -467,101 +245,59 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
     }
   ],
   "links": [
     {
       "from": "start_cybernetics",
-      "to": "craft_a_robo_surgeon",
+      "to": "surgery",
+      "gate": "and"
+    },
+    {
+      "from": "surgery",
+      "to": "cyberware_workbench",
+      "gate": "and"
+    },
+    {
+      "from": "cyberware_workbench",
+      "to": "cybereyes",
+      "gate": "and"
+    },
+    {
+      "from": "cyber_legs",
+      "to": "battery_and_skin",
+      "gate": "and"
+    },
+    {
+      "from": "cyber_arms",
+      "to": "battery_and_skin",
+      "gate": "and"
+    },
+    {
+      "from": "cyberware_workbench",
+      "to": "cyber_legs",
+      "gate": "and"
+    },
+    {
+      "from": "cyberware_workbench",
+      "to": "cyber_arms",
       "gate": "and"
     },
     {
       "from": "start_cybernetics",
-      "to": "craft_a_surgery_chamber",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_robo_surgeon",
-      "to": "craft_a_cyberware_workbench",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_surgery_chamber",
-      "to": "craft_a_cyberware_workbench",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_cyberware_workbench",
-      "to": "gate_implants",
-      "gate": "and"
-    },
-    {
-      "from": "gate_implants",
-      "to": "craft_cybereyes",
-      "gate": "and"
-    },
-    {
-      "from": "gate_implants",
-      "to": "craft_cyber_legs_or_cyberlimbs_cyberleg_left",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_legs_or_cyberlimbs_cyberleg_left",
-      "to": "craft_cyber_legs",
-      "gate": "or"
-    },
-    {
-      "from": "gate_implants",
-      "to": "craft_cyber_legs_or_cyberlimbs_cyberleg_right",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_legs_or_cyberlimbs_cyberleg_right",
-      "to": "craft_cyber_legs",
-      "gate": "or"
-    },
-    {
-      "from": "gate_implants",
-      "to": "craft_cyber_arms_or_cyberlimbs_cyberarm_left",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_arms_or_cyberlimbs_cyberarm_left",
-      "to": "craft_cyber_arms",
-      "gate": "or"
-    },
-    {
-      "from": "gate_implants",
-      "to": "craft_cyber_arms_or_cyberlimbs_cyberarm_right",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_arms_or_cyberlimbs_cyberarm_right",
-      "to": "craft_cyber_arms",
-      "gate": "or"
-    },
-    {
-      "from": "start_cybernetics",
-      "to": "craft_a_scanner",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_legs",
-      "to": "craft_a_dense_battery_and_solar_skin",
-      "gate": "and"
-    },
-    {
-      "from": "craft_cyber_arms",
-      "to": "craft_a_dense_battery_and_solar_skin",
-      "gate": "and"
-    },
-    {
-      "from": "start_cybernetics",
-      "to": "wear_cyan_leather_armor",
+      "to": "company_colours",
       "gate": "and"
     }
   ],

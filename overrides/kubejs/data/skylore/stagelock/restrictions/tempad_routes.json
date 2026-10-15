@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "tempad_routes",
+  "items": [
+    "tempad:location_card"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

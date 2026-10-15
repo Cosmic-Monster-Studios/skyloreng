@@ -1,0 +1,8 @@
+{
+  "id": "met_john",
+  "display_name": "Contact: John the Woken",
+  "icon": "minecraft:book",
+  "requires": [
+    "camp_established"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "meta_assembly_line",
+  "display_name": "Meta Industries: Assembly Line",
+  "description": "Assemblers and packers for Meta Industries mass production.",
+  "icon": "modern_industrialization:assembler",
+  "requires": [
+    "meta_electric_age"
+  ]
+}

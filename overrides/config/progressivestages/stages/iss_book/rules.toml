@@ -1,8 +1,0 @@
-[items]
-locked = [
-	"irons_spellbooks:gold_spell_book",
-	"irons_spellbooks:diamond_spell_book",
-	"irons_spellbooks:netherite_spell_book",
-	"irons_spellbooks:arcane_anvil"
-]
-always_unlocked = []

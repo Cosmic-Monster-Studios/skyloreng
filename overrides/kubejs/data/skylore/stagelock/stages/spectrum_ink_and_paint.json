@@ -1,0 +1,8 @@
+{
+  "id": "spectrum_ink_and_paint",
+  "display_name": "Spectrum: Ink & Paint",
+  "icon": "spectrum:ink_flask",
+  "requires": [
+    "spectrum_pedestal_crafting"
+  ]
+}

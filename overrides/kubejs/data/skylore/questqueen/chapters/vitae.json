@@ -6,50 +6,48 @@
     "item": "neovitae:blood_orb_weak"
   },
   "theme": "nether_scar",
-  "grid_width": 7,
-  "grid_height": 3,
+  "grid_width": 8,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "read_the_vitae_guide",
-      "title": "Read the Vitae Guide",
-      "description": "Craft the Neo Vitae guide from a book and redstone. It teaches how to feed an altar without dying in it.",
+      "title": "The Single Spore",
+      "description": "The Tenebris are what happens when one spore fights for itself and wins. They reject the Enoki and everything collective, and their magic is paid for in blood.\n\nAmanita left this path open on purpose. Craft the Neo Vitae guide from a book and redstone.",
       "icon": {
         "item": "neovitae:guide_book"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:guide_book",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/guide_book"
         }
       ],
       "rewards": [
         {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_tenebris_single_spore\"] 1"
+        },
+        {
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
     },
     {
-      "id": "craft_an_ara_vitae",
-      "title": "Craft an Ara Vitae",
-      "description": "Craft an Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not wearing an orb.",
+      "id": "ara_vitae",
+      "title": "Ara Vitae",
+      "description": "Craft an {item:neovitae:ara_vitae} Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not wearing an orb.",
       "icon": {
         "item": "neovitae:ara_vitae"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:ara_vitae",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/ara_vitae"
         }
       ],
       "rewards": [
@@ -57,24 +55,23 @@
           "type": "xp",
           "amount": 120
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
-      "id": "obtain_a_novicius_orb",
-      "title": "A Novicius Orb",
+      "id": "novicius_orb",
+      "title": "Novicius Orb",
       "description": "Lay a diamond on the Ara Vitae with 2000 Essentia Vitae. The Novicius Orb is your Anima. Right-click it to spill blood into the network.",
       "icon": {
         "item": "neovitae:blood_orb_weak"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:blood_orb_weak",
-          "count": 1
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/weak_blood_orb"
         }
       ],
       "rewards": [
@@ -82,24 +79,23 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
     },
     {
-      "id": "obtain_a_tabula_rasa",
-      "title": "A Tabula Rasa",
-      "description": "Inscribe a Tabula Rasa on the Ara Vitae. Blank slates are the catalyst for every early sigil.",
+      "id": "tabula_rasa",
+      "title": "Tabula Rasa",
+      "description": "Inscribe a {item:neovitae:tabula_rasa} Tabula Rasa on the Ara Vitae. Blank slates are the catalyst for every early sigil.",
       "icon": {
         "item": "neovitae:tabula_rasa"
       },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:tabula_rasa",
-          "count": 1
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/tabula_rasa"
         }
       ],
       "rewards": [
@@ -107,49 +103,23 @@
           "type": "xp",
           "amount": 120
         }
-      ]
-    },
-    {
-      "id": "craft_a_blank_rune",
-      "title": "Craft a Blank Rune",
-      "description": "Craft a blank rune and start a ring around the altar. Blank runes are scaffolding. Specialized runes come after the ring exists.",
-      "icon": {
-        "item": "neovitae:rune_blank"
-      },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "neovitae:rune_blank",
-          "count": 1
-        }
       ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
     },
     {
-      "id": "craft_a_divination_sigil",
-      "title": "Craft a Divination Sigil",
-      "description": "Make a Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima, or at the altar to read tier and fill.",
+      "id": "first_sigil",
+      "title": "First Sigil",
+      "description": "Make a {item:neovitae:sigil_divination} Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima, or at the altar to read tier and fill.",
       "icon": {
         "item": "neovitae:sigil_divination"
       },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:sigil_divination",
-          "count": 1
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/first_sigil"
         }
       ],
       "rewards": [
@@ -157,24 +127,79 @@
           "type": "xp",
           "amount": 150
         }
-      ]
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
     },
     {
-      "id": "craft_an_incense_altar",
-      "title": "Craft an Incense Altar",
-      "description": "Craft an Incense Altar and stand on a 3x3 pad within five blocks. Blessed Sacrifice deepens the next orb offering. Do not skip the pad.",
+      "id": "imperfect_ritual",
+      "title": "Imperfect Ritual",
+      "description": "Craft an {item:neovitae:imperfect_ritual_stone} imperfect ritual stone. Rituals are the rest of this book. The dungeon and sentient gear wait until you can draw a circle that holds.",
       "icon": {
-        "item": "neovitae:incense_altar"
-      },
-      "pos": {
-        "x": 3,
-        "y": 2
+        "item": "neovitae:imperfect_ritual_stone"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:incense_altar",
-          "count": 1
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/imperfect_ritual"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "apprentice_orb",
+      "title": "Apprentice Orb",
+      "description": "Upgrade the altar and make an Apprentice Blood Orb. Amanita would be proud, if she were capable of it.",
+      "icon": {
+        "item": "neovitae:blood_orb_weak"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/apprentice_blood_orb"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 2
+      }
+    },
+    {
+      "id": "incense_altar",
+      "title": "Incense Altar",
+      "description": "Craft an {item:neovitae:incense_altar} Incense Altar and stand on a 3x3 pad within five blocks. Blessed Sacrifice deepens the next orb offering. Do not skip the pad.",
+      "icon": {
+        "item": "neovitae:incense_altar"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "neovitae:neovitae/incense_altar"
         }
       ],
       "rewards": [
@@ -182,73 +207,76 @@
           "type": "xp",
           "amount": 120
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
     },
     {
-      "id": "craft_an_imperfect_ritual_stone",
-      "title": "Craft an Imperfect Ritual Stone",
-      "description": "Craft an imperfect ritual stone. Rituals are the rest of this book. The dungeon and sentient gear wait until you can draw a circle that holds.",
+      "id": "blank_runes",
+      "title": "Blank Runes",
+      "description": "Craft a {item:neovitae:rune_blank} blank rune and start a ring around the altar. Blank runes are scaffolding. Specialized runes come after the ring exists.",
       "icon": {
-        "item": "neovitae:imperfect_ritual_stone"
-      },
-      "pos": {
-        "x": 6,
-        "y": 1
+        "item": "neovitae:rune_blank"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "neovitae:imperfect_ritual_stone",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/rune_blank_8"
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 150
+          "amount": 120
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     }
   ],
   "links": [
     {
       "from": "read_the_vitae_guide",
-      "to": "craft_an_ara_vitae",
+      "to": "ara_vitae",
       "gate": "and"
     },
     {
-      "from": "craft_an_ara_vitae",
-      "to": "obtain_a_novicius_orb",
+      "from": "ara_vitae",
+      "to": "novicius_orb",
       "gate": "and"
     },
     {
-      "from": "obtain_a_novicius_orb",
-      "to": "obtain_a_tabula_rasa",
+      "from": "novicius_orb",
+      "to": "tabula_rasa",
       "gate": "and"
     },
     {
-      "from": "obtain_a_tabula_rasa",
-      "to": "craft_a_blank_rune",
+      "from": "tabula_rasa",
+      "to": "first_sigil",
       "gate": "and"
     },
     {
-      "from": "obtain_a_tabula_rasa",
-      "to": "craft_a_divination_sigil",
+      "from": "first_sigil",
+      "to": "imperfect_ritual",
       "gate": "and"
     },
     {
-      "from": "obtain_a_novicius_orb",
-      "to": "craft_an_incense_altar",
+      "from": "imperfect_ritual",
+      "to": "apprentice_orb",
       "gate": "and"
     },
     {
-      "from": "craft_a_blank_rune",
-      "to": "craft_an_imperfect_ritual_stone",
+      "from": "novicius_orb",
+      "to": "incense_altar",
       "gate": "and"
     },
     {
-      "from": "craft_a_divination_sigil",
-      "to": "craft_an_imperfect_ritual_stone",
+      "from": "novicius_orb",
+      "to": "blank_runes",
       "gate": "and"
     }
   ],
@@ -258,7 +286,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "iss_ink"
+        "id": "met_amanita"
       }
     ]
   }

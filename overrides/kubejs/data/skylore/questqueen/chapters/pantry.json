@@ -1,40 +1,25 @@
 {
   "id": "skylore:pantry",
-  "title": "Deeper Pantry",
-  "order": 12,
+  "title": "Larder & Keg",
+  "order": 3,
   "icon": {
     "item": "cookscollection:oven"
   },
   "theme": "paper_scroll",
-  "grid_width": 8,
-  "grid_height": 3,
-  "parent": "skylore:act_i",
-  "unlock": {
-    "op": "and",
-    "conditions": [
-      {
-        "type": "stage",
-        "id": "kitchen_established"
-      }
-    ]
-  },
+  "grid_width": 6,
+  "grid_height": 6,
   "tiles": [
     {
       "id": "bake_with_an_oven",
-      "title": "Bake with an Oven",
-      "description": "An oven turns flour and a warm fire into bread that lasts. Craft one and bake something in it.\n\nCreate can later work your pots and boards with Mechanical Arms (Create: Central Kitchen).",
+      "title": "Oven",
+      "description": "An {item:cookscollection:oven} oven turns flour and a warm fire into bread that lasts. Craft one and bake something in it.\n\nCreate can later work your pots and boards with Mechanical Arms (Create: Central Kitchen).",
       "icon": {
         "item": "cookscollection:oven"
       },
-      "pos": {
-        "x": 1,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cookscollection:oven",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/oven"
         }
       ],
       "rewards": [
@@ -45,25 +30,28 @@
         {
           "type": "xp",
           "amount": 100
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_astronauts_pantry\"] 1"
         }
-      ]
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      }
     },
     {
       "id": "find_salt",
-      "title": "Find Salt",
-      "description": "Salt keeps meat and finishes almost every recipe in this chapter. Mine a salt rock or press some.",
+      "title": "Salt",
+      "description": "{item:cookscollection:salt} Salt keeps meat and finishes almost every recipe in this chapter. Mine a salt rock or press some.",
       "icon": {
         "item": "cookscollection:salt"
       },
-      "pos": {
-        "x": 2,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cookscollection:salt",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/salt"
         }
       ],
       "rewards": [
@@ -75,24 +63,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
     },
     {
       "id": "bake_a_rustic_loaf",
-      "title": "Bake a Rustic Loaf",
-      "description": "Slow bread for slow evenings.",
+      "title": "Rustic Loaf",
+      "description": "Slow bread for slow evenings. It keeps for days, which on Atmos is a long-term plan.",
       "icon": {
         "item": "cookscollection:rustic_loaf"
       },
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "cookscollection:rustic_loaf",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/rustic_loaf"
         }
       ],
       "rewards": [
@@ -104,24 +91,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
     },
     {
       "id": "churn_butter",
-      "title": "Churn Butter",
-      "description": "Butter makes toast into a meal.",
+      "title": "Butter",
+      "description": "{item:culturaldelights:butter} Butter makes toast into a meal and a meal into a morale event.",
       "icon": {
         "item": "culturaldelights:butter"
       },
-      "pos": {
-        "x": 4,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "culturaldelights:butter",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/butter"
         }
       ],
       "rewards": [
@@ -133,24 +119,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      }
     },
     {
       "id": "cook_mac_and_cheese",
       "title": "Mac and Cheese",
-      "description": "Pasta, cheese and patience.",
+      "description": "Pasta, cheese and patience. The Academy issues none of these.",
       "icon": {
         "item": "expandeddelight:mac_and_cheese"
       },
-      "pos": {
-        "x": 5,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "expandeddelight:mac_and_cheese",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/mac_and_cheese"
         }
       ],
       "rewards": [
@@ -162,30 +147,29 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      }
     },
     {
-      "id": "gate_pour_a_drink",
-      "title": "GATE - Pour a Drink",
-      "description": "Now craftable: Keg, Heating Cask, Ice Crate\n\nA tankard is the start of every good night on the islands. Once you own one, the brewing gear is yours.",
+      "id": "pour_a_drink",
+      "title": "Pour a Drink",
+      "description": "Craft a {item:brewinandchewin:tankard} tankard. A tankard is the start of every good night on the islands.\n\n**Now craftable:** Keg, Heating Cask, Ice Crate.",
       "icon": {
         "item": "brewinandchewin:tankard"
       },
-      "pos": {
-        "x": 6,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:tankard",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/tankard"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "brewing_established"
+          "stage": "galley_brewing"
         },
         {
           "type": "xp",
@@ -193,26 +177,25 @@
         },
         {
           "type": "toast",
-          "message": "GATE - Pour a Drink"
+          "message": "CLEARANCE: Brewing"
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
     },
     {
       "id": "craft_a_keg",
-      "title": "Craft a Keg",
-      "description": "A keg ferments beer, mead and wine. It needs water in the recipe, so keep a condenser running.",
+      "title": "Keg",
+      "description": "A {item:brewinandchewin:keg} keg ferments beer, mead and wine. It needs water in the recipe, so keep a condenser running.",
       "icon": {
         "item": "brewinandchewin:keg"
       },
-      "pos": {
-        "x": 7,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:keg",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/keg"
         }
       ],
       "rewards": [
@@ -224,24 +207,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
     },
     {
       "id": "brew_beer",
-      "title": "Brew Beer",
-      "description": "Wheat, water, time.",
+      "title": "Beer",
+      "description": "Wheat, water, time. The keg does the work; you do the waiting.",
       "icon": {
         "item": "brewinandchewin:beer"
       },
-      "pos": {
-        "x": 8,
-        "y": 1
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:beer",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/beer"
         }
       ],
       "rewards": [
@@ -253,24 +235,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
     },
     {
       "id": "brew_mead",
-      "title": "Brew Mead",
-      "description": "Honey and patience.",
+      "title": "Mead",
+      "description": "Honey and patience. Mostly patience.",
       "icon": {
         "item": "brewinandchewin:mead"
       },
-      "pos": {
-        "x": 7,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:mead",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/mead"
         }
       ],
       "rewards": [
@@ -282,24 +263,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
     },
     {
-      "id": "ferment_kimchi",
-      "title": "Ferment Kimchi",
-      "description": "Cold, sour, and it never spoils.",
+      "id": "age_a_cheese_wheel",
+      "title": "Cheese Wheel",
+      "description": "Set a cheese to age in a cool place. Cheese is milk that made a long-term plan.",
       "icon": {
-        "item": "brewinandchewin:kimchi"
-      },
-      "pos": {
-        "x": 8,
-        "y": 2
+        "item": "brewinandchewin:flaxen_cheese_wheel"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:kimchi",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/flaxen_cheese_wheel"
         }
       ],
       "rewards": [
@@ -311,24 +291,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
     },
     {
       "id": "make_jerky",
-      "title": "Make Jerky",
+      "title": "Jerky",
       "description": "Dried meat travels well across the cloud sea.",
       "icon": {
         "item": "brewinandchewin:jerky"
       },
-      "pos": {
-        "x": 8,
-        "y": 3
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "brewinandchewin:jerky",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/jerky"
         }
       ],
       "rewards": [
@@ -340,53 +319,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "age_a_cheese_wheel",
-      "title": "Age a Cheese Wheel",
-      "description": "Set a cheese to age in a cool place.",
-      "icon": {
-        "item": "brewinandchewin:flaxen_cheese_wheel"
-      },
-      "pos": {
-        "x": 7,
-        "y": 3
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "brewinandchewin:flaxen_cheese_wheel",
-          "count": 1
-        }
       ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+      "pos": {
+        "x": 4,
+        "y": 4
+      }
     },
     {
       "id": "craft_bakeware",
-      "title": "Craft Bakeware",
-      "description": "Pam's baking needs a tray.",
+      "title": "Bakeware",
+      "description": "Pam's baking needs a tray. The tray needs you.",
       "icon": {
         "item": "pamhc2foodcore:bakewareitem"
       },
-      "pos": {
-        "x": 1,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "pamhc2foodcore:bakewareitem",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/bakewareitem"
         }
       ],
       "rewards": [
@@ -398,24 +347,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 5
+      }
     },
     {
       "id": "bake_a_chocolate_cake",
       "title": "Chocolate Cake",
-      "description": "A celebration for surviving the fall.",
+      "description": "A celebration for surviving the fall. Bake it before you need it.",
       "icon": {
         "item": "pamhc2foodcore:chocolatecakeitem"
       },
-      "pos": {
-        "x": 1,
-        "y": 3
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "pamhc2foodcore:chocolatecakeitem",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/chocolatecakeitem"
         }
       ],
       "rewards": [
@@ -427,24 +375,23 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 3,
+        "y": 5
+      }
     },
     {
       "id": "avocado_toast",
       "title": "Avocado Toast",
-      "description": "The most civilized meal on Atmos.",
+      "description": "The most civilized meal on Atmos, and the Teknari will tell you so at length.",
       "icon": {
         "item": "culturaldelights:avocado_toast"
       },
-      "pos": {
-        "x": 2,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "culturaldelights:avocado_toast",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/avocado_toast"
         }
       ],
       "rewards": [
@@ -456,36 +403,11 @@
           "type": "xp",
           "amount": 100
         }
-      ]
-    },
-    {
-      "id": "peanut_butter_sandwich",
-      "title": "Peanut Butter Sandwich",
-      "description": "Shelf-stable and shameless.",
-      "icon": {
-        "item": "expandeddelight:peanut_butter_sandwich"
-      },
+      ],
       "pos": {
         "x": 3,
-        "y": 2
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "expandeddelight:peanut_butter_sandwich",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ]
+        "y": 1
+      }
     },
     {
       "id": "baked_sweet_potato",
@@ -494,15 +416,10 @@
       "icon": {
         "item": "expandeddelight:baked_sweet_potato"
       },
-      "pos": {
-        "x": 4,
-        "y": 2
-      },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "expandeddelight:baked_sweet_potato",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/baked_sweet_potato"
         }
       ],
       "rewards": [
@@ -514,7 +431,11 @@
           "type": "xp",
           "amount": 100
         }
-      ]
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
     }
   ],
   "links": [
@@ -529,7 +450,7 @@
       "gate": "and"
     },
     {
-      "from": "bake_a_rustic_loaf",
+      "from": "bake_with_an_oven",
       "to": "churn_butter",
       "gate": "and"
     },
@@ -539,12 +460,12 @@
       "gate": "and"
     },
     {
-      "from": "cook_mac_and_cheese",
-      "to": "gate_pour_a_drink",
+      "from": "bake_with_an_oven",
+      "to": "pour_a_drink",
       "gate": "and"
     },
     {
-      "from": "gate_pour_a_drink",
+      "from": "pour_a_drink",
       "to": "craft_a_keg",
       "gate": "and"
     },
@@ -559,18 +480,13 @@
       "gate": "and"
     },
     {
-      "from": "brew_mead",
-      "to": "ferment_kimchi",
-      "gate": "and"
-    },
-    {
-      "from": "ferment_kimchi",
-      "to": "make_jerky",
-      "gate": "and"
-    },
-    {
-      "from": "make_jerky",
+      "from": "craft_a_keg",
       "to": "age_a_cheese_wheel",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_keg",
+      "to": "make_jerky",
       "gate": "and"
     },
     {
@@ -589,14 +505,19 @@
       "gate": "and"
     },
     {
-      "from": "avocado_toast",
-      "to": "peanut_butter_sandwich",
-      "gate": "and"
-    },
-    {
-      "from": "peanut_butter_sandwich",
+      "from": "bake_with_an_oven",
       "to": "baked_sweet_potato",
       "gate": "and"
     }
-  ]
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "galley_crops_and_feasts"
+      }
+    ]
+  }
 }

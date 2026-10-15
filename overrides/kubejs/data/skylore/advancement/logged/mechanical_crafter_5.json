@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "create:mechanical_crafter",
+            "count": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    }
+  }
+}

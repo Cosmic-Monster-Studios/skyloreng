@@ -3,13 +3,13 @@
   "title": "Act II: Teknari Industry",
   "order": 100,
   "icon": {
-    "item": "minecraft:iron_ingot",
+    "item": "create:cogwheel",
     "glyph": "hammer"
   },
-  "theme": "ember_forge",
+  "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act II: Teknari Industry\n## Noven's floor\n{#C4A35A}Kinetics, steel, assembly lines, implants, and a power grid.{/#}"
+    "body": "# Act II: Teknari Industry\n## Noven's floor\n{#C4A35A}Survival Log, Day 30-something. A man in a cyan suit handed you a brick and called it an interview.{/#}\n\nNoven the Third built the Teknari corporation to fill a gap in axes that were not cool enough. It became an empire; then he came to Atmos looking for something he could not buy.\n\nKinetics, steel, power, an assembly line, and, for the Good of All Teknari, implants.\n\n*Meta Industries is also here. They would like you to know that the drones are a feature.*"
   },
   "hide_until_unlocked": true,
   "unlock": {
@@ -17,7 +17,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "tacz_authorized"
+        "id": "met_noven"
       }
     ]
   }

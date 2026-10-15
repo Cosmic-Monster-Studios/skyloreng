@@ -1,0 +1,267 @@
+{
+  "id": "skylore:spore_sorcery",
+  "title": "Spore Sorcery",
+  "order": 205,
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 7,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "enoki_magic",
+      "title": "Spore Sorcery",
+      "description": "The Enoki discovered salt and pepper before they discovered tools, and magic before either. Their spells are cooked, not cast: source gathered together, spent together.\n\nCraft a {item:ars_nouveau:novice_spell_book} Novice Spell Book and a Scribes Table.\n\n**Now craftable:** the starter glyphs.",
+      "icon": {
+        "item": "ars_nouveau:novice_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/novice_spell_book"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scribes_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ars_starter_glyphs"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_magic_fungi\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Glyphs"
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "first_glyph",
+      "title": "First Glyph",
+      "description": "Inscribe Harm or Ignite and cast it once.\n\nHarm is the honest glyph: point at a thing, subtract from the thing. Ignite is either a strategy or an apology.\n\n**Now craftable:** the Source Jar and tier-2 glyphs.",
+      "icon": {
+        "item": "ars_nouveau:glyph_harm"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/first_glyph"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ars_source_magic"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Source"
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "source_jar",
+      "title": "Source Jar",
+      "description": "The {item:ars_nouveau:source_jar} Source Jar is where Ars Nouveau keeps the mana it spends. Glyphs cost source at cast time, so a spell you cannot afford is a spell that fizzles. Tier 2 glyphs are the first ones worth building a real spell around.\n\nFill a jar before you go looking for a fight. Empty source is the most common way a Viridis build dies.",
+      "icon": {
+        "item": "ars_nouveau:source_jar"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/source_jar"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "agronomic_sourcelink",
+      "title": "Agronomic Sourcelink",
+      "description": "Craft an {item:ars_nouveau:agronomic_sourcelink} Agronomic Sourcelink and set it among your crops. Growing things make source.\n\nThis is the Enoki secret: the farm feeds the kitchen, the kitchen feeds the crew, and the crew feeds the spell.",
+      "icon": {
+        "item": "ars_nouveau:agronomic_sourcelink"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/agronomic_sourcelink"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "imbuement",
+      "title": "Imbuement Chamber",
+      "description": "Build an {item:ars_nouveau:imbuement_chamber} Imbuement Chamber and make source gems.",
+      "icon": {
+        "item": "ars_nouveau:imbuement_chamber"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ars_nouveau:imbuement_chamber"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "apprentice_book",
+      "title": "Apprentice Spell Book",
+      "description": "Upgrade to an Apprentice Spell Book. More glyphs per spell, more spells per book.",
+      "icon": {
+        "item": "ars_nouveau:apprentice_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ars_nouveau:apprentice_spell_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "familiar",
+      "title": "A Familiar",
+      "description": "*Optional.* Bind a familiar. The Enoki believe nobody should cast alone, including you.",
+      "icon": {
+        "item": "ars_nouveau:starbuncle_charm"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ars_nouveau:familiar"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "enoki_magic",
+      "to": "first_glyph",
+      "gate": "and"
+    },
+    {
+      "from": "first_glyph",
+      "to": "source_jar",
+      "gate": "and"
+    },
+    {
+      "from": "source_jar",
+      "to": "agronomic_sourcelink",
+      "gate": "and"
+    },
+    {
+      "from": "agronomic_sourcelink",
+      "to": "imbuement",
+      "gate": "and"
+    },
+    {
+      "from": "imbuement",
+      "to": "apprentice_book",
+      "gate": "and"
+    },
+    {
+      "from": "source_jar",
+      "to": "familiar",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "hydroponics_automation"
+      }
+    ]
+  }
+}

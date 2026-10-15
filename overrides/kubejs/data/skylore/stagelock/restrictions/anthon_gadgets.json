@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": "anthon_gadgets",
+  "items": [
+    "supplementaries:cannon",
+    "supplementaries:jar",
+    "supplementaries:faucet",
+    "supplementaries:speaker_block",
+    "supplementaries:wind_vane",
+    "supplementaries:clock_block",
+    "supplementaries:bellows"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

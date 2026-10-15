@@ -9,6 +9,6 @@
   "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
- "body": "# Act I: Stranded on Atmos\n## Crash record\n{#C4A35A}You hit Atmos.{/#}\n\nCamp, eat, then fly a Tier 1 rocket to Ignis - the Nether. Portals stay locked."
+    "body": "# Act I: Stranded on Atmos\n## Academy Fleet Survival Protocol\n{#C4A35A}Survival Log, Day 1. Hull integrity: no. Crew status: you.{/#}\n\nThe Academy trained you for this, in the sense that it printed a binder. The binder is now in effect: seven orders, from water to a distress call. Follow them in order along Crash Landing; anything you already did is already logged.\n\n*Then wait for rescue. That is the last page of the binder.*"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "id": "ae2_autocrafting",
+  "display_name": "AE2: Autocrafting",
+  "icon": "minecraft:book",
+  "requires": [
+    "ae2_import_export"
+  ]
+}

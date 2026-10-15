@@ -1,0 +1,9 @@
+{
+  "id": "ae2_network_core",
+  "display_name": "AE2: Network Core",
+  "icon": "minecraft:book",
+  "requires": [
+    "church_of_ender",
+    "teknari_engineering"
+  ]
+}
