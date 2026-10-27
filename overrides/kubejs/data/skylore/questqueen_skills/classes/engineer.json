@@ -1,0 +1,8 @@
+{
+  "name": "Engineer",
+  "description": "Placeholder engineer class for testing the skill engine.",
+  "icon": "minecraft:piston",
+  "emblem": "minecraft:piston",
+  "accent": "#FFAA55",
+  "order": 1
+}

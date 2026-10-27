@@ -1,0 +1,9 @@
+{
+  "class": "skylore:engineer",
+  "name": "Engineer Basics",
+  "description": "Placeholder engineer skill.",
+  "icon": "minecraft:redstone",
+  "kind": "passive",
+  "col": 0,
+  "row": 0
+}
