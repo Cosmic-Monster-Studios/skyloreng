@@ -1,0 +1,19 @@
+{
+  "name": "Deploy Turret",
+  "description": "A turret for 20 seconds that shoots the nearest enemy within 10 blocks for 3 damage.",
+  "icon": "skylore:questqueen_skills/power/deploy_turret",
+  "archetype": "deployable",
+  "params": {
+    "projectile_vfx": "skylore:turret_shot"
+  },
+  "stats": {
+    "duration": 400,
+    "range": 10,
+    "fire_interval": 15,
+    "damage": 3,
+    "health": 30
+  },
+  "cooldown": 600,
+  "windup": 8,
+  "vfx": "skylore:deploy_turret"
+}

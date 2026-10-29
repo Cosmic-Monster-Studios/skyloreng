@@ -1,0 +1,20 @@
+{
+  "class": "skylore:pilot",
+  "name": "Air Brake",
+  "description": "Unlocks the Air Brake power.",
+  "icon": "skylore:questqueen_skills/skill/pilot_air_brake",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_soft_landing"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:air_brake"
+    }
+  ]
+}

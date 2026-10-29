@@ -1,0 +1,121 @@
+{
+  "anticipation": {
+    "pose": "skylore:cast_forward",
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#5CF2FF",
+        "color_end": "#B57CFF",
+        "count": 18,
+        "shape": "sphere",
+        "radius": 1.4,
+        "speed": -0.07,
+        "size": 0.22,
+        "lifetime": 14,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:block.beacon.power_select",
+    "volume": 0.6,
+    "pitch": 1.6
+  },
+  "action": {
+    "particles": [
+      {
+        "sprite": "ember",
+        "color": "#5CF2FF",
+        "color_end": "#B57CFF",
+        "count": 50,
+        "shape": "cone",
+        "radius": 0.58,
+        "speed": 0.4,
+        "size": 0.3,
+        "lifetime": 14,
+        "gravity": -0.1,
+        "emissive": true
+      },
+      {
+        "sprite": "smoke",
+        "color": "#5CF2FF",
+        "color_end": "#B57CFF",
+        "count": 14,
+        "shape": "cone",
+        "radius": 0.5,
+        "speed": 0.25,
+        "size": 0.6,
+        "lifetime": 24,
+        "gravity": -0.05
+      }
+    ],
+    "sound": "minecraft:item.firecharge.use",
+    "volume": 1.0,
+    "pitch": 1.0,
+    "shake": 0.2,
+    "flash": {
+      "color": "#5CF2FF",
+      "strength": 0.25,
+      "ticks": 5
+    }
+  },
+  "impact": {
+    "particles": [
+      {
+        "sprite": "spark",
+        "color": "#5CF2FF",
+        "color_end": "#B57CFF",
+        "count": 18,
+        "shape": "sphere",
+        "radius": 0.1,
+        "speed": 0.25,
+        "size": 0.18,
+        "lifetime": 10,
+        "gravity": 0.5,
+        "emissive": true
+      },
+      {
+        "sprite": "ember",
+        "color": "#5CF2FF",
+        "count": 8,
+        "shape": "point",
+        "radius": 0,
+        "speed": 0.12,
+        "size": 0.2,
+        "lifetime": 16,
+        "gravity": 0.2
+      }
+    ],
+    "sound": "minecraft:entity.shulker_bullet.hit",
+    "volume": 0.9,
+    "pitch": 1.1,
+    "shake": 0.25,
+    "flash": {
+      "color": "#5CF2FF",
+      "strength": 0.3,
+      "ticks": 4
+    },
+    "decal": {
+      "sprite": "scorch",
+      "color": "#5CF2FF",
+      "size": 0.9,
+      "ticks": 100
+    }
+  },
+  "end": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#706050",
+        "color_end": "#505050",
+        "count": 10,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.03,
+        "size": 0.45,
+        "lifetime": 24
+      }
+    ],
+    "sound": "minecraft:block.fire.extinguish",
+    "volume": 0.5,
+    "pitch": 1.4
+  }
+}

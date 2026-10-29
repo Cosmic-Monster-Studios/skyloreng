@@ -1,0 +1,20 @@
+{
+  "class": "skylore:engineer",
+  "name": "Plasma Vent",
+  "description": "Unlocks the Plasma Vent power.",
+  "icon": "skylore:questqueen_skills/skill/engineer_plasma_vent",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_tinkerer"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:plasma_vent"
+    }
+  ]
+}

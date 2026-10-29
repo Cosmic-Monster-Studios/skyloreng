@@ -1,0 +1,23 @@
+{
+  "class": "skylore:engineer",
+  "name": "Heat Sink",
+  "description": "Plasma Vent deals 0.3 more damage per point.",
+  "icon": "skylore:questqueen_skills/skill/engineer_heat_sink",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_plasma_vent"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:plasma_vent",
+      "stat": "damage",
+      "add": 0.3
+    }
+  ]
+}

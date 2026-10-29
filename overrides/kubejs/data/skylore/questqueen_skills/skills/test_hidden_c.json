@@ -1,0 +1,27 @@
+{
+  "class": "skylore:test_hidden",
+  "name": "Hidden C",
+  "description": "Test skill: needs Hidden A or Hidden B, and the story flag skylore:qqs_story.",
+  "icon": "skylore:questqueen_skills/skill/test_hidden_c",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_any": [
+      "skylore:test_hidden_a",
+      "skylore:test_hidden_b"
+    ],
+    "flags_all": [
+      "skylore:qqs_story"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ]
+}

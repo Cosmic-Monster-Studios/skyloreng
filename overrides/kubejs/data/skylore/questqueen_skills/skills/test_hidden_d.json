@@ -1,0 +1,24 @@
+{
+  "class": "skylore:test_hidden",
+  "name": "Hidden D",
+  "description": "Test skill: needs Hidden C and the Veteran rank.",
+  "icon": "skylore:questqueen_skills/skill/test_hidden_d",
+  "kind": "passive",
+  "col": 1,
+  "row": 1,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:test_hidden_c"
+    ]
+  },
+  "min_rank": "veteran",
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.005,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

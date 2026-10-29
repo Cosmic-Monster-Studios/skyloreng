@@ -1,0 +1,32 @@
+{
+  "class": "skylore:pilot",
+  "name": "Cloud Walker",
+  "description": "+0.05 jump strength per point while above y 150.",
+  "icon": "skylore:questqueen_skills/skill/pilot_cloud_walker",
+  "kind": "passive",
+  "col": 0,
+  "row": 2,
+  "max_points": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_featherweight"
+    ]
+  },
+  "hidden_until": {
+    "skills_all": [
+      "skylore:pilot_featherweight"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.05,
+      "operation": "add_value",
+      "when": {
+        "situation": "above_y",
+        "y": 150
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "anticipation": {
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#FFAA55",
+        "count": 6,
+        "shape": "point",
+        "radius": 0,
+        "speed": 0.02,
+        "size": 0.2,
+        "lifetime": 8,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:block.amethyst_block.chime",
+    "volume": 0.5,
+    "pitch": 1.8
+  },
+  "action": {
+    "particles": [
+      {
+        "sprite": "spark",
+        "color": "#FFAA55",
+        "count": 8,
+        "shape": "cone",
+        "radius": 0.3,
+        "speed": 0.4,
+        "size": 0.15,
+        "lifetime": 8,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:entity.shulker.shoot",
+    "volume": 0.6,
+    "pitch": 1.6
+  },
+  "impact": {
+    "particles": [
+      {
+        "sprite": "spark",
+        "color": "#FFAA55",
+        "color_end": "#FFE0B0",
+        "count": 18,
+        "shape": "sphere",
+        "radius": 0.1,
+        "speed": 0.25,
+        "size": 0.18,
+        "lifetime": 10,
+        "gravity": 0.5,
+        "emissive": true
+      },
+      {
+        "sprite": "ember",
+        "color": "#FFAA55",
+        "count": 8,
+        "shape": "point",
+        "radius": 0,
+        "speed": 0.12,
+        "size": 0.2,
+        "lifetime": 16,
+        "gravity": 0.2
+      }
+    ],
+    "sound": "minecraft:entity.shulker_bullet.hit",
+    "volume": 0.9,
+    "pitch": 1.1,
+    "shake": 0.25,
+    "flash": {
+      "color": "#FFAA55",
+      "strength": 0.3,
+      "ticks": 4
+    },
+    "decal": {
+      "sprite": "scorch",
+      "color": "#FFAA55",
+      "size": 0.9,
+      "ticks": 100
+    }
+  },
+  "end": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#FFAA55",
+        "color_end": "#FFE0B0",
+        "count": 10,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.03,
+        "size": 0.45,
+        "lifetime": 24
+      }
+    ],
+    "sound": "minecraft:block.fire.extinguish",
+    "volume": 0.5,
+    "pitch": 1.4
+  }
+}

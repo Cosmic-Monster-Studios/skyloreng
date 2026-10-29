@@ -1,0 +1,20 @@
+{
+  "class": "skylore:engineer",
+  "name": "Scrap Shield",
+  "description": "Unlocks the Scrap Shield power.",
+  "icon": "skylore:questqueen_skills/skill/engineer_scrap_shield",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_plating"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:scrap_shield"
+    }
+  ]
+}

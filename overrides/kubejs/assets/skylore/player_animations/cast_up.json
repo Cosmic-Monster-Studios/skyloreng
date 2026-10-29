@@ -1,0 +1,76 @@
+{
+  "name": "cast_up",
+  "author": "Monster Zero",
+  "description": "Both arms raised overhead and held for 10 ticks.",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 10,
+    "stopTick": 13,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -0.6
+        }
+      },
+      {
+        "tick": 0,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -0.6
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -2.9,
+          "roll": 0.25
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -2.9,
+          "roll": -0.25
+        }
+      },
+      {
+        "tick": 4,
+        "easing": "linear",
+        "head": {
+          "pitch": -0.4
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -2.9,
+          "roll": 0.25
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -2.9,
+          "roll": -0.25
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "linear",
+        "head": {
+          "pitch": -0.4
+        }
+      }
+    ]
+  }
+}

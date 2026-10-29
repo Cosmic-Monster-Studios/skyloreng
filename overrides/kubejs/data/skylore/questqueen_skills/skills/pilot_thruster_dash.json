@@ -1,0 +1,20 @@
+{
+  "class": "skylore:pilot",
+  "name": "Thruster Dash",
+  "description": "Unlocks the Thruster Dash power.",
+  "icon": "skylore:questqueen_skills/skill/pilot_thruster_dash",
+  "kind": "power",
+  "col": 2,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_grav_lift"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:thruster_dash"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Mech Frame",
+  "description": "+8 armor, +4 attack damage and knockback resistance for 15 seconds; fire again for a ground pound that deals 8 damage.",
+  "icon": "skylore:questqueen_skills/power/mech_frame",
+  "archetype": "transform",
+  "params": {
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 8,
+        "operation": "add_value"
+      },
+      {
+        "attribute": "minecraft:generic.attack_damage",
+        "amount": 4,
+        "operation": "add_value"
+      },
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "amount": 0.5,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 300,
+    "damage": 8
+  },
+  "cooldown": 1200,
+  "windup": 10,
+  "vfx": "skylore:mech_frame"
+}

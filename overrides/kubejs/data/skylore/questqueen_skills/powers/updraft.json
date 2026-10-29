@@ -1,0 +1,35 @@
+{
+  "name": "Updraft",
+  "description": "Within 5 blocks: allies are lifted and fall slowly, enemies are lifted and knocked away.",
+  "icon": "skylore:questqueen_skills/power/updraft",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:levitation",
+        "amplifier": 9,
+        "duration": 10
+      },
+      {
+        "effect": "minecraft:slow_falling",
+        "duration": 80
+      }
+    ],
+    "effects_enemies": [
+      {
+        "effect": "minecraft:levitation",
+        "amplifier": 2,
+        "duration": 10
+      }
+    ]
+  },
+  "stats": {
+    "radius": 5,
+    "damage": 0,
+    "heal": 0,
+    "knockback": 0.6
+  },
+  "cooldown": 300,
+  "windup": 6,
+  "vfx": "skylore:updraft"
+}

@@ -1,0 +1,20 @@
+{
+  "class": "skylore:pilot",
+  "name": "Updraft",
+  "description": "Unlocks the Updraft power.",
+  "icon": "skylore:questqueen_skills/skill/pilot_updraft",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_tailwind"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:updraft"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "class": "skylore:pilot",
+  "name": "Grav-Lift",
+  "description": "Unlocks the Grav-Lift power.",
+  "icon": "skylore:questqueen_skills/skill/pilot_grav_lift",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_lightfoot"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:grav_lift"
+    }
+  ]
+}

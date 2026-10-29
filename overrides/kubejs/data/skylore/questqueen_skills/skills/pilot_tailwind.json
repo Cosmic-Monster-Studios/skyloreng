@@ -1,0 +1,27 @@
+{
+  "class": "skylore:pilot",
+  "name": "Tailwind",
+  "description": "+2% movement speed per point while above y 120.",
+  "icon": "skylore:questqueen_skills/skill/pilot_tailwind",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_lightfoot"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.02,
+      "operation": "add_multiplied_base",
+      "when": {
+        "situation": "above_y",
+        "y": 120
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "class": "skylore:pilot",
+  "name": "Soft Landing",
+  "description": "+0.3 safe fall distance per point.",
+  "icon": "skylore:questqueen_skills/skill/pilot_soft_landing",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_lightfoot"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 0.3,
+      "operation": "add_value"
+    }
+  ]
+}

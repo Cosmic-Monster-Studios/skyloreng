@@ -1,0 +1,24 @@
+{
+  "class": "skylore:test_hidden",
+  "name": "Hidden A",
+  "description": "Test skill: +0.1 luck per point, and Speed for 5 seconds after each kill.",
+  "icon": "skylore:questqueen_skills/skill/test_hidden_a",
+  "kind": "passive",
+  "col": 0,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.1,
+      "operation": "add_value"
+    },
+    {
+      "type": "mob_effect_on_kill",
+      "effect": "minecraft:speed",
+      "duration": 100,
+      "amplifier": 0
+    }
+  ]
+}

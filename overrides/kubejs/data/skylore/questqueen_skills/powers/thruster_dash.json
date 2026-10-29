@@ -1,0 +1,16 @@
+{
+  "name": "Thruster Dash",
+  "description": "A burst of speed in the direction you look.",
+  "icon": "skylore:questqueen_skills/power/thruster_dash",
+  "archetype": "dash",
+  "params": {
+    "mode": "impulse"
+  },
+  "stats": {
+    "speed": 1.6,
+    "iframes": 0
+  },
+  "cooldown": 100,
+  "windup": 0,
+  "vfx": "skylore:thruster_dash"
+}

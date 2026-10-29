@@ -1,0 +1,31 @@
+{
+  "class": "skylore:engineer",
+  "name": "Overvolt",
+  "description": "Plasma Vent deals 50% more damage, but 2 fewer hearts.",
+  "icon": "skylore:questqueen_skills/skill/engineer_overvolt",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_heat_sink"
+    ]
+  },
+  "xor_group": "engineer_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:plasma_vent",
+      "stat": "damage",
+      "multiply": 1.5,
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": -4,
+      "operation": "add_value",
+      "per_point": false
+    }
+  ]
+}

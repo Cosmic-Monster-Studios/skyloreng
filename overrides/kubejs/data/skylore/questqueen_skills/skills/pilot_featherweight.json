@@ -1,0 +1,38 @@
+{
+  "class": "skylore:pilot",
+  "name": "Featherweight",
+  "description": "+0.1 jump strength and +3 safe fall distance, but 2 fewer hearts.",
+  "icon": "skylore:questqueen_skills/skill/pilot_featherweight",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:pilot_thruster_dash"
+    ]
+  },
+  "xor_group": "pilot_build",
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.jump_strength",
+      "amount": 0.1,
+      "operation": "add_value",
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.safe_fall_distance",
+      "amount": 3,
+      "operation": "add_value",
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": -4,
+      "operation": "add_value",
+      "per_point": false
+    }
+  ]
+}

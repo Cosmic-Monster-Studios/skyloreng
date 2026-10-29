@@ -1,0 +1,70 @@
+{
+  "anticipation": {
+    "pose": "skylore:cast_forward",
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#FFFFFF",
+        "color_end": "#FFFFFF",
+        "count": 18,
+        "shape": "sphere",
+        "radius": 1.4,
+        "speed": -0.07,
+        "size": 0.22,
+        "lifetime": 14,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:block.beacon.power_select",
+    "volume": 0.6,
+    "pitch": 1.6
+  },
+  "action": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#E0E0E0",
+        "color_end": "#808080",
+        "count": 16,
+        "shape": "cone",
+        "radius": 0.3,
+        "speed": -0.3,
+        "size": 0.45,
+        "lifetime": 14
+      },
+      {
+        "sprite": "spark",
+        "color": "#FFFFFF",
+        "count": 12,
+        "shape": "cone",
+        "radius": 0.2,
+        "speed": -0.4,
+        "size": 0.15,
+        "lifetime": 8,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:entity.breeze.shoot",
+    "volume": 0.9,
+    "pitch": 1.2,
+    "shake": 0.2
+  },
+  "end": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#B0B0B0",
+        "color_end": "#505050",
+        "count": 10,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.03,
+        "size": 0.45,
+        "lifetime": 24
+      }
+    ],
+    "sound": "minecraft:block.fire.extinguish",
+    "volume": 0.5,
+    "pitch": 1.4
+  }
+}

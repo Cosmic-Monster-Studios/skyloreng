@@ -1,0 +1,27 @@
+{
+  "name": "Test Toggle",
+  "description": "Haste and +1 armor toughness for two seconds, or until fired again.",
+  "icon": "skylore:questqueen_skills/power/test_toggle",
+  "archetype": "questqueen_skills:self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:haste"
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.armor_toughness",
+        "amount": 1,
+        "operation": "add_value"
+      }
+    ],
+    "toggle": true
+  },
+  "stats": {
+    "duration": 40
+  },
+  "cooldown": 30,
+  "windup": 0,
+  "vfx": "skylore:test_toggle"
+}

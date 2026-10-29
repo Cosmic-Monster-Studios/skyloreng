@@ -1,0 +1,20 @@
+{
+  "class": "skylore:engineer",
+  "name": "Turret",
+  "description": "Unlocks the Deploy Turret power.",
+  "icon": "skylore:questqueen_skills/skill/engineer_turret",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_overclock"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:deploy_turret"
+    }
+  ]
+}

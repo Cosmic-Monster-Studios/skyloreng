@@ -1,0 +1,62 @@
+{
+  "name": "cast_forward",
+  "author": "Monster Zero",
+  "description": "Both arms thrust forward and held for 10 ticks.",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 10,
+    "stopTick": 13,
+    "isLoop": false,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": false,
+    "moves": [
+      {
+        "tick": 0,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -0.3
+        }
+      },
+      {
+        "tick": 0,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -0.3
+        }
+      },
+      {
+        "tick": 3,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -1.45,
+          "yaw": -0.15
+        }
+      },
+      {
+        "tick": 3,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -1.45,
+          "yaw": 0.15
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "linear",
+        "rightArm": {
+          "pitch": -1.45,
+          "yaw": -0.15
+        }
+      },
+      {
+        "tick": 10,
+        "easing": "linear",
+        "leftArm": {
+          "pitch": -1.45,
+          "yaw": 0.15
+        }
+      }
+    ]
+  }
+}

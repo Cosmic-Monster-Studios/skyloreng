@@ -1,0 +1,21 @@
+{
+  "class": "skylore:engineer",
+  "name": "Mech Frame",
+  "description": "Unlocks the Mech Frame power.",
+  "icon": "skylore:questqueen_skills/skill/engineer_mech_frame",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_heat_sink"
+    ]
+  },
+  "trial_flag": "skylore:trial/mech_frame",
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:mech_frame"
+    }
+  ]
+}

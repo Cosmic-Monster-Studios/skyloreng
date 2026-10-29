@@ -1,0 +1,27 @@
+{
+  "name": "Scrap Shield",
+  "description": "Absorption III and +2 armor for 15 seconds.",
+  "icon": "skylore:questqueen_skills/power/scrap_shield",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:absorption",
+        "amplifier": 2
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 2,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 300
+  },
+  "cooldown": 600,
+  "windup": 4,
+  "vfx": "skylore:scrap_shield"
+}

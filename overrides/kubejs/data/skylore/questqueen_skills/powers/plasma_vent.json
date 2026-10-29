@@ -1,0 +1,27 @@
+{
+  "name": "Plasma Vent",
+  "description": "4 damage in a 50-degree cone 6 blocks long, setting targets alight for 80 ticks.",
+  "icon": "skylore:questqueen_skills/power/plasma_vent",
+  "archetype": "cone",
+  "params": {
+    "ignite": true
+  },
+  "stats": {
+    "damage": 4,
+    "range": 6,
+    "angle": 50,
+    "ignite_ticks": 80,
+    "knockback": 0.3
+  },
+  "cooldown": 120,
+  "windup": 6,
+  "vfx": "skylore:plasma_vent",
+  "origin_variants": {
+    "skylore:fortis": {
+      "vfx": "skylore:plasma_vent_fortis",
+      "stat_multipliers": {
+        "knockback": 3
+      }
+    }
+  }
+}

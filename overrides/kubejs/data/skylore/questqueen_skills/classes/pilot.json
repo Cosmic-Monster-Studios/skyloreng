@@ -1,8 +1,8 @@
 {
   "name": "Pilot",
-  "description": "Placeholder pilot class for testing the skill engine.",
-  "icon": "minecraft:elytra",
-  "emblem": "minecraft:elytra",
+  "description": "Placeholder flight class: speed, safe landings and lift powers.",
+  "icon": "skylore:questqueen_skills/class/pilot",
+  "emblem": "skylore:questqueen_skills/class/pilot_emblem",
   "accent": "#55AAFF",
   "order": 0
 }

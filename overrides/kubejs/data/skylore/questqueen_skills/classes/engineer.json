@@ -1,8 +1,8 @@
 {
   "name": "Engineer",
-  "description": "Placeholder engineer class for testing the skill engine.",
-  "icon": "minecraft:piston",
-  "emblem": "minecraft:piston",
+  "description": "Placeholder machine class: mining speed, plating and plasma powers.",
+  "icon": "skylore:questqueen_skills/class/engineer",
+  "emblem": "skylore:questqueen_skills/class/engineer_emblem",
   "accent": "#FFAA55",
   "order": 1
 }

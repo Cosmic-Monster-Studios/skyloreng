@@ -1,0 +1,18 @@
+{
+  "class": "skylore:engineer",
+  "name": "Tinkerer",
+  "description": "+2% block breaking speed per point.",
+  "icon": "skylore:questqueen_skills/skill/engineer_tinkerer",
+  "kind": "passive",
+  "col": 2,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.02,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "class": "skylore:engineer",
+  "name": "Overclock",
+  "description": "+2% skill XP from experience per point.",
+  "icon": "skylore:questqueen_skills/skill/engineer_overclock",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_tinkerer"
+    ]
+  },
+  "effects": [
+    {
+      "type": "xp_multiplier",
+      "amount": 0.02
+    }
+  ]
+}

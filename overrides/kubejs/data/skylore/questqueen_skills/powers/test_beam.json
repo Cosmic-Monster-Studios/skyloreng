@@ -1,0 +1,15 @@
+{
+  "name": "Test Beam",
+  "description": "0.5 damage a tick for 10 ticks along a 7-block beam.",
+  "icon": "skylore:questqueen_skills/power/test_beam",
+  "archetype": "beam",
+  "stats": {
+    "damage_per_tick": 0.5,
+    "range": 7,
+    "duration": 10,
+    "width": 0.5
+  },
+  "cooldown": 20,
+  "windup": 0,
+  "vfx": "skylore:test_beam"
+}

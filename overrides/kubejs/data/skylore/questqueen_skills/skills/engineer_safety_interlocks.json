@@ -1,0 +1,31 @@
+{
+  "class": "skylore:engineer",
+  "name": "Safety Interlocks",
+  "description": "Plasma Vent cools down 25% faster, but deals 20% less damage.",
+  "icon": "skylore:questqueen_skills/skill/engineer_safety_interlocks",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_heat_sink"
+    ]
+  },
+  "xor_group": "engineer_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:plasma_vent",
+      "stat": "cooldown",
+      "multiply": 0.75,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:plasma_vent",
+      "stat": "damage",
+      "multiply": 0.8,
+      "per_point": false
+    }
+  ]
+}

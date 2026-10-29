@@ -1,9 +1,0 @@
-{
-  "class": "skylore:pilot",
-  "name": "Pilot Basics",
-  "description": "Placeholder pilot skill.",
-  "icon": "minecraft:feather",
-  "kind": "passive",
-  "col": 0,
-  "row": 0
-}

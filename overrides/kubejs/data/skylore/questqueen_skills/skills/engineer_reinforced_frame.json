@@ -1,0 +1,23 @@
+{
+  "class": "skylore:engineer",
+  "name": "Reinforced Frame",
+  "description": "Mech Frame lasts 5 seconds longer.",
+  "icon": "skylore:questqueen_skills/skill/engineer_reinforced_frame",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:engineer_mech_frame"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:mech_frame",
+      "stat": "duration",
+      "add": 100,
+      "per_point": false
+    }
+  ]
+}

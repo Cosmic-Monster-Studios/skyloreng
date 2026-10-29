@@ -1,0 +1,64 @@
+{
+  "anticipation": {
+    "pose": "skylore:cast_forward",
+    "particles": [
+      {
+        "sprite": "ring",
+        "color": "#B57CFF",
+        "count": 20,
+        "shape": "ring",
+        "radius": 0.8,
+        "speed": -0.03,
+        "size": 0.3,
+        "lifetime": 10,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:block.amethyst_block.chime",
+    "volume": 0.7,
+    "pitch": 0.8
+  },
+  "action": {
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#B57CFF",
+        "color_end": "#E0C8FF",
+        "count": 30,
+        "shape": "sphere",
+        "radius": 0.2,
+        "speed": 0.2,
+        "size": 0.3,
+        "lifetime": 14,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:entity.enderman.teleport",
+    "volume": 0.9,
+    "pitch": 1.1,
+    "shake": 0.15,
+    "flash": {
+      "color": "#B57CFF",
+      "strength": 0.25,
+      "ticks": 5
+    }
+  },
+  "end": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#B57CFF",
+        "color_end": "#E0C8FF",
+        "count": 10,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.03,
+        "size": 0.45,
+        "lifetime": 24
+      }
+    ],
+    "sound": "minecraft:block.fire.extinguish",
+    "volume": 0.5,
+    "pitch": 1.4
+  }
+}

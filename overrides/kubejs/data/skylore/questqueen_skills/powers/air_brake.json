@@ -1,0 +1,26 @@
+{
+  "name": "Air Brake",
+  "description": "Slow falling and no fall damage for 5 seconds.",
+  "icon": "skylore:questqueen_skills/power/air_brake",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:slow_falling"
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.fall_damage_multiplier",
+        "amount": -1,
+        "operation": "add_multiplied_total"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 100
+  },
+  "cooldown": 300,
+  "windup": 0,
+  "vfx": "skylore:air_brake"
+}

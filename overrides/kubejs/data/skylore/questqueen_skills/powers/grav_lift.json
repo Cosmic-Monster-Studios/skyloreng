@@ -1,0 +1,14 @@
+{
+  "name": "Grav-Lift",
+  "description": "Hover for 10 seconds: rise while jumping, drift down otherwise.",
+  "icon": "skylore:questqueen_skills/power/grav_lift",
+  "archetype": "hover",
+  "stats": {
+    "duration": 200,
+    "rise_speed": 0.25,
+    "fall_speed": 0.04
+  },
+  "cooldown": 400,
+  "windup": 4,
+  "vfx": "skylore:grav_lift"
+}
