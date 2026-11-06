@@ -6,6 +6,7 @@
   "kind": "capstone",
   "col": 2,
   "row": 3,
+  "cost": 2,
   "requires": {
     "skills_all": [
       "skylore:chef_morale_meal"

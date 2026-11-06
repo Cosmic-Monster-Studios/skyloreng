@@ -6,6 +6,7 @@
   "kind": "capstone",
   "col": 2,
   "row": 4,
+  "cost": 2,
   "requires": {
     "skills_all": [
       "skylore:pilot_jet_stream"

@@ -1,7 +1,7 @@
 {
   "class": "skylore:geologist",
   "name": "Gem Sight",
-  "description": "+0.3 luck per point while below Y 0.",
+  "description": "+0.3 luck per point while below Y 100.",
   "icon": "skylore:questqueen_skills/skill/geologist_gem_sight",
   "kind": "passive",
   "col": 0,
@@ -25,7 +25,7 @@
       "operation": "add_value",
       "when": {
         "situation": "below_y",
-        "y": 0
+        "y": 100
       }
     }
   ]

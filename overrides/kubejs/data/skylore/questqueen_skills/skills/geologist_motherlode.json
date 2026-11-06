@@ -1,7 +1,7 @@
 {
   "class": "skylore:geologist",
   "name": "Motherlode",
-  "description": "+20% block break speed below Y 0, but 10% less movement speed above Y 64.",
+  "description": "+20% block break speed below Y 100, but 10% less movement speed above Y 180.",
   "icon": "skylore:questqueen_skills/skill/geologist_motherlode",
   "kind": "passive",
   "col": 1,
@@ -20,7 +20,7 @@
       "operation": "add_multiplied_base",
       "when": {
         "situation": "below_y",
-        "y": 0
+        "y": 100
       },
       "per_point": false
     },
@@ -31,7 +31,7 @@
       "operation": "add_multiplied_base",
       "when": {
         "situation": "above_y",
-        "y": 64
+        "y": 180
       },
       "per_point": false
     }
