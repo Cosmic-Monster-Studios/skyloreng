@@ -1,0 +1,39 @@
+{
+  "class": "skylore:geologist",
+  "name": "Motherlode",
+  "description": "+20% block break speed below Y 0, but 10% less movement speed above Y 64.",
+  "icon": "skylore:questqueen_skills/skill/geologist_motherlode",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_bore_mastery"
+    ]
+  },
+  "xor_group": "geologist_build",
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.2,
+      "operation": "add_multiplied_base",
+      "when": {
+        "situation": "below_y",
+        "y": 0
+      },
+      "per_point": false
+    },
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": -0.1,
+      "operation": "add_multiplied_base",
+      "when": {
+        "situation": "above_y",
+        "y": 64
+      },
+      "per_point": false
+    }
+  ]
+}

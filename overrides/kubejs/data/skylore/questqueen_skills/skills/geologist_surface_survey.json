@@ -1,0 +1,31 @@
+{
+  "class": "skylore:geologist",
+  "name": "Surface Survey",
+  "description": "Ore Sense reaches 8 blocks farther, and Seismic Slam cools down 20% faster.",
+  "icon": "skylore:questqueen_skills/skill/geologist_surface_survey",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_bore_mastery"
+    ]
+  },
+  "xor_group": "geologist_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:ore_sense",
+      "stat": "radius",
+      "add": 8,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:seismic_slam",
+      "stat": "cooldown",
+      "multiply": 0.8,
+      "per_point": false
+    }
+  ]
+}

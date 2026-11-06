@@ -1,0 +1,24 @@
+{
+  "name": "Seismic Slam",
+  "description": "A pulse of radius 5 around you: 6 damage, strong knockback, and Slowness II for 4 seconds on mobs.",
+  "icon": "skylore:questqueen_skills/power/seismic_slam",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_enemies": [
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 1,
+        "duration": 80
+      }
+    ]
+  },
+  "stats": {
+    "radius": 5,
+    "damage": 6,
+    "heal": 0,
+    "knockback": 1.5
+  },
+  "cooldown": 300,
+  "windup": 6,
+  "vfx": "skylore:seismic_slam"
+}

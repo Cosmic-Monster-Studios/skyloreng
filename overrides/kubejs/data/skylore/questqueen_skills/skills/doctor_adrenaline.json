@@ -1,0 +1,29 @@
+{
+  "class": "skylore:doctor",
+  "name": "Adrenaline",
+  "description": "+0.5% movement speed per point, and killing a mob gives Speed I for 3 seconds.",
+  "icon": "skylore:questqueen_skills/skill/doctor_adrenaline",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_triage"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.005,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "mob_effect_on_kill",
+      "effect": "minecraft:speed",
+      "duration": 60,
+      "amplifier": 0
+    }
+  ]
+}

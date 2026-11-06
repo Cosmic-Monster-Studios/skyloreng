@@ -1,0 +1,20 @@
+{
+  "class": "skylore:geologist",
+  "name": "Ore Sense",
+  "description": "Unlocks the Ore Sense power.",
+  "icon": "skylore:questqueen_skills/skill/geologist_ore_sense",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_prospecting"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:ore_sense"
+    }
+  ]
+}

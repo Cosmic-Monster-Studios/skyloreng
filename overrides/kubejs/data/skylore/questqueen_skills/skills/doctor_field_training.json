@@ -1,0 +1,23 @@
+{
+  "class": "skylore:doctor",
+  "name": "Field Training",
+  "description": "+0.2 armor per point.",
+  "icon": "skylore:questqueen_skills/skill/doctor_field_training",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_triage"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ]
+}

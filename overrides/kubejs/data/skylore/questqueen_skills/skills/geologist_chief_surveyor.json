@@ -1,0 +1,23 @@
+{
+  "class": "skylore:geologist",
+  "name": "Chief Surveyor",
+  "description": "Tunnel Bore breaks a 5x5 face instead of 3x3.",
+  "icon": "skylore:questqueen_skills/skill/geologist_chief_surveyor",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_crystal_plating"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:tunnel_bore",
+      "stat": "break_radius",
+      "add": 1,
+      "per_point": false
+    }
+  ]
+}

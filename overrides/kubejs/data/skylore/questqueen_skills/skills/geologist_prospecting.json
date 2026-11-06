@@ -1,0 +1,27 @@
+{
+  "class": "skylore:geologist",
+  "name": "Prospecting",
+  "description": "+0.2 luck per point while below Y 0.",
+  "icon": "skylore:questqueen_skills/skill/geologist_prospecting",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_vein_sense"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.2,
+      "operation": "add_value",
+      "when": {
+        "situation": "below_y",
+        "y": 0
+      }
+    }
+  ]
+}

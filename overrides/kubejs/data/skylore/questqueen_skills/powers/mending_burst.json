@@ -1,0 +1,23 @@
+{
+  "name": "Mending Burst",
+  "description": "A pulse of radius 6 around you: allies, you included, heal 6 and get Regeneration I for 5 seconds.",
+  "icon": "skylore:questqueen_skills/power/mending_burst",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:regeneration",
+        "duration": 100
+      }
+    ]
+  },
+  "stats": {
+    "radius": 6,
+    "damage": 0,
+    "heal": 6,
+    "knockback": 0
+  },
+  "cooldown": 500,
+  "windup": 6,
+  "vfx": "skylore:mending_burst"
+}

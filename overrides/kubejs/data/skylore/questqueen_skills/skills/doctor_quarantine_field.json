@@ -1,0 +1,20 @@
+{
+  "class": "skylore:doctor",
+  "name": "Quarantine Field",
+  "description": "Unlocks the Quarantine Field power.",
+  "icon": "skylore:questqueen_skills/skill/doctor_quarantine_field",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_adrenaline"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:quarantine_field"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Crystal Plating",
+  "description": "Absorption IV, Resistance I and +4 armor for 15 seconds.",
+  "icon": "skylore:questqueen_skills/power/crystal_plating",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:absorption",
+        "amplifier": 3
+      },
+      {
+        "effect": "minecraft:resistance"
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.armor",
+        "amount": 4,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 300
+  },
+  "cooldown": 1800,
+  "windup": 6,
+  "vfx": "skylore:crystal_plating"
+}

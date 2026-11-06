@@ -1,0 +1,23 @@
+{
+  "class": "skylore:doctor",
+  "name": "Panacea",
+  "description": "Mending Burst heals 0.4 more per point.",
+  "icon": "skylore:questqueen_skills/skill/doctor_panacea",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_mending_burst"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:mending_burst",
+      "stat": "heal",
+      "add": 0.4
+    }
+  ]
+}

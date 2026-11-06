@@ -1,0 +1,20 @@
+{
+  "class": "skylore:doctor",
+  "name": "Mending Burst",
+  "description": "Unlocks the Mending Burst power.",
+  "icon": "skylore:questqueen_skills/skill/doctor_mending_burst",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_triage"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:mending_burst"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "class": "skylore:geologist",
+  "name": "Tunnel Bore",
+  "description": "Unlocks the Tunnel Bore power.",
+  "icon": "skylore:questqueen_skills/skill/geologist_tunnel_bore",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_vein_sense"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:tunnel_bore"
+    }
+  ]
+}

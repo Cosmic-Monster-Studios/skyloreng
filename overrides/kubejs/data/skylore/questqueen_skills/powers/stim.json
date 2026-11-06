@@ -1,0 +1,23 @@
+{
+  "name": "Stim",
+  "description": "Speed II and Regeneration I for 10 seconds.",
+  "icon": "skylore:questqueen_skills/power/stim",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:speed",
+        "amplifier": 1
+      },
+      {
+        "effect": "minecraft:regeneration"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 200
+  },
+  "cooldown": 800,
+  "windup": 4,
+  "vfx": "skylore:stim"
+}

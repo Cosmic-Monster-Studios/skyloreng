@@ -1,0 +1,8 @@
+{
+  "name": "Doctor",
+  "description": "Keeps the crew standing: heals, stims and quarantine.",
+  "icon": "skylore:questqueen_skills/class/doctor",
+  "emblem": "skylore:questqueen_skills/class/doctor_emblem",
+  "accent": "#E05A6A",
+  "order": 4
+}

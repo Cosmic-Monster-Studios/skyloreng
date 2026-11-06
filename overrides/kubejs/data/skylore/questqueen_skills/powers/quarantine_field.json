@@ -1,0 +1,29 @@
+{
+  "name": "Quarantine Field",
+  "description": "A field of radius 5 for 10 seconds: mobs get Weakness I and Slowness I, allies get Regeneration I.",
+  "icon": "skylore:questqueen_skills/power/quarantine_field",
+  "archetype": "field",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:regeneration"
+      }
+    ],
+    "effects_enemies": [
+      {
+        "effect": "minecraft:weakness"
+      },
+      {
+        "effect": "minecraft:slowness"
+      }
+    ]
+  },
+  "stats": {
+    "radius": 5,
+    "duration": 200,
+    "damage_per_second": 0
+  },
+  "cooldown": 900,
+  "windup": 6,
+  "vfx": "skylore:quarantine_field"
+}

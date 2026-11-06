@@ -1,0 +1,28 @@
+{
+  "class": "skylore:doctor",
+  "name": "Second Wind",
+  "description": "+0.5 max health per point.",
+  "icon": "skylore:questqueen_skills/skill/doctor_second_wind",
+  "kind": "passive",
+  "col": 0,
+  "row": 2,
+  "max_points": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_field_hospital"
+    ]
+  },
+  "hidden_until": {
+    "skills_all": [
+      "skylore:doctor_field_hospital"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

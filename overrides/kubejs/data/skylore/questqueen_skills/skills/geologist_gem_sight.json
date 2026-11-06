@@ -1,0 +1,32 @@
+{
+  "class": "skylore:geologist",
+  "name": "Gem Sight",
+  "description": "+0.3 luck per point while below Y 0.",
+  "icon": "skylore:questqueen_skills/skill/geologist_gem_sight",
+  "kind": "passive",
+  "col": 0,
+  "row": 2,
+  "max_points": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_motherlode"
+    ]
+  },
+  "hidden_until": {
+    "skills_all": [
+      "skylore:geologist_motherlode"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.3,
+      "operation": "add_value",
+      "when": {
+        "situation": "below_y",
+        "y": 0
+      }
+    }
+  ]
+}

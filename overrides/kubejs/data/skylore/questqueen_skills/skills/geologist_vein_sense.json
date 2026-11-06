@@ -1,0 +1,18 @@
+{
+  "class": "skylore:geologist",
+  "name": "Vein Sense",
+  "description": "+3% block break speed per point.",
+  "icon": "skylore:questqueen_skills/skill/geologist_vein_sense",
+  "kind": "passive",
+  "col": 2,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:player.block_break_speed",
+      "amount": 0.03,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

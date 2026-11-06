@@ -1,0 +1,8 @@
+{
+  "name": "Geologist",
+  "description": "Reads the rock: faster mining, richer veins and power over stone.",
+  "icon": "skylore:questqueen_skills/class/geologist",
+  "emblem": "skylore:questqueen_skills/class/geologist_emblem",
+  "accent": "#B07A48",
+  "order": 3
+}

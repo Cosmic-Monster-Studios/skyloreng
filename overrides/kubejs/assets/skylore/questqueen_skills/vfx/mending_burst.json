@@ -1,0 +1,99 @@
+{
+  "anticipation": {
+    "pose": "skylore:cast_up",
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#E05A6A",
+        "color_end": "#EC9CA6",
+        "count": 18,
+        "shape": "sphere",
+        "radius": 1.4,
+        "speed": -0.07,
+        "size": 0.22,
+        "lifetime": 14,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:block.beacon.power_select",
+    "volume": 0.6,
+    "pitch": 1.6
+  },
+  "action": {
+    "particles": [
+      {
+        "sprite": "ring",
+        "color": "#E05A6A",
+        "color_end": "#EC9CA6",
+        "count": 40,
+        "shape": "ring",
+        "radius": 0.8,
+        "speed": 0.45,
+        "size": 0.35,
+        "lifetime": 14,
+        "emissive": true
+      },
+      {
+        "sprite": "glow",
+        "color": "#E05A6A",
+        "count": 16,
+        "shape": "sphere",
+        "radius": 0.5,
+        "speed": 0.15,
+        "size": 0.3,
+        "lifetime": 14
+      }
+    ],
+    "sound": "minecraft:block.respawn_anchor.charge",
+    "volume": 0.8,
+    "pitch": 1.4,
+    "shake": 0.2,
+    "flash": {
+      "color": "#E05A6A",
+      "strength": 0.2,
+      "ticks": 5
+    }
+  },
+  "impact": {
+    "particles": [
+      {
+        "sprite": "glow",
+        "color": "#E05A6A",
+        "count": 8,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.05,
+        "size": 0.25,
+        "lifetime": 12,
+        "emissive": true
+      }
+    ],
+    "sound": "minecraft:entity.allay.item_given",
+    "volume": 0.6,
+    "pitch": 1.2,
+    "shake": 0.1,
+    "flash": {
+      "color": "#E05A6A",
+      "strength": 0.15,
+      "ticks": 4
+    }
+  },
+  "end": {
+    "particles": [
+      {
+        "sprite": "smoke",
+        "color": "#E05A6A",
+        "color_end": "#EC9CA6",
+        "count": 10,
+        "shape": "sphere",
+        "radius": 0.4,
+        "speed": 0.03,
+        "size": 0.45,
+        "lifetime": 24
+      }
+    ],
+    "sound": "minecraft:block.fire.extinguish",
+    "volume": 0.5,
+    "pitch": 1.4
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "class": "skylore:doctor",
+  "name": "Stim",
+  "description": "Unlocks the Stim power.",
+  "icon": "skylore:questqueen_skills/skill/doctor_stim",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_field_training"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:stim"
+    }
+  ]
+}

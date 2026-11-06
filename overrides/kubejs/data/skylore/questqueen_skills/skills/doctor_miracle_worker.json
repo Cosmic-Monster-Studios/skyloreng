@@ -1,0 +1,23 @@
+{
+  "class": "skylore:doctor",
+  "name": "Miracle Worker",
+  "description": "Adrenal Override lasts 50% longer.",
+  "icon": "skylore:questqueen_skills/skill/doctor_miracle_worker",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_adrenal_override"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:adrenal_override",
+      "stat": "duration",
+      "multiply": 1.5,
+      "per_point": false
+    }
+  ]
+}

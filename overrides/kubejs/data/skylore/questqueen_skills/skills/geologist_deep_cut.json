@@ -1,0 +1,23 @@
+{
+  "class": "skylore:geologist",
+  "name": "Deep Cut",
+  "description": "+0.3 mining efficiency per point.",
+  "icon": "skylore:questqueen_skills/skill/geologist_deep_cut",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_vein_sense"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:player.mining_efficiency",
+      "amount": 0.3,
+      "operation": "add_value"
+    }
+  ]
+}

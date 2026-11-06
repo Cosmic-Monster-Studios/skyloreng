@@ -1,0 +1,17 @@
+{
+  "name": "Ore Sense",
+  "description": "Ores within 16 blocks are outlined through walls, for you only, for 15 seconds.",
+  "icon": "skylore:questqueen_skills/power/ore_sense",
+  "archetype": "reveal",
+  "params": {
+    "blocks": "c:ores",
+    "color": "#B07A48"
+  },
+  "stats": {
+    "radius": 16,
+    "duration": 300
+  },
+  "cooldown": 1200,
+  "windup": 4,
+  "vfx": "skylore:ore_sense"
+}

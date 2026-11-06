@@ -1,0 +1,21 @@
+{
+  "class": "skylore:doctor",
+  "name": "Adrenal Override",
+  "description": "Unlocks the Adrenal Override power.",
+  "icon": "skylore:questqueen_skills/skill/doctor_adrenal_override",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:doctor_panacea"
+    ]
+  },
+  "trial_flag": "skylore:trial/adrenal_override",
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:adrenal_override"
+    }
+  ]
+}

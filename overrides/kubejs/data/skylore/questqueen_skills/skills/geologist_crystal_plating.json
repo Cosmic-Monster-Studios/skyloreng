@@ -1,0 +1,21 @@
+{
+  "class": "skylore:geologist",
+  "name": "Crystal Plating",
+  "description": "Unlocks the Crystal Plating power.",
+  "icon": "skylore:questqueen_skills/skill/geologist_crystal_plating",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:geologist_bore_mastery"
+    ]
+  },
+  "trial_flag": "skylore:trial/crystal_plating",
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:crystal_plating"
+    }
+  ]
+}
