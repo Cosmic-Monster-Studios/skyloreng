@@ -1,0 +1,23 @@
+{
+  "class": "skylore:navigator",
+  "name": "Cartographer",
+  "description": "Star Chart cools down 25% faster.",
+  "icon": "skylore:questqueen_skills/skill/navigator_cartographer",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_star_chart"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:star_chart",
+      "stat": "cooldown",
+      "multiply": 0.75,
+      "per_point": false
+    }
+  ]
+}

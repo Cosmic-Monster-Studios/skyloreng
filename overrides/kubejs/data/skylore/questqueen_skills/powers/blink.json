@@ -1,0 +1,15 @@
+{
+  "name": "Blink",
+  "description": "Teleport up to 12 blocks along your look.",
+  "icon": "skylore:questqueen_skills/power/blink",
+  "archetype": "dash",
+  "params": {
+    "mode": "blink"
+  },
+  "stats": {
+    "range": 12
+  },
+  "cooldown": 240,
+  "windup": 0,
+  "vfx": "skylore:blink"
+}

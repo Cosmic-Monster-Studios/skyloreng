@@ -1,0 +1,21 @@
+{
+  "class": "skylore:navigator",
+  "name": "Explorer",
+  "description": "+2% skill XP from experience per point.",
+  "icon": "skylore:questqueen_skills/skill/navigator_explorer",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_charted_route"
+    ]
+  },
+  "effects": [
+    {
+      "type": "xp_multiplier",
+      "amount": 0.02
+    }
+  ]
+}

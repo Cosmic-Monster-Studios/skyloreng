@@ -1,0 +1,21 @@
+{
+  "class": "skylore:navigator",
+  "name": "Star Chart",
+  "description": "Unlocks the Star Chart power.",
+  "icon": "skylore:questqueen_skills/skill/navigator_star_chart",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_long_sight"
+    ]
+  },
+  "trial_flag": "skylore:trial/star_chart",
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:star_chart"
+    }
+  ]
+}

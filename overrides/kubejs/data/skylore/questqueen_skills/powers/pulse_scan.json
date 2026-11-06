@@ -1,0 +1,23 @@
+{
+  "name": "Pulse Scan",
+  "description": "Every mob within 32 blocks glows for 10 seconds.",
+  "icon": "skylore:questqueen_skills/power/pulse_scan",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_enemies": [
+      {
+        "effect": "minecraft:glowing",
+        "duration": 200
+      }
+    ]
+  },
+  "stats": {
+    "radius": 32,
+    "damage": 0,
+    "heal": 0,
+    "knockback": 0
+  },
+  "cooldown": 600,
+  "windup": 6,
+  "vfx": "skylore:pulse_scan"
+}

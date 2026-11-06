@@ -1,0 +1,23 @@
+{
+  "class": "skylore:navigator",
+  "name": "Lucky Find",
+  "description": "+0.1 luck per point.",
+  "icon": "skylore:questqueen_skills/skill/navigator_lucky_find",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_charted_route"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.luck",
+      "amount": 0.1,
+      "operation": "add_value"
+    }
+  ]
+}

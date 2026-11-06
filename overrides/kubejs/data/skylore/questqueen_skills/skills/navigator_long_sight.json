@@ -1,0 +1,23 @@
+{
+  "class": "skylore:navigator",
+  "name": "Long Sight",
+  "description": "Pulse Scan reaches 1.5 blocks farther per point.",
+  "icon": "skylore:questqueen_skills/skill/navigator_long_sight",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_pulse_scan"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:pulse_scan",
+      "stat": "radius",
+      "add": 1.5
+    }
+  ]
+}

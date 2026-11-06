@@ -1,0 +1,18 @@
+{
+  "class": "skylore:navigator",
+  "name": "Charted Route",
+  "description": "+1% movement speed per point.",
+  "icon": "skylore:questqueen_skills/skill/navigator_charted_route",
+  "kind": "passive",
+  "col": 2,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.01,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

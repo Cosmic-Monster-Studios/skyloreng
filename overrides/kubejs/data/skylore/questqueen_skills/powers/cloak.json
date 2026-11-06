@@ -1,0 +1,26 @@
+{
+  "name": "Cloak",
+  "description": "Invisibility and +20% movement speed for 8 seconds.",
+  "icon": "skylore:questqueen_skills/power/cloak",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:invisibility"
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.movement_speed",
+        "amount": 0.2,
+        "operation": "add_multiplied_base"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 160
+  },
+  "cooldown": 900,
+  "windup": 4,
+  "vfx": "skylore:cloak"
+}

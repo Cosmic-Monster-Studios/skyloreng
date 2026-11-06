@@ -1,0 +1,20 @@
+{
+  "class": "skylore:navigator",
+  "name": "Cloak",
+  "description": "Unlocks the Cloak power.",
+  "icon": "skylore:questqueen_skills/skill/navigator_cloak",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_explorer"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:cloak"
+    }
+  ]
+}

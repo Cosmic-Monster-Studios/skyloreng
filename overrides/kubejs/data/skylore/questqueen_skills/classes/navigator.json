@@ -1,0 +1,8 @@
+{
+  "name": "Navigator",
+  "description": "Charts the way: faster travel, better finds, and eyes on everything nearby.",
+  "icon": "skylore:questqueen_skills/class/navigator",
+  "emblem": "skylore:questqueen_skills/class/navigator_emblem",
+  "accent": "#3FD0C0",
+  "order": 2
+}

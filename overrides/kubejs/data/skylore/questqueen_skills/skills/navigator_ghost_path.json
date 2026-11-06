@@ -1,0 +1,31 @@
+{
+  "class": "skylore:navigator",
+  "name": "Ghost Path",
+  "description": "+30% sneaking speed, and Cloak cools down 25% faster.",
+  "icon": "skylore:questqueen_skills/skill/navigator_ghost_path",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_long_sight"
+    ]
+  },
+  "xor_group": "navigator_build",
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:player.sneaking_speed",
+      "amount": 0.3,
+      "operation": "add_multiplied_base",
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:cloak",
+      "stat": "cooldown",
+      "multiply": 0.75,
+      "per_point": false
+    }
+  ]
+}

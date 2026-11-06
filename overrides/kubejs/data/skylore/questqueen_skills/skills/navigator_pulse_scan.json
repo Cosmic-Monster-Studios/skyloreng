@@ -1,0 +1,20 @@
+{
+  "class": "skylore:navigator",
+  "name": "Pulse Scan",
+  "description": "Unlocks the Pulse Scan power.",
+  "icon": "skylore:questqueen_skills/skill/navigator_pulse_scan",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_charted_route"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:pulse_scan"
+    }
+  ]
+}

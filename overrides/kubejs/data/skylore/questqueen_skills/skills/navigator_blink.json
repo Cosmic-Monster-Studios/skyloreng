@@ -1,0 +1,20 @@
+{
+  "class": "skylore:navigator",
+  "name": "Blink",
+  "description": "Unlocks the Blink power.",
+  "icon": "skylore:questqueen_skills/skill/navigator_blink",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_lucky_find"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:blink"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "class": "skylore:navigator",
+  "name": "Pathfinder",
+  "description": "+15% movement speed while sprinting, but 2 less armor.",
+  "icon": "skylore:questqueen_skills/skill/navigator_pathfinder",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:navigator_long_sight"
+    ]
+  },
+  "xor_group": "navigator_build",
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.15,
+      "operation": "add_multiplied_base",
+      "when": {
+        "situation": "sprinting"
+      },
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": -2,
+      "operation": "add_value",
+      "per_point": false
+    }
+  ]
+}

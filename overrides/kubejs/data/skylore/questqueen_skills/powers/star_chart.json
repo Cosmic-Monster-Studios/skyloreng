@@ -1,0 +1,31 @@
+{
+  "name": "Star Chart",
+  "description": "For 30 seconds, a field that follows you: allies within 24 blocks get Night Vision and Speed I, and mobs glow.",
+  "icon": "skylore:questqueen_skills/power/star_chart",
+  "archetype": "field",
+  "params": {
+    "follow_caster": true,
+    "effects_allies": [
+      {
+        "effect": "minecraft:night_vision",
+        "duration": 220
+      },
+      {
+        "effect": "minecraft:speed"
+      }
+    ],
+    "effects_enemies": [
+      {
+        "effect": "minecraft:glowing"
+      }
+    ]
+  },
+  "stats": {
+    "radius": 24,
+    "duration": 600,
+    "damage_per_second": 0
+  },
+  "cooldown": 2400,
+  "windup": 10,
+  "vfx": "skylore:star_chart"
+}
