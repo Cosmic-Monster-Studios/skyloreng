@@ -1,7 +1,7 @@
 {
   "class": "skylore:navigator",
   "name": "Charted Route",
-  "description": "+1% movement speed per point.",
+  "description": "+1% movement speed per point. With Waystones: teleports cost 5% less per point.",
   "icon": "skylore:questqueen_skills/skill/navigator_charted_route",
   "kind": "passive",
   "col": 2,
@@ -13,6 +13,11 @@
       "attribute": "minecraft:generic.movement_speed",
       "amount": 0.01,
       "operation": "add_multiplied_base"
+    },
+    {
+      "requires_mod": "waystones",
+      "type": "waystone_cost",
+      "multiply": 0.95
     }
   ]
 }

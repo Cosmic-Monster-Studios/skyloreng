@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Updraft",
-  "description": "Unlocks the Updraft power.",
+  "description": "Unlocks the Updraft power. With Paraglider: casting it also restores 300 stamina.",
   "icon": "skylore:questqueen_skills/skill/pilot_updraft",
   "kind": "power",
   "col": 3,
@@ -15,6 +15,13 @@
     {
       "type": "unlock_power",
       "power": "skylore:updraft"
+    },
+    {
+      "requires_mod": "paraglider",
+      "type": "paraglider_stamina_on_power",
+      "power": "skylore:updraft",
+      "amount": 300,
+      "per_point": false
     }
   ]
 }

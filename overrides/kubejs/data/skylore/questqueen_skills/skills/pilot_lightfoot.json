@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Lightfoot",
-  "description": "+1% movement speed per point.",
+  "description": "+1% movement speed per point. With Paraglider: +20 max stamina per point.",
   "icon": "skylore:questqueen_skills/skill/pilot_lightfoot",
   "kind": "passive",
   "col": 2,
@@ -13,6 +13,13 @@
       "attribute": "minecraft:generic.movement_speed",
       "amount": 0.01,
       "operation": "add_multiplied_base"
+    },
+    {
+      "requires_mod": "paraglider",
+      "type": "attribute",
+      "attribute": "paraglider:max_stamina",
+      "amount": 20,
+      "operation": "add_value"
     }
   ]
 }

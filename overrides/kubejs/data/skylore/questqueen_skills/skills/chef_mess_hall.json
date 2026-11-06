@@ -1,7 +1,7 @@
 {
   "class": "skylore:chef",
   "name": "Mess Hall",
-  "description": "+0.2 max health per point.",
+  "description": "+0.2 max health per point. With Farmer's Delight: its food effects last 3% longer per point.",
   "icon": "skylore:questqueen_skills/skill/chef_mess_hall",
   "kind": "passive",
   "col": 2,
@@ -13,6 +13,11 @@
       "attribute": "minecraft:generic.max_health",
       "amount": 0.2,
       "operation": "add_value"
+    },
+    {
+      "type": "item_bonus",
+      "match": "farmersdelight",
+      "effect_duration_multiplier": 1.03
     }
   ]
 }

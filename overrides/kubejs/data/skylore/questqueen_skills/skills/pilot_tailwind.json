@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Tailwind",
-  "description": "+2% movement speed per point while above y 120.",
+  "description": "+2% movement speed per point while above y 120. With Paraglider: +2% gliding stamina efficiency per point.",
   "icon": "skylore:questqueen_skills/skill/pilot_tailwind",
   "kind": "passive",
   "col": 3,
@@ -22,6 +22,13 @@
         "situation": "above_y",
         "y": 120
       }
+    },
+    {
+      "requires_mod": "paraglider",
+      "type": "attribute",
+      "attribute": "paraglider:paragliding_stamina_efficiency",
+      "amount": 0.02,
+      "operation": "add_value"
     }
   ]
 }
