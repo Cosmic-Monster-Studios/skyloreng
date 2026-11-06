@@ -1,6 +1,6 @@
 {
   "name": "Engineer",
-  "description": "Placeholder machine class: mining speed, plating and plasma powers.",
+  "description": "Builds, breaks and fixes: plasma, turrets and a mech frame.",
   "icon": "skylore:questqueen_skills/class/engineer",
   "emblem": "skylore:questqueen_skills/class/engineer_emblem",
   "accent": "#FFAA55",

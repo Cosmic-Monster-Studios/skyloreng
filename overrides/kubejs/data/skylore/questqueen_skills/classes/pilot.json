@@ -1,6 +1,6 @@
 {
   "name": "Pilot",
-  "description": "Placeholder flight class: speed, safe landings and lift powers.",
+  "description": "Takes to the sky: safe landings, speed and lift.",
   "icon": "skylore:questqueen_skills/class/pilot",
   "emblem": "skylore:questqueen_skills/class/pilot_emblem",
   "accent": "#55AAFF",
