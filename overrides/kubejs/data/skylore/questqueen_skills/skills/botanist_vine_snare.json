@@ -1,0 +1,20 @@
+{
+  "class": "skylore:botanist",
+  "name": "Vine Snare",
+  "description": "Unlocks the Vine Snare power.",
+  "icon": "skylore:questqueen_skills/skill/botanist_vine_snare",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_photosynth"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:vine_snare"
+    }
+  ]
+}

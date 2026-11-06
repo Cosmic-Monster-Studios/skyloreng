@@ -1,0 +1,23 @@
+{
+  "class": "skylore:captain",
+  "name": "Shield Wall",
+  "description": "Hull Shield lasts 50% longer.",
+  "icon": "skylore:questqueen_skills/skill/captain_shield_wall",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_broadside"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:hull_shield",
+      "stat": "duration",
+      "multiply": 1.5,
+      "per_point": false
+    }
+  ]
+}

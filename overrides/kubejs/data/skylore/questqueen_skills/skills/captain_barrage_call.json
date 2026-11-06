@@ -1,0 +1,20 @@
+{
+  "class": "skylore:captain",
+  "name": "Barrage Call",
+  "description": "Unlocks the Barrage Call power.",
+  "icon": "skylore:questqueen_skills/skill/captain_barrage_call",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_sea_legs"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:barrage_call"
+    }
+  ]
+}

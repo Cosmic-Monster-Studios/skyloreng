@@ -1,0 +1,8 @@
+{
+  "name": "Botanist",
+  "description": "Grows the world around you: healing roots, snaring vines and spores.",
+  "icon": "skylore:questqueen_skills/class/botanist",
+  "emblem": "skylore:questqueen_skills/class/botanist_emblem",
+  "accent": "#6CC04A",
+  "order": 7
+}

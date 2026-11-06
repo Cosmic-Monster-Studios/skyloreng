@@ -1,0 +1,24 @@
+{
+  "name": "Spore Cloud",
+  "description": "A field at your feet for 10 seconds, radius 4: mobs get Poison I and Weakness I.",
+  "icon": "skylore:questqueen_skills/power/spore_cloud",
+  "archetype": "field",
+  "params": {
+    "effects_enemies": [
+      {
+        "effect": "minecraft:poison"
+      },
+      {
+        "effect": "minecraft:weakness"
+      }
+    ]
+  },
+  "stats": {
+    "radius": 4,
+    "duration": 200,
+    "damage_per_second": 0
+  },
+  "cooldown": 800,
+  "windup": 6,
+  "vfx": "skylore:spore_cloud"
+}

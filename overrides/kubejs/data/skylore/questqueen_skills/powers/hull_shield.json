@@ -1,0 +1,30 @@
+{
+  "name": "Hull Shield",
+  "description": "Absorption II, +50% knockback resistance and Resistance I for 12 seconds.",
+  "icon": "skylore:questqueen_skills/power/hull_shield",
+  "archetype": "self_buff",
+  "params": {
+    "effects": [
+      {
+        "effect": "minecraft:absorption",
+        "amplifier": 1
+      },
+      {
+        "effect": "minecraft:resistance"
+      }
+    ],
+    "attributes": [
+      {
+        "attribute": "minecraft:generic.knockback_resistance",
+        "amount": 0.5,
+        "operation": "add_value"
+      }
+    ]
+  },
+  "stats": {
+    "duration": 240
+  },
+  "cooldown": 1200,
+  "windup": 6,
+  "vfx": "skylore:hull_shield"
+}

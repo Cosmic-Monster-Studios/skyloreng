@@ -1,0 +1,23 @@
+{
+  "class": "skylore:chef",
+  "name": "Kitchen Discipline",
+  "description": "+1% attack speed per point.",
+  "icon": "skylore:questqueen_skills/skill/chef_kitchen_discipline",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_mess_hall"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.01,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

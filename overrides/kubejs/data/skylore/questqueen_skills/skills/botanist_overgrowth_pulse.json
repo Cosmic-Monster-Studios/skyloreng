@@ -1,0 +1,20 @@
+{
+  "class": "skylore:botanist",
+  "name": "Overgrowth Pulse",
+  "description": "Unlocks the Overgrowth Pulse power.",
+  "icon": "skylore:questqueen_skills/skill/botanist_overgrowth_pulse",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_living_soil"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:overgrowth_pulse"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "class": "skylore:chef",
+  "name": "Comfort Food",
+  "description": "Feast Station gets 3 blocks more radius and lasts 25% longer.",
+  "icon": "skylore:questqueen_skills/skill/chef_comfort_food",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_morale_meal"
+    ]
+  },
+  "xor_group": "chef_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:feast_station",
+      "stat": "radius",
+      "add": 3,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:feast_station",
+      "stat": "duration",
+      "multiply": 1.25,
+      "per_point": false
+    }
+  ]
+}

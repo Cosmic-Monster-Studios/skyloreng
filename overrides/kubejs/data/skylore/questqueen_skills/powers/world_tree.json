@@ -1,0 +1,31 @@
+{
+  "name": "World Tree",
+  "description": "A field at your feet for 20 seconds, radius 10: allies get Regeneration II and Resistance I, mobs get Slowness II.",
+  "icon": "skylore:questqueen_skills/power/world_tree",
+  "archetype": "field",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:regeneration",
+        "amplifier": 1
+      },
+      {
+        "effect": "minecraft:resistance"
+      }
+    ],
+    "effects_enemies": [
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 1
+      }
+    ]
+  },
+  "stats": {
+    "radius": 10,
+    "duration": 400,
+    "damage_per_second": 0
+  },
+  "cooldown": 3000,
+  "windup": 10,
+  "vfx": "skylore:world_tree"
+}

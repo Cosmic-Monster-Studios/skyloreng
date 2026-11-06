@@ -1,0 +1,21 @@
+{
+  "class": "skylore:botanist",
+  "name": "World Tree",
+  "description": "Unlocks the World Tree power.",
+  "icon": "skylore:questqueen_skills/skill/botanist_world_tree",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_mana_bloom"
+    ]
+  },
+  "trial_flag": "skylore:trial/world_tree",
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:world_tree"
+    }
+  ]
+}

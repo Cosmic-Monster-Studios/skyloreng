@@ -1,0 +1,31 @@
+{
+  "class": "skylore:botanist",
+  "name": "Nettle",
+  "description": "Spore Cloud deals 1 damage per second and has 2 blocks more radius.",
+  "icon": "skylore:questqueen_skills/skill/botanist_nettle",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_mana_bloom"
+    ]
+  },
+  "xor_group": "botanist_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:spore_cloud",
+      "stat": "damage_per_second",
+      "add": 1,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:spore_cloud",
+      "stat": "radius",
+      "add": 2,
+      "per_point": false
+    }
+  ]
+}

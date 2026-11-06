@@ -1,0 +1,20 @@
+{
+  "class": "skylore:chef",
+  "name": "Feast Station",
+  "description": "Unlocks the Feast Station power.",
+  "icon": "skylore:questqueen_skills/skill/chef_feast_station",
+  "kind": "power",
+  "col": 2,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_mess_hall"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:feast_station"
+    }
+  ]
+}

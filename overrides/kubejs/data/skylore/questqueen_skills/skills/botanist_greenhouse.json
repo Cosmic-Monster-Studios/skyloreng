@@ -1,0 +1,24 @@
+{
+  "class": "skylore:botanist",
+  "name": "Greenhouse",
+  "description": "Overgrowth Pulse heals 50% more.",
+  "icon": "skylore:questqueen_skills/skill/botanist_greenhouse",
+  "kind": "passive",
+  "col": 1,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_mana_bloom"
+    ]
+  },
+  "xor_group": "botanist_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:overgrowth_pulse",
+      "stat": "heal",
+      "multiply": 1.5,
+      "per_point": false
+    }
+  ]
+}

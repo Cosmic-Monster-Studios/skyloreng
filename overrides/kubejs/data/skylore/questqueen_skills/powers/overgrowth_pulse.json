@@ -1,0 +1,29 @@
+{
+  "name": "Overgrowth Pulse",
+  "description": "A pulse of radius 6 around you: allies, you included, heal 4 and get Regeneration I for 6 seconds; mobs get Poison I for 4 seconds.",
+  "icon": "skylore:questqueen_skills/power/overgrowth_pulse",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:regeneration",
+        "duration": 120
+      }
+    ],
+    "effects_enemies": [
+      {
+        "effect": "minecraft:poison",
+        "duration": 80
+      }
+    ]
+  },
+  "stats": {
+    "radius": 6,
+    "damage": 0,
+    "heal": 4,
+    "knockback": 0
+  },
+  "cooldown": 600,
+  "windup": 6,
+  "vfx": "skylore:overgrowth_pulse"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Vine Snare",
+  "description": "A shot that deals 3 damage and gives Slowness IV for 4 seconds to what it hits.",
+  "icon": "skylore:questqueen_skills/power/vine_snare",
+  "archetype": "projectile",
+  "params": {
+    "effects_enemies": [
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 3,
+        "duration": 80
+      }
+    ]
+  },
+  "stats": {
+    "damage": 3,
+    "speed": 1.5
+  },
+  "cooldown": 240,
+  "windup": 4,
+  "vfx": "skylore:vine_snare"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Chef",
+  "description": "Feeds the crew and fights with what's in the kitchen.",
+  "icon": "skylore:questqueen_skills/class/chef",
+  "emblem": "skylore:questqueen_skills/class/chef_emblem",
+  "accent": "#F09A3E",
+  "order": 5
+}

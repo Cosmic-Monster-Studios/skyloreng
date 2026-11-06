@@ -1,0 +1,31 @@
+{
+  "class": "skylore:captain",
+  "name": "Corsair",
+  "description": "+10% attack speed, but -2 armor.",
+  "icon": "skylore:questqueen_skills/skill/captain_corsair",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_standing_orders"
+    ]
+  },
+  "xor_group": "captain_build",
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "amount": 0.1,
+      "operation": "add_multiplied_base",
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": -2,
+      "operation": "add_value",
+      "per_point": false
+    }
+  ]
+}

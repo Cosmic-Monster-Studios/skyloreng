@@ -1,0 +1,28 @@
+{
+  "name": "Spice Cloud",
+  "description": "A cone 6 blocks long: 2 damage, and mobs get Nausea and Slowness II for 5 seconds.",
+  "icon": "skylore:questqueen_skills/power/spice_cloud",
+  "archetype": "cone",
+  "params": {
+    "effects_enemies": [
+      {
+        "effect": "minecraft:nausea",
+        "duration": 100
+      },
+      {
+        "effect": "minecraft:slowness",
+        "amplifier": 1,
+        "duration": 100
+      }
+    ]
+  },
+  "stats": {
+    "damage": 2,
+    "range": 6,
+    "angle": 80,
+    "knockback": 0
+  },
+  "cooldown": 400,
+  "windup": 6,
+  "vfx": "skylore:spice_cloud"
+}

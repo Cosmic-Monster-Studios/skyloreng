@@ -1,0 +1,18 @@
+{
+  "class": "skylore:chef",
+  "name": "Mess Hall",
+  "description": "+0.2 max health per point.",
+  "icon": "skylore:questqueen_skills/skill/chef_mess_hall",
+  "kind": "passive",
+  "col": 2,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ]
+}

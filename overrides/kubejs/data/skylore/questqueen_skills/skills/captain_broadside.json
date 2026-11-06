@@ -1,0 +1,31 @@
+{
+  "class": "skylore:captain",
+  "name": "Broadside",
+  "description": "Barrage Call fires 4 more shots and each deals 25% more damage.",
+  "icon": "skylore:questqueen_skills/skill/captain_broadside",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_standing_orders"
+    ]
+  },
+  "trial_flag": "skylore:trial/broadside",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:barrage_call",
+      "stat": "count",
+      "add": 4,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:barrage_call",
+      "stat": "damage",
+      "multiply": 1.25,
+      "per_point": false
+    }
+  ]
+}

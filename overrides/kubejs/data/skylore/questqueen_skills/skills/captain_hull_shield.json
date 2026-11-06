@@ -1,0 +1,20 @@
+{
+  "class": "skylore:captain",
+  "name": "Hull Shield",
+  "description": "Unlocks the Hull Shield power.",
+  "icon": "skylore:questqueen_skills/skill/captain_hull_shield",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_armor_belt"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:hull_shield"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "class": "skylore:chef",
+  "name": "Flash-Sear",
+  "description": "Unlocks the Flash-Sear power.",
+  "icon": "skylore:questqueen_skills/skill/chef_flash_sear",
+  "kind": "power",
+  "col": 1,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_cleaver_technique"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:flash_sear"
+    }
+  ]
+}

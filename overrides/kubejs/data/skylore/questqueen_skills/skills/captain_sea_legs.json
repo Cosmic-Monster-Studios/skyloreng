@@ -1,0 +1,23 @@
+{
+  "class": "skylore:captain",
+  "name": "Sea Legs",
+  "description": "+1% knockback resistance per point.",
+  "icon": "skylore:questqueen_skills/skill/captain_sea_legs",
+  "kind": "passive",
+  "col": 3,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_bridge_command"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.knockback_resistance",
+      "amount": 0.01,
+      "operation": "add_value"
+    }
+  ]
+}

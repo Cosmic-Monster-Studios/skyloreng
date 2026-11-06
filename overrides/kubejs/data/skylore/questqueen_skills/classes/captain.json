@@ -1,0 +1,8 @@
+{
+  "name": "Captain",
+  "description": "Holds the line: armor, shields and orders the whole crew follows.",
+  "icon": "skylore:questqueen_skills/class/captain",
+  "emblem": "skylore:questqueen_skills/class/captain_emblem",
+  "accent": "#6A7FD8",
+  "order": 6
+}

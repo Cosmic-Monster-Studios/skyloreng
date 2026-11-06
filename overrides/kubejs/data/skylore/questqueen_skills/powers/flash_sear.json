@@ -1,0 +1,19 @@
+{
+  "name": "Flash-Sear",
+  "description": "A cone 5 blocks long: 4 damage, and mobs are set alight for 4 seconds.",
+  "icon": "skylore:questqueen_skills/power/flash_sear",
+  "archetype": "cone",
+  "params": {
+    "ignite": true
+  },
+  "stats": {
+    "damage": 4,
+    "range": 5,
+    "angle": 60,
+    "ignite_ticks": 80,
+    "knockback": 0.3
+  },
+  "cooldown": 240,
+  "windup": 6,
+  "vfx": "skylore:flash_sear"
+}

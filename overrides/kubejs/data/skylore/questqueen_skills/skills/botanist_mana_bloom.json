@@ -1,0 +1,23 @@
+{
+  "class": "skylore:botanist",
+  "name": "Mana Bloom",
+  "description": "Overgrowth Pulse radius +0.3 blocks per point.",
+  "icon": "skylore:questqueen_skills/skill/botanist_mana_bloom",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_overgrowth_pulse"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:overgrowth_pulse",
+      "stat": "radius",
+      "add": 0.3
+    }
+  ]
+}

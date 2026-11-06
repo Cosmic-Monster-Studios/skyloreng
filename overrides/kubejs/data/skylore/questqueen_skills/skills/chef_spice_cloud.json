@@ -1,0 +1,20 @@
+{
+  "class": "skylore:chef",
+  "name": "Spice Cloud",
+  "description": "Unlocks the Spice Cloud power.",
+  "icon": "skylore:questqueen_skills/skill/chef_spice_cloud",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_kitchen_discipline"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:spice_cloud"
+    }
+  ]
+}

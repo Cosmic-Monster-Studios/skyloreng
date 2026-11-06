@@ -1,0 +1,26 @@
+{
+  "class": "skylore:botanist",
+  "name": "Photosynth",
+  "description": "+1.5% movement speed in daylight per point.",
+  "icon": "skylore:questqueen_skills/skill/botanist_photosynth",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_living_soil"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.015,
+      "operation": "add_multiplied_base",
+      "when": {
+        "situation": "day"
+      }
+    }
+  ]
+}

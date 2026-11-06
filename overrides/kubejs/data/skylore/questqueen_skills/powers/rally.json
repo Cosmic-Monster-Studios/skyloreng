@@ -1,0 +1,27 @@
+{
+  "name": "Rally",
+  "description": "A pulse of radius 8 around you: allies, you included, heal 2 and get Strength I and Speed I for 10 seconds.",
+  "icon": "skylore:questqueen_skills/power/rally",
+  "archetype": "area_pulse",
+  "params": {
+    "effects_allies": [
+      {
+        "effect": "minecraft:strength",
+        "duration": 200
+      },
+      {
+        "effect": "minecraft:speed",
+        "duration": 200
+      }
+    ]
+  },
+  "stats": {
+    "radius": 8,
+    "damage": 0,
+    "heal": 2,
+    "knockback": 0
+  },
+  "cooldown": 900,
+  "windup": 6,
+  "vfx": "skylore:rally"
+}

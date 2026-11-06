@@ -1,0 +1,31 @@
+{
+  "class": "skylore:chef",
+  "name": "Hot Kitchen",
+  "description": "Flash-Sear deals 50% more damage and burns for 2 seconds longer.",
+  "icon": "skylore:questqueen_skills/skill/chef_hot_kitchen",
+  "kind": "passive",
+  "col": 3,
+  "row": 2,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_morale_meal"
+    ]
+  },
+  "xor_group": "chef_build",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:flash_sear",
+      "stat": "damage",
+      "multiply": 1.5,
+      "per_point": false
+    },
+    {
+      "type": "power_modifier",
+      "power": "skylore:flash_sear",
+      "stat": "ignite_ticks",
+      "add": 40,
+      "per_point": false
+    }
+  ]
+}

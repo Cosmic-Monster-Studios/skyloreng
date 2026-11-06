@@ -1,0 +1,18 @@
+{
+  "class": "skylore:captain",
+  "name": "Bridge Command",
+  "description": "+0.2 armor per point.",
+  "icon": "skylore:questqueen_skills/skill/captain_bridge_command",
+  "kind": "passive",
+  "col": 2,
+  "row": 0,
+  "max_points": 10,
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.2,
+      "operation": "add_value"
+    }
+  ]
+}

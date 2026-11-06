@@ -1,0 +1,23 @@
+{
+  "class": "skylore:botanist",
+  "name": "Deep Roots",
+  "description": "World Tree lasts 50% longer.",
+  "icon": "skylore:questqueen_skills/skill/botanist_deep_roots",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_world_tree"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:world_tree",
+      "stat": "duration",
+      "multiply": 1.5,
+      "per_point": false
+    }
+  ]
+}

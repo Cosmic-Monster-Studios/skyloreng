@@ -1,0 +1,23 @@
+{
+  "class": "skylore:chef",
+  "name": "Head Chef",
+  "description": "Feast Station cools down 30% faster.",
+  "icon": "skylore:questqueen_skills/skill/chef_head_chef",
+  "kind": "passive",
+  "col": 2,
+  "row": 4,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_banquet"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:feast_station",
+      "stat": "cooldown",
+      "multiply": 0.7,
+      "per_point": false
+    }
+  ]
+}

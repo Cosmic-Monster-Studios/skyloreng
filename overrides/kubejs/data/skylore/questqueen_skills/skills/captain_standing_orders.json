@@ -1,0 +1,23 @@
+{
+  "class": "skylore:captain",
+  "name": "Standing Orders",
+  "description": "Rally radius +0.5 blocks per point.",
+  "icon": "skylore:questqueen_skills/skill/captain_standing_orders",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_rally"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:rally",
+      "stat": "radius",
+      "add": 0.5
+    }
+  ]
+}

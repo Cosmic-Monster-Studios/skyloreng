@@ -1,0 +1,20 @@
+{
+  "class": "skylore:botanist",
+  "name": "Spore Cloud",
+  "description": "Unlocks the Spore Cloud power.",
+  "icon": "skylore:questqueen_skills/skill/botanist_spore_cloud",
+  "kind": "power",
+  "col": 3,
+  "row": 1,
+  "requires": {
+    "skills_all": [
+      "skylore:botanist_root_network"
+    ]
+  },
+  "effects": [
+    {
+      "type": "unlock_power",
+      "power": "skylore:spore_cloud"
+    }
+  ]
+}

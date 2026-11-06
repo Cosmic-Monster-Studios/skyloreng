@@ -1,0 +1,31 @@
+{
+  "class": "skylore:chef",
+  "name": "Banquet",
+  "description": "Feast Station has twice the radius, and you get +4 max health.",
+  "icon": "skylore:questqueen_skills/skill/chef_banquet",
+  "kind": "capstone",
+  "col": 2,
+  "row": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_morale_meal"
+    ]
+  },
+  "trial_flag": "skylore:trial/banquet",
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:feast_station",
+      "stat": "radius",
+      "multiply": 2,
+      "per_point": false
+    },
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.max_health",
+      "amount": 4,
+      "operation": "add_value",
+      "per_point": false
+    }
+  ]
+}

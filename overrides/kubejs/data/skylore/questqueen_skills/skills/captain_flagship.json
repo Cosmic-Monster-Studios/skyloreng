@@ -1,0 +1,31 @@
+{
+  "class": "skylore:captain",
+  "name": "Flagship",
+  "description": "+1 armor per point while riding anything.",
+  "icon": "skylore:questqueen_skills/skill/captain_flagship",
+  "kind": "passive",
+  "col": 0,
+  "row": 2,
+  "max_points": 3,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_ironclad"
+    ]
+  },
+  "hidden_until": {
+    "skills_all": [
+      "skylore:captain_ironclad"
+    ]
+  },
+  "effects": [
+    {
+      "type": "conditional_attribute",
+      "attribute": "minecraft:generic.armor",
+      "amount": 1,
+      "operation": "add_value",
+      "when": {
+        "situation": "in_vehicle"
+      }
+    }
+  ]
+}

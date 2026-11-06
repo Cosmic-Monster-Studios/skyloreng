@@ -1,0 +1,23 @@
+{
+  "class": "skylore:captain",
+  "name": "Armor Belt",
+  "description": "+0.1 armor toughness per point.",
+  "icon": "skylore:questqueen_skills/skill/captain_armor_belt",
+  "kind": "passive",
+  "col": 1,
+  "row": 0,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:captain_bridge_command"
+    ]
+  },
+  "effects": [
+    {
+      "type": "attribute",
+      "attribute": "minecraft:generic.armor_toughness",
+      "amount": 0.1,
+      "operation": "add_value"
+    }
+  ]
+}

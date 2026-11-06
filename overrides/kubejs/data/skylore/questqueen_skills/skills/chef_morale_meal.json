@@ -1,0 +1,23 @@
+{
+  "class": "skylore:chef",
+  "name": "Morale Meal",
+  "description": "Feast Station lasts 1.5 seconds longer per point.",
+  "icon": "skylore:questqueen_skills/skill/chef_morale_meal",
+  "kind": "passive",
+  "col": 2,
+  "row": 2,
+  "max_points": 10,
+  "requires": {
+    "skills_all": [
+      "skylore:chef_feast_station"
+    ]
+  },
+  "effects": [
+    {
+      "type": "power_modifier",
+      "power": "skylore:feast_station",
+      "stat": "duration",
+      "add": 30
+    }
+  ]
+}
