@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Lightfoot",
-  "description": "+1% movement speed per point. With Paraglider: +20 max stamina per point.",
+  "description": "+1% movement speed per point. With Paraglider: +20 max stamina per point. With Skydock: ships you pilot turn 2% faster per point.",
   "icon": "skylore:questqueen_skills/skill/pilot_lightfoot",
   "kind": "passive",
   "col": 2,
@@ -19,6 +19,13 @@
       "type": "attribute",
       "attribute": "paraglider:max_stamina",
       "amount": 20,
+      "operation": "add_value"
+    },
+    {
+      "requires_mod": "skydock",
+      "type": "attribute",
+      "attribute": "skydock:ship_turn_rate",
+      "amount": 0.02,
       "operation": "add_value"
     }
   ]

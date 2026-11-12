@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Sky Lord",
-  "description": "Grav-Lift lasts twice as long, and 2 more hearts. With Caelus: glide without an elytra.",
+  "description": "Grav-Lift lasts twice as long, and 2 more hearts. With Caelus: glide without an elytra. With Skydock: ships you pilot burn 20% less fuel.",
   "icon": "skylore:questqueen_skills/skill/pilot_sky_lord",
   "kind": "capstone",
   "col": 2,
@@ -33,6 +33,14 @@
       "type": "attribute",
       "attribute": "caelus:fall_flying",
       "amount": 1,
+      "operation": "add_value",
+      "per_point": false
+    },
+    {
+      "requires_mod": "skydock",
+      "type": "attribute",
+      "attribute": "skydock:ship_fuel_efficiency",
+      "amount": 0.25,
       "operation": "add_value",
       "per_point": false
     }
