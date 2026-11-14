@@ -1,0 +1,24 @@
+{
+  "classes_to_complete": 2,
+  "xp_curve": { "base": 75, "exponent": 1.1 },
+  "ranks": [
+    { "id": "rookie", "name": { "translate": "questqueen_skills.rank.rookie" }, "color": "#FFFFFF", "min_level": 0 },
+    { "id": "adept", "name": { "translate": "questqueen_skills.rank.adept" }, "color": "#55FF55", "min_level": 10 },
+    { "id": "skilled", "name": { "translate": "questqueen_skills.rank.skilled" }, "color": "#55FFFF", "min_level": 20 },
+    { "id": "veteran", "name": { "translate": "questqueen_skills.rank.veteran" }, "color": "#5555FF", "min_level": 30 },
+    { "id": "expert", "name": { "translate": "questqueen_skills.rank.expert" }, "color": "#FF55FF", "min_level": 40 },
+    { "id": "elite", "name": { "translate": "questqueen_skills.rank.elite" }, "color": "#FFAA00", "min_level": 50 },
+    { "id": "master", "name": { "translate": "questqueen_skills.rank.master" }, "color": "#FF5555", "min_level": 60 },
+    { "id": "champion", "name": { "translate": "questqueen_skills.rank.champion" }, "color": "#AA00AA", "min_level": 70, "emblem": "\u2726" },
+    { "id": "legend", "name": { "translate": "questqueen_skills.rank.legend" }, "color": "#FFD700", "min_level": 80, "emblem": "\u2605" },
+    { "id": "ascendant", "name": { "translate": "questqueen_skills.rank.ascendant" }, "color": "#00AAAA", "min_level": 90, "emblem": "\u2737" },
+    { "id": "paragon", "name": { "translate": "questqueen_skills.rank.paragon" }, "color": "#FFFF55", "min_level": 100, "emblem": "\u265B" }
+  ],
+  "xp_sources": [
+    { "type": "vanilla_xp", "multiplier": 1.0 },
+    { "type": "first_biome", "xp": 15 },
+    { "type": "first_dimension", "xp": 250 },
+    { "type": "first_structure", "xp": 40 },
+    { "type": "kill", "tag": "#c:bosses", "xp": 1000 }
+  ]
+}
