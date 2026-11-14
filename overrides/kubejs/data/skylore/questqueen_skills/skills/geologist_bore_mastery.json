@@ -1,7 +1,7 @@
 {
   "class": "skylore:geologist",
   "name": "Bore Mastery",
-  "description": "Tunnel Bore reaches 0.5 blocks farther and lasts 0.2 seconds longer per point.",
+  "description": "Tunnel Bore reaches 0.3 blocks farther per point.",
   "icon": "skylore:questqueen_skills/skill/geologist_bore_mastery",
   "kind": "passive",
   "col": 2,
@@ -17,13 +17,7 @@
       "type": "power_modifier",
       "power": "skylore:tunnel_bore",
       "stat": "range",
-      "add": 0.5
-    },
-    {
-      "type": "power_modifier",
-      "power": "skylore:tunnel_bore",
-      "stat": "duration",
-      "add": 4
+      "add": 0.3
     }
   ]
 }
