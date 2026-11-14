@@ -1,6 +1,6 @@
 {
   "name": "Quarantine Field",
-  "description": "A field of radius 5 for 10 seconds: mobs get Weakness I and Slowness I, allies get Regeneration I.",
+  "description": "A field of radius 5 for 10 seconds: mobs get Weakness I and Slowness I, you and your teammates get Regeneration I.",
   "icon": "skylore:questqueen_skills/power/quarantine_field",
   "archetype": "field",
   "params": {

@@ -1,6 +1,6 @@
 {
   "name": "Overgrowth Pulse",
-  "description": "A pulse of radius 6 around you: allies, you included, heal 4 and get Regeneration I for 6 seconds; mobs get Poison I for 4 seconds.",
+  "description": "A pulse of radius 6 around you: you and your teammates heal 4 and get Regeneration I for 6 seconds; mobs get Poison I for 4 seconds.",
   "icon": "skylore:questqueen_skills/power/overgrowth_pulse",
   "archetype": "area_pulse",
   "params": {

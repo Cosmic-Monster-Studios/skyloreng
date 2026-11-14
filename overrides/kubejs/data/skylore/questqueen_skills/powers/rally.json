@@ -1,6 +1,6 @@
 {
   "name": "Rally",
-  "description": "A pulse of radius 8 around you: allies, you included, heal 2 and get Strength I and Speed I for 10 seconds.",
+  "description": "A pulse of radius 8 around you: you and your teammates heal 2 and get Strength I and Speed I for 10 seconds.",
   "icon": "skylore:questqueen_skills/power/rally",
   "archetype": "area_pulse",
   "params": {

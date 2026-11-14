@@ -1,6 +1,6 @@
 {
   "name": "World Tree",
-  "description": "A field at your feet for 20 seconds, radius 10: allies get Regeneration II and Resistance I, mobs get Slowness II.",
+  "description": "A field at your feet for 20 seconds, radius 10: you and your teammates get Regeneration II and Resistance I, mobs get Slowness II.",
   "icon": "skylore:questqueen_skills/power/world_tree",
   "archetype": "field",
   "params": {

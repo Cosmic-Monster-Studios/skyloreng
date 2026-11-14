@@ -1,6 +1,6 @@
 {
   "name": "Star Chart",
-  "description": "For 30 seconds, a field that follows you: allies within 24 blocks get Night Vision and Speed I, and mobs glow.",
+  "description": "For 30 seconds, a field that follows you: you and teammates within 24 blocks get Night Vision and Speed I, and mobs glow.",
   "icon": "skylore:questqueen_skills/power/star_chart",
   "archetype": "field",
   "params": {

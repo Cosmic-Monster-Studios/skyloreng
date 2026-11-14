@@ -1,6 +1,6 @@
 {
   "name": "Feast Station",
-  "description": "A field at your feet for 30 seconds, radius 6: allies get Saturation I and Regeneration I.",
+  "description": "A field at your feet for 30 seconds, radius 6: you and your teammates get Saturation I and Regeneration I.",
   "icon": "skylore:questqueen_skills/power/feast_station",
   "archetype": "field",
   "params": {

@@ -1,6 +1,6 @@
 {
   "name": "Updraft",
-  "description": "Within 5 blocks: allies are lifted and fall slowly, enemies are lifted and knocked away.",
+  "description": "Within 5 blocks: you and your teammates are lifted and fall slowly, enemies are lifted and knocked away.",
   "icon": "skylore:questqueen_skills/power/updraft",
   "archetype": "area_pulse",
   "params": {

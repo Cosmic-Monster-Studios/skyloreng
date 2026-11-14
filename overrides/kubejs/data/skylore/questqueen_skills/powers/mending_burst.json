@@ -1,6 +1,6 @@
 {
   "name": "Mending Burst",
-  "description": "A pulse of radius 6 around you: allies, you included, heal 6 and get Regeneration I for 5 seconds.",
+  "description": "A pulse of radius 6 around you: you and your teammates heal 6 and get Regeneration I for 5 seconds.",
   "icon": "skylore:questqueen_skills/power/mending_burst",
   "archetype": "area_pulse",
   "params": {
