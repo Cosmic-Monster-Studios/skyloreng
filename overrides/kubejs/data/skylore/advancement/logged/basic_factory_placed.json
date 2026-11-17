@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "mekanism:basic_smelting_factory",
+                  "mekanism:basic_enriching_factory",
+                  "mekanism:basic_crushing_factory"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

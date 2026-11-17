@@ -1,7 +1,7 @@
 {
   "class": "skylore:botanist",
   "name": "World Tree",
-  "description": "Unlocks the World Tree power.",
+  "description": "Unlocks the World Tree power. Trial: Case File: The Hollow Bloom, in Names Worth Knowing.",
   "icon": "skylore:questqueen_skills/skill/botanist_world_tree",
   "kind": "capstone",
   "col": 2,

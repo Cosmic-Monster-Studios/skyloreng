@@ -4,7 +4,6 @@
 const BLOCK = [
 	'Makeship',
 	'Starbuncle plush is now available',
-	'Create Aeronautics: Toolgun',
 	'Enhanced Celestials 2 translation settings',
 	'[Neo Vitae] New ore materials',
 	'[Neo Vitae] A game restart is required',

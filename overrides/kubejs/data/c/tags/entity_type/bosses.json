@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "skylore_bosses:overhead",
+      "required": false
+    },
+    {
+      "id": "skylore_bosses:static_deacon",
+      "required": false
+    },
+    {
+      "id": "skylore_bosses:null_router",
+      "required": false
+    },
+    {
+      "id": "skylore_bosses:amanita",
+      "required": false
+    },
+    {
+      "id": "skylore_bosses:calyx_bloom",
+      "required": false
+    }
+  ]
+}

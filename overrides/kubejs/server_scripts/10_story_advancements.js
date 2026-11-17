@@ -9,7 +9,7 @@ const STORY_STAGE_MIRROR = {
 	aircraft_parts: 'skylore:story/academy_clearance',
 	academy_clearance: 'skylore:story/academy_clearance',
 	survivor_5: 'skylore:story/survivor_5',
-	create_rotational_power: 'skylore:story/act_ii_industry',
+	meta_steam_age: 'skylore:story/act_ii_industry',
 	hydroponics_automation: 'skylore:story/act_iii_magic',
 	spellbooks_ink: 'skylore:story/act_iii_magic',
 	ae2_network_core: 'skylore:story/act_iv_network',

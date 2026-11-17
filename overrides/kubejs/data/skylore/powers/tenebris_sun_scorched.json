@@ -21,7 +21,27 @@
       }
     },
     "condition": {
-      "type": "origins:exposed_to_sun"
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia",
+              "inverted": true
+            }
+          ]
+        },
+        {
+          "type": "origins:exposed_to_sun"
+        }
+      ]
     }
   },
   "kindling": {

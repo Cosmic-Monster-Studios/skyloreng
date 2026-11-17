@@ -10,6 +10,45 @@
     "damage_condition": {
       "type": "origins:in_tag",
       "tag": "minecraft:is_fire"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/heartwood_chorus",
+          "inverted": true
+        }
+      ]
+    }
+  },
+  "kindling_softened": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.35
+    },
+    "damage_condition": {
+      "type": "origins:in_tag",
+      "tag": "minecraft:is_fire"
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/heartwood_chorus"
+        }
+      ]
     }
   },
   "name": "Kindling Gospel",

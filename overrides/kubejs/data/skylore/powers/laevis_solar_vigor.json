@@ -14,10 +14,132 @@
       "type": "origins:and",
       "conditions": [
         {
-          "type": "origins:daytime"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia",
+              "inverted": true
+            }
+          ]
         },
         {
-          "type": "origins:exposed_to_sun"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sun_hit_stored": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "addition",
+      "value": 4,
+      "name": "Laevis solar-engine stored"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                },
+                {
+                  "type": "origins:exposed_to_sun"
+                }
+              ]
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sun_hit_solstice": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "addition",
+      "value": 4,
+      "name": "Laevis solar-engine solstice"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                },
+                {
+                  "type": "origins:exposed_to_sun"
+                }
+              ]
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore_origins_screen:armor/laevis/solstice_regalia_noon",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
         }
       ]
     }
@@ -39,10 +161,355 @@
       "type": "origins:and",
       "conditions": [
         {
-          "type": "origins:daytime"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/sunchaser",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia",
+              "inverted": true
+            }
+          ]
         },
         {
-          "type": "origins:exposed_to_sun"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sun_knit_sunchaser": {
+    "type": "origins:action_over_time",
+    "interval": 45,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:regeneration",
+        "duration": 50,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/sunchaser"
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sun_knit_stored": {
+    "type": "origins:action_over_time",
+    "interval": 60,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:regeneration",
+        "duration": 50,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                },
+                {
+                  "type": "origins:exposed_to_sun"
+                }
+              ]
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sun_knit_solstice": {
+    "type": "origins:action_over_time",
+    "interval": 60,
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:regeneration",
+        "duration": 50,
+        "amplifier": 0,
+        "show_particles": false,
+        "show_icon": false
+      }
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                },
+                {
+                  "type": "origins:exposed_to_sun"
+                }
+              ]
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+              "comparison": ">",
+              "compare_to": 0
+            },
+            {
+              "type": "origins:resource",
+              "resource": "skylore_origins_screen:armor/laevis/solstice_regalia_noon",
+              "comparison": ">",
+              "compare_to": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stored_sun_short": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 1200,
+    "hud_render": {
+      "should_render": false
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/amber_vein"
+        }
+      ]
+    }
+  },
+  "stored_sun_short_fill": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:set_resource",
+      "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+      "value": 1200
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            }
+          ]
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ]
+        },
+        {
+          "type": "origins:resource",
+          "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+          "comparison": "<",
+          "compare_to": 1200
+        }
+      ]
+    }
+  },
+  "stored_sun_short_drain": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+      "change": -20
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "skylore:laevis_solar_vigor_stored_sun_short",
+          "comparison": ">",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ],
+          "inverted": true
+        }
+      ]
+    }
+  },
+  "stored_sun_long": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 6000,
+    "hud_render": {
+      "should_render": false
+    },
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+    }
+  },
+  "stored_sun_long_fill": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:set_resource",
+      "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+      "value": 6000
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ]
+        },
+        {
+          "type": "origins:resource",
+          "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+          "comparison": "<",
+          "compare_to": 6000
+        }
+      ]
+    }
+  },
+  "stored_sun_long_drain": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+      "change": -20
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:resource",
+          "resource": "skylore:laevis_solar_vigor_stored_sun_long",
+          "comparison": ">",
+          "compare_to": 0
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:exposed_to_sun"
+            }
+          ],
+          "inverted": true
         }
       ]
     }

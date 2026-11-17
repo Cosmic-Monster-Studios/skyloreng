@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Skylore",
-  "version": "0.1.21.1-dev+2026-10-15",
+  "version": "0.1.21.1-dev+2026-11-15",
   "author": "Skylore",
   "overrides": "overrides",
   "files": [
@@ -88,7 +88,7 @@
     },
     {
       "projectID": 240630,
-      "fileID": 6506298,
+      "fileID": 9311693,
       "required": true
     },
     {
@@ -152,8 +152,18 @@
       "required": true
     },
     {
+      "projectID": 251407,
+      "fileID": 8696976,
+      "required": true
+    },
+    {
       "projectID": 252848,
       "fileID": 7892954,
+      "required": true
+    },
+    {
+      "projectID": 254284,
+      "fileID": 9254776,
       "required": true
     },
     {
@@ -163,7 +173,12 @@
     },
     {
       "projectID": 257356,
-      "fileID": 8790499,
+      "fileID": 9321501,
+      "required": true
+    },
+    {
+      "projectID": 257814,
+      "fileID": 9371518,
       "required": true
     },
     {
@@ -213,7 +228,7 @@
     },
     {
       "projectID": 298187,
-      "fileID": 6850515,
+      "fileID": 9310471,
       "required": true
     },
     {
@@ -238,7 +253,7 @@
     },
     {
       "projectID": 314906,
-      "fileID": 8791113,
+      "fileID": 9374151,
       "required": true
     },
     {
@@ -257,13 +272,8 @@
       "required": true
     },
     {
-      "projectID": 328085,
-      "fileID": 7963363,
-      "required": true
-    },
-    {
       "projectID": 342584,
-      "fileID": 9172458,
+      "fileID": 9374383,
       "required": true
     },
     {
@@ -287,11 +297,6 @@
       "required": true
     },
     {
-      "projectID": 361385,
-      "fileID": 8064883,
-      "required": true
-    },
-    {
       "projectID": 361579,
       "fileID": 6225208,
       "required": true
@@ -307,13 +312,8 @@
       "required": true
     },
     {
-      "projectID": 365460,
-      "fileID": 7847533,
-      "required": true
-    },
-    {
-      "projectID": 372534,
-      "fileID": 6919485,
+      "projectID": 368825,
+      "fileID": 9035078,
       "required": true
     },
     {
@@ -343,7 +343,7 @@
     },
     {
       "projectID": 404465,
-      "fileID": 9008089,
+      "fileID": 9350706,
       "required": true
     },
     {
@@ -353,7 +353,7 @@
     },
     {
       "projectID": 405388,
-      "fileID": 9091242,
+      "fileID": 9273385,
       "required": true
     },
     {
@@ -373,12 +373,7 @@
     },
     {
       "projectID": 412082,
-      "fileID": 9140379,
-      "required": true
-    },
-    {
-      "projectID": 415438,
-      "fileID": 7958876,
+      "fileID": 9211734,
       "required": true
     },
     {
@@ -393,7 +388,7 @@
     },
     {
       "projectID": 422301,
-      "fileID": 9154769,
+      "fileID": 9373555,
       "required": true
     },
     {
@@ -412,11 +407,6 @@
       "required": true
     },
     {
-      "projectID": 439890,
-      "fileID": 9029800,
-      "required": true
-    },
-    {
       "projectID": 442508,
       "fileID": 7150870,
       "required": true
@@ -428,7 +418,7 @@
     },
     {
       "projectID": 445274,
-      "fileID": 8158315,
+      "fileID": 9339150,
       "required": true
     },
     {
@@ -453,7 +443,7 @@
     },
     {
       "projectID": 488090,
-      "fileID": 8028802,
+      "fileID": 9184487,
       "required": true
     },
     {
@@ -467,8 +457,13 @@
       "required": true
     },
     {
+      "projectID": 495267,
+      "fileID": 7810574,
+      "required": true
+    },
+    {
       "projectID": 495476,
-      "fileID": 9130151,
+      "fileID": 9331322,
       "required": true
     },
     {
@@ -527,8 +522,13 @@
       "required": true
     },
     {
+      "projectID": 538214,
+      "fileID": 6330030,
+      "required": true
+    },
+    {
       "projectID": 538392,
-      "fileID": 8970913,
+      "fileID": 9364289,
       "required": true
     },
     {
@@ -568,7 +568,7 @@
     },
     {
       "projectID": 568563,
-      "fileID": 9055219,
+      "fileID": 9188408,
       "required": true
     },
     {
@@ -579,11 +579,6 @@
     {
       "projectID": 570630,
       "fileID": 8009262,
-      "required": true
-    },
-    {
-      "projectID": 574622,
-      "fileID": 8876969,
       "required": true
     },
     {
@@ -598,17 +593,17 @@
     },
     {
       "projectID": 582327,
-      "fileID": 6296628,
+      "fileID": 9255092,
       "required": true
     },
     {
       "projectID": 618298,
-      "fileID": 9166063,
+      "fileID": 9373462,
       "required": true
     },
     {
       "projectID": 619320,
-      "fileID": 9166168,
+      "fileID": 9373854,
       "required": true
     },
     {
@@ -647,11 +642,6 @@
       "required": true
     },
     {
-      "projectID": 646668,
-      "fileID": 8303106,
-      "required": true
-    },
-    {
       "projectID": 656526,
       "fileID": 8824216,
       "required": true
@@ -659,11 +649,6 @@
     {
       "projectID": 658587,
       "fileID": 7389814,
-      "required": true
-    },
-    {
-      "projectID": 659674,
-      "fileID": 8929365,
       "required": true
     },
     {
@@ -683,7 +668,7 @@
     },
     {
       "projectID": 666014,
-      "fileID": 9096214,
+      "fileID": 9224351,
       "required": true
     },
     {
@@ -692,8 +677,8 @@
       "required": true
     },
     {
-      "projectID": 676721,
-      "fileID": 8763471,
+      "projectID": 679177,
+      "fileID": 7810552,
       "required": true
     },
     {
@@ -728,12 +713,7 @@
     },
     {
       "projectID": 790626,
-      "fileID": 9101836,
-      "required": true
-    },
-    {
-      "projectID": 820977,
-      "fileID": 9104646,
+      "fileID": 9309399,
       "required": true
     },
     {
@@ -773,7 +753,7 @@
     },
     {
       "projectID": 896746,
-      "fileID": 9122440,
+      "fileID": 9365471,
       "required": true
     },
     {
@@ -792,6 +772,11 @@
       "required": true
     },
     {
+      "projectID": 909467,
+      "fileID": 7177468,
+      "required": true
+    },
+    {
       "projectID": 910125,
       "fileID": 8579316,
       "required": true
@@ -799,11 +784,6 @@
     {
       "projectID": 916747,
       "fileID": 8040848,
-      "required": true
-    },
-    {
-      "projectID": 919759,
-      "fileID": 8749909,
       "required": true
     },
     {
@@ -843,7 +823,7 @@
     },
     {
       "projectID": 1005914,
-      "fileID": 8883390,
+      "fileID": 9326327,
       "required": true
     },
     {
@@ -872,11 +852,6 @@
       "required": true
     },
     {
-      "projectID": 1015155,
-      "fileID": 6294123,
-      "required": true
-    },
-    {
       "projectID": 1023259,
       "fileID": 6961457,
       "required": true
@@ -893,7 +868,7 @@
     },
     {
       "projectID": 1067672,
-      "fileID": 9085694,
+      "fileID": 9303715,
       "required": true
     },
     {
@@ -922,11 +897,6 @@
       "required": true
     },
     {
-      "projectID": 1104939,
-      "fileID": 8004708,
-      "required": true
-    },
-    {
       "projectID": 1130998,
       "fileID": 8075284,
       "required": true
@@ -942,13 +912,8 @@
       "required": true
     },
     {
-      "projectID": 1152836,
-      "fileID": 8227753,
-      "required": true
-    },
-    {
       "projectID": 1173950,
-      "fileID": 8897145,
+      "fileID": 9366366,
       "required": true
     },
     {
@@ -958,17 +923,17 @@
     },
     {
       "projectID": 1203668,
-      "fileID": 8925499,
+      "fileID": 9372693,
+      "required": true
+    },
+    {
+      "projectID": 1212200,
+      "fileID": 9623332,
       "required": true
     },
     {
       "projectID": 1214728,
-      "fileID": 9151658,
-      "required": true
-    },
-    {
-      "projectID": 1216624,
-      "fileID": 8900055,
+      "fileID": 9310917,
       "required": true
     },
     {
@@ -987,13 +952,13 @@
       "required": true
     },
     {
-      "projectID": 1279407,
-      "fileID": 7587771,
+      "projectID": 1285044,
+      "fileID": 6641971,
       "required": true
     },
     {
-      "projectID": 1285044,
-      "fileID": 6641971,
+      "projectID": 1285973,
+      "fileID": 9005637,
       "required": true
     },
     {
@@ -1008,12 +973,7 @@
     },
     {
       "projectID": 1308987,
-      "fileID": 9151652,
-      "required": true
-    },
-    {
-      "projectID": 1312371,
-      "fileID": 8673825,
+      "fileID": 9310906,
       "required": true
     },
     {
@@ -1024,6 +984,11 @@
     {
       "projectID": 1340029,
       "fileID": 7967633,
+      "required": true
+    },
+    {
+      "projectID": 1345948,
+      "fileID": 8899704,
       "required": true
     },
     {
@@ -1042,13 +1007,8 @@
       "required": true
     },
     {
-      "projectID": 1375092,
-      "fileID": 8879826,
-      "required": true
-    },
-    {
       "projectID": 1376660,
-      "fileID": 9063196,
+      "fileID": 9357902,
       "required": true
     },
     {
@@ -1063,7 +1023,7 @@
     },
     {
       "projectID": 1404763,
-      "fileID": 9165549,
+      "fileID": 9280921,
       "required": true
     },
     {
@@ -1088,17 +1048,12 @@
     },
     {
       "projectID": 1492763,
-      "fileID": 8973642,
+      "fileID": 9328060,
       "required": true
     },
     {
       "projectID": 1510502,
       "fileID": 8491118,
-      "required": true
-    },
-    {
-      "projectID": 1514529,
-      "fileID": 8836872,
       "required": true
     },
     {
@@ -1109,91 +1064,6 @@
     {
       "projectID": 1515841,
       "fileID": 7981906,
-      "required": true
-    },
-    {
-      "projectID": 1518758,
-      "fileID": 7971997,
-      "required": true
-    },
-    {
-      "projectID": 1521349,
-      "fileID": 8701394,
-      "required": true
-    },
-    {
-      "projectID": 1522473,
-      "fileID": 8743051,
-      "required": true
-    },
-    {
-      "projectID": 1523676,
-      "fileID": 8265245,
-      "required": true
-    },
-    {
-      "projectID": 1524471,
-      "fileID": 8632751,
-      "required": true
-    },
-    {
-      "projectID": 1528764,
-      "fileID": 8976817,
-      "required": true
-    },
-    {
-      "projectID": 1529882,
-      "fileID": 8618590,
-      "required": true
-    },
-    {
-      "projectID": 1530014,
-      "fileID": 8888976,
-      "required": true
-    },
-    {
-      "projectID": 1530288,
-      "fileID": 8195668,
-      "required": true
-    },
-    {
-      "projectID": 1532334,
-      "fileID": 9076258,
-      "required": true
-    },
-    {
-      "projectID": 1536749,
-      "fileID": 8299825,
-      "required": true
-    },
-    {
-      "projectID": 1537420,
-      "fileID": 8673342,
-      "required": true
-    },
-    {
-      "projectID": 1537945,
-      "fileID": 9160445,
-      "required": true
-    },
-    {
-      "projectID": 1542760,
-      "fileID": 8087867,
-      "required": true
-    },
-    {
-      "projectID": 1548056,
-      "fileID": 8790451,
-      "required": true
-    },
-    {
-      "projectID": 1549100,
-      "fileID": 9091605,
-      "required": true
-    },
-    {
-      "projectID": 1559550,
-      "fileID": 8427886,
       "required": true
     },
     {
@@ -1227,28 +1097,53 @@
       "required": true
     },
     {
-      "projectID": 1654531,
-      "fileID": 8746555,
-      "required": true
-    },
-    {
       "projectID": 1667826,
       "fileID": 9061663,
       "required": true
     },
     {
-      "projectID": 1691834,
-      "fileID": 8861262,
-      "required": true
-    },
-    {
-      "projectID": 1700303,
-      "fileID": 8991286,
-      "required": true
-    },
-    {
       "projectID": 1735456,
-      "fileID": 9141203,
+      "fileID": 9366781,
+      "required": true
+    },
+    {
+      "projectID": 1375092,
+      "fileID": 8879826,
+      "required": true
+    },
+    {
+      "projectID": 943774,
+      "fileID": 8063744,
+      "required": true
+    },
+    {
+      "projectID": 1003673,
+      "fileID": 8854319,
+      "required": true
+    },
+    {
+      "projectID": 841262,
+      "fileID": 7939973,
+      "required": true
+    },
+    {
+      "projectID": 1106612,
+      "fileID": 8549320,
+      "required": true
+    },
+    {
+      "projectID": 577805,
+      "fileID": 8021963,
+      "required": true
+    },
+    {
+      "projectID": 368098,
+      "fileID": 7878548,
+      "required": true
+    },
+    {
+      "projectID": 1517006,
+      "fileID": 8543518,
       "required": true
     }
   ]

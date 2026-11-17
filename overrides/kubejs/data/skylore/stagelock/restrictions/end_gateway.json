@@ -1,0 +1,8 @@
+{
+  "type": "stagelock:dimension",
+  "requires": "end_gateway",
+  "dimensions": [
+    "minecraft:the_end"
+  ],
+  "message": "The door stays shut. Bring twelve eyes to the Gateway first."
+}

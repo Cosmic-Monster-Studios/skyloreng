@@ -18,7 +18,7 @@ _version = 5
 			#  
 			# IE disabling vanilla clouds (which render on top of DH LODs), 
 			#    and chunk fading (DH already fades MC chunks)
-			overrideVanillaGraphicsSettings = true
+			overrideVanillaGraphicsSettings = false
 
 			[client.advanced.graphics.quality]
 				#
@@ -155,7 +155,7 @@ _version = 5
 				expandDistantBeacons = true
 				#
 				# If true LOD clouds will be rendered.
-				enableCloudRendering = true
+				enableCloudRendering = false
 				#
 				# False = DH will render a single layer of clouds, like vanilla Minecraft. 
 				# True = DH will render 3 layers of clouds at different heights.

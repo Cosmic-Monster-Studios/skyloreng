@@ -1,0 +1,36 @@
+{
+  "type": "stagelock:item",
+  "requires": "meta_steel_age",
+  "items": [
+    "modern_industrialization:steam_blast_furnace",
+    "modern_industrialization:steel_boiler",
+    "modern_industrialization:steel_furnace",
+    "modern_industrialization:steel_macerator",
+    "modern_industrialization:steel_compressor",
+    "modern_industrialization:steel_cutting_machine",
+    "modern_industrialization:steel_mixer",
+    "modern_industrialization:steel_water_pump",
+    "modern_industrialization:steel_wiremill",
+    "modern_industrialization:steel_packer",
+    "modern_industrialization:steel_unpacker",
+    "modern_industrialization:steam_quarry",
+    "modern_industrialization:steel_upgrade",
+    "extended_industrialization:steel_alloy_smelter",
+    "extended_industrialization:steel_solar_boiler",
+    "extended_industrialization:steel_bending_machine",
+    "extended_industrialization:steel_brewery",
+    "extended_industrialization:steel_canning_machine",
+    "extended_industrialization:steel_composter",
+    "extended_industrialization:steel_honey_extractor",
+    "extended_industrialization:steel_waste_collector",
+    "extended_industrialization:large_steam_furnace",
+    "extended_industrialization:large_steam_macerator"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

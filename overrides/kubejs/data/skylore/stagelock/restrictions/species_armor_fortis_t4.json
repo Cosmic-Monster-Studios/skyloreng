@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "camp_established",
+  "items": [
+    "skylore_origins_screen:fortis_wayfarers_mail_helmet",
+    "skylore_origins_screen:fortis_wayfarers_mail_chestplate",
+    "skylore_origins_screen:fortis_wayfarers_mail_leggings",
+    "skylore_origins_screen:fortis_wayfarers_mail_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

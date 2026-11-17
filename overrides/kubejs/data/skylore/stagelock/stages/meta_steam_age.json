@@ -4,7 +4,7 @@
   "description": "Bronze boilers and steam machines.",
   "icon": "modern_industrialization:bronze_boiler",
   "requires": [
-    "create_processing",
+    "met_noven",
     "water_secured"
   ]
 }

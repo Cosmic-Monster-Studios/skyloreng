@@ -1,7 +1,7 @@
 {
   "class": "skylore:geologist",
   "name": "Crystal Plating",
-  "description": "Unlocks the Crystal Plating power.",
+  "description": "Unlocks the Crystal Plating power. Trial: Ostrum, in Ignis Ascent.",
   "icon": "skylore:questqueen_skills/skill/geologist_crystal_plating",
   "kind": "capstone",
   "col": 2,

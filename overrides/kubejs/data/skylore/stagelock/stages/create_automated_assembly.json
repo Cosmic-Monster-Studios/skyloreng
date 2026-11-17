@@ -1,8 +1,0 @@
-{
-  "id": "create_automated_assembly",
-  "display_name": "Create: Automated Assembly",
-  "icon": "minecraft:book",
-  "requires": [
-    "create_item_logistics"
-  ]
-}

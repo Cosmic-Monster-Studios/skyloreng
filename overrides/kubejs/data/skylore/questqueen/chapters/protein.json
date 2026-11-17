@@ -6,13 +6,13 @@
     "item": "butchery:oak_butchers_table"
   },
   "theme": "paper_scroll",
-  "grid_width": 7,
+  "grid_width": 6,
   "grid_height": 4,
   "tiles": [
     {
       "id": "butchers_papers",
       "title": "Butcher's Papers",
-      "description": "Craft or find the Butcher's Papers and read them. The Enoki do not call this cooking yet: hang, drain, cut, then cook.",
+      "description": "Craft or find the {item:butchery:butchers_papers} Butcher's Papers and read them. The Enoki do not call this cooking yet: hang, drain, cut, then cook.",
       "icon": {
         "item": "butchery:butchers_papers"
       },
@@ -25,7 +25,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 50
+          "amount": 80
         },
         {
           "type": "command",
@@ -34,13 +34,13 @@
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "butcher_table",
       "title": "Butcher Table",
-      "description": "Craft an oak butcher's table. The block the rest of the line sits on. Place it before the tanks.",
+      "description": "Craft an {item:butchery:oak_butchers_table} oak butcher's table. The block the rest of the line sits on. Place it first.",
       "icon": {
         "item": "butchery:oak_butchers_table"
       },
@@ -57,12 +57,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
         "x": 2,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -89,18 +89,18 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
         "x": 3,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "cow_carcass",
       "title": "Cow Carcass",
-      "description": "Drop a {item:butchery:cow_carcass} cow carcass with the cleaver. Hang it, drain it, then cut. This is the Protein spine.",
+      "description": "Drop a {item:butchery:cow_carcass} cow carcass with the cleaver. Hang it, drain it, then cut.",
       "icon": {
         "item": "butchery:cow_carcass"
       },
@@ -117,12 +117,12 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         }
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -145,12 +145,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
         "x": 5,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -168,19 +168,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 60
+          "amount": 90
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 3
       }
     },
     {
       "id": "skin_rack",
       "title": "Skin Rack and Salt",
-      "description": "Hang the hide on a rack and {item:butchery:salt} salt it. Dry hides do not smell like dinner if you skip nothing.",
+      "description": "Hang the hide on a rack and {item:butchery:salt} salt it. Skip the salt and the hide smells like dinner.",
       "icon": {
         "item": "butchery:skin_rack"
       },
@@ -201,18 +205,18 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 3
       }
     },
     {
       "id": "skinning_knife",
       "title": "Skinning Knife",
-      "description": "Take the hide without ruining the meat. {item:butchery:iron_skinning_knife} Iron skinning knife. Read the guide first.",
+      "description": "Take the hide without ruining the meat. {item:butchery:iron_skinning_knife} Iron skinning knife. Read the Butcher's Papers first.",
       "icon": {
         "item": "butchery:iron_skinning_knife"
       },
@@ -225,19 +229,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 3
       }
     },
     {
       "id": "apron",
       "title": "Butcher's Apron",
-      "description": "Wear the apron. Protein stains do not wash out of Academy coats.",
+      "description": "Wear the {item:butchery:butchers_apron_chestplate} butcher's apron. Protein stains do not wash out of Academy coats.",
       "icon": {
         "item": "butchery:butchers_apron_chestplate"
       },
@@ -250,12 +258,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 60
+          "amount": 90
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 3
       }
     },
@@ -275,13 +287,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 1
+        "x": 3,
+        "y": 2
       }
     },
     {
@@ -304,12 +320,12 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 1
+        "x": 4,
+        "y": 2
       }
     },
     {
@@ -332,18 +348,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 1
+        "x": 5,
+        "y": 2
       }
     },
     {
       "id": "spit_roast",
       "title": "Spit Rotisserie",
-      "description": "If the stove is busy, the wooden spit still turns. Campfire under, carcass on.",
+      "description": "If the stove is busy, the {item:butchery:wooden_spit_rotisserie} wooden spit still turns. Campfire under, carcass on.",
       "icon": {
         "item": "butchery:wooden_spit_rotisserie"
       },
@@ -360,12 +376,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 1
+        "x": 2,
+        "y": 2
       }
     }
   ],

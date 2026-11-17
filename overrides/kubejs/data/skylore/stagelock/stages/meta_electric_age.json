@@ -4,6 +4,6 @@
   "description": "LV electric machines running on EU.",
   "icon": "modern_industrialization:electric_macerator",
   "requires": [
-    "meta_steam_age"
+    "meta_steel_age"
   ]
 }

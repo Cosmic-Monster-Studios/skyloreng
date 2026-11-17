@@ -12,7 +12,7 @@
     {
       "id": "read_the_vitae_guide",
       "title": "The Single Spore",
-      "description": "The Tenebris are what happens when one spore fights for itself and wins. They reject the Enoki and everything collective, and their magic is paid for in blood.\n\nAmanita left this path open on purpose. Craft the Neo Vitae guide from a book and redstone.",
+      "description": "The Tenebris are what happens when one spore fights for itself and wins. They reject the Enoki and everything collective, and their magic is paid for in blood.\n\nAmanita left this path open on purpose. Craft the {item:neovitae:guide_book} Scriptura Vitae from a book and redstone.",
       "icon": {
         "item": "neovitae:guide_book"
       },
@@ -40,7 +40,7 @@
     {
       "id": "ara_vitae",
       "title": "Ara Vitae",
-      "description": "Craft an {item:neovitae:ara_vitae} Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not wearing an orb.",
+      "description": "Craft an {item:neovitae:ara_vitae} Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not carrying an orb.",
       "icon": {
         "item": "neovitae:ara_vitae"
       },
@@ -51,6 +51,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 120
@@ -64,7 +68,7 @@
     {
       "id": "novicius_orb",
       "title": "Novicius Orb",
-      "description": "Lay a diamond on the Ara Vitae with 2000 Essentia Vitae. The Novicius Orb is your Anima. Right-click it to spill blood into the network.",
+      "description": "Lay a diamond on the empty Ara Vitae and stay close. With no orb on you yet, the altar draws the 2,000 Essentia Vitae it needs straight out of your blood. What it hands back is the {item:neovitae:blood_orb_weak} Novicius Orb of Vitae, the key to your Anima. Right-click it to spill blood into the network.",
       "icon": {
         "item": "neovitae:blood_orb_weak"
       },
@@ -75,6 +79,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 150
@@ -88,7 +96,7 @@
     {
       "id": "tabula_rasa",
       "title": "Tabula Rasa",
-      "description": "Inscribe a {item:neovitae:tabula_rasa} Tabula Rasa on the Ara Vitae. Blank slates are the catalyst for every early sigil.",
+      "description": "Inscribe a {item:neovitae:tabula_rasa} Tabula Rasa on the Ara Vitae. It is the catalyst for every early sigil.",
       "icon": {
         "item": "neovitae:tabula_rasa"
       },
@@ -99,6 +107,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 120
@@ -123,6 +135,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 150
@@ -163,8 +179,8 @@
     },
     {
       "id": "apprentice_orb",
-      "title": "Apprentice Orb",
-      "description": "Upgrade the altar and make an Apprentice Blood Orb. Amanita would be proud, if she were capable of it.",
+      "title": "Discipulus Orb",
+      "description": "Upgrade the altar and make a {item:neovitae:blood_orb_apprentice} Discipulus Orb of Vitae. Amanita would be proud, if she were capable of it.",
       "icon": {
         "item": "neovitae:blood_orb_weak"
       },
@@ -192,7 +208,7 @@
     {
       "id": "incense_altar",
       "title": "Incense Altar",
-      "description": "Craft an {item:neovitae:incense_altar} Incense Altar and stand on a 3x3 pad within five blocks. Blessed Sacrifice deepens the next orb offering. Do not skip the pad.",
+      "description": "Craft an {item:neovitae:incense_altar} Incense Altar, set it on a 3x3 platform of solid blocks, and stay within five blocks. It leaves a blessing on you for thirty seconds: the next time you right-click your orb, you spill nearly all your blood in one offering, for far more than a heart's worth. Do not skip the platform.",
       "icon": {
         "item": "neovitae:incense_altar"
       },
@@ -204,12 +220,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 120
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 3
       }
     },
@@ -228,12 +248,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 120
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 1
       }
     }

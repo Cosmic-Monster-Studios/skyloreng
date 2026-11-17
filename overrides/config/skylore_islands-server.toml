@@ -25,9 +25,9 @@
 	islandDensity = 70
 
 [crash_islands]
-	#Crash-land each new player on their own forested island on first Overworld join.
+	#Crash-land each new player on their own forested island on first Overworld join. Off by default; packs turn it on.
 	enabled = true
-	#Never assign cell (0,0); that stays the world hub.
+	#Never crash a player on the island at the world spawn point (cell 0,0).
 	skipOriginCell = true
 	#Impact crater radius in blocks.
 	# Default: 12
@@ -41,11 +41,39 @@
 	# Default: 40
 	# Range: 20 ~ 512
 	minIslandRadius = 40
+	#Play the ship-crash cutscene before a new player wakes at their crash site. Each player sees their own, on servers too.
+	arrivalCutscene = true
+	#Let players hold Space to skip the arrival cutscene.
+	arrivalCutsceneSkippable = true
+	#Each new player crashes on a randomly chosen island at least this many blocks from the world spawn point.
+	# Default: 3000
+	# Range: 0 ~ 1000000
+	minDistance = 3000
+	#...and at most this many blocks from it.
+	# Default: 10000
+	# Range: 500 ~ 1000000
+	maxDistance = 10000
 
 [gameplay]
-	#Whether falling into the void below islands automatically rescues the player.
+	#Whether falling into the void below islands automatically rescues the player. Off by default; packs turn it on.
 	voidFallProtection = true
 	#The Y level threshold in the Overworld where void fall rescue triggers.
 	# Default: -40
 	# Range: -64 ~ 0
 	voidFallRescueY = -40
+
+[treasure]
+	#One in this many islets and satellites hides a buried Sky Cache. 0 disables them. Applies to newly generated chunks.
+	# Default: 40
+	# Range: 0 ~ 100000
+	skyCacheChance = 40
+	#Whether Sky Caches also generate on islets in the Nether.
+	skyCacheInNether = false
+
+[worldgen]
+	#Move structure spawn attempts that land in open void onto the nearest island in the same placement region. Without it most structures are about 10x rarer than vanilla. Applies to newly generated chunks.
+	relocateStructures = true
+	#One in this many regular Overworld islands gets mushroom fields climate. 0 disables mushroom islands. Applies to newly generated chunks.
+	# Default: 60
+	# Range: 0 ~ 100000
+	mushroomIslandChance = 60

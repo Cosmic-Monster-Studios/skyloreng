@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_john",
+  "items": [
+    "skylore_origins_screen:beryl_church_vestments_helmet",
+    "skylore_origins_screen:beryl_church_vestments_chestplate",
+    "skylore_origins_screen:beryl_church_vestments_leggings",
+    "skylore_origins_screen:beryl_church_vestments_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

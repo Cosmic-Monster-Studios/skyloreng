@@ -1,0 +1,51 @@
+{
+  PresetMetadata:{
+    author:"Skylore",
+    category:"Contacts",
+    created:1794700000000L,
+    description:"Amanita: hostile Tenebris, Act III contact and boss. She does not talk.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1794700000000L,
+    name:"Amanita",
+    variantType:"STEVE",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Type:"OPEN_DEFAULT_DIALOG"
+        }]
+      }
+    },
+    CustomName:'{"color":"#C0283C","text":"Amanita"}',
+    CustomNameVisible:1b,
+    DialogData:{
+      DialogDataSet:[{Buttons:[{Actions:[{Cmd:"light",Type:"OPEN_NAMED_DIALOG"}],Label:"b_light",Name:"Hold up a light"},{Actions:[{Cmd:"quiet",Type:"OPEN_NAMED_DIALOG"}],Label:"b_quiet",Name:"Say nothing"}],Label:"default",Name:"Hello",Texts:[{Text:"..."},{Text:"She looks at your torch, then at you, then at the dark behind you."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"light",Name:"Hold up a light",Texts:[{Text:"She steps back exactly as far as the light reaches. No further. Every lantern on this rim was put out by hand."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"quiet",Name:"Say nothing",Texts:[{Text:"She says nothing back. It feels like losing an argument. Something below the stair is breathing slower than you are."}]}],
+      Type:"STANDARD"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b
+    },
+    HandItems:[{},{}],
+    Invulnerable:1b,
+    ObjectiveData:{
+      HasObjectives:1b,
+      ObjectiveDataSet:[{
+        Type:"LOOK_AT_PLAYER"
+      },{
+        Type:"LOOK_AT_RESET"
+      }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Name:"amanita.png",
+      Type:"CUSTOM",
+      UUID:[I;-2097031529,653015340,-2093802190,295104516]
+    },
+    Tags:["skylore_contact","contact_amanita"],
+    VariantType:"STEVE",
+    id:"easy_npc:humanoid"
+  }
+}

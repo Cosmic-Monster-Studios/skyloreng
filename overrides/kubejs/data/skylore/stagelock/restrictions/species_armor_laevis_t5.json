@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": [
+    "met_viridis",
+    "automaton_network"
+  ],
+  "items": [
+    "skylore_origins_screen:laevis_amber_vein_helmet",
+    "skylore_origins_screen:laevis_amber_vein_chestplate",
+    "skylore_origins_screen:laevis_amber_vein_leggings",
+    "skylore_origins_screen:laevis_amber_vein_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

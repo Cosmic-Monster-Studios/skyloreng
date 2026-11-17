@@ -1,7 +1,7 @@
 {
   "class": "skylore:navigator",
   "name": "Star Chart",
-  "description": "Unlocks the Star Chart power.",
+  "description": "Unlocks the Star Chart power. Trial: The Rest of the Ship, in Pieces of Atmos.",
   "icon": "skylore:questqueen_skills/skill/navigator_star_chart",
   "kind": "capstone",
   "col": 2,

@@ -9,10 +9,9 @@ var STARTER_FILLS = [
 		{ id: 'minecraft:coal', count: 16 },
 	],
 	[
-		{ id: 'create:goggles', count: 1 },
 		{ id: 'minecraft:raw_iron', count: 12 },
 		{ id: 'minecraft:raw_gold', count: 8 },
-		{ id: 'create:raw_zinc', count: 8 },
+		{ id: 'modern_industrialization:raw_tin', count: 8 },
 	],
 	[
 		{ id: 'minecraft:raw_copper', count: 12 },

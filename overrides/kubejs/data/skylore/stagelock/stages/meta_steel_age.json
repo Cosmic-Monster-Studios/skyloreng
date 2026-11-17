@@ -1,0 +1,9 @@
+{
+  "id": "meta_steel_age",
+  "display_name": "Meta Industries: Steel Age",
+  "description": "Coke, steel and the steel machines.",
+  "icon": "modern_industrialization:steam_blast_furnace",
+  "requires": [
+    "meta_steam_age"
+  ]
+}

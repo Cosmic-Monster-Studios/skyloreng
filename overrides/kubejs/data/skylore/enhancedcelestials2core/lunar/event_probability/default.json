@@ -1,0 +1,12 @@
+{
+  "lunar_event": "enhancedcelestials2core:default",
+  "dimensions": {
+    "minecraft:overworld": {
+      "priority": 1,
+      "spawn_requirements": {
+        "rules": [],
+        "weight": 400
+      }
+    }
+  }
+}

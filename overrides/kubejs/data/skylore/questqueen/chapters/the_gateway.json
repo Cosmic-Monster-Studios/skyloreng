@@ -3,7 +3,7 @@
   "title": "The Gateway",
   "order": 403,
   "icon": {
-    "item": "waystones:warp_stone"
+    "item": "minecraft:end_portal_frame"
   },
   "theme": "end_chorus",
   "grid_width": 6,
@@ -47,7 +47,7 @@
     {
       "id": "find_the_stronghold",
       "title": "Find the Stronghold",
-      "description": "Throw an eye and follow it to the stronghold.\n\nSomebody built a door to the Earth Spirit's home and then hid it under an island. On Atmos, somebody built everything.",
+      "description": "Throw an eye and follow it to the stronghold.\n\nSomebody built a door to the Earth Spirit's home and then hid it under an island. On Atmos, somebody built everything.\n\n![The frame. Twelve sockets, twelve eyes.](skylore:textures/quest/end_portal_frame.png)",
       "icon": {
         "item": "minecraft:end_portal_frame"
       },
@@ -75,7 +75,7 @@
     {
       "id": "through_the_door",
       "title": "Through the Door",
-      "description": "Enter the End.\n\nThe Earth Spirit is behind that door, and it has been waiting for you specifically. If you die in there, you wake in your own bed. That is the anomaly paying off. The Crossroads is open.",
+      "description": "Enter the End.\n\nThe Earth Spirit is behind that door, and it has been waiting for you specifically. If you die in there, you wake in your own bed. That is the anomaly paying off. The Crossroads is open.\n\nDo not fight the dragon yet. Read The Crossroads first: what you do about the dragon is the choice, and it cannot be taken back.",
       "icon": {
         "item": "minecraft:end_stone"
       },
@@ -129,6 +129,10 @@
       {
         "type": "stage",
         "id": "automaton_network"
+      },
+      {
+        "type": "stage",
+        "id": "readiness_trials"
       }
     ]
   },

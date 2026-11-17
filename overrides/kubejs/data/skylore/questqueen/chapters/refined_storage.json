@@ -1,6 +1,6 @@
 {
   "id": "skylore:refined_storage",
-  "title": "Second Network",
+  "title": "The Other Network",
   "order": 304,
   "icon": {
     "item": "refinedstorage:controller"
@@ -40,7 +40,7 @@
     {
       "id": "rs_controller",
       "title": "Controller and Cable",
-      "description": "Craft a {item:refinedstorage:controller} controller and {item:refinedstorage:cable} cable. The controller feeds the network; the cable carries it.",
+      "description": "Craft a {item:refinedstorage:controller} controller and {item:refinedstorage:cable} cable. The controller feeds the network; the cable carries it.\n\n![Controller, disk drive, grid: the smallest network that stores anything.](skylore:textures/quest/rs_network.png)",
       "icon": {
         "item": "refinedstorage:controller"
       },
@@ -72,7 +72,7 @@
     {
       "id": "rs_disk_drive",
       "title": "Disk Drive",
-      "description": "A drive holds storage disks. Put a 1k disk in it.",
+      "description": "Craft a {item:refinedstorage:disk_drive} Disk Drive and a {item:refinedstorage:1k_storage_disk} 1k Storage Disk. Put the drive on the cable and the disk in the drive. The drive is only a shelf; the disk is where your items actually go.",
       "icon": {
         "item": "refinedstorage:disk_drive"
       },
@@ -136,7 +136,7 @@
     {
       "id": "rs_io",
       "title": "Importer and Exporter",
-      "description": "Pull items into the network and push them out.",
+      "description": "Craft an {item:refinedstorage:importer} Importer and an {item:refinedstorage:exporter} Exporter. An Importer on a chest or machine pulls items into the network; an Exporter pushes out whatever you set in its filter.",
       "icon": {
         "item": "refinedstorage:importer"
       },
@@ -168,7 +168,7 @@
     {
       "id": "rs_autocrafter",
       "title": "Autocrafter",
-      "description": "Craft an {item:refinedstorage:autocrafter} Autocrafter and a {item:refinedstorage:pattern_grid} Pattern Grid, and teach the network a recipe.\n\nA network that crafts for you is, in Automaton terms, alive. Act V is open.",
+      "description": "Craft an {item:refinedstorage:autocrafter} Autocrafter and a {item:refinedstorage:pattern_grid} Pattern Grid, and teach the network a recipe: put a blank {item:refinedstorage:pattern} pattern in the Pattern Grid, lay out the recipe and encode it, then put the pattern in the Autocrafter. The item now shows in your Grid as craftable. Ask for it and the network makes it.\n\nA network that crafts for you is, in Automaton terms, alive. Act V is open.",
       "icon": {
         "item": "refinedstorage:autocrafter"
       },
@@ -198,6 +198,10 @@
         {
           "type": "toast",
           "message": "Automaton Network: Online"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 2000
         }
       ],
       "pos": {
@@ -233,7 +237,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     }

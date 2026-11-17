@@ -64,6 +64,7 @@
       Type:"CUSTOM",
       UUID:[I;1558794115,1987261744,-1946883513,1822896319]
     },
+    Tags:["skylore_contact","contact_viridis"],
     VariantType:"RED",
     id:"easy_npc:fox"
   }

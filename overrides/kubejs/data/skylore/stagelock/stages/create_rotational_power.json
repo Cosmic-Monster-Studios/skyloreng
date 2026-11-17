@@ -1,8 +1,0 @@
-{
-  "id": "create_rotational_power",
-  "display_name": "Create: Rotational Power",
-  "icon": "minecraft:book",
-  "requires": [
-    "met_noven"
-  ]
-}

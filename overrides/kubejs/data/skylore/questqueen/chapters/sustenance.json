@@ -6,8 +6,8 @@
     "item": "farmersdelight:cooking_pot"
   },
   "theme": "paper_scroll",
-  "grid_width": 7,
-  "grid_height": 11,
+  "grid_width": 12,
+  "grid_height": 9,
   "tiles": [
     {
       "id": "open_the_galley",
@@ -36,14 +36,14 @@
         }
       ],
       "pos": {
-        "x": 1,
-        "y": 5
+        "x": 3,
+        "y": 4
       }
     },
     {
       "id": "flint_knife",
       "title": "Flint Knife",
-      "description": "Craft a {item:farmersdelight:flint_knife} flint knife and right-click a cutting board with it. Keep it in the kitchen; it is a prep tool, not a weapon.",
+      "description": "Craft a {item:farmersdelight:flint_knife} flint knife. Keep it in the kitchen; it is a prep tool, not a weapon.",
       "icon": {
         "item": "farmersdelight:flint_knife"
       },
@@ -55,13 +55,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 50
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 5
+        "x": 4,
+        "y": 4
       }
     },
     {
@@ -79,13 +83,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 50
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 6
+        "x": 6,
+        "y": 4
       }
     },
     {
@@ -103,6 +111,10 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 50
         }
@@ -115,7 +127,7 @@
     {
       "id": "cooking_pot",
       "title": "Cooking Pot",
-      "description": "Put a {item:farmersdelight:cooking_pot} cooking pot on the stove with water and ingredients. Right-click with a bowl when it is done.",
+      "description": "Put a {item:farmersdelight:cooking_pot} cooking pot on the stove with water and ingredients. Right-click with a bowl when it is done.\n\n![The cooking pot. Ingredients on the left, a bowl below if the dish needs one.](skylore:textures/quest/cooking_pot.png)",
       "icon": {
         "item": "farmersdelight:cooking_pot"
       },
@@ -127,12 +139,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 75
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 5,
         "y": 4
       }
     },
@@ -151,19 +167,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 75
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 5
+        "x": 1,
+        "y": 4
       }
     },
     {
       "id": "galley_established",
       "title": "Galley Established",
-      "description": "With the stations in, eat something you did not pick off a bush.\n\n**Now unlocked:** the Croptopia crop band and the feast blocks.\n\nThe Enoki will pretend they did most of it.",
+      "description": "With the stations in, eat something. Anything counts, bush included.\n\n**Now unlocked:** eating, cooking with and crafting with {item:farmersdelight:tomato} tomatoes, {item:farmersdelight:cabbage} cabbages and {item:corn_delight:corn} maize, and the {item:farmersdelight:hamburger} hamburger, {item:rusticdelight:coffee_braised_beef} coffee-braised beef and {item:brewinandchewin:pizza} pizza that need them. The Galley Crops tile opens, and the shepherd's pie, honey glazed ham and roast chicken feast blocks.\n\nThis tile also hands you 4 cabbage seeds, so cabbage never depends on finding a chest.\n\nThe Enoki will pretend they did most of it.",
       "icon": {
         "glyph": "bread"
       },
@@ -179,6 +199,11 @@
           "stage": "galley_crops_and_feasts"
         },
         {
+          "type": "item",
+          "item": "farmersdelight:cabbage_seeds",
+          "count": 4
+        },
+        {
           "type": "loot",
           "table": "skylore:rewards/t1"
         },
@@ -192,14 +217,14 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 6
+        "x": 7,
+        "y": 4
       }
     },
     {
       "id": "cook_rice",
       "title": "Rice",
-      "description": "Pot, water, rice. The most reliable food on Atmos, and the only one nobody gets excited about.\n\nRice has no marketing budget. Rice simply works.",
+      "description": "Cook and eat {item:farmersdelight:cooked_rice} cooked rice. Pot, water, rice. The most reliable food on Atmos, and the only one nobody gets excited about.\n\nRice has no marketing budget. Rice simply works.",
       "icon": {
         "item": "farmersdelight:cooked_rice"
       },
@@ -221,13 +246,13 @@
       ],
       "pos": {
         "x": 5,
-        "y": 5
+        "y": 3
       }
     },
     {
       "id": "fried_egg",
       "title": "Fried Egg",
-      "description": "Skillet, egg, and the discipline to not walk away. Eggs are the cheapest lesson in attention you will ever pay for.",
+      "description": "Cook and eat a {item:farmersdelight:fried_egg} fried egg. Skillet, egg, and the discipline to not walk away. Eggs are the cheapest lesson in attention you will ever pay for.",
       "icon": {
         "item": "farmersdelight:fried_egg"
       },
@@ -248,14 +273,14 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 6
+        "x": 1,
+        "y": 5
       }
     },
     {
       "id": "vegetable_soup",
       "title": "Vegetable Soup",
-      "description": "A pot meal, which on Atmos means it feeds more than the person who cooked it.\n\nThe Enoki will tell you soup is a social contract. They are right, and they will also eat most of it.",
+      "description": "Cook and eat {item:farmersdelight:vegetable_soup} vegetable soup. A pot meal, which on Atmos means it feeds more than the person who cooked it.\n\nThe Enoki will tell you soup is a social contract. They are right, and they will also eat most of it.",
       "icon": {
         "item": "farmersdelight:vegetable_soup"
       },
@@ -276,14 +301,14 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 4
+        "x": 6,
+        "y": 6
       }
     },
     {
       "id": "mixed_salad",
       "title": "Mixed Salad",
-      "description": "A plated salad. Cold food still counts as food, whatever the cooks mutter about it.",
+      "description": "Make and eat a {item:farmersdelight:mixed_salad} mixed salad. Cold food still counts as food, whatever the cooks mutter about it.",
       "icon": {
         "item": "farmersdelight:mixed_salad"
       },
@@ -304,14 +329,14 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 7
+        "x": 7,
+        "y": 6
       }
     },
     {
       "id": "beef_stew",
       "title": "Beef Stew",
-      "description": "Meat, roots, and time. Stew is the only recipe in this chapter that rewards you for walking away.\n\nIt also stacks, which is the real reason it survives every expedition.",
+      "description": "Cook and eat {item:farmersdelight:beef_stew} beef stew. Meat, roots, and time. Stew is the only recipe in this chapter that rewards you for walking away.\n\nIt also stacks, which is the real reason it survives every expedition.",
       "icon": {
         "item": "farmersdelight:beef_stew"
       },
@@ -333,13 +358,13 @@
       ],
       "pos": {
         "x": 5,
-        "y": 3
+        "y": 6
       }
     },
     {
       "id": "chicken_sandwich",
       "title": "Chicken Sandwich",
-      "description": "Cooked chicken on bread. Portable, filling, and the mess hall will absolutely take it off your hands.",
+      "description": "Make and eat a {item:farmersdelight:chicken_sandwich} chicken sandwich. Cooked chicken on bread. Portable, filling, and the mess hall will absolutely take it off your hands.",
       "icon": {
         "item": "farmersdelight:chicken_sandwich"
       },
@@ -360,21 +385,21 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 8
+        "x": 7,
+        "y": 7
       }
     },
     {
-      "id": "croptopia_crops",
-      "title": "Croptopia Crops",
-      "description": "Grow or find {item:croptopia:tomato} tomato, {item:croptopia:lettuce} lettuce, and {item:croptopia:corn} corn. The Galley clearance opened the seeds.\n\nThree crops, one rule: plant more than you eat.",
+      "id": "galley_crops",
+      "title": "Galley Crops",
+      "description": "Get {item:farmersdelight:tomato} a tomato, {item:farmersdelight:cabbage} a cabbage and {item:corn_delight:corn} a maize cob, one of each. You can already carry them, but you cannot eat, cook with or craft with them until the Galley clearance.\n\nPlant the cabbage seeds from Galley Established on tilled soil. Harvesting a ripe cabbage returns seeds, so keep a few plants going.\n\nThree crops, one rule: plant more than you eat.",
       "icon": {
-        "item": "croptopia:tomato"
+        "item": "farmersdelight:tomato"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/croptopia_crops"
+          "advancement": "skylore:logged/galley_crops"
         }
       ],
       "rewards": [
@@ -388,16 +413,16 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 2
+        "x": 7,
+        "y": 5
       }
     },
     {
       "id": "pizza",
       "title": "Pizza",
-      "description": "Croptopia {item:croptopia:pizza} pizza. The Galley clearance opened the recipe, which is the closest thing to a compliment the Academy issues.",
+      "description": "Craft {item:brewinandchewin:pizza} a pizza: a cheese wedge on top, toppings and tomato sauce in the middle row, wheat along the bottom. The wedge is the catch. Only a flaxen or scarlet cheese wedge fits, and you cut it from a cheese wheel that a keg makes. The keg is locked until Larder & Keg grants the brewing clearance, so open that chapter's drink tile first.\n\nThe Galley clearance already opened the recipe, which is the closest thing to a compliment the Academy issues.",
       "icon": {
-        "item": "croptopia:pizza"
+        "item": "brewinandchewin:pizza"
       },
       "tasks": [
         {
@@ -416,21 +441,21 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 2
+        "x": 10,
+        "y": 5
       }
     },
     {
-      "id": "cheeseburger",
-      "title": "Cheeseburger",
-      "description": "Craft a {item:croptopia:cheeseburger} cheeseburger. The Teknari claim to have invented it. The Enoki claim to have improved it. Both are lying.",
+      "id": "hamburger",
+      "title": "Hamburger",
+      "description": "Craft {item:farmersdelight:hamburger} a hamburger from bread, a beef patty, a cabbage, a tomato and an onion, in any order on the crafting grid. Smelt minced beef into the patty. Cabbage is the leafy green here and lettuce does not exist, so keep a few cabbages back.\n\nThe Teknari claim to have invented it. The Enoki claim to have improved it. Both are lying.",
       "icon": {
-        "item": "croptopia:cheeseburger"
+        "item": "farmersdelight:hamburger"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cheeseburger"
+          "advancement": "skylore:logged/hamburger"
         }
       ],
       "rewards": [
@@ -444,27 +469,27 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 3
+        "x": 9,
+        "y": 6
       }
     },
     {
-      "id": "beef_wellington",
-      "title": "Beef Wellington",
-      "description": "Slow, involved, and worth it exactly when the crew is still around to eat it.\n\nA Wellington for one is a very elaborate way to be lonely.",
+      "id": "braised_beef",
+      "title": "Coffee-Braised Beef",
+      "description": "Cook {item:rusticdelight:coffee_braised_beef} coffee-braised beef in the cooking pot with a bowl, raw beef, a carrot, a potato and a Coffee (the drink, from the Coffee tile beside this one). It takes 20 seconds.\n\nSlow, rich and worth it exactly when the crew is still around to eat it. A pot for one is a very elaborate way to be lonely.",
       "icon": {
-        "item": "croptopia:beef_wellington"
+        "item": "rusticdelight:coffee_braised_beef"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/beef_wellington"
+          "advancement": "skylore:logged/braised_beef"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -472,16 +497,16 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 1
+        "x": 9,
+        "y": 5
       }
     },
     {
       "id": "coffee",
       "title": "Coffee",
-      "description": "Night watch fuel. The Academy brews it strong enough to taste like a decision.\n\nIt does not make you better at the watch. It makes you present for it.",
+      "description": "Cook {item:rusticdelight:coffee} coffee in the cooking pot: three roasted coffee beans and a glass bottle. Roast raw beans in a smoker first, because raw beans are not accepted.\n\nNight watch fuel. The Academy brews it strong enough to taste like a decision. It does not make you better at the watch. It makes you present for it.",
       "icon": {
-        "item": "croptopia:coffee"
+        "item": "rusticdelight:coffee"
       },
       "tasks": [
         {
@@ -500,14 +525,14 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 4
+        "x": 8,
+        "y": 5
       }
     },
     {
       "id": "shepherds_pie",
       "title": "Shepherd's Pie",
-      "description": "The first feast block. Place it, slice it, share it. A feast for one is a very elaborate way to be lonely.",
+      "description": "The first feast block. Craft a {item:farmersdelight:shepherds_pie_block} shepherd's pie, place it, slice it, share it. It comes in servings for a reason.",
       "icon": {
         "item": "farmersdelight:shepherds_pie_block"
       },
@@ -520,7 +545,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -528,8 +553,8 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 9
+        "x": 8,
+        "y": 4
       }
     },
     {
@@ -548,7 +573,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -556,8 +581,8 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 1
+        "x": 9,
+        "y": 4
       }
     },
     {
@@ -576,7 +601,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -584,14 +609,14 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 10
+        "x": 11,
+        "y": 4
       }
     },
     {
       "id": "balanced_diet",
       "title": "Balanced Diet",
-      "description": "Optional and long. Eat one of everything edible on Atmos.\n\nThe Enoki consider this a reasonable weekend. Everyone else considers it a career.",
+      "description": "*Optional.* A long one. Eat one of everything edible on Atmos.\n\nThe Enoki consider this a reasonable weekend. Everyone else considers it a career.\n\n**Skill Trial:** claiming this entry completes the Chef Trial for Banquet.",
       "icon": {
         "item": "minecraft:golden_carrot"
       },
@@ -609,11 +634,44 @@
         {
           "type": "xp",
           "amount": 1000
+        },
+        {
+          "type": "questqueen_skills:skill_flag",
+          "flag": "skylore:trial/banquet",
+          "name": "Chef Trial: Banquet"
+        }
+      ],
+      "pos": {
+        "x": 10,
+        "y": 4
+      }
+    },
+    {
+      "id": "orchard",
+      "title": "Orchard",
+      "description": "*Optional.* Get {item:fruitsdelight:apple_sapling} a fruit sapling from Fruits Delight: apple, bayberry, durian (its sapling is named Durian Seed), fig, hawberry, kiwi, lychee, mango, mangosteen, orange, peach, pear or persimmon. Break the leaves of one of those trees and a sapling drops now and then. Pineapple counts too, but it comes from its plant, not from leaves.\n\nPlant it and leave it be. A tree is the slowest crop on the island and the only one that outlives the crew.",
+      "icon": {
+        "item": "fruitsdelight:apple_sapling"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fruit_sapling"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
         }
       ],
       "pos": {
         "x": 6,
-        "y": 9
+        "y": 5
       }
     }
   ],
@@ -665,57 +723,7 @@
     },
     {
       "from": "galley_established",
-      "to": "cook_rice",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "fried_egg",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "vegetable_soup",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "mixed_salad",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "beef_stew",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "chicken_sandwich",
-      "gate": "and"
-    },
-    {
-      "from": "galley_established",
-      "to": "croptopia_crops",
-      "gate": "and"
-    },
-    {
-      "from": "croptopia_crops",
-      "to": "pizza",
-      "gate": "and"
-    },
-    {
-      "from": "croptopia_crops",
-      "to": "cheeseburger",
-      "gate": "and"
-    },
-    {
-      "from": "croptopia_crops",
-      "to": "beef_wellington",
-      "gate": "and"
-    },
-    {
-      "from": "croptopia_crops",
-      "to": "coffee",
+      "to": "galley_crops",
       "gate": "and"
     },
     {
@@ -746,6 +754,61 @@
     {
       "from": "roast_chicken",
       "to": "balanced_diet",
+      "gate": "and"
+    },
+    {
+      "from": "galley_crops",
+      "to": "orchard",
+      "gate": "and"
+    },
+    {
+      "from": "galley_crops",
+      "to": "coffee",
+      "gate": "and"
+    },
+    {
+      "from": "coffee",
+      "to": "braised_beef",
+      "gate": "and"
+    },
+    {
+      "from": "galley_crops",
+      "to": "mixed_salad",
+      "gate": "and"
+    },
+    {
+      "from": "mixed_salad",
+      "to": "hamburger",
+      "gate": "and"
+    },
+    {
+      "from": "cooking_pot",
+      "to": "cook_rice",
+      "gate": "and"
+    },
+    {
+      "from": "skillet",
+      "to": "fried_egg",
+      "gate": "and"
+    },
+    {
+      "from": "cooking_pot",
+      "to": "beef_stew",
+      "gate": "and"
+    },
+    {
+      "from": "mixed_salad",
+      "to": "vegetable_soup",
+      "gate": "and"
+    },
+    {
+      "from": "mixed_salad",
+      "to": "chicken_sandwich",
+      "gate": "and"
+    },
+    {
+      "from": "galley_crops",
+      "to": "pizza",
       "gate": "and"
     }
   ],

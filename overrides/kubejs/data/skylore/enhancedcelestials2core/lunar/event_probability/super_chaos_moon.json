@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "chaosmoon"}],
+  "lunar_event": "enhancedcelestials:super_chaos_moon",
+  "dimensions": {
+    "minecraft:overworld": {
+      "priority": 1,
+      "spawn_requirements": {
+        "rules": [
+          {"type": "enhancedcelestials2core:min_nights_between", "settings": {"min_nights": 80}},
+          {"type": "enhancedcelestials2core:valid_moon_phase", "settings": {"valid_moon_phases": [0]}}
+        ],
+        "weight": 5
+      }
+    }
+  }
+}

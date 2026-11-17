@@ -6,13 +6,13 @@
     "item": "irons_spellbooks:iron_spell_book"
   },
   "theme": "end_chorus",
-  "grid_width": 6,
-  "grid_height": 9,
+  "grid_width": 8,
+  "grid_height": 6,
   "tiles": [
     {
       "id": "inscription_table",
       "title": "Inscription Table",
-      "description": "John binds ink to paper at an {item:irons_spellbooks:inscription_table} Inscription Table, not in a crafting grid. Craft one.\n\n\"Walk in the light of the earth spirit.\"\n\n**Now craftable:** the Alchemist Cauldron and better ink.",
+      "description": "John binds ink to paper at an {item:irons_spellbooks:inscription_table} Inscription Table, not in a crafting grid. Craft one.\n\n\"Walk in the light of the earth spirit.\"\n\n**Now craftable:** the Alchemist Cauldron and better ink.\n\n![The Inscription Table.](skylore:textures/quest/inscription_table.png)",
       "icon": {
         "item": "irons_spellbooks:inscription_table"
       },
@@ -85,7 +85,7 @@
     {
       "id": "uncommon_ink",
       "title": "Uncommon Ink",
-      "description": "Promote common ink to uncommon in the cauldron.\n\nInk tiers are how John measures devotion.\n\n**Now craftable:** the Scroll Forge.",
+      "description": "Promote {item:irons_spellbooks:common_ink} common ink to {item:irons_spellbooks:uncommon_ink} uncommon in the cauldron: four bottles of common and one copper ingot make one bottle of uncommon.\n\nJohn's last two errands paid you eight bottles of common ink. Spare scrolls can be recycled in the cauldron as well.\n\nInk tiers are how John measures devotion.\n\n**Now craftable:** the Scroll Forge.",
       "icon": {
         "item": "irons_spellbooks:uncommon_ink"
       },
@@ -117,7 +117,7 @@
     {
       "id": "scroll_forge",
       "title": "Scroll Forge",
-      "description": "Craft a {item:irons_spellbooks:scroll_forge} Scroll Forge: ink, paper, and a school. Take the scroll to the Inscription Table with a spellbook to slot the spell.\n\nThe Church of Ender considers you a member now, whether you asked or not.\n\n**Now craftable:** school upgrade orbs.\n\nThe Automaton network has heard of you.",
+      "description": "Craft a {item:irons_spellbooks:scroll_forge} Scroll Forge. Feed it ink, paper, and a focus for the school you want, and it writes a scroll. Take the scroll to the Inscription Table with a spellbook to slot the spell.\n\nThe Church of Ender considers you a member now, whether you asked or not.\n\n**Now craftable:** school upgrade orbs.\n\nWith the Church's blessing and Noven's Assembly clearance both in hand, Act IV: Automaton Network opens.\n\n![The Scroll Forge. Ink, paper and a focus on the left; spells on the right.](skylore:textures/quest/scroll_forge.png)",
       "icon": {
         "item": "irons_spellbooks:scroll_forge"
       },
@@ -151,6 +151,10 @@
         {
           "type": "toast",
           "message": "Church of Ender: Accepted"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 2500
         }
       ],
       "pos": {
@@ -161,7 +165,7 @@
     {
       "id": "field_casting",
       "title": "Field Casting",
-      "description": "Equip a spellbook with a scroll in it and cast.\n\nMissing mana means you wait. John would like you to arrive quietly.",
+      "description": "Craft a {item:irons_spellbooks:copper_spell_book} Flimsy Journal from copper, string and paper if you have no spellbook yet. Inscribe a scroll into it at the Inscription Table, equip it, and cast.\n\nMissing mana means you wait. John would like you to arrive quietly.",
       "icon": {
         "item": "irons_spellbooks:iron_spell_book"
       },
@@ -188,8 +192,8 @@
     },
     {
       "id": "iron_spell_book",
-      "title": "Iron Spellbook",
-      "description": "Craft an iron spellbook. It holds more than copper and does not fall apart mid-incantation.\n\n**Now craftable:** gold, diamond and netherite books, and the Arcane Anvil.",
+      "title": "Ironbound Tome",
+      "description": "Craft an {item:irons_spellbooks:iron_spell_book} Ironbound Tome. It holds more than the Flimsy Journal and does not fall apart mid-incantation.\n\n**Now craftable:** gold, diamond and netherite books, and the Arcane Anvil.",
       "icon": {
         "item": "irons_spellbooks:iron_spell_book"
       },
@@ -214,7 +218,7 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 5
       }
     },
@@ -234,8 +238,8 @@
       "rewards": [
         {
           "type": "item",
-          "item": "irons_spellbooks:upgrade_orb",
-          "count": 1
+          "item": "irons_spellbooks:arcane_essence",
+          "count": 16
         },
         {
           "type": "xp",
@@ -243,7 +247,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 5
       }
     },
@@ -272,7 +276,7 @@
       ],
       "pos": {
         "x": 5,
-        "y": 6
+        "y": 5
       }
     },
     {
@@ -290,12 +294,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 3
       }
     },
@@ -314,12 +322,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },
@@ -342,13 +354,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 200
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 7
+        "x": 6,
+        "y": 4
       }
     },
     {
@@ -366,12 +382,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 1
       }
     },
@@ -390,18 +410,22 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 180
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 8
+        "x": 7,
+        "y": 4
       }
     },
     {
       "id": "crystal_observatory",
-      "title": "The Observatory",
+      "title": "The Crystal Watchtower",
       "description": "*Optional.* Find a crystal watchtower. Beryl architecture is all angles and static.\n\n\"Oh, excuse me. You scared me.\" Beryl build where the sky is closest to the Earth Spirit.",
       "icon": {
         "item": "minecraft:amethyst_cluster"
@@ -423,14 +447,14 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 5
       }
     },
     {
       "id": "static_deacon",
       "title": "Case File: The Static Deacon",
-      "description": "Optional, if you ever find a Church of Ender undercroft. Defeat the Static Deacon.\n\nIt heals off the consecrated endstone floor. Deny it the floor. John would prefer you not tell him about this.",
+      "description": "Optional, if you ever find a Church of Ender undercroft. Defeat the Static Deacon.\n\nIt heals off the consecrated endstone floor. Deny it the floor. John would prefer you not tell him about this.\n\nThe way in is the Trans-Relocator John gives you after Fight the Man, in Names Worth Knowing. Use it to go, and use it again to come back.",
       "icon": {
         "item": "minecraft:end_stone"
       },
@@ -448,11 +472,16 @@
         {
           "type": "xp",
           "amount": 1500
+        },
+        {
+          "type": "item",
+          "item": "skylore_bosses:static_thurible",
+          "count": 4
         }
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 5
       }
     }

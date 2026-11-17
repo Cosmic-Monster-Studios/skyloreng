@@ -1,40 +1,261 @@
 {
   "loading_priority": 10,
-  "type": "origins:action_over_time",
-  "interval": 80,
-  "entity_action": {
-    "type": "origins:and",
-    "actions": [
-      {
-        "type": "origins:apply_effect",
-        "effect": {
-          "effect": "minecraft:regeneration",
-          "duration": 60,
-          "amplifier": 0,
-          "is_ambient": true,
-          "show_particles": false,
-          "show_icon": false
-        }
-      },
-      {
-        "type": "origins:area_of_effect",
-        "radius": 5,
-        "bientity_action": {
-          "type": "origins:target_action",
-          "action": {
-            "type": "origins:apply_effect",
-            "effect": {
-              "effect": "minecraft:regeneration",
-              "duration": 50,
-              "amplifier": 0,
-              "is_ambient": true,
-              "show_particles": false,
-              "show_icon": false
+  "type": "origins:multiple",
+  "base": {
+    "type": "origins:action_over_time",
+    "interval": 80,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:regeneration",
+            "duration": 60,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 5,
+          "bientity_action": {
+            "type": "origins:target_action",
+            "action": {
+              "type": "origins:apply_effect",
+              "effect": {
+                "effect": "minecraft:regeneration",
+                "duration": 50,
+                "amplifier": 0,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+              }
             }
           }
         }
-      }
-    ]
+      ]
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/barkweave",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/sporecloak",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/choir_vestments",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/heartwood_chorus",
+          "inverted": true
+        }
+      ]
+    }
+  },
+  "base_barkweave": {
+    "type": "origins:action_over_time",
+    "interval": 60,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:regeneration",
+            "duration": 60,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 5,
+          "bientity_action": {
+            "type": "origins:target_action",
+            "action": {
+              "type": "origins:apply_effect",
+              "effect": {
+                "effect": "minecraft:regeneration",
+                "duration": 50,
+                "amplifier": 0,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/enoki/barkweave"
+    }
+  },
+  "base_wide": {
+    "type": "origins:action_over_time",
+    "interval": 80,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:regeneration",
+            "duration": 60,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 8,
+          "bientity_action": {
+            "type": "origins:target_action",
+            "action": {
+              "type": "origins:apply_effect",
+              "effect": {
+                "effect": "minecraft:regeneration",
+                "duration": 50,
+                "amplifier": 0,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/sporecloak"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/choir_vestments"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove"
+        }
+      ]
+    }
+  },
+  "base_heartwood": {
+    "type": "origins:action_over_time",
+    "interval": 80,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:regeneration",
+            "duration": 60,
+            "amplifier": 1,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 8,
+          "bientity_action": {
+            "type": "origins:target_action",
+            "action": {
+              "type": "origins:apply_effect",
+              "effect": {
+                "effect": "minecraft:regeneration",
+                "duration": 50,
+                "amplifier": 1,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/enoki/heartwood_chorus"
+    }
+  },
+  "heartwood_shield": {
+    "type": "origins:action_over_time",
+    "interval": 600,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effect": {
+            "effect": "minecraft:absorption",
+            "duration": 600,
+            "amplifier": 0,
+            "is_ambient": true,
+            "show_particles": false,
+            "show_icon": false
+          }
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 8,
+          "bientity_condition": {
+            "type": "origins:target_condition",
+            "condition": {
+              "type": "origins:entity_type",
+              "entity_type": "minecraft:player"
+            }
+          },
+          "bientity_action": {
+            "type": "origins:target_action",
+            "action": {
+              "type": "origins:apply_effect",
+              "effect": {
+                "effect": "minecraft:absorption",
+                "duration": 600,
+                "amplifier": 0,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/enoki/heartwood_chorus"
+    }
   },
   "name": "Spore Chorus",
   "description": "A pale weather follows you. Nearby living things knit faster. This is not charity. This is how Enoki stay a we instead of a me."

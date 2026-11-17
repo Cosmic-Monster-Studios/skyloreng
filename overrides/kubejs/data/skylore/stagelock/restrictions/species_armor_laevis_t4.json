@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_viridis",
+  "items": [
+    "skylore_origins_screen:laevis_canopy_guard_helmet",
+    "skylore_origins_screen:laevis_canopy_guard_chestplate",
+    "skylore_origins_screen:laevis_canopy_guard_leggings",
+    "skylore_origins_screen:laevis_canopy_guard_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

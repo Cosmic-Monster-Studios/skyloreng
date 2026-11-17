@@ -1,8 +1,0 @@
-{
-  "id": "create_trains",
-  "display_name": "Create: Trains",
-  "icon": "minecraft:book",
-  "requires": [
-    "create_automated_assembly"
-  ]
-}

@@ -12,7 +12,7 @@
     {
       "id": "inscriber",
       "title": "Inscriber",
-      "description": "Craft an {item:ae2:inscriber} Inscriber to print AE2 processors. Presses come from meteorites; silicon goes in the bottom slot, the printed plate in the middle, and a processor comes out.\n\nKeep the water bucket away from the Automaton who explains this to you. They short-circuit, and they are tired of saying so.",
+      "description": "Craft an {item:ae2:inscriber} Inscriber to print AE2 processors. The four presses, like the {item:ae2:silicon_press} silicon press, come from meteorites. A press goes in the top slot and the material in the middle, and a printed plate comes out. Then the printed circuit goes on top, redstone in the middle and printed silicon on the bottom, and a processor comes out.\n\nKeep the water bucket away from the Automaton who explains this to you. They short-circuit, and they are tired of saying so.\n\n![The Inscriber. Press on top, material in the middle.](skylore:textures/quest/inscriber.png)",
       "icon": {
         "item": "ae2:inscriber"
       },
@@ -44,7 +44,7 @@
     {
       "id": "processors",
       "title": "Processors",
-      "description": "Craft 4 calculation (certus), 4 engineering (diamond), and 4 logic (gold) processors. Each needs printed silicon in the Inscriber's bottom slot; these chips run the Automaton network (AE2 programmers).\n\n**Now craftable:** the Energy Acceptor, ME Controller, and energy cells.",
+      "description": "Craft 4 {item:ae2:calculation_processor} calculation (certus), 4 {item:ae2:engineering_processor} engineering (diamond), and 4 {item:ae2:logic_processor} logic (gold) processors. Each needs printed silicon in the Inscriber's bottom slot; these chips run the Automaton network (AE2 programmers).\n\n**Now craftable:** the Energy Acceptor, ME Controller, and energy cells.",
       "icon": {
         "item": "ae2:logic_processor"
       },
@@ -89,7 +89,7 @@
     {
       "id": "controller",
       "title": "ME Controller",
-      "description": "Place the {item:ae2:controller} ME Controller in the center and run fluix cables from its faces. Each face is 32 channels; the rest of the Automaton network hangs off those cables.\n\n**Now craftable:** the ME Drive and storage cells.",
+      "description": "Craft an {item:ae2:energy_acceptor} Energy Acceptor and an {item:ae2:controller} ME Controller. Place the controller in the center, set the acceptor against it and feed it power, then run fluix cables from the controller's faces. Each face is 32 channels; the rest of the Automaton network hangs off those cables.\n\n**Now craftable:** the ME Drive and storage cells.\n\n![The smallest network: energy acceptor, controller, drive.](skylore:textures/quest/me_network.png)",
       "icon": {
         "item": "ae2:controller"
       },
@@ -173,7 +173,7 @@
     {
       "id": "buses",
       "title": "Buses",
-      "description": "Craft an Import Bus, an Export Bus, and a Storage Bus. Import pulls items in, Export pushes them out, the Storage Bus treats a chest as network storage.\n\n**Now craftable:** crafting units, terminals, the Molecular Assembler, wireless.",
+      "description": "Craft an {item:ae2:import_bus} Import Bus, an {item:ae2:export_bus} Export Bus, and a {item:ae2:storage_bus} Storage Bus. Import pulls items in, Export pushes them out, the Storage Bus treats a chest as network storage.\n\n**Now craftable:** crafting units, terminals, the Molecular Assembler, wireless.",
       "icon": {
         "item": "ae2:import_bus"
       },
@@ -215,7 +215,7 @@
     },
     {
       "id": "autocrafting",
-      "title": "The Network Wants a Name",
+      "title": "A Network That Crafts",
       "description": "Build autocrafting: a Pattern Provider, a {item:ae2:molecular_assembler} Molecular Assembler, and a crafting CPU. Encode a pattern and request the craft.\n\nThe trap: a pattern is only as good as the inputs you give it. Encode a recipe that eats something you cannot farm, and you have automated a dead end.\n\nThe Automaton call a network that crafts for you 'alive'. Act V is open.",
       "icon": {
         "item": "ae2:molecular_assembler"
@@ -254,6 +254,10 @@
         {
           "type": "toast",
           "message": "Automaton Network: Online"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 2000
         }
       ],
       "pos": {
@@ -264,7 +268,7 @@
     {
       "id": "fluix",
       "title": "Fluix Crystals",
-      "description": "Drop charged certus, nether quartz, and redstone in water to grow 16 {item:ae2:fluix_crystal} fluix crystals. You need them for cables and the controller.",
+      "description": "Charge certus quartz in a {item:ae2:charger} Charger, then drop the charged certus, nether quartz, and redstone in water together to grow 16 {item:ae2:fluix_crystal} fluix crystals. You need them for cables and the controller.",
       "icon": {
         "item": "ae2:fluix_crystal"
       },
@@ -285,7 +289,7 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
       }
     },
@@ -324,7 +328,7 @@
     {
       "id": "null_router",
       "title": "Case File: Null Router",
-      "description": "Optional, if you ever open an Automaton vault. Defeat Null Router, the Unacked.\n\nAck the request queue; wet the chassis only during the window. It is a machine that was never told it could stop.",
+      "description": "Optional, if you ever open an Automaton vault. Defeat Null Router, the Unacked.\n\nAck the request queue; wet the chassis only during the window. It is a machine that was never told it could stop.\n\nThe way in is the Trans-Relocator Anthon gives you after A Star for the Hermit, in Names Worth Knowing. Use it to go, and use it again to come back.",
       "icon": {
         "item": "minecraft:redstone_block"
       },
@@ -342,11 +346,16 @@
         {
           "type": "xp",
           "amount": 1500
+        },
+        {
+          "type": "item",
+          "item": "skylore_bosses:closed_ticket",
+          "count": 4
         }
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     }

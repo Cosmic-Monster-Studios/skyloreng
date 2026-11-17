@@ -14,7 +14,76 @@
       "type": "origins:and",
       "conditions": [
         {
-          "type": "origins:daytime"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/glider_harness",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia",
+              "inverted": true
+            }
+          ]
+        },
+        {
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:daytime"
+            },
+            {
+              "type": "origins:fall_flying"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "lift_any_hour": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_base",
+      "value": 0.12,
+      "name": "Laevis sky-habit any-hour"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/glider_harness"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+            }
+          ]
         },
         {
           "type": "origins:fall_flying"

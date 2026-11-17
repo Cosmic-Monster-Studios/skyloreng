@@ -69,7 +69,7 @@
     {
       "id": "quiet_the_pain",
       "title": "Quiet the Pain",
-      "description": "Pain distracts; distraction kills. A pill dulls the edge so you can finish the fight and walk home. Keep one for the trip back.",
+      "description": "Pain distracts; distraction kills. {item:marbledsfirstaid:pain_pills} Pain pills dull the edge so you can finish the fight and walk home. Keep one for the trip back.",
       "icon": {
         "item": "marbledsfirstaid:pain_pills"
       },
@@ -80,6 +80,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
         {
           "type": "xp",
           "amount": 100
@@ -104,6 +108,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
         {
           "type": "xp",
           "amount": 150
@@ -130,7 +138,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -158,7 +166,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -173,7 +181,7 @@
     {
       "id": "adrenaline",
       "title": "Adrenaline",
-      "description": "Craft an {item:marbledsfirstaid:adrenaline_syringe} adrenaline syringe.\n\nFor the crew member who is down and still needs to walk home. A doctor makes these sing; anyone can make them work.",
+      "description": "Craft an {item:marbledsfirstaid:adrenaline_syringe} adrenaline syringe.\n\nFor the crew member who is down and still needs to walk home.\n\n**Skill Trial:** claiming this entry completes the Doctor Trial for Adrenal Override.",
       "icon": {
         "item": "marbledsfirstaid:adrenaline_syringe"
       },
@@ -186,11 +194,16 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
           "amount": 300
+        },
+        {
+          "type": "questqueen_skills:skill_flag",
+          "flag": "skylore:trial/adrenal_override",
+          "name": "Doctor Trial: Adrenal Override"
         }
       ],
       "pos": {
@@ -201,7 +214,7 @@
     {
       "id": "find_the_clinic",
       "title": "Find the Clinic",
-      "description": "There is a building that makes all of this easier. Beds that heal, machines that clean, rooms that smell like iodine. Build one or commandeer one, then keep it stocked.",
+      "description": "Craft a {item:hospitals:hospital_bed} hospital bed. A clinic makes all of this easier: beds that heal, machines that clean, rooms that smell like iodine. Build one or commandeer one, then keep it stocked.",
       "icon": {
         "item": "hospitals:hospital_bed"
       },
@@ -213,12 +226,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
       }
     },
@@ -237,19 +254,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 200
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
     {
       "id": "blood_work",
       "title": "Blood Work",
-      "description": "Blood does not lie. Learn what the bags and the machines read, and you stop guessing when someone is bleeding out. This is the last thing you learn before the dark kit.",
+      "description": "Blood does not lie. Learn what the bags and the machines read, and you stop guessing when someone is bleeding out. Start with an empty {item:hospitals:bloodbagempty} blood bag.",
       "icon": {
         "item": "hospitals:bloodbagempty"
       },
@@ -261,12 +282,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 250
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     },
@@ -295,14 +320,14 @@
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 3
       }
     },
     {
       "id": "treat_yourself",
       "title": "Treat Yourself",
-      "description": "You do not need a doctor to live. Cures are cheap and the recipes are common, so carry them BEFORE you need them. A self-treated patient is still a patient.",
+      "description": "You do not need a doctor to live. Cures are cheap and the recipes are common, so carry two {item:immortuoscalyx:anti_parasitic} anti-parasitics **before** you need them. A self-treated patient is still a patient.",
       "icon": {
         "item": "immortuoscalyx:anti_parasitic"
       },
@@ -325,7 +350,7 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 3
       }
     },
@@ -344,12 +369,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 250
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 3
       }
     },
@@ -381,7 +410,7 @@
         "id": "calyx_itch"
       },
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 3
       }
     }

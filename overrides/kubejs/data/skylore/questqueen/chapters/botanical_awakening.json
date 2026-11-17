@@ -25,7 +25,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -43,7 +43,7 @@
     {
       "id": "make_rich_soil",
       "title": "Rich Soil",
-      "description": "Compost leftovers in a Farmer's Delight bin and harvest 8 {item:farmersdelight:rich_soil} Rich Soil. It speeds pots and fields when island dirt runs out.",
+      "description": "Craft Farmer's Delight {item:farmersdelight:organic_compost} organic compost from leftovers, set it down, and wait for it to rot into {item:farmersdelight:rich_soil} Rich Soil. Harvest 8. It speeds pots and fields when island dirt runs out.",
       "icon": {
         "item": "farmersdelight:rich_soil"
       },
@@ -56,7 +56,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -71,7 +71,7 @@
     {
       "id": "enoki_hydroponics",
       "title": "Enoki Hydroponics",
-      "description": "Harvest a crop out of a pot instead of a field.\n\nThe Enoki filed their approval in triplicate.\n\n**Now craftable:** Hopper {item:botanypots:terracotta_botany_pot} Botany Pots.\n\nThey dump crops into a chest so you stop harvesting by hand.",
+      "description": "Harvest 16 {item:minecraft:wheat} wheat, out of a pot instead of a field.\n\nThe Enoki filed their approval in triplicate.\n\n**Now craftable:** {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pots.\n\nThey dump crops into a chest so you stop harvesting by hand.",
       "icon": {
         "item": "botanypots:terracotta_botany_pot"
       },
@@ -103,7 +103,7 @@
     {
       "id": "hopper_botany_pot",
       "title": "Hopper Botany Pot",
-      "description": "Place a {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pot over a chest with soil and a seed. Crops drop in on their own, so the farm keeps running while you cook.",
+      "description": "Place a {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pot over a chest with soil and a seed. Crops drop in on their own, so the farm keeps running while you cook.\n\n![A hopper botany pot empties into the chest under it.](skylore:textures/quest/hopper_botany_pot.png)",
       "icon": {
         "item": "botanypots:terracotta_hopper_botany_pot"
       },
@@ -116,7 +116,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -144,7 +144,7 @@
       "rewards": [
         {
           "type": "item",
-          "item": "botanypots:terracotta_hopper_botany_pot",
+          "item": "botanypots:terracotta_botany_pot",
           "count": 4
         },
         {
@@ -172,12 +172,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },

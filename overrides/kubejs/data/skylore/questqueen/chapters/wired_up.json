@@ -12,7 +12,7 @@
     {
       "id": "first_generator",
       "title": "First Generator",
-      "description": "Craft a {item:mekanismgenerators:heat_generator} Heat Generator or a {item:mekanismgenerators:solar_generator} Solar Generator.\n\nThe heat generator burns fuel and does not care what time it is. The solar generator is free power with strict office hours.",
+      "description": "Every steel machine on Noven's floor wants power, and none of them say please. This is where it comes from.\n\nCraft a {item:mekanismgenerators:heat_generator} Heat Generator or a {item:mekanismgenerators:solar_generator} Solar Generator.\n\nThe heat generator burns fuel and does not care what time it is. The solar generator is free power with strict office hours.\n\nMeta cable feeds Teknari machines at 1 EU = 10 FE. It does not work the other way: Teknari cable cannot power a Meta machine.\n\n![Generator, energy cube, machine. Power flows through touching faces.](skylore:textures/quest/generator_cube_machine.png)",
       "icon": {
         "item": "mekanismgenerators:heat_generator"
       },
@@ -41,7 +41,7 @@
     {
       "id": "universal_cable",
       "title": "Universal Cable",
-      "description": "Run {item:mekanism:basic_universal_cable} Basic Universal Cable from the generator to the machine. Use a Configurator to set input and output sides.",
+      "description": "Craft sixteen {item:mekanism:basic_universal_cable} Basic Universal Cable and run it from the generator to the machine. Use a Configurator to set input and output sides.",
       "icon": {
         "item": "mekanism:basic_universal_cable"
       },
@@ -52,6 +52,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
         {
           "type": "xp",
           "amount": 80
@@ -123,7 +127,7 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 5,
         "y": 1
       }
     },
@@ -152,14 +156,14 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 6,
         "y": 1
       }
     },
     {
       "id": "ultimate_energy_cube",
       "title": "Ultimate Energy Cube",
-      "description": "Craft an {item:mekanism:ultimate_energy_cube} Ultimate Energy Cube when brownouts start during long miner runs. It is optional until then.",
+      "description": "Craft an {item:mekanism:ultimate_energy_cube} Ultimate Energy Cube when brownouts start during long miner runs. It is optional until then, and needs Ultimate Clearance from Smoke and Steel.",
       "icon": {
         "item": "mekanism:ultimate_energy_cube"
       },
@@ -180,7 +184,7 @@
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 7,
         "y": 1
       },
       "required_stage": "mekanism_ultimate_tier"
@@ -188,7 +192,7 @@
     {
       "id": "advanced_solar",
       "title": "Advanced Solar Generator",
-      "description": "Craft an {item:mekanismgenerators:advanced_solar_generator} Advanced Solar Generator from four solar panels. Clouds cut the output, so build more than one.",
+      "description": "Craft an {item:mekanismgenerators:advanced_solar_generator} Advanced Solar Generator from four Solar Generators, two infused alloy and three iron ingots. Clouds cut the output, so build more than one.",
       "icon": {
         "item": "mekanismgenerators:advanced_solar_generator"
       },
@@ -211,7 +215,7 @@
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -273,7 +277,7 @@
     {
       "id": "chemical_generators",
       "title": "Gas and Bio Power",
-      "description": "Build a {item:mekanismgenerators:gas_burning_generator} Gas-Burning Generator or a {item:mekanismgenerators:bio_generator} Bio-Generator.\n\nHydrogen from the separator, or Bio-Fuel from the Enoki's crops: the power source the Enoki asked the Teknari for, a long time ago.",
+      "description": "Build a {item:mekanismgenerators:gas_burning_generator} Gas-Burning Generator or a {item:mekanismgenerators:bio_generator} Bio-Generator. Both need the Basic Factory clearance from Smoke and Steel.\n\nHydrogen from the separator, or Bio-Fuel from the Enoki's crops: the power source the Enoki asked the Teknari for, a long time ago.",
       "icon": {
         "item": "mekanismgenerators:bio_generator"
       },
@@ -294,15 +298,15 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 3
+        "x": 3,
+        "y": 2
       },
       "required_stage": "mekanism_chemistry"
     },
     {
       "id": "industrial_turbine",
       "title": "Industrial Turbine",
-      "description": "Build {item:mekanismgenerators:turbine_casing} turbine casings, rotors and blades for an Industrial Turbine. Steam in, an absurd amount of power out.",
+      "description": "Build {item:mekanismgenerators:turbine_casing} turbine casings, rotors and blades for an Industrial Turbine. Steam in, an absurd amount of power out. Needs Elite Clearance from Smoke and Steel.",
       "icon": {
         "item": "mekanismgenerators:turbine_rotor"
       },
@@ -327,7 +331,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 3,
         "y": 3
       },
       "required_stage": "mekanism_elite_tier"
@@ -335,7 +339,7 @@
     {
       "id": "fission",
       "title": "Fission",
-      "description": "Build a {item:mekanismgenerators:fission_reactor_port} fission reactor port and fuel assemblies.\n\nThe Academy has a form for this one. It is several forms. Read all of them.",
+      "description": "Build a {item:mekanismgenerators:fission_reactor_port} fission reactor port and fuel assemblies. Needs Elite Clearance from Smoke and Steel.\n\nFission waste is the only source of polonium, and fusion frames and the MekaSuit need polonium.\n\nThe Academy has a form for this one. It is several forms. Read all of them.",
       "icon": {
         "item": "mekanismgenerators:fission_fuel_assembly"
       },
@@ -360,7 +364,7 @@
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 4,
         "y": 3
       },
       "required_stage": "mekanism_elite_tier"
@@ -368,7 +372,7 @@
     {
       "id": "fusion",
       "title": "Fusion",
-      "description": "Build a {item:mekanismgenerators:fusion_reactor_controller} fusion reactor controller.\n\nA star in a box, on an island in the sky, in a parasite. The Academy has stopped writing forms.",
+      "description": "Build a {item:mekanismgenerators:fusion_reactor_controller} fusion reactor controller. Needs Ultimate Clearance from Smoke and Steel.\n\nA star in a box, on an island in the sky. The Academy has stopped writing forms.",
       "icon": {
         "item": "mekanismgenerators:fusion_reactor_controller"
       },
@@ -389,7 +393,7 @@
         }
       ],
       "pos": {
-        "x": 7,
+        "x": 5,
         "y": 3
       },
       "required_stage": "mekanism_ultimate_tier"

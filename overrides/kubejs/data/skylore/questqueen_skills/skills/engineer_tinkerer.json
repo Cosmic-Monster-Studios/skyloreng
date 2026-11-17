@@ -1,7 +1,7 @@
 {
   "class": "skylore:engineer",
   "name": "Tinkerer",
-  "description": "+2% block breaking speed per point. +0.2 block interaction range per point.",
+  "description": "+2% block break speed per point. +0.2 block interaction range per point.",
   "icon": "skylore:questqueen_skills/skill/engineer_tinkerer",
   "kind": "passive",
   "col": 2,

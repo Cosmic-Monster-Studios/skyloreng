@@ -12,7 +12,7 @@
     {
       "id": "craft_a_fishing_rod",
       "title": "Fishing Rod",
-      "description": "Fish are the one food the clouds never take back. Craft a rod.",
+      "description": "Fish are the one food the clouds never take back. Craft a rod. If your island has no pond, dig one, fill it from the condenser, and cast into that.",
       "icon": {
         "item": "minecraft:fishing_rod"
       },
@@ -81,7 +81,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -109,7 +109,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -137,7 +137,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -152,7 +152,7 @@
     {
       "id": "catch_a_crab",
       "title": "Crab",
-      "description": "{item:crabbersdelight:crab} Crab traps and shallow water. A crab is a fish that chose violence.",
+      "description": "Set a {item:crabbersdelight:crab_trap} crab trap in shallow water and come back for a {item:crabbersdelight:crab} crab. A crab is a fish that chose violence.",
       "icon": {
         "item": "crabbersdelight:crab"
       },
@@ -173,7 +173,7 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
       }
     },
@@ -205,7 +205,7 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
@@ -225,7 +225,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -233,14 +233,14 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "cook_seafood_gumbo",
       "title": "Seafood Gumbo",
-      "description": "The best thing the ocean ever gave a sky people.",
+      "description": "The best thing a crab trap ever gave a sky people.",
       "icon": {
         "item": "crabbersdelight:seafood_gumbo"
       },
@@ -253,7 +253,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -261,7 +261,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     }

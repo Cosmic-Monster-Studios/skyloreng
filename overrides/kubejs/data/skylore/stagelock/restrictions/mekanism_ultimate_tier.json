@@ -27,7 +27,8 @@
     "mekanism:ultimate_purifying_factory",
     "mekanism:ultimate_injecting_factory",
     "mekanism:ultimate_infusing_factory",
-    "mekanism:ultimate_sawing_factory"
+    "mekanism:ultimate_sawing_factory",
+    "mekanism:ultimate_tier_installer"
   ],
   "actions": {
     "pickup": false,

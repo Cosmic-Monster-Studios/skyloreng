@@ -6,8 +6,8 @@
     "item": "minecraft:shield"
   },
   "theme": "paper_scroll",
-  "grid_width": 9,
-  "grid_height": 5,
+  "grid_width": 7,
+  "grid_height": 6,
   "tiles": [
     {
       "id": "perimeter_orders",
@@ -24,7 +24,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 50
+          "amount": 80
         },
         {
           "type": "command",
@@ -33,32 +33,35 @@
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "craft_a_shield",
       "title": "Shield",
-      "description": "Craft a {item:minecraft:shield} shield and hold right-click to block. The first night already happened; this is for the next one.",
+      "description": "Block a hit with a {item:minecraft:shield} shield: hold right-click as it lands. The Academy issued you one when you stripped the wreck. This is for the next night.",
       "icon": {
         "item": "minecraft:shield"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:shield",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/shield_block"
         }
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 50
+          "amount": 80
         }
       ],
       "pos": {
         "x": 2,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -80,13 +83,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
         "x": 3,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -110,12 +117,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -138,12 +145,12 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 150
         }
       ],
       "pos": {
         "x": 5,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -161,13 +168,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
-          "amount": 40
+          "amount": 60
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 3
+        "x": 1,
+        "y": 2
       }
     },
     {
@@ -190,12 +201,12 @@
         },
         {
           "type": "xp",
-          "amount": 60
+          "amount": 90
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 3
+        "x": 2,
+        "y": 2
       }
     },
     {
@@ -218,18 +229,18 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 3
+        "x": 3,
+        "y": 2
       }
     },
     {
       "id": "block_reinforcer",
       "title": "Block Reinforcer",
-      "description": "Craft a level-1 block reinforcer and right-click ordinary blocks. Reinforced walls take more to break.",
+      "description": "Craft a {item:securitycraft:universal_block_reinforcer_lvl1} level-1 block reinforcer and right-click ordinary blocks. Reinforced walls take more to break.",
       "icon": {
         "item": "securitycraft:universal_block_reinforcer_lvl1"
       },
@@ -247,12 +258,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 3
+        "x": 4,
+        "y": 2
       }
     },
     {
@@ -275,12 +286,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 3
+        "x": 4,
+        "y": 4
       }
     },
     {
@@ -303,18 +314,18 @@
         },
         {
           "type": "xp",
-          "amount": 60
+          "amount": 90
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 4
+        "x": 4,
+        "y": 5
       }
     },
     {
       "id": "portable_radar",
       "title": "Portable Radar",
-      "description": "See them before they see the camp. Carry it. A radar in a chest is a rumor.",
+      "description": "See them before they see the camp. Craft a {item:securitycraft:portable_radar} portable radar and carry it. A radar in a chest is a rumor.",
       "icon": {
         "item": "securitycraft:portable_radar"
       },
@@ -332,12 +343,12 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 120
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 2
+        "x": 4,
+        "y": 3
       }
     },
     {
@@ -356,22 +367,22 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 220
         }
       ],
       "pos": {
-        "x": 7,
-        "y": 2
+        "x": 5,
+        "y": 3
       }
     },
     {
       "id": "trophy_system",
       "title": "Trophy System",
-      "description": "Shoots down what a sentry ignores. Read the manual for the recipe.",
+      "description": "Place a {item:securitycraft:trophy_system} trophy system. It shoots down what a sentry ignores. Read the manual for the recipe.",
       "icon": {
         "item": "securitycraft:trophy_system"
       },
@@ -384,22 +395,22 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 220
         }
       ],
       "pos": {
-        "x": 8,
-        "y": 2
+        "x": 6,
+        "y": 3
       }
     },
     {
       "id": "survive_a_chaos_night",
       "title": "Survive a Chaos Night",
-      "description": "Survival Log, addendum. The moon came up the wrong color and everything in the dark came out together.\n\nBorn in Chaos and the Chaos Moon are Atmos turning up the pressure. Hold the camp until sunrise, then claim this.\n\nThe Academy promised rescue in a week. The planet appears to have read the same memo and set its own deadline.",
+      "description": "Survival Log, addendum. The moon came up the wrong color and everything in the dark came out together.\n\nThe Chaos Moon is Atmos turning up the pressure. Hold the camp until sunrise, then claim this.\n\nThe Academy promised rescue in a week. The planet appears to have read the same memo and set its own deadline.",
       "icon": {
         "glyph": "skull"
       },
@@ -411,16 +422,16 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 300
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 1
+        "x": 5,
+        "y": 2
       }
     }
   ],

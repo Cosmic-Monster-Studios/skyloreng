@@ -1,0 +1,3 @@
+#Enable the default trades from the Industrialist villager provided by MI.
+#Disable this to provide your own set of trades.
+defaultIndustrialistTrades = false

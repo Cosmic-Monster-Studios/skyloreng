@@ -14,13 +14,13 @@
   },
   {
     "id": "skylore_skill_tree",
-    "title": "Skill Tree",
-    "note": "Passive Skill Tree",
+    "title": "Skills",
+    "note": "Quest Queen Skills",
     "icon": "minecraft:experience_bottle",
     "locked": true,
     "action": {
       "type": "KEY",
-      "name": "key.display_skill_tree",
+      "name": "key.questqueen_skills.open_skills",
       "toggle": false,
       "mode": "AUTO"
     }

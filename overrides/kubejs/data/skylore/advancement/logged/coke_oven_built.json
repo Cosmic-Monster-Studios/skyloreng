@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "built": {
+      "trigger": "modern_industrialization:built_multiblock",
+      "conditions": {
+        "multiblock": {
+          "id": "modern_industrialization:coke_oven"
+        }
+      }
+    }
+  }
+}

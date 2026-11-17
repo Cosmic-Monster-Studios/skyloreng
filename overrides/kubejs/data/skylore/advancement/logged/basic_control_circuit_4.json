@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mekanism:basic_control_circuit",
+            "count": {
+              "min": 4
+            }
+          }
+        ]
+      }
+    }
+  }
+}

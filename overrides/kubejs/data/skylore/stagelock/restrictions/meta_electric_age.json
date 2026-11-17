@@ -11,7 +11,17 @@
     "modern_industrialization:electric_water_pump",
     "modern_industrialization:lv_steam_turbine",
     "modern_industrialization:lv_diesel_generator",
-    "modern_industrialization:lv_storage_unit"
+    "modern_industrialization:lv_storage_unit",
+    "modern_industrialization:polarizer",
+    "extended_industrialization:lv_solar_panel",
+    "extended_industrialization:electric_alloy_smelter",
+    "extended_industrialization:electric_bending_machine",
+    "extended_industrialization:electric_brewery",
+    "extended_industrialization:electric_canning_machine",
+    "extended_industrialization:electric_composter",
+    "extended_industrialization:electric_farmer",
+    "extended_industrialization:electric_honey_extractor",
+    "extended_industrialization:electric_waste_collector"
   ],
   "actions": {
     "pickup": false,

@@ -81,7 +81,7 @@
     {
       "id": "acquire_hardware",
       "title": "Strip the Wreck",
-      "description": "**Survival Order 2 of 7.** Make stone tools and smelt your first {item:minecraft:iron_ingot} iron.\n\nThe capsule broke up, but its {item:ae2:sky_stone_chest} sky-stone lockers held. Open every one:\n- {item:minecraft:raw_iron} raw iron, {item:minecraft:raw_copper} copper and {item:minecraft:raw_gold} gold\n- {item:create:raw_zinc} zinc and {item:minecraft:coal} coal\n- a pair of {item:create:goggles} engineer's goggles\n\nYour island's ore is thin and it does not grow back. Spend the wreck's iron on a {item:minecraft:bucket} bucket before anything shiny.\n\n**Next order:** Fire and Water.",
+      "description": "**Survival Order 2 of 7.** Make stone tools and smelt your first {item:minecraft:iron_ingot} iron.\n\nThe capsule broke up, but its {item:ae2:sky_stone_chest} sky-stone lockers held. Open every one:\n- {item:minecraft:raw_iron} raw iron, {item:minecraft:raw_copper} copper and {item:minecraft:raw_gold} gold\n- {item:minecraft:coal} coal\n\nYour island's ore is thin and it does not grow back. Spend the wreck's iron on a {item:minecraft:bucket} bucket before anything shiny.\n\n**Next order:** Fire and Water.",
       "icon": {
         "item": "ae2:sky_stone_chest"
       },
@@ -114,7 +114,7 @@
     {
       "id": "water_secured",
       "title": "Fire and Water",
-      "description": "**Survival Order 3 of 7.** Fill a {item:minecraft:water_bucket} bucket at the condenser and light a {item:minecraft:campfire} campfire.\n\nA bucket to the condenser is drinking water, crop water and, later, steam. The campfire cooks what you catch and warms whoever stands next to it. The Academy considers this the moment you stopped crashing and started living here.\n\n**Now open:** Mess Hall (with a camp) and Cast a Line.\n\n**Next order:** Bedroll.",
+      "description": "**Survival Order 3 of 7.** Fill a {item:minecraft:water_bucket} bucket at the condenser and light a {item:minecraft:campfire} campfire.\n\nA bucket to the condenser is drinking water, crop water and, later, steam. The campfire cooks what you catch and warms whoever stands next to it. The Academy considers this the moment you stopped crashing and started living here.\n\n**Now open:** Cast a Line.\n\n**Next order:** Bedroll.",
       "icon": {
         "item": "minecraft:water_bucket"
       },
@@ -190,7 +190,7 @@
     {
       "id": "night_patrol",
       "title": "Hold the Edge",
-      "description": "**Survival Order 5 of 7.** Light the camp, fence the drop, then clear five hostiles.\n\nThings here spawn in the dark and appear where nothing was a moment ago. {item:minecraft:torch} Torches keep the camp yours; a fence keeps a short sprint from becoming a long fall. Kills count once this order is open.\n\n**Now open:** Field Medicine, Hold the Line, and Canvas and Heat.\n\nThe backpack is for the next island.\n\n**Next order:** Leave the Island.",
+      "description": "**Survival Order 5 of 7.** Light the camp, fence the drop, then clear five hostiles. One placed torch and one placed fence satisfy the log; the camp deserves more.\n\nThings here spawn in the dark and appear where nothing was a moment ago. {item:minecraft:torch} Torches keep the camp yours; a fence keeps a short sprint from becoming a long fall. Kills count once this order is open.\n\n**Now open:** Mess Hall, Field Medicine, Hold the Line, and Canvas and Heat.\n\nThe backpack is for the next island.\n\n**Next order:** Leave the Island.",
       "icon": {
         "item": "minecraft:oak_fence"
       },
@@ -236,7 +236,7 @@
     {
       "id": "paraglider",
       "title": "Leave the Island",
-      "description": "**Survival Order 6 of 7.** Craft a {item:paraglider:paraglider} paraglider and glide 100 meters.\n\nYour island will run out of trees and ore long before you run out of needs. Other islands have what yours lacks, and the paraglider is the cheapest way across: sprint off a ledge, land on purpose. Glide distance counts once this order is open.\n\nIf you miss, the currents below the clouds tend to throw you back. Tend to.\n\n**Next order:** Distress Call.",
+      "description": "**Survival Order 6 of 7.** Craft a {item:paraglider:paraglider} paraglider and glide 100 meters.\n\n{recipe:paraglider:paraglider}\n\nKeep it in your hand: it opens once you are falling and folds when you land.\n\nYour island will run out of trees and ore long before you run out of needs. Other islands have what yours lacks, and the paraglider is the cheapest way across: sprint off a ledge, land on purpose. Glide distance counts once this order is open.\n\nIf you miss, the currents below the clouds tend to throw you back. Tend to.\n\n**Next order:** Distress Call.",
       "icon": {
         "item": "paraglider:paraglider"
       },
@@ -303,7 +303,7 @@
     {
       "id": "no_reply",
       "title": "No Reply",
-      "description": "*Survival Log, Day ?.* The smoke went up. Nothing came down.\n\nThe binder has a page for when nobody answers. It is blank. The nights are getting louder, and things on this island appear where nothing was a moment ago.\n\nNew orders, self-issued: survey the islands, find whoever else is here, and build something that flies. Pieces of Atmos and Names Worth Knowing are open.",
+      "description": "*Survival Log, Day ?.* The smoke went up. Nothing came down.\n\nThe binder has a page for when nobody answers. It is blank. The nights are getting louder, and things on this island appear where nothing was a moment ago.\n\nNew orders, self-issued: survey the islands, find whoever else is here, and build something that flies. Pieces of Atmos and Names Worth Knowing are open. Flying starts in Canvas and Heat.",
       "icon": {
         "glyph": "flag"
       },
@@ -315,7 +315,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -324,6 +324,10 @@
         {
           "type": "toast",
           "message": "Survival Log: No Reply"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 1000
         }
       ],
       "pos": {
@@ -334,7 +338,7 @@
     {
       "id": "read_the_binder",
       "title": "Read the Binder",
-      "description": "*Optional.* The Academy issued you a heads-up display and nobody read the manual. Short version:\n\n- **`** (grave, left of 1) opens the AR Menu: quests, map, gear.\n- **R** over an item shows its recipe in EMI; **U** shows what it is used in. Skip the wiki.\n- Jade tells you what you are looking at, and how far along a machine is.\n- **O** opens the skill tree. The Origins key shows what your species can do.\n- **R** also reloads a held gun.",
+      "description": "*Optional.* The Academy issued you a heads-up display and nobody read the manual. Short version:\n\n- **J** opens this binder.\n- **`** (grave, left of 1) opens the AR Menu: quests, map, gear.\n- **R** over an item shows its recipe in EMI; **U** shows what it is used in. Skip the wiki.\n- Jade tells you what you are looking at, and how far along a machine is.\n- **O** opens your skills in the quest book.\n- **R** also reloads a held gun.",
       "icon": {
         "item": "minecraft:book"
       },
@@ -418,7 +422,7 @@
     {
       "id": "armory_clearance",
       "title": "Armory Clearance",
-      "description": "*Optional.* Wear a piece of iron armor.\n\nYou are dressed for the next fight, so the Academy quartermaster (you) approves the Gun Smith Table.\n\n**Now craftable:** Gun Smith Table.\n\nOpens Ignis Ascent.",
+      "description": "*Optional.* Wear a piece of iron armor.\n\nYou are dressed for the next fight, so the Academy quartermaster (you) approves the Gun Smith Table.\n\n**Now craftable:** Gun Smith Table.\n\n**Later:** Ignis Ascent opens once you also have steel machines. The Academy does not hand rocketry to anyone who cannot dress for trouble.",
       "icon": {
         "item": "minecraft:iron_chestplate"
       },
@@ -450,7 +454,7 @@
     {
       "id": "gunsmith_table",
       "title": "Gun Smith Table",
-      "description": "Craft the {item:tacz:gun_smith_table} Gun Smith Table and build your own guns instead of nursing the Academy sidearm.\n\nThe table is legal now. Ammunition is still a moral position.",
+      "description": "*Optional.* Craft the {item:tacz:gun_smith_table} Gun Smith Table and build your own guns instead of nursing the Academy sidearm.\n\nThe table is legal now. Ammunition is still a moral position.",
       "icon": {
         "item": "tacz:gun_smith_table"
       },
@@ -467,7 +471,7 @@
         },
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -482,7 +486,7 @@
     {
       "id": "rope_bridge",
       "title": "Rope Bridge",
-      "description": "*Optional.* Craft a rope-bridge builder.\n\nA bad jump over open air will kill you. A rope will not. Mostly. For short gaps, the Bridging mod lets you place blocks out ahead of you while you walk, and climbable ropes get you down a cliff face to the ore underneath.",
+      "description": "*Optional.* Craft a {item:ropebridge:bridge_builder} Bridge Building Gun.\n\nCarry slabs and rope, stand on solid ground, and aim it straight across the gap; it only builds north, south, east or west.\n\nA bad jump over open air will kill you. A rope will not. Mostly. For short gaps, the Bridging mod lets you place blocks out ahead of you while you walk, and climbable ropes get you down a cliff face to the ore underneath.",
       "icon": {
         "item": "ropebridge:bridge_builder"
       },
@@ -510,7 +514,7 @@
     {
       "id": "field_training",
       "title": "Field Training",
-      "description": "Reach experience level 5. Nothing is spent.\n\nLevels earn skill points. The Academy calls this 'professional development'. Everyone else calls it getting stronger.",
+      "description": "*Optional.* Reach experience level 5. The levels stay yours; nothing is spent.\n\nEverything that earns experience also earns skill XP, and every skill level is a point to spend. The Academy calls this 'professional development'. Everyone else calls it getting stronger.",
       "icon": {
         "item": "minecraft:experience_bottle"
       },
@@ -521,6 +525,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
         {
           "type": "xp",
           "amount": 200
@@ -534,7 +542,7 @@
     {
       "id": "spend_a_skill_point",
       "title": "Spend a Skill Point",
-      "description": "Press O to open the skill tree and learn your first skill.\n\nEach crew role (pilot, navigator, engineer, geologist, doctor, chef, captain, botanist) starts from a node you unlock by crafting that role's tool. Pick the job you are already doing.",
+      "description": "*Optional.* Press **O** to open the Skills page of the quest book and learn your first skill.\n\nThere are eight crew classes (pilot, navigator, engineer, geologist, doctor, chef, captain, botanist) and your points go wherever you like. Pick the job you are already doing.",
       "icon": {
         "glyph": "star"
       },
@@ -562,7 +570,7 @@
     {
       "id": "specialist",
       "title": "Specialist",
-      "description": "Learn ten skills.\n\nThe Academy trained generalists. Atmos rewards people who are very good at one thing and passable at the rest. Notables and keystones sit deeper in each tree, so plan a route.",
+      "description": "*Optional.* Learn ten skills.\n\nThe Academy trained generalists. Atmos rewards people who are very good at one thing and passable at the rest. Powers and the capstone sit deeper in each class, so plan a route. Each capstone also needs a Trial, a quest named on its card. If a build goes wrong, a Reset Core (an echo shard and that class's token item) refunds one whole class. **Mouse 4** fires the readied power; hold **Mouse 5** for the power wheel.",
       "icon": {
         "glyph": "star"
       },
@@ -575,7 +583,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -670,6 +678,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
         {
           "type": "xp",
           "amount": 150

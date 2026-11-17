@@ -1,7 +1,7 @@
 {
   "class": "skylore:engineer",
   "name": "Scrap Magnet",
-  "description": "+1 luck per point.",
+  "description": "+0.3 luck per point.",
   "icon": "skylore:questqueen_skills/skill/engineer_scrap_magnet",
   "kind": "passive",
   "col": 0,
@@ -21,7 +21,7 @@
     {
       "type": "attribute",
       "attribute": "minecraft:generic.luck",
-      "amount": 1,
+      "amount": 0.3,
       "operation": "add_value"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Jet Stream",
-  "description": "Thruster Dash grants 1 more tick of invulnerability per point.",
+  "description": "Thruster Dash makes you invulnerable for 0.05 seconds longer per point (half a second at 10).",
   "icon": "skylore:questqueen_skills/skill/pilot_jet_stream",
   "kind": "passive",
   "col": 2,

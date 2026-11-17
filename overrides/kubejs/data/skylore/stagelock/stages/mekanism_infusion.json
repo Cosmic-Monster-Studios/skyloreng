@@ -1,0 +1,9 @@
+{
+  "id": "mekanism_infusion",
+  "display_name": "Mekanism: Teknari License",
+  "description": "Noven's license for Teknari machines: the Metallurgic Infuser and the Heat Generator.",
+  "icon": "mekanism:metallurgic_infuser",
+  "requires": [
+    "meta_electric_age"
+  ]
+}

@@ -1,0 +1,1586 @@
+{
+  "id": "skylore:species_armor",
+  "title": "Fitted Kit",
+  "order": 14,
+  "icon": {
+    "item": "skylore_origins_screen:fortis_hearthguard_chestplate"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 6,
+  "grid_height": 7,
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "crash_survivor"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "fortis_t1",
+      "title": "Exile's Wraps",
+      "description": "Make all four pieces of Exile's Wraps: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_exiles_wraps_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:apple} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_exiles_wraps_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_exiles_wraps"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "fortis_t2",
+      "title": "Hearthguard",
+      "description": "Make all four pieces of Hearthguard: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_hearthguard_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:golden_carrot} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_hearthguard_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_hearthguard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "fortis_t3",
+      "title": "Stoneback",
+      "description": "Make all four pieces of Stoneback: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_stoneback_chestplate}\n\nEach piece is the ordinary armor shape in steel ingots, with one {item:minecraft:stone} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_stoneback_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_stoneback"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "fortis_t4",
+      "title": "Wayfarer's Mail",
+      "description": "Make all four pieces of Wayfarer's Mail: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_wayfarers_mail_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:prismarine_shard} set into it.\n\nThis set stays out of reach until your camp is established.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_wayfarers_mail_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_wayfarers_mail"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "fortis_t5",
+      "title": "Fellowship Plate",
+      "description": "Make all four pieces of Fellowship Plate: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_fellowship_plate_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_glowstone} and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_fellowship_plate_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_fellowship_plate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "fortis_t6",
+      "title": "Unified Plate",
+      "description": "Make all four pieces of Unified Plate: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_unified_plate_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_obsidian} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:fortis_unified_plate_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/fortis_unified_plate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 0
+      },
+      "required_stage": "fortis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "fortis"
+      }
+    },
+    {
+      "id": "enoki_t1",
+      "title": "Barkweave",
+      "description": "Make all four pieces of Barkweave: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_barkweave_chestplate}\n\nEach piece is the ordinary armor shape in planks, with one {item:minecraft:brown_mushroom} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_barkweave_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_barkweave"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "enoki_t2",
+      "title": "Galley Apron",
+      "description": "Make all four pieces of Galley Apron: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_galley_apron_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:red_mushroom} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_galley_apron_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_galley_apron"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "enoki_t3",
+      "title": "Sporecloak",
+      "description": "Make all four pieces of Sporecloak: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_sporecloak_chestplate}\n\nEach piece is the ordinary armor shape in {item:farmersdelight:canvas}, with one {item:ars_nouveau:magebloom_fiber} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_sporecloak_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_sporecloak"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "enoki_t4",
+      "title": "Choir Vestments",
+      "description": "Make all four pieces of Choir Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_choir_vestments_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:ars_nouveau:source_gem} set into it.\n\nThis set stays out of reach until you have met Viridis.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_choir_vestments_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_choir_vestments"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "enoki_t5",
+      "title": "Elder Grove",
+      "description": "Make all four pieces of Elder Grove: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_elder_grove_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ars_nouveau:source_gem_block} and a {item:skylore_bosses:hollow_bloom_cap} from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_elder_grove_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_elder_grove"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "enoki_t6",
+      "title": "Heartwood Chorus",
+      "description": "Make all four pieces of Heartwood Chorus: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_heartwood_chorus_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:ars_nouveau:wilden_tribute} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:enoki_heartwood_chorus_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/enoki_heartwood_chorus"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "required_stage": "enoki",
+      "hidden_until": {
+        "type": "stage",
+        "id": "enoki"
+      }
+    },
+    {
+      "id": "tenebris_t1",
+      "title": "Ashbark",
+      "description": "Make all four pieces of Ashbark: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_ashbark_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:stick}, with one {item:minecraft:charcoal} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_ashbark_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_ashbark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "tenebris_t2",
+      "title": "Gloamhide",
+      "description": "Make all four pieces of Gloamhide: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_gloamhide_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:bone} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_gloamhide_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_gloamhide"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "tenebris_t3",
+      "title": "Inkcap Shroud",
+      "description": "Make all four pieces of Inkcap Shroud: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_inkcap_shroud_chestplate}\n\nEach piece is the ordinary armor shape in {item:irons_spellbooks:arcane_ingot}, with one {item:minecraft:brown_mushroom} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_inkcap_shroud_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_inkcap_shroud"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "tenebris_t4",
+      "title": "Hollow Mantle",
+      "description": "Make all four pieces of Hollow Mantle: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_hollow_mantle_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:fermented_spider_eye} set into it.\n\nThis set stays out of reach until you have met Amanita.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_hollow_mantle_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_hollow_mantle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "tenebris_t5",
+      "title": "Eclipse Carapace",
+      "description": "Make all four pieces of Eclipse Carapace: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_eclipse_carapace_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:blood_rune} and a {item:skylore_bosses:hollow_bloom_cap} from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_eclipse_carapace_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_eclipse_carapace"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "tenebris_t6",
+      "title": "Lone Strain Regalia",
+      "description": "Make all four pieces of Lone Strain Regalia: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_lone_strain_regalia_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:mithril_ingot} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:tenebris_lone_strain_regalia_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/tenebris_lone_strain_regalia"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      },
+      "required_stage": "tenebris",
+      "hidden_until": {
+        "type": "stage",
+        "id": "tenebris"
+      }
+    },
+    {
+      "id": "teknari_t1",
+      "title": "Company Issue",
+      "description": "Make all four pieces of Company Issue: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_company_issue_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:copper_ingot} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_company_issue_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_company_issue"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "teknari_t2",
+      "title": "Sales Floor Suit",
+      "description": "Make all four pieces of Sales Floor Suit: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_sales_floor_suit_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:clock} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_sales_floor_suit_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_sales_floor_suit"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "teknari_t3",
+      "title": "Engineer's Rig",
+      "description": "Make all four pieces of Engineer's Rig: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_engineers_rig_chestplate}\n\nEach piece is the ordinary armor shape in {item:mekanism:alloy_infused}, with one {item:minecraft:repeater} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_engineers_rig_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_engineers_rig"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "teknari_t4",
+      "title": "Test Pilot Harness",
+      "description": "Make all four pieces of Test Pilot Harness: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_test_pilot_harness_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:phantom_membrane} set into it.\n\nThis set stays out of reach until you have met Noven.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_test_pilot_harness_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_test_pilot_harness"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "teknari_t5",
+      "title": "Executive Graft",
+      "description": "Make all four pieces of Executive Graft: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_executive_graft_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:alloy_reinforced} and a {item:skylore_bosses:targeting_core} from Overhead. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_executive_graft_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_executive_graft"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "teknari_t6",
+      "title": "Chairman's Lifeset",
+      "description": "Make all four pieces of Chairman's Lifeset: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_chairmans_lifeset_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:alloy_atomic} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:teknari_chairmans_lifeset_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/teknari_chairmans_lifeset"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "required_stage": "teknari",
+      "hidden_until": {
+        "type": "stage",
+        "id": "teknari"
+      }
+    },
+    {
+      "id": "beryl_t1",
+      "title": "Pilgrim's Lattice",
+      "description": "Make all four pieces of Pilgrim's Lattice: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_pilgrims_lattice_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:end_stone} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_pilgrims_lattice_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_pilgrims_lattice"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "beryl_t2",
+      "title": "Acolyte's Habit",
+      "description": "Make all four pieces of Acolyte's Habit: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_acolytes_habit_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:amethyst_shard} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_acolytes_habit_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_acolytes_habit"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "beryl_t3",
+      "title": "Purpur Cassock",
+      "description": "Make all four pieces of Purpur Cassock: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_purpur_cassock_chestplate}\n\nEach piece is the ordinary armor shape in {item:irons_spellbooks:magic_cloth}, with one {item:minecraft:purpur_block} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_purpur_cassock_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_purpur_cassock"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "beryl_t4",
+      "title": "Church Vestments",
+      "description": "Make all four pieces of Church Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_church_vestments_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:irons_spellbooks:arcane_essence} set into it.\n\nThis set stays out of reach until you have met John.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_church_vestments_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_church_vestments"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "beryl_t5",
+      "title": "Deacon's Mantle",
+      "description": "Make all four pieces of Deacon's Mantle: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_deacons_mantle_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:holy_rune} and a {item:skylore_bosses:static_thurible} from the Static Deacon. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_deacons_mantle_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_deacons_mantle"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "beryl_t6",
+      "title": "Dragon-breath Vestments",
+      "description": "Make all four pieces of Dragon-breath Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_dragon_breath_vestments_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:dragonskin} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:beryl_dragon_breath_vestments_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/beryl_dragon_breath_vestments"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 4
+      },
+      "required_stage": "beryl",
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      }
+    },
+    {
+      "id": "automaton_t1",
+      "title": "Spare Chassis",
+      "description": "Make all four pieces of Spare Chassis: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_spare_chassis_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_nugget}, with one {item:minecraft:redstone} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_spare_chassis_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_spare_chassis"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "automaton_t2",
+      "title": "Weatherproofing",
+      "description": "Make all four pieces of Weatherproofing: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_weatherproofing_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:redstone} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_weatherproofing_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_weatherproofing"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "automaton_t3",
+      "title": "Network Rig",
+      "description": "Make all four pieces of Network Rig: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_network_rig_chestplate}\n\nEach piece is the ordinary armor shape in {item:ae2:silicon}, with one {item:ae2:logic_processor} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_network_rig_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_network_rig"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "automaton_t4",
+      "title": "Deco Plating",
+      "description": "Make all four pieces of Deco Plating: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_deco_plating_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:ae2:engineering_processor} set into it.\n\nThis set stays out of reach until you have met Anthon.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_deco_plating_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_deco_plating"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "automaton_t5",
+      "title": "Sealed Hull",
+      "description": "Make all four pieces of Sealed Hull: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_sealed_hull_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:fluix_pearl} and a {item:skylore_bosses:closed_ticket} from the Null Router. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_sealed_hull_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_sealed_hull"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "automaton_t6",
+      "title": "Mortal Shell",
+      "description": "Make all four pieces of Mortal Shell: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_mortal_shell_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:ae2:singularity} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:automaton_mortal_shell_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/automaton_mortal_shell"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 5
+      },
+      "required_stage": "automaton",
+      "hidden_until": {
+        "type": "stage",
+        "id": "automaton"
+      }
+    },
+    {
+      "id": "laevis_t1",
+      "title": "Sunchaser",
+      "description": "Make all four pieces of Sunchaser: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_sunchaser_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:glow_berries} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_sunchaser_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_sunchaser"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 0,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    },
+    {
+      "id": "laevis_t2",
+      "title": "Berry-dyed Linens",
+      "description": "Make all four pieces of Berry-dyed Linens: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_berry_dyed_linens_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:sweet_berries} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_berry_dyed_linens_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_berry_dyed_linens"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    },
+    {
+      "id": "laevis_t3",
+      "title": "Glider Harness",
+      "description": "Make all four pieces of Glider Harness: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_glider_harness_chestplate}\n\nEach piece is the ordinary armor shape in {item:modern_industrialization:bronze_ingot}, with one {item:minecraft:phantom_membrane} set into it.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_glider_harness_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_glider_harness"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 200
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    },
+    {
+      "id": "laevis_t4",
+      "title": "Canopy Guard",
+      "description": "Make all four pieces of Canopy Guard: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_canopy_guard_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:big_dripleaf} set into it.\n\nThis set stays out of reach until you have met Viridis.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_canopy_guard_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_canopy_guard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    },
+    {
+      "id": "laevis_t5",
+      "title": "Amber Vein",
+      "description": "Make all four pieces of Amber Vein: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_amber_vein_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:engineering_processor} and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_amber_vein_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_amber_vein"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 1500
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    },
+    {
+      "id": "laevis_t6",
+      "title": "Solstice Regalia",
+      "description": "Make all four pieces of Solstice Regalia: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_solstice_regalia_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:paraglider:spirit_orb} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "icon": {
+        "item": "skylore_origins_screen:laevis_solstice_regalia_chestplate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/armor/laevis_solstice_regalia"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 3000
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 6
+      },
+      "required_stage": "laevis",
+      "hidden_until": {
+        "type": "stage",
+        "id": "laevis"
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "fortis_t1",
+      "to": "fortis_t2",
+      "gate": "and"
+    },
+    {
+      "from": "fortis_t2",
+      "to": "fortis_t3",
+      "gate": "and"
+    },
+    {
+      "from": "fortis_t3",
+      "to": "fortis_t4",
+      "gate": "and"
+    },
+    {
+      "from": "fortis_t4",
+      "to": "fortis_t5",
+      "gate": "and"
+    },
+    {
+      "from": "fortis_t5",
+      "to": "fortis_t6",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_t1",
+      "to": "enoki_t2",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_t2",
+      "to": "enoki_t3",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_t3",
+      "to": "enoki_t4",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_t4",
+      "to": "enoki_t5",
+      "gate": "and"
+    },
+    {
+      "from": "enoki_t5",
+      "to": "enoki_t6",
+      "gate": "and"
+    },
+    {
+      "from": "tenebris_t1",
+      "to": "tenebris_t2",
+      "gate": "and"
+    },
+    {
+      "from": "tenebris_t2",
+      "to": "tenebris_t3",
+      "gate": "and"
+    },
+    {
+      "from": "tenebris_t3",
+      "to": "tenebris_t4",
+      "gate": "and"
+    },
+    {
+      "from": "tenebris_t4",
+      "to": "tenebris_t5",
+      "gate": "and"
+    },
+    {
+      "from": "tenebris_t5",
+      "to": "tenebris_t6",
+      "gate": "and"
+    },
+    {
+      "from": "teknari_t1",
+      "to": "teknari_t2",
+      "gate": "and"
+    },
+    {
+      "from": "teknari_t2",
+      "to": "teknari_t3",
+      "gate": "and"
+    },
+    {
+      "from": "teknari_t3",
+      "to": "teknari_t4",
+      "gate": "and"
+    },
+    {
+      "from": "teknari_t4",
+      "to": "teknari_t5",
+      "gate": "and"
+    },
+    {
+      "from": "teknari_t5",
+      "to": "teknari_t6",
+      "gate": "and"
+    },
+    {
+      "from": "beryl_t1",
+      "to": "beryl_t2",
+      "gate": "and"
+    },
+    {
+      "from": "beryl_t2",
+      "to": "beryl_t3",
+      "gate": "and"
+    },
+    {
+      "from": "beryl_t3",
+      "to": "beryl_t4",
+      "gate": "and"
+    },
+    {
+      "from": "beryl_t4",
+      "to": "beryl_t5",
+      "gate": "and"
+    },
+    {
+      "from": "beryl_t5",
+      "to": "beryl_t6",
+      "gate": "and"
+    },
+    {
+      "from": "automaton_t1",
+      "to": "automaton_t2",
+      "gate": "and"
+    },
+    {
+      "from": "automaton_t2",
+      "to": "automaton_t3",
+      "gate": "and"
+    },
+    {
+      "from": "automaton_t3",
+      "to": "automaton_t4",
+      "gate": "and"
+    },
+    {
+      "from": "automaton_t4",
+      "to": "automaton_t5",
+      "gate": "and"
+    },
+    {
+      "from": "automaton_t5",
+      "to": "automaton_t6",
+      "gate": "and"
+    },
+    {
+      "from": "laevis_t1",
+      "to": "laevis_t2",
+      "gate": "and"
+    },
+    {
+      "from": "laevis_t2",
+      "to": "laevis_t3",
+      "gate": "and"
+    },
+    {
+      "from": "laevis_t3",
+      "to": "laevis_t4",
+      "gate": "and"
+    },
+    {
+      "from": "laevis_t4",
+      "to": "laevis_t5",
+      "gate": "and"
+    },
+    {
+      "from": "laevis_t5",
+      "to": "laevis_t6",
+      "gate": "and"
+    }
+  ]
+}

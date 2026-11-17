@@ -1,7 +1,7 @@
 {
   "id": "skylore:ignis_ascent",
   "title": "Ignis Ascent",
-  "order": 13,
+  "order": 109,
   "icon": {
     "item": "ad_astra:tier_1_rocket"
   },
@@ -29,20 +29,20 @@
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "rocketry_clearance",
       "title": "Rocketry Clearance",
-      "description": "Stockpile sixteen Ad Astra {item:ad_astra:steel_ingot} steel ingots. Blast an iron ingot in a furnace, or alloy iron and coal in an Etrionic Blast Furnace.\n\nSteel is the Academy's proof you are serious.\n\n**Now craftable:** the rocket engine, tank, fin, and nose cone.",
+      "description": "Hold sixteen {item:modern_industrialization:steel_ingot} steel ingots. Any steel counts, from the Meta Industries line or the Mekanism line.\n\nThe trap is iron: iron ingots do not count, however many you carry, and a furnace will not turn them into steel. It has to be real steel from one of those two lines.\n\n**Now craftable:** the steel engine, steel tank, rocket fin and rocket nose cone, plus the {item:ad_astra:nasa_workbench} NASA Workbench and the {item:ad_astra:etrionic_blast_furnace} Etrionic Blast Furnace.",
       "icon": {
-        "item": "ad_astra:steel_ingot"
+        "item": "modern_industrialization:steel_ingot"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/steel_ingot_16"
+          "advancement": "skylore:logged/steel_16"
         }
       ],
       "rewards": [
@@ -61,13 +61,13 @@
       ],
       "pos": {
         "x": 2,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "nasa_workbench",
       "title": "NASA Workbench",
-      "description": "Craft a {item:ad_astra:nasa_workbench} NASA Workbench from steel plates and a steel block. Vanilla portals stay locked; a Tier 1 rocket is how you reach Ignis, the Nether.",
+      "description": "Craft a {item:ad_astra:nasa_workbench} NASA Workbench from steel plates and a steel block. It is the only bench that builds a rocket.\n\n![The NASA Workbench. Every slot is one rocket part.](skylore:textures/quest/nasa_workbench.png)",
       "icon": {
         "item": "ad_astra:nasa_workbench"
       },
@@ -79,19 +79,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 200
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
     {
       "id": "rocket_parts",
       "title": "Rocket Parts",
-      "description": "Craft a {item:ad_astra:steel_engine} steel engine, a rocket tank, a fin, and a nose cone.\n\nThese are rocket parts, not a rocket. The tank holds the fuel, so a bigger tank is a longer burn.\n\n**Now craftable:** the Tier 1 rocket, launch pad and fuel refinery.",
+      "description": "Craft a {item:ad_astra:steel_engine} steel engine, a {item:ad_astra:steel_tank} rocket tank, a {item:ad_astra:rocket_fin} fin, and a {item:ad_astra:rocket_nose_cone} nose cone.\n\nThese are rocket parts, not a rocket. The tank holds the fuel, so a bigger tank is a longer burn.\n\n**Now craftable:** the Tier 1 rocket, launch pad and fuel refinery.",
       "icon": {
         "item": "ad_astra:steel_engine"
       },
@@ -129,13 +133,14 @@
       ],
       "pos": {
         "x": 3,
-        "y": 3
-      }
+        "y": 1
+      },
+      "required_stage": "rocket_parts"
     },
     {
       "id": "launch_site",
       "title": "Launch Site",
-      "description": "Craft a {item:ad_astra:launch_pad} launch pad and fuel. Oil plus a refinery is the cheap fuel; five coal blocks, two lava buckets and two iron also make a bucket.",
+      "description": "Craft a {item:ad_astra:launch_pad} launch pad and a {item:ad_astra:fuel_bucket} fuel bucket. Oil plus a refinery is the cheap fuel. The only fuel that needs no oil well is a bucket made of five coal blocks, two lava buckets and two iron ingots.\n\nA launch empties the tank, so one bucket is a one-way ticket.\n\n![A tier 1 rocket standing on its launch pad.](skylore:textures/quest/rocket_on_pad.png)",
       "icon": {
         "item": "ad_astra:launch_pad"
       },
@@ -161,13 +166,13 @@
       ],
       "pos": {
         "x": 4,
-        "y": 3
+        "y": 1
       }
     },
     {
       "id": "tier_1_rocket",
       "title": "Tier 1 Rocket",
-      "description": "Craft a {item:ad_astra:tier_1_rocket} Tier 1 Rocket and launch toward Ignis. That is the Nether, not Mars. Portals stay locked. Oil plus a refinery is the cheap fuel; five coal blocks, two lava buckets, and two iron also make one fuel bucket.",
+      "description": "Craft a {item:ad_astra:tier_1_rocket} Tier 1 Rocket and launch toward Ignis. That is the Nether, not Mars. Fuel is on the Launch Site page.",
       "icon": {
         "item": "ad_astra:tier_1_rocket"
       },
@@ -179,19 +184,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 400
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "land_on_ignis",
       "title": "Land on Ignis",
-      "description": "Survival Log, Ignis. Lava, quartz, no space suit required.\n\nIgnis is what everyone else calls the Nether. The Earth Spirit still owns respawn here. Die and you wake in the same bed, a long way up.",
+      "description": "Survival Log, Ignis. Lava, quartz, no space suit required.\n\nSet the rocket on the launch pad, then sneak and right-click it to open its hold and put fuel buckets in the tank slot. Board it and launch. Hold jump in the lander on the way down to brake.\n\nA launch empties the tank. Carry a second {item:ad_astra:launch_pad} launch pad and three more buckets of fuel for the way home, or you are staying.\n\nIgnis is what everyone else calls the Nether. The Earth Spirit still owns respawn here. Die and you wake in the same bed, a long way up.",
       "icon": {
         "item": "minecraft:netherrack"
       },
@@ -216,7 +225,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },
@@ -251,7 +260,7 @@
     {
       "id": "ostrum",
       "title": "Ostrum",
-      "description": "Mine ostrum on Ignis islands and smelt 4 ingots.",
+      "description": "Mine {item:ad_astra:raw_ostrum} raw ostrum on Ignis islands and smelt 4 {item:ad_astra:ostrum_ingot} ostrum ingots.\n\n**Skill Trial:** claiming this entry completes the Geologist Trial for Crystal Plating.",
       "icon": {
         "item": "ad_astra:ostrum_ingot"
       },
@@ -263,17 +272,21 @@
       ],
       "rewards": [
         {
-          "type": "item",
-          "item": "ad_astra:ostrum_ingot",
-          "count": 8
+          "type": "loot",
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
           "amount": 300
+        },
+        {
+          "type": "questqueen_skills:skill_flag",
+          "flag": "skylore:trial/crystal_plating",
+          "name": "Geologist Trial: Crystal Plating"
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 4,
         "y": 3
       }
     },
@@ -301,8 +314,8 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 1
+        "x": 5,
+        "y": 2
       }
     }
   ],
@@ -349,11 +362,6 @@
     },
     {
       "from": "land_on_ignis",
-      "to": "blaze_rod",
-      "gate": "and"
-    },
-    {
-      "from": "land_on_ignis",
       "to": "ostrum",
       "gate": "and"
     },
@@ -361,15 +369,24 @@
       "from": "land_on_ignis",
       "to": "fortress",
       "gate": "and"
+    },
+    {
+      "from": "fortress",
+      "to": "blaze_rod",
+      "gate": "and"
     }
   ],
-  "parent": "skylore:act_i",
+  "parent": "skylore:act_ii",
   "unlock": {
     "op": "and",
     "conditions": [
       {
         "type": "stage",
         "id": "firearms_license"
+      },
+      {
+        "type": "stage",
+        "id": "mekanism_steel_machines"
       }
     ]
   }

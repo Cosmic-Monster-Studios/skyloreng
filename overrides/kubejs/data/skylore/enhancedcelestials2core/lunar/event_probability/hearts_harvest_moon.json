@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "skylore_hearts"}],
+  "lunar_event": "skylore_hearts:harvest_moon",
+  "dimensions": {
+    "minecraft:overworld": {
+      "priority": 1,
+      "spawn_requirements": {
+        "rules": [
+          {"type": "enhancedcelestials2core:min_nights_between", "settings": {"min_nights": 24}},
+          {"type": "enhancedcelestials2core:valid_moon_phase", "settings": {"valid_moon_phases": [0]}}
+        ],
+        "weight": 150
+      }
+    }
+  }
+}

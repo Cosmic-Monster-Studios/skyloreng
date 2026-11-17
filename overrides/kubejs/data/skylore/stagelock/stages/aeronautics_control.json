@@ -1,9 +1,0 @@
-{
-  "id": "aeronautics_control",
-  "display_name": "Aeronautics: Control & Weapons",
-  "description": "Servos, missiles and covers. Flight, weaponized.",
-  "icon": "aeronauticscovers:cover",
-  "requires": [
-    "aeronautics_contraptions"
-  ]
-}

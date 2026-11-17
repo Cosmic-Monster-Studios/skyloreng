@@ -1,8 +1,0 @@
-{
-  "id": "create_processing",
-  "display_name": "Create: Processing Machines",
-  "icon": "minecraft:book",
-  "requires": [
-    "create_rotational_power"
-  ]
-}

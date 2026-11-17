@@ -1,5 +1,5 @@
 {
   "id": "skylore:modular_expression_unlock_gate_buses",
   "title": "Clearance: Buses",
-  "text": "This GATE unlocks buses: import from a farm, export to a machine, storage bus on a chest you want on the network."
+  "text": "Buses are how the network touches the world. An Import Bus on a farm's chest pulls the harvest in, an Export Bus feeds a machine, and a Storage Bus makes a chest you already own count as network storage."
 }

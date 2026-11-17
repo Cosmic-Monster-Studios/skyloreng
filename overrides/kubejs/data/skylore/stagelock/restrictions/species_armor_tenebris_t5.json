@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": [
+    "met_amanita",
+    "automaton_network"
+  ],
+  "items": [
+    "skylore_origins_screen:tenebris_eclipse_carapace_helmet",
+    "skylore_origins_screen:tenebris_eclipse_carapace_chestplate",
+    "skylore_origins_screen:tenebris_eclipse_carapace_leggings",
+    "skylore_origins_screen:tenebris_eclipse_carapace_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

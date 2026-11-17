@@ -3,153 +3,29 @@
   "title": "Ordnance",
   "order": 308,
   "icon": {
-    "item": "createbigcannons:autocannon_cartridge"
+    "item": "tacz_turrets:basic_turret"
   },
   "theme": "ember_forge",
-  "grid_width": 9,
-  "grid_height": 4,
+  "grid_width": 6,
+  "grid_height": 2,
   "tiles": [
-    {
-      "id": "copper_wire",
-      "title": "Rotation, But With Wires",
-      "description": "Roll {item:createaddition:copper_wire} copper wire and wind a spool.\n\nIf you have ever wanted a windmill that charges a battery instead of a gearbox, this is the chapter where that becomes a legal building.\n\nThe Academy's position is that electricity is 'just rotation with extra steps'. The Academy's position is also that the crash was 'a landing'.\n\n**Now craftable:** motors, alternators, the rolling mill, accumulators.",
-      "icon": {
-        "item": "createaddition:copper_spool"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/copper_wire"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/copper_spool"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "create_electricity"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
-          "message": "CLEARANCE: Create Electrics"
-        }
-      ],
-      "pos": {
-        "x": 1,
-        "y": 1
-      }
-    },
-    {
-      "id": "motor_and_alternator",
-      "title": "Motor and Alternator",
-      "description": "Motors turn power into spin; {item:createaddition:alternator} alternators turn spin back into power.",
-      "icon": {
-        "item": "createaddition:electric_motor"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/electric_motor"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/alternator"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 1
-      }
-    },
-    {
-      "id": "rolling_mill",
-      "title": "Rolling Mill",
-      "description": "Rods and wires, rolled instead of hammered. Half the parts in this chapter assume you have one, and all of them will lie about it if asked.",
-      "icon": {
-        "item": "createaddition:rolling_mill"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/rolling_mill"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 1
-      }
-    },
-    {
-      "id": "accumulate",
-      "title": "Accumulate",
-      "description": "An {item:createaddition:modular_accumulator} Accumulator stores the electricity so you do not have to use it the instant you make it. Civilization is mostly storage.\n\nBuild a modular one if you have the copper. The small one is a battery with a hobby.",
-      "icon": {
-        "item": "createaddition:modular_accumulator"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/modular_accumulator"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 1
-      }
-    },
     {
       "id": "security_division",
       "title": "Security Division",
-      "description": "The surge is coming. Infected things drop out of nowhere more often now, and the Chaos Moon is no longer an event. It is a schedule.\n\nNoven would like it on the record that a corporate security division is 'just a department'. Set up a foundry floor with a working {item:createaddition:modular_accumulator} accumulator.\n\n**Now craftable:** Create Big Cannons.",
+      "description": "The surge is coming. Infected things drop out of nowhere more often now, and the Chaos Moon is no longer an event. It is a schedule.\n\nCraft a Steel Casing (4 steel ingots, 4 glass, 1 osmium ingot) if you have not already; the quest takes the one you made for the ore line. Sign for the clearance and the Academy lets you use a turret. It needs Mekanism steel machines first.\n\nUntil you sign, a turret in your hands will not go down: the game answers 'You don't know how to use' it.\n\nNoven would like it on the record that a corporate security division is 'just a department'. Departments do not usually come with a power budget and a field of fire.\n\n**Now craftable:** turrets: {item:tacz_turrets:basic_turret} Basic, {item:tacz_turrets:advanced_turret} Advanced, {item:tacz_turrets:elite_turret} Elite and {item:tacz_turrets:ultimate_turret} Ultimate Turret. The next four entries build them in order.",
       "icon": {
-        "item": "createbigcannons:cannon_crafting_wand"
+        "item": "mekanism:steel_casing"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/modular_accumulator"
+          "advancement": "skylore:logged/steel_casing"
         }
       ],
       "rewards": [
         {
           "type": "stage",
-          "stage": "create_artillery"
+          "stage": "ordnance_turrets"
         },
         {
           "type": "xp",
@@ -160,55 +36,23 @@
           "message": "CLEARANCE: Ordnance"
         }
       ],
-      "required_stage": "mekanism_steel_machines",
       "pos": {
-        "x": 5,
+        "x": 1,
         "y": 1
-      }
+      },
+      "required_stage": "mekanism_steel_machines"
     },
     {
-      "id": "cannon_works",
-      "title": "A Foundry, Not a Workshop",
-      "description": "Create Big Cannons does not do small. You will be casting barrels in molds and pouring bronze, which is a polite word for a very loud hobby.\n\nThe {item:createbigcannons:cannon_crafting_wand} cannon crafting wand is the tool. Everything else is the argument.\n\nNoven would like it on the record that a corporate security division is 'just a department'. This chapter is that department.",
+      "id": "basic_turret",
+      "title": "Basic Turret",
+      "description": "Craft a {item:tacz_turrets:basic_turret} Basic Turret. Turrets are not made in a crafting grid. Craft a Turret Workbench (iron bars across the top, iron ingot, crafting table, iron ingot in the middle row, iron ingots in the bottom corners), place it, right-click it and open the Turrets tab. The Basic Turret costs 24 steel ingots, 8 osmium ingots, 2 basic control circuits and 1 steel casing.\n\nPlacing it: right-click the ground with the turret, then right-click the turret to open its screen. Put a TACZ gun in the left slot and ammunition in the ten slots below; guns and ammunition are made at the Gun Smith Table. It shot the zombie and the skeleton that came near it, and its owner standing in the line of fire took no damage. Three buttons set it: Always On (cycles Redstone On, Redstone Off, Always Off), Aggressive (Conservative, Adaptive) and Retaliate (Always Target, Never Target) for players. Sneak and right-click it with an empty hand to pick it up: the turret, its gun and its ammunition all come back to you.\n\nThe trap is power. A Basic Turret has an energy bar and a 10,000 FE buffer, and with the bar empty it does not fire. It draws power only from the block it stands on, and only through that block's top face. A plain block gives nothing, and neither did a Universal Cable under it. A Mekanism Energy Cube works once you open its Energy Config tab and set its top face to output (only its front face outputs by default); with that done a turret on top filled in a few seconds. Feed the cube from a generator.\n\n**Now craftable:** the Basic Turret, and the Turret Workbench recipes for the rest of the ladder.",
       "icon": {
-        "item": "createbigcannons:cannon_crafting_wand"
+        "item": "tacz_turrets:basic_turret"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cannon_crafting_wand"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/bronze_ingot_16"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 500
-        }
-      ],
-      "pos": {
-        "x": 6,
-        "y": 1
-      }
-    },
-    {
-      "id": "autocannon_round",
-      "title": "Autocannon Rounds",
-      "description": "Cartridges, then shells. The autocannon is the small one, and 'small' here means 'still removes a wall'.\n\nKeep the round separate from the powder until you are somewhere you do not mind redecorating.",
-      "icon": {
-        "item": "createbigcannons:autocannon_cartridge"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/autocannon_cartridge_8"
+          "advancement": "skylore:logged/basic_turret"
         }
       ],
       "rewards": [
@@ -222,27 +66,55 @@
         }
       ],
       "pos": {
-        "x": 7,
+        "x": 2,
         "y": 1
       }
     },
     {
-      "id": "ap_round",
-      "title": "Armor Piercing",
-      "description": "An AP round is what you build when something has decided to be difficult about it.\n\nThe Academy's guidance on the topic is one sentence: 'aim'.",
+      "id": "advanced_turret",
+      "title": "Advanced Turret",
+      "description": "Upgrade to an {item:tacz_turrets:advanced_turret} Advanced Turret. Pick your Basic Turret up first (sneak, right-click, empty hand), then at the Turret Workbench craft the Advanced Turret from it, 4 infused alloy and 2 advanced control circuits. The workbench takes the turret from your inventory; the gun and ammunition you got back go into the new one.\n\nWhat you buy: 250 health instead of 200, a longer reach (72 blocks against 64) and a slightly faster reload. Infused alloy comes from the Metallurgic Infuser.\n\nThe trap is crafting a second Basic Turret and expecting it to be promoted. Upgrades are a recipe, not a button. It needs the same power as the first.\n\n**Now craftable:** the Advanced Turret.",
       "icon": {
-        "item": "createbigcannons:ap_autocannon_round"
+        "item": "tacz_turrets:advanced_turret"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/ap_autocannon_round_4"
+          "advancement": "skylore:logged/advanced_turret"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t5"
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "elite_turret",
+      "title": "Elite Turret",
+      "description": "Upgrade to an {item:tacz_turrets:elite_turret} Elite Turret. Same drill: pick the Advanced Turret up, then craft from it, 4 reinforced alloy and 2 elite control circuits at the Turret Workbench.\n\nElite turrets have 300 health, reach 80 blocks and miss less. Reinforced alloy and elite circuits are Elite-tier work, so this entry waits for you to climb.\n\nA turret that reaches 80 blocks is a turret that wakes things up from 80 blocks. Mind where you put it.\n\n**Now craftable:** the Elite Turret.",
+      "icon": {
+        "item": "tacz_turrets:elite_turret"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/elite_turret"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
@@ -250,45 +122,63 @@
         }
       ],
       "pos": {
-        "x": 8,
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "mount_the_gun",
+      "title": "Mount It",
+      "description": "Upgrade to an {item:tacz_turrets:ultimate_turret} Ultimate Turret. Pick the Elite Turret up, then craft from it, 4 atomic alloy and 2 ultimate control circuits at the Turret Workbench.\n\nUltimate is the top of the ladder: 400 health, 14 armor, a reach of 96 blocks and the tightest aim of the four. Atomic alloy and ultimate circuits are the last things the Teknari tiers can give you.\n\nNoven's memo on the subject is one line long: 'Point it away from the building.'\n\n**Skill Trial:** claiming this entry completes the Captain Trial for Broadside.",
+      "icon": {
+        "item": "tacz_turrets:ultimate_turret"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ultimate_turret"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 600
+        },
+        {
+          "type": "questqueen_skills:skill_flag",
+          "flag": "skylore:trial/broadside",
+          "name": "Captain Trial: Broadside"
+        }
+      ],
+      "pos": {
+        "x": 5,
         "y": 1
       }
     }
   ],
   "links": [
     {
-      "from": "copper_wire",
-      "to": "motor_and_alternator",
-      "gate": "and"
-    },
-    {
-      "from": "motor_and_alternator",
-      "to": "rolling_mill",
-      "gate": "and"
-    },
-    {
-      "from": "rolling_mill",
-      "to": "accumulate",
-      "gate": "and"
-    },
-    {
-      "from": "accumulate",
-      "to": "security_division",
-      "gate": "and"
-    },
-    {
       "from": "security_division",
-      "to": "cannon_works",
+      "to": "basic_turret",
       "gate": "and"
     },
     {
-      "from": "cannon_works",
-      "to": "autocannon_round",
+      "from": "basic_turret",
+      "to": "advanced_turret",
       "gate": "and"
     },
     {
-      "from": "autocannon_round",
-      "to": "ap_round",
+      "from": "advanced_turret",
+      "to": "elite_turret",
+      "gate": "and"
+    },
+    {
+      "from": "elite_turret",
+      "to": "mount_the_gun",
       "gate": "and"
     }
   ],

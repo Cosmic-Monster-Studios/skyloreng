@@ -1,7 +1,7 @@
 {
   "class": "skylore:doctor",
   "name": "Adrenal Override",
-  "description": "Unlocks the Adrenal Override power.",
+  "description": "Unlocks the Adrenal Override power. Trial: Adrenaline, in Field Medicine.",
   "icon": "skylore:questqueen_skills/skill/doctor_adrenal_override",
   "kind": "capstone",
   "col": 2,

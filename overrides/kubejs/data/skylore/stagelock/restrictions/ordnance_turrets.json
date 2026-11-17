@@ -1,0 +1,23 @@
+{
+  "type": "stagelock:item",
+  "requires": "ordnance_turrets",
+  "items": [
+    "tacz_turrets:scrap_turret",
+    "tacz_turrets:industrial_turret",
+    "tacz_turrets:basic_turret",
+    "tacz_turrets:advanced_turret",
+    "tacz_turrets:elite_turret",
+    "tacz_turrets:ultimate_turret",
+    "tacz_turrets:modern_turret",
+    "tacz_turrets:tactical_turret",
+    "tacz_turrets:steel_turret",
+    "tacz_turrets:brass_turret"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

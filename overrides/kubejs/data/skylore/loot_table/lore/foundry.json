@@ -62,19 +62,6 @@
         },
         {
           "type": "minecraft:item",
-          "name": "patchouli:guide_book",
-          "weight": 6,
-          "functions": [
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "patchouli:book": "patchouli:lore_create_primer"
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:written_book",
           "weight": 10,
           "functions": [

@@ -18,12 +18,9 @@ githubIssuesUrl = ""
 [demo]
 	#Built-in Feature Showcase: auto (hide when a pack has chapters), always, or never.
 	demoChapters = "auto"
-	#Load the dev-run harness chapters (test range, blank, starter, nether).
-	#Those files are not in the published jar, so this does nothing in a distributed build.
-	includeDevChapters = false
 
 [effects]
-	#Book motion: travelling path arrows, completion flares, gate pips, modal shimmer,
+	#Book motion: traveling path arrows, completion flares, gate pips, modal shimmer,
 	#breathing CLAIM, sidebar slide, inspect settle, log drawer, claim sparks,
 	#choice arrival, selection halo, task fill. Turn off for a completely static book.
 	animations = true
@@ -68,3 +65,10 @@ githubIssuesUrl = ""
 	#Show the keyboard icon in the quest book's top bar; hovering it lists the book's keys.
 	#The keys themselves are rebound in Controls > Key Binds > Quest Queen.
 	showKeyHelpIcon = true
+
+[book]
+	#GUI scale the quest book opens at. auto picks one from the window size (the default).
+	#game uses your Video Settings GUI Scale. 1, 2, 3 or 4 sets it yourself.
+	#game and a number are lowered if the book would not fit the window at that scale.
+	#Your own GUI scale is put back when the book closes.
+	scale = "auto"

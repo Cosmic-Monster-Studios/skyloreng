@@ -3,6 +3,6 @@
   "display_name": "Mekanism: Steel Machines",
   "icon": "minecraft:book",
   "requires": [
-    "met_noven"
+    "mekanism_infusion"
   ]
 }

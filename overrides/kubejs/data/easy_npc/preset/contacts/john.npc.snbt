@@ -1,0 +1,51 @@
+{
+  PresetMetadata:{
+    author:"Skylore",
+    category:"Contacts",
+    created:1794700000000L,
+    description:"John the Woken: Beryl wizard of the Church of Ender, Act III contact. Soft-spoken, anti-bureaucrat.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1794700000000L,
+    name:"John the Woken",
+    variantType:"STEVE",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Type:"OPEN_DEFAULT_DIALOG"
+        }]
+      }
+    },
+    CustomName:'{"color":"#B48CFF","text":"John the Woken"}',
+    CustomNameVisible:1b,
+    DialogData:{
+      DialogDataSet:[{Buttons:[{Actions:[{Cmd:"list",Type:"OPEN_NAMED_DIALOG"}],Label:"b_list",Name:"What ingredients?"},{Actions:[{Cmd:"light",Type:"OPEN_NAMED_DIALOG"}],Label:"b_light",Name:"What is the violet light?"},{Actions:[{Cmd:"golems",Type:"OPEN_NAMED_DIALOG"}],Label:"b_golems",Name:"Anything else?"}],Label:"default",Name:"Hello",Texts:[{Text:"Oh. A visitor. Please wipe your feet, the floor is listening."},{Text:"Please find all the ingredients for a wand to begin your path to the violet light."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"list",Name:"What ingredients?",Texts:[{Text:"A copper spellbook and four common ink. Ink comes from cobwebs and amethyst. Bring them and I will make you a wand. Some people will call it a cane. Ignore them."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"light",Name:"What is the violet light?",Texts:[{Text:"It is what the end stone hums when nobody is taxing it. The Church keeps it. I keep the Church at a polite distance."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"golems",Name:"Anything else?",Texts:[{Text:"Five iron golems. Retired. Keep your bureaucrats away from me. Smaller government and less taxes, I always say."}]}],
+      Type:"STANDARD"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b
+    },
+    HandItems:[{Count:1b,id:"irons_spellbooks:copper_spell_book"},{}],
+    Invulnerable:1b,
+    ObjectiveData:{
+      HasObjectives:1b,
+      ObjectiveDataSet:[{
+        Type:"LOOK_AT_PLAYER"
+      },{
+        Type:"LOOK_AT_RESET"
+      }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Name:"john.png",
+      Type:"CUSTOM",
+      UUID:[I;-1943974785,-683983000,-2013304275,100177143]
+    },
+    Tags:["skylore_contact","contact_john"],
+    VariantType:"STEVE",
+    id:"easy_npc:humanoid"
+  }
+}

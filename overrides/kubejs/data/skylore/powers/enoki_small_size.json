@@ -1,17 +1,73 @@
 {
   "loading_priority": 10,
-  "type": "origins:self_action_when_hit",
-  "cooldown": 40,
-  "hud_render": {
-    "should_render": false
+  "type": "origins:multiple",
+  "base": {
+    "type": "origins:self_action_when_hit",
+    "cooldown": 40,
+    "hud_render": {
+      "should_render": false
+    },
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:weakness",
+        "duration": 80,
+        "amplifier": 0,
+        "show_particles": false
+      }
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/choir_vestments",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/heartwood_chorus",
+          "inverted": true
+        }
+      ]
+    }
   },
-  "entity_action": {
-    "type": "origins:apply_effect",
-    "effect": {
-      "effect": "minecraft:weakness",
-      "duration": 80,
-      "amplifier": 0,
-      "show_particles": false
+  "base_short": {
+    "type": "origins:self_action_when_hit",
+    "cooldown": 40,
+    "hud_render": {
+      "should_render": false
+    },
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effect": {
+        "effect": "minecraft:weakness",
+        "duration": 40,
+        "amplifier": 0,
+        "show_particles": false
+      }
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/choir_vestments"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/elder_grove"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/enoki/heartwood_chorus"
+        }
+      ]
     }
   },
   "name": "Peace Tax",

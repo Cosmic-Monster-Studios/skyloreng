@@ -12,7 +12,7 @@
     {
       "id": "anthon_s_routes",
       "title": "Anthon's Routes",
-      "description": "Anthon's real gadgets were never the jars. They were the doors.\n\n\"With all due respect, I am against dumb.\" He means walking. Place a {item:waystones:waystone} waystone on every island you actually use.",
+      "description": "Anthon's real gadgets were never the jars. They were the doors.\n\n\"With all due respect, I am against dumb.\" He means walking. Craft a {item:waystones:waystone} waystone, then place one on every island you actually use.",
       "icon": {
         "item": "waystones:waystone"
       },
@@ -38,17 +38,17 @@
         }
       ],
       "scrolls": [
-        "skylore:the_gateway_quantum_waystone_anchoring"
+        "skylore:tempad_routes_quantum_waystone_anchoring"
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "recall_scrolls",
-      "title": "Recall Scrolls",
-      "description": "A Recall Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
+      "title": "Warp Scrolls",
+      "description": "A {item:waystones:warp_scroll} Warp Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
       "icon": {
         "item": "waystones:warp_scroll"
       },
@@ -69,17 +69,17 @@
         }
       ],
       "scrolls": [
-        "skylore:the_gateway_emergency_recall_scrolls"
+        "skylore:tempad_routes_emergency_recall_scrolls"
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
       }
     },
     {
       "id": "warp_plates",
       "title": "Warp Plates",
-      "description": "{item:waystones:warp_plate} Warp Plates link two fixed points. Not a network, not a map: a door with a door on the other end.\n\nAttune the shard before you place the plate, or you have built a very expensive tile.",
+      "description": "{item:waystones:warp_plate} Warp Plates link two fixed points. Not a network, not a map: a door with a door on the other end.\n\nPlace a plate and put a {item:waystones:dormant_shard} Dormant Shard in it to attune, then carry the attuned shard to the other plate and insert it there. Skip that and you have built a very expensive tile.",
       "icon": {
         "item": "waystones:warp_plate"
       },
@@ -105,10 +105,10 @@
         }
       ],
       "scrolls": [
-        "skylore:the_gateway_point_to_point_warp_plates"
+        "skylore:tempad_routes_point_to_point_warp_plates"
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 3
       }
     },
@@ -159,9 +159,8 @@
       ],
       "rewards": [
         {
-          "type": "item",
-          "item": "tempad:location_card",
-          "count": 4
+          "type": "loot",
+          "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",

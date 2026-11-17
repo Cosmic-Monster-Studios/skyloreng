@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_noven",
+  "items": [
+    "skylore_origins_screen:teknari_test_pilot_harness_helmet",
+    "skylore_origins_screen:teknari_test_pilot_harness_chestplate",
+    "skylore_origins_screen:teknari_test_pilot_harness_leggings",
+    "skylore_origins_screen:teknari_test_pilot_harness_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

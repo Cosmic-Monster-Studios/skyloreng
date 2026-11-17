@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_amanita",
+  "items": [
+    "skylore_origins_screen:tenebris_hollow_mantle_helmet",
+    "skylore_origins_screen:tenebris_hollow_mantle_chestplate",
+    "skylore_origins_screen:tenebris_hollow_mantle_leggings",
+    "skylore_origins_screen:tenebris_hollow_mantle_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

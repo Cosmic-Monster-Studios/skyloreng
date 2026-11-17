@@ -11,7 +11,7 @@
   "tiles": [
     {
       "id": "find_colorful_world",
-      "title": "Colorful World",
+      "title": "The First Shard",
       "description": "Break a geode and take a gemstone shard. Spectrum gifts its field notebook on the first shard.\n\nThis is Viridis's subject and Academy xenomineralogy, not a wizard class.\n\n**Now craftable:** the pigment pedestal.\n\n\"Gallium bauxite indium vanadium radon oxygen yttrium.\" Viridis insists that is a sentence.",
       "icon": {
         "item": "spectrum:guidebook"
@@ -60,6 +60,10 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
@@ -72,7 +76,7 @@
     {
       "id": "cmy",
       "title": "Cyan, Magenta, Yellow",
-      "description": "Make cyan, magenta, and {item:spectrum:yellow_pigment} yellow pigment. With all three, the pedestal starts talking in color.\n\n**Now craftable:** ink flasks, paintbrushes, the color picker and palette.",
+      "description": "Make {item:spectrum:cyan_pigment} cyan, {item:spectrum:magenta_pigment} magenta, and {item:spectrum:yellow_pigment} yellow pigment. Pigment grows on trees: craft a colored sapling at the pedestal from the notebook recipe, grow it, and break the leaves yourself. A hoe is quickest. With all three, the pedestal starts talking in color.\n\n**Now craftable:** ink flasks, paintbrushes, the color picker and palette.",
       "icon": {
         "item": "spectrum:cyan_pigment"
       },
@@ -112,7 +116,7 @@
     {
       "id": "ink_flask",
       "title": "Ink Flask",
-      "description": "Craft an {item:spectrum:ink_flask} ink flask and fill it from the notebook recipes. Carry color without dyeing your gloves.",
+      "description": "Craft an {item:spectrum:ink_flask} ink flask at the pedestal, then fill it in a {item:spectrum:color_picker} Color Picker, which turns pigment into ink. Carry color without dyeing your gloves.",
       "icon": {
         "item": "spectrum:ink_flask"
       },
@@ -123,6 +127,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 100
@@ -136,7 +144,7 @@
     {
       "id": "pedestal_structure",
       "title": "Pedestal Structure",
-      "description": "Build the basic pedestal structure the notebook shows, and collect quitoxic reeds.\n\nPedestal crafts were the primer. Fusion is the midterm.\n\n**Now craftable:** Fusion Shrine, Cinderhearth, Crystal Apothecary.",
+      "description": "Build the Spectrum Focus around your pedestal: the 11x11 floor of polished basalt or calcite on the notebook's Pedestal Structure page. Then collect {item:spectrum:quitoxic_reeds} quitoxic reeds, which grow in shallow water on clay or mud in swamps and other warm, wet places.\n\nPedestal crafts were the primer. Fusion is the midterm.\n\n**Now craftable:** Fusion Shrine, Cinderhearth, Crystal Apothecary.",
       "icon": {
         "item": "spectrum:quitoxic_powder"
       },
@@ -172,7 +180,7 @@
     {
       "id": "fusion_shrine",
       "title": "Fusion Shrine",
-      "description": "Craft a basalt or calcite {item:spectrum:fusion_shrine_basalt} fusion shrine and place it where the notebook diagram matches the floor.\n\nFusion is where Spectrum stops being colored rocks and starts changing what you are made of.",
+      "description": "Craft a basalt or calcite {item:spectrum:fusion_shrine_basalt} fusion shrine and build the notebook's 9x9 focus structure around it, under open sky.\n\nFusion is where Spectrum stops being colored rocks and starts changing what you are made of.\n\n![The Fusion Shrine.](skylore:textures/quest/fusion_shrine.png)",
       "icon": {
         "item": "spectrum:fusion_shrine_basalt"
       },
@@ -200,7 +208,7 @@
     {
       "id": "liquid_crystal",
       "title": "Liquid Crystal",
-      "description": "Bucket liquid crystal. Spectrum treats it like a reagent, not a decoration.",
+      "description": "Fill a {item:spectrum:liquid_crystal_bucket} bucket with liquid crystal. Scoop it wherever you find a pool of it, or craft the bucket at the pedestal once the notebook shows the recipe. Spectrum treats it like a reagent, not a decoration.",
       "icon": {
         "item": "spectrum:liquid_crystal_bucket"
       },
@@ -211,6 +219,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 120
@@ -224,7 +236,7 @@
     {
       "id": "onyx_and_moonstone",
       "title": "Onyx and Moonstone",
-      "description": "Find onyx and {item:spectrum:moonstone_shard} moonstone shards when the notebook admits them. The last geode bands on Atmos.",
+      "description": "Onyx is made, not found: fuse {item:spectrum:onyx_shard} onyx shards in the Fusion Shrine at midnight on a new moon, so bring a clock. {item:spectrum:moonstone_shard} Moonstone grows far below, and Atmos has no below. Make it instead: an amethyst shard, a phantom membrane and glowstone dust, pressed together, give two shards. The last gem bands on Atmos.",
       "icon": {
         "item": "spectrum:onyx_shard"
       },
@@ -272,12 +284,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 3
       }
     },
@@ -296,12 +312,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 3
       }
     },
@@ -320,12 +340,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 1
       }
     },
@@ -357,7 +381,7 @@
         }
       ],
       "pos": {
-        "x": 7,
+        "x": 6,
         "y": 1
       }
     }

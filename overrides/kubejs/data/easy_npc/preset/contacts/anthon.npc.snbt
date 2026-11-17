@@ -1,0 +1,51 @@
+{
+  PresetMetadata:{
+    author:"Skylore",
+    category:"Contacts",
+    created:1794700000000L,
+    description:"Anthon: hermit gadgeteer, Act IV routes contact. Lonely, generous, easily distracted.",
+    entityTypeId:"easy_npc:humanoid",
+    modified:1794700000000L,
+    name:"Anthon",
+    variantType:"STEVE",
+    version:"1.0.0"
+  },
+  data:{
+    ActionData:{
+      ActionEventSet:{
+        ON_INTERACTION:[{
+          Type:"OPEN_DEFAULT_DIALOG"
+        }]
+      }
+    },
+    CustomName:'{"color":"#D08A4C","text":"Anthon"}',
+    CustomNameVisible:1b,
+    DialogData:{
+      DialogDataSet:[{Buttons:[{Actions:[{Cmd:"brew",Type:"OPEN_NAMED_DIALOG"}],Label:"b_brew",Name:"Share a drink?"},{Actions:[{Cmd:"star",Type:"OPEN_NAMED_DIALOG"}],Label:"b_star",Name:"What are you building?"},{Actions:[{Cmd:"disc",Type:"OPEN_NAMED_DIALOG"}],Label:"b_disc",Name:"Do you like music?"}],Label:"default",Name:"Hello",Texts:[{Text:"Wow, a new person. It has been ages."},{Text:"Most people just want to stop by and take my gadgets. You can stay a minute first."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"brew",Name:"Share a drink?",Texts:[{Text:"Take that glass, my friend. Cheers to life. The room spins for about a minute. That is how you know it is working."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"star",Name:"What are you building?",Texts:[{Text:"My final creation. It needs a nether star and I am fresh out of nether stars. You do that for me and I will reward you with the knowledge of my gadgets."}]},{Buttons:[{Actions:[{Cmd:"default",Type:"OPEN_NAMED_DIALOG"}],Label:"b_back",Name:"Back"}],Label:"disc",Name:"Do you like music?",Texts:[{Text:"Vroom vroom. Bring me a disc, any disc. I made a sword from a fence post and an argument. It could be yours."}]}],
+      Type:"STANDARD"
+    },
+    EasyNPCVersion:3,
+    EntityAttribute:{
+      IsInvulnerable:1b
+    },
+    HandItems:[{Count:1b,id:"supplementaries:jar"},{}],
+    Invulnerable:1b,
+    ObjectiveData:{
+      HasObjectives:1b,
+      ObjectiveDataSet:[{
+        Type:"LOOK_AT_PLAYER"
+      },{
+        Type:"LOOK_AT_RESET"
+      }]
+    },
+    PersistenceRequired:1b,
+    SkinData:{
+      Name:"anthon.png",
+      Type:"CUSTOM",
+      UUID:[I;903282221,-506511386,-1156186595,-598501016]
+    },
+    Tags:["skylore_contact","contact_anthon"],
+    VariantType:"STEVE",
+    id:"easy_npc:humanoid"
+  }
+}

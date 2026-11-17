@@ -1,0 +1,8 @@
+{
+  "id": "ordnance_turrets",
+  "display_name": "Ordnance: Turret Emplacements",
+  "icon": "minecraft:book",
+  "requires": [
+    "teknari_engineering"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "stagelock:item",
+  "requires": "mekanism_infusion",
+  "items": [
+    "mekanism:metallurgic_infuser",
+    "mekanismgenerators:heat_generator"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

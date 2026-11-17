@@ -1,45 +1,221 @@
 {
   "loading_priority": 10,
-  "type": "origins:conditioned_attribute",
-  "modifier": {
-    "attribute": "minecraft:generic.armor",
-    "operation": "addition",
-    "value": 6,
-    "name": "Beryl endstone-covenant"
-  },
-  "tick_rate": 10,
-  "condition": {
-    "type": "origins:block_in_radius",
-    "radius": 10,
-    "shape": "cube",
-    "block_condition": {
-      "type": "origins:or",
+  "type": "origins:multiple",
+  "base": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": 6,
+      "name": "Beryl endstone-covenant"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:and",
       "conditions": [
         {
-          "type": "origins:block",
-          "block": "minecraft:end_stone"
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/purpur_cassock",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/church_vestments",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/deacons_mantle",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/dragon_breath_vestments",
+              "inverted": true
+            }
+          ]
         },
         {
-          "type": "origins:block",
-          "block": "minecraft:end_stone_bricks"
-        },
-        {
-          "type": "origins:block",
-          "block": "minecraft:purpur_block"
-        },
-        {
-          "type": "origins:block",
-          "block": "minecraft:purpur_pillar"
-        },
-        {
-          "type": "origins:block",
-          "block": "minecraft:obsidian"
-        },
-        {
-          "type": "origins:block",
-          "block": "minecraft:crying_obsidian"
+          "type": "origins:block_in_radius",
+          "radius": 10,
+          "shape": "cube",
+          "block_condition": {
+            "type": "origins:or",
+            "conditions": [
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone_bricks"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_block"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_pillar"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:obsidian"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:crying_obsidian"
+              }
+            ]
+          }
         }
       ]
+    }
+  },
+  "base_wide": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": 6,
+      "name": "Beryl endstone-covenant wide"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/purpur_cassock"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/beryl/church_vestments"
+            }
+          ]
+        },
+        {
+          "type": "origins:block_in_radius",
+          "radius": 16,
+          "shape": "cube",
+          "block_condition": {
+            "type": "origins:or",
+            "conditions": [
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone_bricks"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_block"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_pillar"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:obsidian"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:crying_obsidian"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "base_deacons": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": 3,
+      "name": "Beryl endstone-covenant deacons"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/beryl/deacons_mantle"
+    }
+  },
+  "base_deacons_near": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": 3,
+      "name": "Beryl endstone-covenant deacons-near"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/deacons_mantle"
+        },
+        {
+          "type": "origins:block_in_radius",
+          "radius": 16,
+          "shape": "cube",
+          "block_condition": {
+            "type": "origins:or",
+            "conditions": [
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:end_stone_bricks"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_block"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:purpur_pillar"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:obsidian"
+              },
+              {
+                "type": "origins:block",
+                "block": "minecraft:crying_obsidian"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "base_dragon": {
+    "type": "origins:conditioned_attribute",
+    "modifier": {
+      "attribute": "minecraft:generic.armor",
+      "operation": "addition",
+      "value": 6,
+      "name": "Beryl endstone-covenant dragon"
+    },
+    "tick_rate": 10,
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/beryl/dragon_breath_vestments"
     }
   },
   "name": "Covenant of End Stone",

@@ -1,7 +1,7 @@
 {
   "class": "skylore:chef",
   "name": "Banquet",
-  "description": "Feast Station has twice the radius, and you get +4 max health.",
+  "description": "Feast Station has twice the radius, and you get +4 max health. Trial: Balanced Diet, in Mess Hall.",
   "icon": "skylore:questqueen_skills/skill/chef_banquet",
   "kind": "capstone",
   "col": 2,

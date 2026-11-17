@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/steel",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  }
+}

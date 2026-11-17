@@ -1,7 +1,7 @@
 {
   "class": "skylore:pilot",
   "name": "Cloud Walker",
-  "description": "+0.05 jump strength per point while above y 150.",
+  "description": "+0.05 jump strength per point while above Y 150.",
   "icon": "skylore:questqueen_skills/skill/pilot_cloud_walker",
   "kind": "passive",
   "col": 0,

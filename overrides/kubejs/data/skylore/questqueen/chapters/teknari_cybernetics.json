@@ -38,13 +38,13 @@
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "surgery",
       "title": "Surgery Station",
-      "description": "Craft a Robo-Surgeon and a {item:cyber_ware_port:surgery_chamber} Surgery Chamber. The surgeon goes directly above the chamber; right-click the chamber to lie down.",
+      "description": "Craft a {item:cyber_ware_port:robo_surgeon} Robo Surgeon and a {item:cyber_ware_port:surgery_chamber} Surgery Chamber. The surgeon goes directly above the chamber. Set your implants in the surgeon, then step into the chamber and close the door.",
       "icon": {
         "item": "cyber_ware_port:robo_surgeon"
       },
@@ -70,13 +70,13 @@
       ],
       "pos": {
         "x": 2,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "cyberware_workbench",
       "title": "Cyberware Workbench",
-      "description": "Craft implants and tear down mistakes at the {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench. Do not lie on it; that is the chamber.\n\n**Now craftable:** Cybereyes, Cyber Legs, Cyber Arms, Dense Battery.",
+      "description": "Craft implants and tear down mistakes at the {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench. Do not lie on it; that is the chamber.\n\n**Now craftable:** Cybereyes, Cyberlegs, Cyberarms, the Ultradense Capacitor.",
       "icon": {
         "item": "cyber_ware_port:cyberware_workbench"
       },
@@ -106,7 +106,7 @@
       ],
       "pos": {
         "x": 3,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -134,14 +134,14 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 2
+        "x": 5,
+        "y": 1
       }
     },
     {
       "id": "battery_and_skin",
-      "title": "Dense Battery and Solar Skin",
-      "description": "Craft a Dense Battery and Solar Skin, then install both. The skin charges from sunlight so the battery lasts longer.",
+      "title": "Ultradense Capacitor and Solarskin",
+      "description": "Craft a {item:cyber_ware_port:dense_battery} Ultradense Capacitor and {item:cyber_ware_port:skin_upgrades_solar_skin} Solarskin, then install both. The skin charges from sunlight so the battery lasts longer.\n\nThat is the whole brochure. Noven files you under 'substantially improved' and does not say compared to what.",
       "icon": {
         "item": "cyber_ware_port:dense_battery"
       },
@@ -167,14 +167,14 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 3
+        "x": 4,
+        "y": 2
       }
     },
     {
       "id": "cyber_legs",
       "title": "Cyber Legs",
-      "description": "Craft a left or right cyber leg and install it in the chamber. Fall damage drops and jump height goes up.",
+      "description": "Craft a {item:cyber_ware_port:cyberlimbs_cyberleg_left} Left or Right Cyberleg and install it in the chamber. Fall damage drops and jump height goes up.",
       "icon": {
         "item": "cyber_ware_port:cyberlimbs_cyberleg_left"
       },
@@ -196,14 +196,14 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 3
+        "x": 3,
+        "y": 2
       }
     },
     {
       "id": "cyber_arms",
       "title": "Cyber Arms",
-      "description": "Craft a left or right cyber arm and install it in the chamber. Reach and swing improve.",
+      "description": "Craft a {item:cyber_ware_port:cyberlimbs_cyberarm_left} Left or Right Cyberarm and install it in the chamber. Reach and swing improve.",
       "icon": {
         "item": "cyber_ware_port:cyberlimbs_cyberarm_left"
       },
@@ -254,8 +254,8 @@
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 3
+        "x": 1,
+        "y": 2
       }
     }
   ],

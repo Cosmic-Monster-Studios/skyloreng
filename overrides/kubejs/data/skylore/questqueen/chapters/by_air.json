@@ -6,7 +6,7 @@
     "item": "average_hot_air_balloons:white_hot_air_balloon"
   },
   "theme": "paper_scroll",
-  "grid_width": 7,
+  "grid_width": 6,
   "grid_height": 4,
   "tiles": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "hot_air_balloon",
       "title": "Hot Air Balloon",
-      "description": "Craft a hot air balloon in any color. Shears and wool for the envelope, a basket, and fuel.\n\nSuper early flight, and the first time you leave an island on purpose.\n\n**Now craftable:** boiler, engine, propeller and sail.",
+      "description": "Craft a {item:average_hot_air_balloons:white_hot_air_balloon} hot air balloon in any color. Shears and wool for the envelope, a basket, and fuel.\n\nThe earliest flight the binder allows, and the first time you leave an island without jumping off it.\n\n**Now craftable:** boiler, engine, propeller and sail.\n\n**Now open:** Windward.",
       "icon": {
         "item": "average_hot_air_balloons:white_hot_air_balloon"
       },
@@ -74,7 +74,7 @@
     {
       "id": "ballast_and_fuel",
       "title": "Sandbags and Fuel",
-      "description": "Craft a {item:average_hot_air_balloons:sandbag} sandbag and {item:average_hot_air_balloons:balloon_fuel} balloon fuel. Fuel climbs (left-click in the basket); sandbags descend.\n\nDump ballast when you need to climb. Do not dump it on the Enoki.",
+      "description": "Craft a {item:average_hot_air_balloons:sandbag} sandbag and {item:average_hot_air_balloons:balloon_fuel} balloon fuel. Fuel climbs (left-click in the basket); sandbags descend.\n\nLoad a sandbag when you need to come down. Do not drop it on the Enoki.",
       "icon": {
         "item": "average_hot_air_balloons:sandbag"
       },
@@ -139,7 +139,7 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
@@ -171,14 +171,14 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "aircraft",
       "title": "An Actual Aircraft",
-      "description": "Craft an {item:immersive_aircraft:airship} airship, {item:immersive_aircraft:biplane} biplane, {item:immersive_aircraft:gyrodyne} gyrodyne, {item:immersive_aircraft:quadrocopter} quadrocopter, or one of the planes. Place it, get in, and learn the controls over open air.\n\nAirship for moving a base. Biplane for fun. Gyrodyne lands on things that are not runways, which is most of Atmos.\n\n**Now craftable:** upgrades and heavy frames.",
+      "description": "Craft an {item:immersive_aircraft:airship} airship, {item:immersive_aircraft:biplane} biplane, {item:immersive_aircraft:gyrodyne} gyrodyne, {item:immersive_aircraft:quadrocopter} quadrocopter, or a Man of Many Planes {item:man_of_many_planes:economy_plane} economy plane or {item:man_of_many_planes:scarlet_biplane} scarlet biplane. Place it, get in, and learn the controls over open air.\n\nAirship for moving a base. Biplane for fun. Gyrodyne lands on things that are not runways, which is most of Atmos.\n\n**Now craftable:** upgrades and heavy frames.",
       "icon": {
         "item": "immersive_aircraft:biplane"
       },
@@ -195,7 +195,7 @@
         },
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -207,7 +207,7 @@
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },
@@ -227,7 +227,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -235,7 +235,7 @@
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 2
       }
     },
@@ -263,7 +263,7 @@
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 4,
         "y": 3
       }
     }

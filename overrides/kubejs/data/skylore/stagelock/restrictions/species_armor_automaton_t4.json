@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_anthon",
+  "items": [
+    "skylore_origins_screen:automaton_deco_plating_helmet",
+    "skylore_origins_screen:automaton_deco_plating_chestplate",
+    "skylore_origins_screen:automaton_deco_plating_leggings",
+    "skylore_origins_screen:automaton_deco_plating_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

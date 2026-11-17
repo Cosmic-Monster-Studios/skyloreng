@@ -7,9 +7,6 @@
     "mekanism:purification_chamber",
     "mekanism:precision_sawmill",
     "mekanism:chemical_infuser",
-    "mekanism:chemical_washer",
-    "mekanism:chemical_crystallizer",
-    "mekanism:chemical_dissolution_chamber",
     "mekanism:advanced_bin",
     "mekanism:advanced_energy_cube",
     "mekanism:advanced_induction_cell",
@@ -22,7 +19,8 @@
     "mekanism:advanced_purifying_factory",
     "mekanism:advanced_injecting_factory",
     "mekanism:advanced_infusing_factory",
-    "mekanism:advanced_sawing_factory"
+    "mekanism:advanced_sawing_factory",
+    "mekanism:advanced_tier_installer"
   ],
   "actions": {
     "pickup": false,

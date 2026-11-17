@@ -14,21 +14,157 @@
       "show_icon": true
     },
     "condition": {
-      "type": "origins:or",
+      "type": "origins:and",
       "conditions": [
         {
           "type": "origins:and",
-          "inverted": true,
           "conditions": [
             {
-              "type": "origins:daytime"
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/berry_dyed_linens",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/glider_harness",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia",
+              "inverted": true
             }
           ]
         },
         {
-          "type": "origins:brightness",
-          "comparison": "<=",
-          "compare_to": 0.2
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "inverted": true,
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                }
+              ]
+            },
+            {
+              "type": "origins:brightness",
+              "comparison": "<=",
+              "compare_to": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "small_slow": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 3,
+    "duration_per_stack": 40,
+    "tick_rate": 40,
+    "effect": {
+      "effect": "minecraft:slowness",
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": true
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/berry_dyed_linens"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/glider_harness"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/canopy_guard"
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "inverted": true,
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                }
+              ]
+            },
+            {
+              "type": "origins:brightness",
+              "comparison": "<=",
+              "compare_to": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "small_half": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 20,
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": -0.075,
+      "name": "Laevis nocturnal-ebb half"
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:and",
+              "inverted": true,
+              "conditions": [
+                {
+                  "type": "origins:daytime"
+                }
+              ]
+            },
+            {
+              "type": "origins:brightness",
+              "comparison": "<=",
+              "compare_to": 0.2
+            }
+          ]
         }
       ]
     }
@@ -40,16 +176,75 @@
       "value": -0.25
     },
     "condition": {
-      "type": "origins:or",
+      "type": "origins:and",
       "conditions": [
         {
-          "type": "origins:daytime",
-          "inverted": true
+          "type": "origins:and",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein",
+              "inverted": true
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia",
+              "inverted": true
+            }
+          ]
         },
         {
-          "type": "origins:brightness",
-          "comparison": "<=",
-          "compare_to": 0.25
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:daytime",
+              "inverted": true
+            },
+            {
+              "type": "origins:brightness",
+              "comparison": "<=",
+              "compare_to": 0.25
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "frail_half": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.125
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/amber_vein"
+            },
+            {
+              "type": "origins:power",
+              "power": "skylore_origins_screen:armor/laevis/solstice_regalia"
+            }
+          ]
+        },
+        {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:daytime",
+              "inverted": true
+            },
+            {
+              "type": "origins:brightness",
+              "comparison": "<=",
+              "compare_to": 0.25
+            }
+          ]
         }
       ]
     }

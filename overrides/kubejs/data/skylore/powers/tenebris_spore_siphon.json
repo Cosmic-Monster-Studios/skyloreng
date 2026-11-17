@@ -1,19 +1,154 @@
 {
   "loading_priority": 10,
-  "type": "origins:active_self",
-  "cooldown": 400,
-  "hud_render": {
-    "should_render": true,
-    "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_01.png",
-    "bar_index": 5
+  "type": "origins:multiple",
+  "base": {
+    "type": "origins:active_self",
+    "cooldown": 400,
+    "hud_render": {
+      "should_render": true,
+      "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_01.png",
+      "bar_index": 5,
+      "condition": {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/inkcap_shroud",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/hollow_mantle",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia",
+            "inverted": true
+          }
+        ]
+      }
+    },
+    "key": {
+      "key": "key.origins.primary_active"
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "skylore_siphon"
+        },
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "skylore:tenebris_spore_siphon_base_fast"
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/inkcap_shroud",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/hollow_mantle",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia",
+          "inverted": true
+        }
+      ]
+    }
   },
-  "key": {
-    "key": "key.origins.primary_active"
+  "base_fast": {
+    "type": "origins:active_self",
+    "cooldown": 300,
+    "hud_render": {
+      "should_render": true,
+      "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_01.png",
+      "bar_index": 5,
+      "condition": {
+        "type": "origins:or",
+        "conditions": [
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/inkcap_shroud"
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/hollow_mantle"
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace"
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia"
+          }
+        ]
+      }
+    },
+    "key": {
+      "key": "key.origins.primary_active"
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "skylore_siphon"
+        },
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "skylore:tenebris_spore_siphon_base"
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/inkcap_shroud"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/hollow_mantle"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia"
+        }
+      ]
+    }
   },
-  "entity_action": {
-    "type": "origins:execute_command",
-    "command": "skylore_siphon"
-  },
+  "badges": [
+    {
+      "sprite": "origins:textures/gui/badge/active.png",
+      "text": "origins.gui.badge.active"
+    }
+  ],
   "name": "Spore Siphon",
   "description": "Primary ability. Loose a cloud of your own spores: everything hostile within 6 blocks withers a little, and what you take from them heals you. 20 second cooldown."
 }

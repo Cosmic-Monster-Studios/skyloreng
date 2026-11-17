@@ -3,7 +3,7 @@
 // SoL ships no advancement for eating new foods, so this reads the player's eaten-food count
 // (SOLCarrotAPI food capability) and grants the silent advancement Crash Landing's "Varied Diet"
 // note asks for. An advancement, not a QuestQueen trigger, so foods eaten before the note opens
-// still count. Same pattern as 17_skill_tree_progress.js.
+// still count. Same pattern as 17_skill_tree_progress.js (Quest Queen Skills).
 
 var DIET_MILESTONES = [{ count: 5, advancement: 'skylore:logged/varied_diet' }]
 var solCarrotApi = null

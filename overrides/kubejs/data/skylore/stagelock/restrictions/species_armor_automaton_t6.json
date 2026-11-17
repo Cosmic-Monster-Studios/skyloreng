@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": [
+    "met_anthon",
+    "harbinger_slain"
+  ],
+  "items": [
+    "skylore_origins_screen:automaton_mortal_shell_helmet",
+    "skylore_origins_screen:automaton_mortal_shell_chestplate",
+    "skylore_origins_screen:automaton_mortal_shell_leggings",
+    "skylore_origins_screen:automaton_mortal_shell_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

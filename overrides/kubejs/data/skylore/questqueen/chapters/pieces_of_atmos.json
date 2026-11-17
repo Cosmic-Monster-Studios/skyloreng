@@ -6,8 +6,8 @@
     "item": "minecraft:filled_map"
   },
   "theme": "paper_scroll",
-  "grid_width": 8,
-  "grid_height": 9,
+  "grid_width": 7,
+  "grid_height": 6,
   "tiles": [
     {
       "id": "survey_orders",
@@ -37,7 +37,7 @@
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -65,13 +65,13 @@
       ],
       "pos": {
         "x": 2,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "supply_drop",
       "title": "Supply Drop",
-      "description": "Find a supply drop pod.\n\nSomebody up there is still dropping crates on Atmos. Meta Industries' drones, by the logo. Their tracking implant knows where everyone is to the millimetre; their delivery service apparently does not.",
+      "description": "Find a supply drop pod.\n\nSomebody up there is still dropping crates on Atmos. Meta Industries' drones, by the logo. Their tracking implant knows where everyone is to the millimeter; their delivery service apparently does not.",
       "icon": {
         "item": "minecraft:barrel"
       },
@@ -84,7 +84,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -93,7 +93,7 @@
       ],
       "pos": {
         "x": 3,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -112,7 +112,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -121,13 +121,13 @@
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "the_rest_of_the_ship",
       "title": "The Rest of the Ship",
-      "description": "Optional, and far. Find the crashed main ship.\n\nYour capsule was the small part. The big part is out there somewhere, on an island nobody has charted, being very quiet.",
+      "description": "Optional, and far. Find the crashed main ship.\n\nYour capsule was the small part. The big part is out there somewhere, on an island nobody has charted, being very quiet.\n\n**Skill Trial:** claiming this entry completes the Navigator Trial for Star Chart.",
       "icon": {
         "item": "mekanism:industrial_alarm"
       },
@@ -145,12 +145,17 @@
         {
           "type": "xp",
           "amount": 500
+        },
+        {
+          "type": "questqueen_skills:skill_flag",
+          "flag": "skylore:trial/star_chart",
+          "name": "Navigator Trial: Star Chart"
         }
       ],
       "locked_style": "outline",
       "pos": {
         "x": 5,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -177,8 +182,8 @@
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 3
+        "x": 1,
+        "y": 2
       }
     },
     {
@@ -197,7 +202,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -205,8 +210,8 @@
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 3
+        "x": 2,
+        "y": 2
       }
     },
     {
@@ -233,8 +238,8 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 3
+        "x": 3,
+        "y": 2
       }
     },
     {
@@ -256,8 +261,8 @@
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 3
+        "x": 4,
+        "y": 2
       }
     },
     {
@@ -284,8 +289,8 @@
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 1
+        "x": 1,
+        "y": 3
       }
     },
     {
@@ -304,7 +309,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -312,8 +317,8 @@
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 1
+        "x": 2,
+        "y": 3
       }
     },
     {
@@ -332,7 +337,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -340,8 +345,8 @@
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 1
+        "x": 3,
+        "y": 3
       }
     },
     {
@@ -359,7 +364,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -367,8 +372,8 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 2
+        "x": 4,
+        "y": 3
       }
     },
     {
@@ -386,19 +391,23 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 150
         }
       ],
       "pos": {
-        "x": 7,
-        "y": 1
+        "x": 5,
+        "y": 3
       }
     },
     {
       "id": "one_more_island",
       "title": "One More Island",
-      "description": "You charted four things and signed the survey. Then the tide pulled back and left a fifth: a scrap of shore that was not on any map you wrote. It has a chest on it. It was not there yesterday.",
+      "description": "You charted four things and signed the survey. Then the cloud bank pulled back and left a fifth: a scrap of rock that was not on any map you wrote. It has a chest on it. It was not there yesterday.",
       "icon": {
         "item": "minecraft:heart_of_the_sea"
       },
@@ -424,13 +433,13 @@
       },
       "pos": {
         "x": 1,
-        "y": 4
+        "y": 5
       }
     },
     {
       "id": "scanner",
       "title": "Survey Scanner",
-      "description": "Craft a Scannable {item:scannable:scanner} scanner and pulse it once.\n\nHostiles respawn between islands; a scan tells you what is actually here.\n\n**Now craftable:** scanner modules.",
+      "description": "Craft a Scannable {item:scannable:scanner} scanner. Empty, it scans nothing: sneak and right-click to open it, slot in a module, then hold right-click to scan. The two blank modules below are for crafting your first ones.\n\nHostiles respawn between islands; a scan tells you what is actually here.\n\n**Now craftable:** scanner modules.\n\n![Sneak and right-click the scanner: modules go in the top row.](skylore:textures/quest/scanner_modules.png)",
       "icon": {
         "item": "scannable:scanner"
       },
@@ -460,7 +469,7 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 4
       }
     },
@@ -479,12 +488,16 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 80
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 4
       }
     },
@@ -508,7 +521,7 @@
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t2_field"
         },
         {
           "type": "xp",
@@ -517,7 +530,7 @@
       ],
       "pos": {
         "x": 3,
-        "y": 5
+        "y": 4
       }
     },
     {
@@ -548,8 +561,8 @@
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 6
+        "x": 4,
+        "y": 4
       }
     },
     {
@@ -580,8 +593,8 @@
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 7
+        "x": 5,
+        "y": 4
       }
     },
     {
@@ -600,13 +613,17 @@
       ],
       "rewards": [
         {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
           "type": "xp",
           "amount": 60
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 8
+        "x": 6,
+        "y": 4
       }
     }
   ],

@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "modern_industrialization:rubber_sheet",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  }
+}

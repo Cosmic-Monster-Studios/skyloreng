@@ -11,7 +11,8 @@
     "mekanism:basic_purifying_factory",
     "mekanism:basic_injecting_factory",
     "mekanism:basic_infusing_factory",
-    "mekanism:basic_sawing_factory"
+    "mekanism:basic_sawing_factory",
+    "mekanism:basic_tier_installer"
   ],
   "actions": {
     "pickup": false,

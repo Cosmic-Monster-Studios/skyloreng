@@ -12,7 +12,7 @@
     {
       "id": "hear_the_two_paths",
       "title": "Hear the Two Paths",
-      "description": "These islands are a farm restocked by Immortuos Calyx, the Parasite. The Earth Spirit, the Ender Dragon, keeps bringing you back in the hope that you will end it.\n\nWhat follows is a stance, not a contract: neither path claims you or marks you, and infection stays an accident of the world, the same for every player.\n\nPurge the Parasite with the Earth Spirit, or take the glow-berry road and kill the Spirit that has been keeping you alive. Choose before you fight.",
+      "description": "These islands are a farm restocked by Immortuos Calyx, the Parasite. The Earth Spirit, the Ender Dragon, keeps bringing you back in the hope that you will end it.\n\nWhat follows is a stance, not a contract: neither path claims you or marks you, and infection stays an accident of the world, the same for every player.\n\nPurge the Parasite with the Earth Spirit, or take the glow-berry road and kill the Spirit that has been keeping you alive. Choose before you fight. The two paths are exclusive: take the first step on one and the other closes for good.\n\nThe reward below is a keepsake, not the choice. The choice is the next quest you take.",
       "icon": {
         "glyph": "star"
       },
@@ -32,7 +32,7 @@
         },
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 500
         },
         {
           "type": "choice",
@@ -58,7 +58,7 @@
     {
       "id": "path_of_the_earth_spirit",
       "title": "Path of the Earth Spirit",
-      "description": "Offer the Earth Spirit a {item:minecraft:nether_star} Nether Star. Do not kill the dragon.\n\nThe Parasite is not native. The Proto-World is its oldest mixing ground, where it learned to blend every kind of life and then to keep them apart, like a farmer with fences. The Earth Spirit refuses the farm. It anchored your soul to Atmos and brought you back, every time, for this.\n\nCost: you refuse the glow-berry road and stay to finish the farm.",
+      "description": "Offer the Earth Spirit a {item:minecraft:nether_star} Nether Star. Do not kill the dragon. Nothing stops your hand but you; the Spirit is trusting you with that.\n\nThe Parasite is not native. The Proto-World is its oldest mixing ground, where it learned to blend every kind of life and then to keep them apart, like a farmer with fences. The Earth Spirit refuses the farm. It anchored your soul to Atmos and brought you back, every time, for this.\n\nCost: you refuse the glow-berry road and stay to put an end to the farm.",
       "icon": {
         "glyph": "shield"
       },
@@ -85,7 +85,7 @@
         },
         {
           "type": "xp",
-          "amount": 10000
+          "amount": 2000
         },
         {
           "type": "toast",
@@ -100,7 +100,7 @@
     {
       "id": "proto_world",
       "title": "The Proto-World",
-      "description": "Step inside the body the islands grew from.\n\nThe way in is not on any map the Academy owns. When you find it, the Calyx Bloom is at the heart.",
+      "description": "Step inside the body the islands grew from.\n\nThe way in is not on any map the Academy owns. When you find it, the Calyx Bloom is at the heart.\n\nThe way in is the Trans-Relocator Amanita leaves at the rim of her hollow once you have beaten her.",
       "icon": {
         "item": "minecraft:crimson_nylium"
       },
@@ -117,7 +117,7 @@
         },
         {
           "type": "xp",
-          "amount": 2000
+          "amount": 500
         }
       ],
       "locked_style": "outline",
@@ -131,7 +131,7 @@
       "title": "Savior of Atmos",
       "description": "Sever the six appendages of Matris Calyx, the Parasite Mother, and destroy the Calyx Bloom.\n\nThe farm stops. Atmos keeps its people, and you keep living here, which, it turns out, was always the plan. Survival Log, closed.",
       "icon": {
-        "item": "minecraft:dragon_head"
+        "item": "minecraft:nether_star"
       },
       "tasks": [
         {
@@ -146,11 +146,15 @@
         },
         {
           "type": "xp",
-          "amount": 20000
+          "amount": 4000
         },
         {
           "type": "toast",
           "message": "Savior of Atmos"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 8000
         }
       ],
       "locked_style": "outline",
@@ -162,7 +166,7 @@
     {
       "id": "path_of_the_calyx",
       "title": "Path of the Calyx",
-      "description": "Kill the Earth Spirit, with sixty-four {item:minecraft:glow_berries} glow berries in your pack.\n\nThe Calyx's light never runs out. The Laevis have lived on it for centuries. You decided the dragon's crusade is archaic and that the galaxy deserves an energy source that never ends.\n\nThe descent is not contamination but consent: no mark, no claim. The Parasite edits ambition; the reasoning stays yours while the conclusions stop being.\n\nCost: you take the Parasite's crop and kill the being that has been bringing you back.",
+      "description": "Kill the Earth Spirit, with sixty-four {item:minecraft:glow_berries} glow berries in your pack.\n\nThe Calyx's light never runs out. The Laevis have lived on it for centuries. You decided the dragon's crusade is archaic and that the galaxy deserves an energy source that never ends.\n\nThe descent is not contamination but consent: no mark, no claim. The Parasite edits ambition; the reasoning stays yours while the conclusions stop being.\n\nCost: you take the Parasite's crop and kill the being that has been bringing you back.\n\nTick the last box yourself. Choosing this path closes the other for good.",
       "icon": {
         "glyph": "flask"
       },
@@ -174,6 +178,9 @@
         {
           "type": "advancement",
           "advancement": "skylore:logged/glow_berries_64"
+        },
+        {
+          "type": "checkmark"
         }
       ],
       "rewards": [
@@ -188,7 +195,7 @@
         },
         {
           "type": "xp",
-          "amount": 10000
+          "amount": 2000
         },
         {
           "type": "toast",
@@ -196,7 +203,7 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
       }
     },
@@ -220,38 +227,44 @@
         },
         {
           "type": "xp",
-          "amount": 2000
+          "amount": 500
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
     {
       "id": "berry_futures_realised",
       "title": "Berry Futures, Realized",
-      "description": "Survival Log, final entry. The berries ship next quarter.\n\nEvery world gets a light that never goes out. It was the right call. You are sure it was the right call. You are fairly sure it was your call.",
+      "description": "Hand in sixty-four glow berries: the first crate.\n\nSurvival Log, final entry. The berries ship next quarter.\n\nEvery world gets a light that never goes out. It was the right call. You are sure it was the right call. You are fairly sure it was your call.",
       "icon": {
         "glyph": "flask"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "submit",
+          "item": "minecraft:glow_berries",
+          "count": 64
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 5000
+          "amount": 1000
         },
         {
           "type": "toast",
           "message": "The farm grows."
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 8000
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     }

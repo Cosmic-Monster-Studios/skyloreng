@@ -7,6 +7,51 @@
     "entity_action": {
       "type": "origins:heal",
       "amount": 3
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/hollow_mantle",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia",
+          "inverted": true
+        }
+      ]
+    }
+  },
+  "feast_hungry": {
+    "type": "origins:self_action_on_kill",
+    "cooldown": 20,
+    "entity_action": {
+      "type": "origins:heal",
+      "amount": 5
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/hollow_mantle"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/eclipse_carapace"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/tenebris/lone_strain_regalia"
+        }
+      ]
     }
   },
   "name": "Lone Strain",

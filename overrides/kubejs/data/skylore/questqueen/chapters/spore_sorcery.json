@@ -88,7 +88,7 @@
     {
       "id": "source_jar",
       "title": "Source Jar",
-      "description": "The {item:ars_nouveau:source_jar} Source Jar is where Ars Nouveau keeps the mana it spends. Glyphs cost source at cast time, so a spell you cannot afford is a spell that fizzles. Tier 2 glyphs are the first ones worth building a real spell around.\n\nFill a jar before you go looking for a fight. Empty source is the most common way a Viridis build dies.",
+      "description": "Craft a {item:ars_nouveau:source_jar} Source Jar. It is where Ars Nouveau keeps the mana it spends. Glyphs cost source at cast time, so a spell you cannot afford is a spell that fizzles. Tier 2 glyphs are the first ones worth building a real spell around.\n\nFill a jar before you go looking for a fight. Empty source is the most common way an Enoki spell dies.",
       "icon": {
         "item": "ars_nouveau:source_jar"
       },
@@ -99,6 +99,10 @@
         }
       ],
       "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
         {
           "type": "xp",
           "amount": 150
@@ -167,8 +171,8 @@
     },
     {
       "id": "apprentice_book",
-      "title": "Apprentice Spell Book",
-      "description": "Upgrade to an Apprentice Spell Book. More glyphs per spell, more spells per book.",
+      "title": "Mage's Spell Book",
+      "description": "Upgrade to a {item:ars_nouveau:apprentice_spell_book} Mage's Spell Book. More glyphs per spell, more spells per book.",
       "icon": {
         "item": "ars_nouveau:apprentice_spell_book"
       },
@@ -217,7 +221,7 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     }

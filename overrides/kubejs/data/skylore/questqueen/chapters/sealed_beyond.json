@@ -12,7 +12,7 @@
     {
       "id": "readiness_review",
       "title": "Readiness Review",
-      "description": "The Academy's last protocol is a readiness review: three trials before anyone opens the door at the end of the world.\n\nThey are in any order. The Earth Spirit is not one of them. What you do about the dragon is a choice, not a test.",
+      "description": "The Academy's last protocol is a readiness review: three trials before anyone opens the door at the end of the world: the Wither, netherite, and a totem spent.\n\nThey are in any order, but the Wither is the one that opens The Gateway. The Earth Spirit is not one of them. What you do about the dragon is a choice, not a test.",
       "icon": {
         "glyph": "shield"
       },
@@ -35,14 +35,14 @@
     {
       "id": "defeat_the_wither",
       "title": "The Wither",
-      "description": "Summon and defeat the Wither. Take its star.\n\nIf Anthon already has one, he will not give it back. Make another.",
+      "description": "Summon and defeat the Wither: four soul sand in a T, three wither skeleton skulls along the top, somewhere you can afford to lose. Take its star.\n\nKeep the star. The Path of the Earth Spirit asks for one at the Crossroads. If Anthon already has one, he will not give it back. Make another.\n\n![One skull short. The third skull wakes it.](skylore:textures/quest/wither_pattern.png)",
       "icon": {
         "item": "minecraft:nether_star"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/nether_star"
+          "advancement": "skylore:logged/wither_slain"
         }
       ],
       "rewards": [
@@ -57,6 +57,10 @@
         {
           "type": "xp",
           "amount": 1500
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 3000
         }
       ],
       "pos": {
@@ -89,14 +93,14 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 3
       }
     },
     {
       "id": "postmortal",
       "title": "Postmortal",
-      "description": "Use a {item:minecraft:totem_of_undying} totem of undying.\n\nThe Earth Spirit has been bringing you back for the whole log. A totem is the only other thing on Atmos that does it, and it only works once. Notice the difference.",
+      "description": "Die with a {item:minecraft:totem_of_undying} totem of undying in your hand and let it bring you back. Carrying one is not enough; it has to go off.\n\nThe Earth Spirit has been bringing you back for the whole log. A totem is the only other thing on Atmos that does it, and it only works once. Notice the difference.",
       "icon": {
         "item": "minecraft:totem_of_undying"
       },
@@ -117,14 +121,14 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 1
       }
     },
     {
       "id": "harbinger",
       "title": "The Harbinger (Optional)",
-      "description": "*Optional.* Slay the Harbinger if you find its factory. Not required for the Crossroads.",
+      "description": "*Optional.* Slay the Harbinger if you find its factory. Not required for the Crossroads. Slaying it and claiming this entry opens tier-6 armor, which is forged with its witherite. It drops one block; this entry pays three more, enough for a full set.",
       "icon": {
         "item": "minecraft:redstone_block"
       },
@@ -146,11 +150,20 @@
         {
           "type": "xp",
           "amount": 1800
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 4000
+        },
+        {
+          "type": "item",
+          "item": "cataclysm:witherite_block",
+          "count": 3
         }
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 4
       }
     }
@@ -172,7 +185,7 @@
       "gate": "and"
     },
     {
-      "from": "readiness_review",
+      "from": "netherite",
       "to": "harbinger",
       "gate": "and"
     }

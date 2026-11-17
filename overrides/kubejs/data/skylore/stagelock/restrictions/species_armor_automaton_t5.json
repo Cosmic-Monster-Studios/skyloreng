@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": [
+    "met_anthon",
+    "automaton_network"
+  ],
+  "items": [
+    "skylore_origins_screen:automaton_sealed_hull_helmet",
+    "skylore_origins_screen:automaton_sealed_hull_chestplate",
+    "skylore_origins_screen:automaton_sealed_hull_leggings",
+    "skylore_origins_screen:automaton_sealed_hull_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

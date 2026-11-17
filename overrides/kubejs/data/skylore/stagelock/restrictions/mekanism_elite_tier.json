@@ -35,7 +35,12 @@
     "mekanism:elite_purifying_factory",
     "mekanism:elite_injecting_factory",
     "mekanism:elite_infusing_factory",
-    "mekanism:elite_sawing_factory"
+    "mekanism:elite_sawing_factory",
+    "mekanism:chemical_washer",
+    "mekanism:chemical_crystallizer",
+    "mekanism:chemical_dissolution_chamber",
+    "mekanism:quantum_entangloporter",
+    "mekanism:elite_tier_installer"
   ],
   "actions": {
     "pickup": false,

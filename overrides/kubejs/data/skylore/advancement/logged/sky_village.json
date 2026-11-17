@@ -10,8 +10,6 @@
             "predicate": {
               "location": {
                 "structures": [
-                  "create_sky_village:skyvillage",
-                  "create_sky_village:highwind_village",
                   "skyvillages:skyvillage"
                 ]
               }

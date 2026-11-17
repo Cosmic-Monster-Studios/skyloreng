@@ -4,7 +4,9 @@
   "items": [
     "modern_industrialization:assembler",
     "modern_industrialization:electric_packer",
-    "modern_industrialization:electric_unpacker"
+    "modern_industrialization:electric_unpacker",
+    "modern_industrialization:electric_blast_furnace",
+    "modern_industrialization:cupronickel_coil"
   ],
   "actions": {
     "pickup": false,

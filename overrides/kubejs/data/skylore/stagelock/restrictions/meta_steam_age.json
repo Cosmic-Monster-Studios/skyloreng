@@ -8,7 +8,12 @@
     "modern_industrialization:bronze_cutting_machine",
     "modern_industrialization:bronze_furnace",
     "modern_industrialization:bronze_mixer",
-    "modern_industrialization:bronze_water_pump"
+    "modern_industrialization:bronze_water_pump",
+    "extended_industrialization:bronze_solar_boiler",
+    "extended_industrialization:bronze_bending_machine",
+    "extended_industrialization:bronze_composter",
+    "extended_industrialization:bronze_waste_collector",
+    "extended_industrialization:steam_farmer"
   ],
   "actions": {
     "pickup": false,

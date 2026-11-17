@@ -1,9 +1,90 @@
 {
   "loading_priority": 10,
-  "type": "origins:modify_damage_taken",
-  "modifier": {
-    "operation": "multiply_total",
-    "value": 0.2
+  "type": "origins:multiple",
+  "base": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.2
+    },
+    "condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/pilgrims_lattice",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/acolytes_habit",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/purpur_cassock",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/church_vestments",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/deacons_mantle",
+          "inverted": true
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/dragon_breath_vestments",
+          "inverted": true
+        }
+      ]
+    }
+  },
+  "base_softened": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.15
+    },
+    "condition": {
+      "type": "origins:or",
+      "conditions": [
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/pilgrims_lattice"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/acolytes_habit"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/purpur_cassock"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/church_vestments"
+        },
+        {
+          "type": "origins:power",
+          "power": "skylore_origins_screen:armor/beryl/deacons_mantle"
+        }
+      ]
+    }
+  },
+  "base_dragon": {
+    "type": "origins:modify_damage_taken",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 0.05
+    },
+    "condition": {
+      "type": "origins:power",
+      "power": "skylore_origins_screen:armor/beryl/dragon_breath_vestments"
+    }
   },
   "name": "Brittle Lattice",
   "description": "Crystal remembers every insult. You take more of every hit. The missionaries called this 'a test.' The missionaries were not crystal."
