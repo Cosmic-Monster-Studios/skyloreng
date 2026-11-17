@@ -9,6 +9,9 @@
 !/modlist.html
 !/overrides/
 
+# Jars are never committed; mods ship through manifest.json or are installed separately.
+*.jar
+
 # Junk that must never ship, even under overrides/
 .DS_Store
 Thumbs.db
