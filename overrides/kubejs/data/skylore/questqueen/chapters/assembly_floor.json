@@ -43,7 +43,7 @@
     {
       "id": "forge_hammer",
       "title": "Forge Hammer",
-      "description": "Craft a {item:modern_industrialization:forge_hammer} Forge Hammer and place it. It is a block with a screen, not a tool: put ingots in, and plates, rods, rings, bolts and gears come out.\n\nBronze is three copper dust and one tin dust, crafted into three bronze dust, then smelted. A Mixer later makes four from the same dust.\n\nThe trap is swinging it at a block. It does not swing.\n\nMeta Industries calls this 'an onboarding experience'.",
+      "description": "Craft a {item:modern_industrialization:forge_hammer} Forge Hammer and place it. It is a block with a screen, not a tool: put ingots in, pick a part, and plates, rods, rings, bolts, curved plates and double ingots come out. Gears are crafted from those parts.\n\nBronze is three copper dust and one tin dust, crafted into three bronze dust, then smelted. A Mixer later makes four from the same dust.\n\nThe trap is the price: a plate costs two ingots, unless a hammer sits in the tool slot. Then it costs one, and the hammer wears down.\n\nMeta Industries calls this 'an onboarding experience'.",
       "icon": {
         "item": "modern_industrialization:forge_hammer"
       },
@@ -71,7 +71,7 @@
     {
       "id": "bronze_plates",
       "title": "Bronze Plates",
-      "description": "Hammer sixteen {item:modern_industrialization:bronze_plate} Bronze Plates in the Forge Hammer. The boiler will ask for more, and it will not apologize.\n\nSmelt bronze dust, then hammer the ingots. The Bronze Boiler wants fire clay bricks (clay and brick dust) and a bronze tank, so clay is the next thing to dig.\n\n**Now craftable:** {item:modern_industrialization:bronze_boiler} Bronze Boiler, {item:modern_industrialization:bronze_furnace} Bronze Furnace, {item:modern_industrialization:bronze_macerator} Bronze Macerator, {item:modern_industrialization:bronze_compressor} Bronze Compressor, {item:modern_industrialization:bronze_cutting_machine} Bronze Cutting Machine, {item:modern_industrialization:bronze_mixer} Bronze Mixer, {item:modern_industrialization:bronze_water_pump} Bronze Water Pump. The Bronze Boiler tile opens next.",
+      "description": "Hammer sixteen {item:modern_industrialization:bronze_plate} Bronze Plates in the Forge Hammer. The boiler will ask for more, and it will not apologize.\n\nSmelt bronze dust, then hammer the ingots: 32 of them, or 16 with a hammer in the tool slot. The Bronze Boiler wants fire clay bricks (clay and brick dust) and a bronze tank, so clay is the next thing to dig.\n\n**Now craftable:** {item:modern_industrialization:bronze_boiler} Bronze Boiler, {item:modern_industrialization:bronze_furnace} Bronze Furnace, {item:modern_industrialization:bronze_macerator} Bronze Macerator, {item:modern_industrialization:bronze_compressor} Bronze Compressor, {item:modern_industrialization:bronze_cutting_machine} Bronze Cutting Machine, {item:modern_industrialization:bronze_mixer} Bronze Mixer, {item:modern_industrialization:bronze_water_pump} Bronze Water Pump. The Bronze Boiler tile opens next.",
       "icon": {
         "item": "modern_industrialization:bronze_plate"
       },
@@ -108,7 +108,7 @@
     {
       "id": "bronze_boiler",
       "title": "Bronze Boiler",
-      "description": "Place a {item:modern_industrialization:bronze_boiler} Bronze Boiler. Water and solid fuel go in. Steam pushes into any machine that touches it, and fluid pipes carry it further.\n\nThe trap is fuel with no water: a dry boiler on a lit fire is how islands learn about pressure.\n\nIt counts the moment you place it.",
+      "description": "Place a {item:modern_industrialization:bronze_boiler} Bronze Boiler. Water and solid fuel go in; a water bucket used on the boiler pours straight in. It heats up first, then makes steam.\n\nThe trap: steam stays inside until you switch on Fluid auto-eject in the boiler's screen. Then it pushes into the machine touching the boiler's output face. Sneak and right-click a face with the wrench to make it the output.\n\nIt counts the moment you place it.",
       "icon": {
         "item": "modern_industrialization:bronze_boiler"
       },
@@ -136,7 +136,7 @@
     {
       "id": "steam_machine",
       "title": "Steam Machine",
-      "description": "Craft a {item:modern_industrialization:bronze_macerator} Bronze Macerator or a {item:modern_industrialization:bronze_compressor} Bronze Compressor and feed it steam. The Macerator turns one raw ore into two dusts. The Compressor makes plates without hammering. Each needs steam.\n\nGunpowder used on a steam machine doubles its speed for two minutes. Turn a machine with the wrench, but break it with a pickaxe: broken with the wrench, it drops nothing.\n\nOne machine proves the floor works.",
+      "description": "Craft a {item:modern_industrialization:bronze_macerator} Bronze Macerator or a {item:modern_industrialization:bronze_compressor} Bronze Compressor and feed it steam. The Macerator turns one raw ore into one dust, and half the time a second. An ore block in the Macerator gives three raw iron, tin, gold or osmium, or eight raw copper. The Compressor makes plates without hammering. Each needs steam.\n\nGunpowder used on a steam machine doubles its speed for two minutes. Turn a machine with the wrench, but break it with a pickaxe: broken with the wrench, it drops nothing.\n\nOne machine proves the floor works.",
       "icon": {
         "item": "modern_industrialization:bronze_macerator"
       },
@@ -257,7 +257,7 @@
     {
       "id": "first_steel",
       "title": "First Steel",
-      "description": "Cook sixteen {item:modern_industrialization:steel_ingot} Steel Ingots. Any steel counts. A steel hatch halves the time, so fit one if you have it.\n\nThese are not a trophy: the wire, the rubber line and the Teknari casings all take steel.",
+      "description": "Cook sixteen {item:modern_industrialization:steel_ingot} Steel Ingots. Any steel counts. Steel hatches halve the time: an ingot takes 30 seconds with bronze hatches and 15 with steel ones, so fit steel if you have it.\n\nThese are not a trophy: the wire, the rubber line and the Teknari casings all take steel.",
       "icon": {
         "item": "modern_industrialization:steel_ingot"
       },
@@ -285,7 +285,7 @@
     {
       "id": "steel_wiremill",
       "title": "Steel Wiremill",
-      "description": "Make sixteen {item:modern_industrialization:copper_wire} Copper Wire in the {item:modern_industrialization:steel_wiremill} Steel Wiremill. One copper plate makes two wires. Steel machines run twice as fast as bronze ones, and a {item:modern_industrialization:steel_upgrade} Steel Upgrade converts a bronze machine where it stands.\n\nThe trap is feeding it raw copper: it wants plates.",
+      "description": "Make sixteen {item:modern_industrialization:copper_wire} Copper Wire in the {item:modern_industrialization:steel_wiremill} Steel Wiremill. One copper plate makes two wires. Steel machines run twice as fast as bronze ones, and a {item:modern_industrialization:steel_upgrade} Steel Upgrade, used on a bronze machine while you sneak, converts it where it stands.\n\nThe trap is feeding it raw copper: it wants plates.",
       "icon": {
         "item": "modern_industrialization:steel_wiremill"
       },
@@ -313,7 +313,7 @@
     {
       "id": "rubber_line",
       "title": "Rubber Line",
-      "description": "Make sixteen {item:modern_industrialization:rubber_sheet} Rubber Sheets. In a Mixer, coke dust and 100 mB of water make 200 mB of raw synthetic oil, and the blast furnace cooks it. Then the Mixer again, with paper: two rubber sheets per 100 mB.\n\nPaper is wood pulp and water in a Mixer, since sugar cane is scarce here.",
+      "description": "Make sixteen {item:modern_industrialization:rubber_sheet} Rubber Sheets. In a Mixer, coke dust and 100 mB of water make 200 mB of raw synthetic oil, and the blast furnace cooks it. Then the Mixer again, with paper: two rubber sheets per 100 mB of synthetic oil.\n\nPaper is wood pulp and water in a Mixer, since sugar cane is scarce here.",
       "icon": {
         "item": "modern_industrialization:rubber_sheet"
       },
@@ -473,7 +473,7 @@
     {
       "id": "coil_winding",
       "title": "Coil Winding",
-      "description": "Collect sixteen {item:modern_industrialization:cupronickel_coil} Cupronickel Coils: eight cupronickel cables each. Cupronickel is copper dust and nickel dust in a Mixer, pressed to plates, drawn to wire.\n\nThe trap: by hand, 128 cables cost 256 rubber sheets. In the Assembler they cost a bucket and a third of liquid synthetic rubber, which is a bucket of synthetic oil and one sulfur dust in a Mixer.\n\nMeta has no sulfur yet. Noven's Pressurized Reaction Chamber makes it from coal, water and oxygen (Smoke and Steel), so the two floors have to run together. If you make sheets anyway, paper is wood pulp and water in a Mixer, because sugar cane is scarce.\n\nThis is the checkpoint before the furnace.",
+      "description": "Collect sixteen {item:modern_industrialization:cupronickel_coil} Cupronickel Coils: eight cupronickel cables each. Cupronickel is copper dust and nickel dust in a Mixer, pressed to plates, drawn to wire.\n\nThe trap: by hand, 128 cables cost 256 rubber sheets, nearly 13 buckets of synthetic oil made into sheets. In the Assembler they cost a bucket and a third of liquid synthetic rubber, which is a bucket of synthetic oil and one sulfur dust in a Mixer. Liquid rubber also makes sheets, twelve per 100 mB with paper, so about two buckets for the 256: still more than the Assembler needs.\n\nMeta has no sulfur yet. Noven's Pressurized Reaction Chamber makes it from coal, water and oxygen (Smoke and Steel), so the two floors have to run together. If you make sheets anyway, paper is wood pulp and water in a Mixer, because sugar cane is scarce.\n\nThis is the checkpoint before the furnace.",
       "icon": {
         "item": "modern_industrialization:cupronickel_coil"
       },
@@ -585,7 +585,7 @@
     {
       "id": "steam_quarry",
       "title": "Steam Quarry",
-      "description": "*Optional.* Build a {item:modern_industrialization:steam_quarry} Steam Quarry. Bronze drills go in, and ore comes out: iron, coal, copper, tin, gold, redstone and osmium.\n\nThe island's ore does not grow back. This does.",
+      "description": "*Optional.* Build a {item:modern_industrialization:steam_quarry} Steam Quarry. Bronze drills go in, and ore comes out: iron, coal, lignite coal, copper, tin, gold, redstone and osmium.\n\nThe island's ore does not grow back. This does.",
       "icon": {
         "item": "modern_industrialization:steam_quarry"
       },

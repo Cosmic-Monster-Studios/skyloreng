@@ -43,13 +43,13 @@
       ],
       "pos": {
         "x": 1,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "metallurgic_infuser",
       "title": "Metallurgic Infuser",
-      "description": "Craft a {item:mekanism:metallurgic_infuser} Metallurgic Infuser from 4 iron ingots, 2 furnaces, 2 redstone and 1 osmium ingot. Osmium ore is in most islands, and the Steam Quarry digs it.\n\nA dust or an item in the extra slot is infused into the item in the main slot. Redstone on a copper ingot is an infused alloy; redstone on an osmium ingot is a basic control circuit. The next tile asks for both.\n\nIt will not run on nothing. Power it from Meta cable, or craft a {item:mekanismgenerators:heat_generator} Heat Generator and set it against the infuser. The generator takes 3 iron ingots, 2 planks, 1 osmium ingot, 2 copper ingots and 1 furnace.\n\n![The Metallurgic Infuser.](skylore:textures/quest/infuser.png)",
+      "description": "Craft a {item:mekanism:metallurgic_infuser} Metallurgic Infuser from 4 iron ingots, 2 furnaces, 2 redstone and 1 osmium ingot. Osmium ore was plentiful on the crash-site island, and the Steam Quarry digs it.\n\nA dust or an item in the extra slot is infused into the item in the main slot. Redstone on a copper ingot is an infused alloy; redstone on an osmium ingot is a basic control circuit. The next tile asks for both.\n\nIt will not run on nothing. Power it from Meta cable, or craft a {item:mekanismgenerators:heat_generator} Heat Generator and put the infuser against its front: it gives power only through the side that faced you when you placed it. The generator takes 3 iron ingots, 2 planks, 1 osmium ingot, 2 copper ingots and 1 furnace.\n\n![The Metallurgic Infuser.](skylore:textures/quest/infuser.png)",
       "icon": {
         "item": "mekanism:metallurgic_infuser"
       },
@@ -71,7 +71,7 @@
       ],
       "pos": {
         "x": 2,
-        "y": 1
+        "y": 2
       }
     },
     {
@@ -112,7 +112,7 @@
       ],
       "pos": {
         "x": 3,
-        "y": 1
+        "y": 2
       },
       "required_stage": "mekanism_infusion"
     },
@@ -152,14 +152,14 @@
       ],
       "pos": {
         "x": 4,
-        "y": 1
+        "y": 2
       },
       "required_stage": "mekanism_steel_machines"
     },
     {
       "id": "ore_line",
       "title": "Ore Line",
-      "description": "Place an {item:mekanism:enrichment_chamber} Enrichment Chamber and an {item:mekanism:energized_smelter} Energized Smelter in the world. Carrying them does not count.\n\nOre into the Enrichment Chamber gives two dusts; the Energized Smelter makes each dust an ingot. That is the ore line: two ingots out of one ore instead of one.\n\nThe trap: ore straight into the smelter gives one ingot and wastes the whole line.",
+      "description": "Place an {item:mekanism:enrichment_chamber} Enrichment Chamber and an {item:mekanism:energized_smelter} Energized Smelter in the world. Carrying them does not count.\n\nAn ore block in the Enrichment Chamber gives two dusts, and three raw ore give four; the Energized Smelter makes each dust an ingot. That is the ore line: up to two ingots out of one ore instead of one.\n\nThe trap: ore straight into the smelter gives one ingot and wastes the whole line.",
       "icon": {
         "item": "mekanism:enrichment_chamber"
       },
@@ -190,7 +190,7 @@
       ],
       "pos": {
         "x": 5,
-        "y": 1
+        "y": 2
       }
     },
     {
@@ -234,14 +234,14 @@
       ],
       "pos": {
         "x": 6,
-        "y": 1
+        "y": 2
       },
       "required_stage": "mekanism_ore_processing"
     },
     {
       "id": "basic_factory",
       "title": "Basic Factory",
-      "description": "Craft a {item:mekanism:basic_enriching_factory} Basic Enriching Factory, or a Basic Smelting or Basic Crushing Factory. Any one of the three counts. Same job as the single machine, with three slots.\n\n**Now craftable:** {item:mekanism:electrolytic_separator} Electrolytic Separator, Chemical Oxidizer, {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber, {item:mekanism:basic_chemical_tank} Basic Chemical Tank, Gas-Burning Generator and Bio-Generator. The Reaction Chamber turns one coal, 100 mB of water and 100 mB of oxygen into sulfur. Meta's Mixer turns that sulfur and synthetic oil into the liquid rubber its coil cables want (Meta Industries Floor, Coil Winding).\n\nThe trap: gases need somewhere to live. Build a Chemical Tank before you build a Separator, or the first batch vents into the sky.",
+      "description": "Craft a {item:mekanism:basic_enriching_factory} Basic Enriching Factory, or a Basic Smelting or Basic Crushing Factory. Any one of the three counts. Same job as the single machine, with three slots.\n\n**Now craftable:** {item:mekanism:electrolytic_separator} Electrolytic Separator, Chemical Oxidizer, {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber, {item:mekanism:basic_chemical_tank} Basic Chemical Tank, Gas-Burning Generator and Bio-Generator. The Reaction Chamber turns one coal, 100 mB of water and 100 mB of oxygen into sulfur. Meta's Mixer turns that sulfur and synthetic oil into the liquid rubber its coil cables want (Meta Industries Floor, Coil Winding).\n\nThe Separator keeps the hydrogen and oxygen it makes in its own tanks and vents nothing.",
       "icon": {
         "item": "mekanism:basic_enriching_factory"
       },
@@ -270,7 +270,7 @@
       ],
       "pos": {
         "x": 7,
-        "y": 1
+        "y": 2
       },
       "required_stage": "mekanism_factories"
     },
@@ -307,7 +307,7 @@
       ],
       "pos": {
         "x": 8,
-        "y": 1
+        "y": 2
       },
       "required_stage": "mekanism_chemistry"
     },
@@ -336,7 +336,7 @@
       ],
       "pos": {
         "x": 8,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -368,7 +368,7 @@
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -396,7 +396,7 @@
       ],
       "pos": {
         "x": 6,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -428,7 +428,7 @@
       ],
       "pos": {
         "x": 8,
-        "y": 3
+        "y": 4
       }
     },
     {
@@ -460,7 +460,7 @@
       ],
       "pos": {
         "x": 8,
-        "y": 4
+        "y": 1
       }
     },
     {
@@ -488,13 +488,13 @@
       ],
       "pos": {
         "x": 9,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "elite_clearance",
       "title": "Elite Clearance",
-      "description": "Make sixteen clumps of any metal: ore and oxygen in the Purification Chamber give three clumps per ore. Then make four {item:mekanism:alloy_atomic} Atomic Alloy by infusing reinforced alloy with refined obsidian.\n\nNeeds CLEARANCE: Automaton Network (Act IV).\n\n**Now craftable:** the elite factories, bins, energy cubes and induction, QIO storage, the Teleporter, the Quantum Entangloporter, the turbine, fission, and the x5 machines: Chemical Dissolution Chamber, Chemical Washer and Chemical Crystallizer.",
+      "description": "Make sixteen clumps of any metal: ore and oxygen in the Purification Chamber give three clumps per ore block, two per raw ore. Then make four {item:mekanism:alloy_atomic} Atomic Alloy by infusing reinforced alloy with refined obsidian.\n\nNeeds CLEARANCE: Automaton Network (Act IV).\n\n**Now craftable:** the elite factories, bins, energy cubes and induction, QIO storage, the Teleporter, the Quantum Entangloporter, the turbine, fission, and the x5 machines: Chemical Dissolution Chamber, Chemical Washer and Chemical Crystallizer.",
       "icon": {
         "item": "mekanism:alloy_atomic"
       },
@@ -528,7 +528,7 @@
       ],
       "pos": {
         "x": 10,
-        "y": 1
+        "y": 2
       },
       "required_stage": "automaton_network"
     },
@@ -557,7 +557,7 @@
       ],
       "pos": {
         "x": 11,
-        "y": 1
+        "y": 2
       }
     },
     {
@@ -629,7 +629,7 @@
       ],
       "pos": {
         "x": 12,
-        "y": 1
+        "y": 2
       },
       "required_stage": "end_gateway"
     },
@@ -658,7 +658,7 @@
       ],
       "pos": {
         "x": 13,
-        "y": 1
+        "y": 2
       }
     },
     {
@@ -686,7 +686,7 @@
       ],
       "pos": {
         "x": 3,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -714,7 +714,7 @@
       ],
       "pos": {
         "x": 10,
-        "y": 2
+        "y": 1
       }
     },
     {
@@ -742,7 +742,7 @@
       ],
       "pos": {
         "x": 12,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -791,7 +791,7 @@
       "required_stage": "meta_assembly_line",
       "pos": {
         "x": 7,
-        "y": 2
+        "y": 3
       }
     },
     {
@@ -830,7 +830,7 @@
       "locked_style": "outline",
       "pos": {
         "x": 3,
-        "y": 3
+        "y": 4
       }
     }
   ],

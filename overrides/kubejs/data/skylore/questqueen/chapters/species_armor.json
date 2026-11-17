@@ -1420,17 +1420,41 @@
     {
       "from": "fortis_t3",
       "to": "fortis_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "camp_established"
+          }
+        ]
+      }
     },
     {
       "from": "fortis_t4",
       "to": "fortis_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "fortis_t5",
       "to": "fortis_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "enoki_t1",
@@ -1445,17 +1469,41 @@
     {
       "from": "enoki_t3",
       "to": "enoki_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_viridis"
+          }
+        ]
+      }
     },
     {
       "from": "enoki_t4",
       "to": "enoki_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "enoki_t5",
       "to": "enoki_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "tenebris_t1",
@@ -1470,17 +1518,41 @@
     {
       "from": "tenebris_t3",
       "to": "tenebris_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_amanita"
+          }
+        ]
+      }
     },
     {
       "from": "tenebris_t4",
       "to": "tenebris_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "tenebris_t5",
       "to": "tenebris_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "teknari_t1",
@@ -1495,17 +1567,41 @@
     {
       "from": "teknari_t3",
       "to": "teknari_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_noven"
+          }
+        ]
+      }
     },
     {
       "from": "teknari_t4",
       "to": "teknari_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "teknari_t5",
       "to": "teknari_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "beryl_t1",
@@ -1520,17 +1616,41 @@
     {
       "from": "beryl_t3",
       "to": "beryl_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_john"
+          }
+        ]
+      }
     },
     {
       "from": "beryl_t4",
       "to": "beryl_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "beryl_t5",
       "to": "beryl_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "automaton_t1",
@@ -1545,17 +1665,41 @@
     {
       "from": "automaton_t3",
       "to": "automaton_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_anthon"
+          }
+        ]
+      }
     },
     {
       "from": "automaton_t4",
       "to": "automaton_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "automaton_t5",
       "to": "automaton_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     },
     {
       "from": "laevis_t1",
@@ -1570,17 +1714,41 @@
     {
       "from": "laevis_t3",
       "to": "laevis_t4",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_viridis"
+          }
+        ]
+      }
     },
     {
       "from": "laevis_t4",
       "to": "laevis_t5",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "automaton_network"
+          }
+        ]
+      }
     },
     {
       "from": "laevis_t5",
       "to": "laevis_t6",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "harbinger_slain"
+          }
+        ]
+      }
     }
   ]
 }
