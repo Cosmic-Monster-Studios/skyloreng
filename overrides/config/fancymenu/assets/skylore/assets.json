@@ -1,0 +1,1218 @@
+{
+ "common/logo.png": [
+  230,
+  68
+ ],
+ "common/swatch_field_manual.png": [
+  40,
+  8
+ ],
+ "common/swatch_graphite.png": [
+  40,
+  8
+ ],
+ "common/window_16.png": [
+  16,
+  16
+ ],
+ "common/window_32.png": [
+  32,
+  32
+ ],
+ "field_manual/act_pips_1.png": [
+  52,
+  3
+ ],
+ "field_manual/act_pips_2.png": [
+  52,
+  3
+ ],
+ "field_manual/act_pips_3.png": [
+  52,
+  3
+ ],
+ "field_manual/act_pips_4.png": [
+  52,
+  3
+ ],
+ "field_manual/act_pips_5.png": [
+  52,
+  3
+ ],
+ "field_manual/backdrop/act2/clouds.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act2/far.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act2/hero.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act2/mid.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act2/sky.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act2/sun.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/clouds.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/far.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/hero.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/mid.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/sky.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act3/sun.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/clouds.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/far.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/hero.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/mid.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/sky.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act4/sun.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/clouds.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/far.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/hero.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/mid.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/sky.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/act5/sun.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/ambience/clouds.apng": [
+  640,
+  48
+ ],
+ "field_manual/backdrop/ambience/fog.png": [
+  640,
+  120
+ ],
+ "field_manual/backdrop/ambience/stars.apng": [
+  640,
+  200
+ ],
+ "field_manual/backdrop/crash/clouds.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/far.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/hero.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/mid.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/sea.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/sky.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/crash/sun.png": [
+  640,
+  360
+ ],
+ "field_manual/backdrop/plain.png": [
+  640,
+  360
+ ],
+ "field_manual/button_hover.png": [
+  64,
+  20
+ ],
+ "field_manual/button_inactive.png": [
+  64,
+  20
+ ],
+ "field_manual/button_normal.png": [
+  64,
+  20
+ ],
+ "field_manual/button_primary_hover.png": [
+  64,
+  24
+ ],
+ "field_manual/button_primary_normal.png": [
+  64,
+  24
+ ],
+ "field_manual/chip_off.png": [
+  64,
+  16
+ ],
+ "field_manual/chip_on.png": [
+  64,
+  16
+ ],
+ "field_manual/cursor.png": [
+  24,
+  42
+ ],
+ "field_manual/icon_bars.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_bars_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_book.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_book_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_bubble.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_bubble_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_bug.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_bug_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_check.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_check_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_chev.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_chev_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_cloud.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_cloud_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_cog.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_cog_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_globe.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_globe_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_grid.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_grid_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_home.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_home_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_info.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_info_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_people.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_people_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_play.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_play_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_power.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_power_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_signal.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_signal_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_skull.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_skull_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_skull_acc2.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_spark.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_spark_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_trophy.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_trophy_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_x.png": [
+  9,
+  9
+ ],
+ "field_manual/icon_x_acc.png": [
+  9,
+  9
+ ],
+ "field_manual/list_footer.png": [
+  32,
+  2
+ ],
+ "field_manual/list_header.png": [
+  32,
+  2
+ ],
+ "field_manual/loading_bar.apng": [
+  120,
+  4
+ ],
+ "field_manual/panel.png": [
+  32,
+  32
+ ],
+ "field_manual/panel_bar.png": [
+  32,
+  12
+ ],
+ "field_manual/slider_background.png": [
+  64,
+  20
+ ],
+ "field_manual/slider_handle_hover.png": [
+  8,
+  20
+ ],
+ "field_manual/slider_handle_inactive.png": [
+  8,
+  20
+ ],
+ "field_manual/slider_handle_normal.png": [
+  8,
+  20
+ ],
+ "field_manual/toast.png": [
+  176,
+  32
+ ],
+ "field_manual/toast_arrive.png": [
+  20,
+  20
+ ],
+ "field_manual/toast_discover.png": [
+  20,
+  20
+ ],
+ "field_manual/toggle_off.png": [
+  20,
+  10
+ ],
+ "field_manual/toggle_on.png": [
+  20,
+  10
+ ],
+ "graphite/act_pips_1.png": [
+  52,
+  3
+ ],
+ "graphite/act_pips_2.png": [
+  52,
+  3
+ ],
+ "graphite/act_pips_3.png": [
+  52,
+  3
+ ],
+ "graphite/act_pips_4.png": [
+  52,
+  3
+ ],
+ "graphite/act_pips_5.png": [
+  52,
+  3
+ ],
+ "graphite/backdrop/act2/clouds.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act2/far.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act2/hero.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act2/mid.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act2/sky.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act2/sun.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/clouds.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/far.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/hero.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/mid.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/sky.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act3/sun.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/clouds.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/far.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/hero.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/mid.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/sky.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act4/sun.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/clouds.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/far.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/hero.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/mid.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/sky.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/act5/sun.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/ambience/clouds.apng": [
+  640,
+  48
+ ],
+ "graphite/backdrop/ambience/fog.png": [
+  640,
+  120
+ ],
+ "graphite/backdrop/ambience/stars.apng": [
+  640,
+  200
+ ],
+ "graphite/backdrop/crash/clouds.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/far.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/hero.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/mid.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/sea.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/sky.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/crash/sun.png": [
+  640,
+  360
+ ],
+ "graphite/backdrop/plain.png": [
+  640,
+  360
+ ],
+ "graphite/button_hover.png": [
+  64,
+  20
+ ],
+ "graphite/button_inactive.png": [
+  64,
+  20
+ ],
+ "graphite/button_normal.png": [
+  64,
+  20
+ ],
+ "graphite/button_primary_hover.png": [
+  64,
+  24
+ ],
+ "graphite/button_primary_normal.png": [
+  64,
+  24
+ ],
+ "graphite/chip_off.png": [
+  64,
+  16
+ ],
+ "graphite/chip_on.png": [
+  64,
+  16
+ ],
+ "graphite/cursor.png": [
+  24,
+  42
+ ],
+ "graphite/icon_bars.png": [
+  9,
+  9
+ ],
+ "graphite/icon_bars_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_book.png": [
+  9,
+  9
+ ],
+ "graphite/icon_book_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_bubble.png": [
+  9,
+  9
+ ],
+ "graphite/icon_bubble_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_bug.png": [
+  9,
+  9
+ ],
+ "graphite/icon_bug_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_check.png": [
+  9,
+  9
+ ],
+ "graphite/icon_check_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_chev.png": [
+  9,
+  9
+ ],
+ "graphite/icon_chev_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_cloud.png": [
+  9,
+  9
+ ],
+ "graphite/icon_cloud_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_cog.png": [
+  9,
+  9
+ ],
+ "graphite/icon_cog_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_globe.png": [
+  9,
+  9
+ ],
+ "graphite/icon_globe_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_grid.png": [
+  9,
+  9
+ ],
+ "graphite/icon_grid_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_home.png": [
+  9,
+  9
+ ],
+ "graphite/icon_home_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_info.png": [
+  9,
+  9
+ ],
+ "graphite/icon_info_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_people.png": [
+  9,
+  9
+ ],
+ "graphite/icon_people_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_play.png": [
+  9,
+  9
+ ],
+ "graphite/icon_play_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_power.png": [
+  9,
+  9
+ ],
+ "graphite/icon_power_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_signal.png": [
+  9,
+  9
+ ],
+ "graphite/icon_signal_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_skull.png": [
+  9,
+  9
+ ],
+ "graphite/icon_skull_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_skull_acc2.png": [
+  9,
+  9
+ ],
+ "graphite/icon_spark.png": [
+  9,
+  9
+ ],
+ "graphite/icon_spark_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_trophy.png": [
+  9,
+  9
+ ],
+ "graphite/icon_trophy_acc.png": [
+  9,
+  9
+ ],
+ "graphite/icon_x.png": [
+  9,
+  9
+ ],
+ "graphite/icon_x_acc.png": [
+  9,
+  9
+ ],
+ "graphite/list_footer.png": [
+  32,
+  2
+ ],
+ "graphite/list_header.png": [
+  32,
+  2
+ ],
+ "graphite/loading_bar.apng": [
+  120,
+  4
+ ],
+ "graphite/panel.png": [
+  32,
+  32
+ ],
+ "graphite/panel_bar.png": [
+  32,
+  12
+ ],
+ "graphite/slider_background.png": [
+  64,
+  20
+ ],
+ "graphite/slider_handle_hover.png": [
+  8,
+  20
+ ],
+ "graphite/slider_handle_inactive.png": [
+  8,
+  20
+ ],
+ "graphite/slider_handle_normal.png": [
+  8,
+  20
+ ],
+ "graphite/toast.png": [
+  176,
+  32
+ ],
+ "graphite/toast_arrive.png": [
+  20,
+  20
+ ],
+ "graphite/toast_discover.png": [
+  20,
+  20
+ ],
+ "graphite/toggle_off.png": [
+  20,
+  10
+ ],
+ "graphite/toggle_on.png": [
+  20,
+  10
+ ],
+ "visor/alarm_rim.png": [
+  640,
+  360
+ ],
+ "visor/boot_panel.png": [
+  300,
+  200
+ ],
+ "visor/glass.png": [
+  640,
+  360
+ ],
+ "visor/hazard.png": [
+  16,
+  8
+ ],
+ "visor/icon_chip.png": [
+  20,
+  20
+ ],
+ "visor/icon_cloud.png": [
+  20,
+  20
+ ],
+ "visor/icon_eye.png": [
+  20,
+  20
+ ],
+ "visor/icon_globe.png": [
+  20,
+  20
+ ],
+ "visor/icon_pin.png": [
+  20,
+  20
+ ],
+ "visor/icon_ring.png": [
+  20,
+  20
+ ],
+ "visor/icon_scan.png": [
+  20,
+  20
+ ],
+ "visor/icon_skull.png": [
+  20,
+  20
+ ],
+ "visor/icon_warn.png": [
+  20,
+  20
+ ],
+ "visor/iris.png": [
+  120,
+  120
+ ],
+ "visor/scanlines.png": [
+  16,
+  3
+ ],
+ "visor/stream_l.png": [
+  56,
+  200
+ ],
+ "visor/stream_r.png": [
+  56,
+  200
+ ],
+ "visor/toast.png": [
+  176,
+  32
+ ],
+ "visor/toast_note.png": [
+  176,
+  32
+ ],
+ "visor/toast_warn.png": [
+  176,
+  32
+ ],
+ "visor/vitals/bar_absorb.png": [
+  70,
+  1
+ ],
+ "visor/vitals/bar_bg.png": [
+  70,
+  5
+ ],
+ "visor/vitals/bar_flash.png": [
+  70,
+  5
+ ],
+ "visor/vitals/bar_frozen.png": [
+  70,
+  5
+ ],
+ "visor/vitals/bar_normal.png": [
+  70,
+  5
+ ],
+ "visor/vitals/bar_poisoned.png": [
+  70,
+  5
+ ],
+ "visor/vitals/bar_ticks.png": [
+  70,
+  2
+ ],
+ "visor/vitals/bar_withered.png": [
+  70,
+  5
+ ],
+ "visor/vitals/food_bar_fed.png": [
+  70,
+  5
+ ],
+ "visor/vitals/food_bar_hunger.png": [
+  70,
+  5
+ ],
+ "visor/vitals/food_bar_low.png": [
+  70,
+  5
+ ],
+ "visor/vitals/food_icon_fed.png": [
+  9,
+  9
+ ],
+ "visor/vitals/food_icon_hunger.png": [
+  9,
+  9
+ ],
+ "visor/vitals/food_icon_low.png": [
+  9,
+  9
+ ],
+ "visor/vitals/food_icon_starving.png": [
+  9,
+  9
+ ],
+ "visor/vitals/food_sat.png": [
+  70,
+  1
+ ],
+ "visor/vitals/hardcore.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_arrest.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_critical.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_frozen.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_normal.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_poisoned.png": [
+  9,
+  9
+ ],
+ "visor/vitals/heart_withered.png": [
+  9,
+  9
+ ],
+ "visor/vitals/trace_arrest_1.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_10.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_11.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_12.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_13.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_14.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_15.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_16.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_17.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_18.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_19.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_2.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_20.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_21.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_22.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_23.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_24.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_25.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_3.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_4.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_5.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_6.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_7.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_8.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_arrest_9.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_1.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_10.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_11.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_12.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_13.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_14.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_15.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_16.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_17.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_18.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_19.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_2.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_20.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_21.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_22.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_23.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_24.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_25.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_3.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_4.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_5.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_6.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_7.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_8.png": [
+  70,
+  7
+ ],
+ "visor/vitals/trace_critical_9.png": [
+  70,
+  7
+ ]
+}

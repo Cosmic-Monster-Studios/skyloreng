@@ -1,0 +1,37 @@
+type = custom_gui_screens
+
+overridden_screens {
+}
+
+custom_gui {
+  identifier = skylore_customize
+  title = 
+  allow_esc = true
+  transparent_world_background = false
+  transparent_world_background_overlay = false
+  pause_game = true
+  popup_mode = false
+  popup_mode_background_overlay = false
+}
+
+custom_gui {
+  identifier = skylore_act_card
+  title = 
+  allow_esc = true
+  transparent_world_background = true
+  transparent_world_background_overlay = true
+  pause_game = true
+  popup_mode = true
+  popup_mode_background_overlay = true
+}
+
+custom_gui {
+  identifier = skylore_hub
+  title = 
+  allow_esc = true
+  transparent_world_background = false
+  transparent_world_background_overlay = false
+  pause_game = true
+  popup_mode = false
+  popup_mode_background_overlay = false
+}
