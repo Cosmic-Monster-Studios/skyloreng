@@ -1,0 +1,7 @@
+{
+  "loading_priority": 10,
+  "type": "origins:effect_immunity",
+  "effect": "minecraft:poison",
+  "name": "No Bloodstream",
+  "description": "Poison needs somewhere to go. It looks around your chassis, finds no blood, and gives up. Wither still finds a way in."
+}

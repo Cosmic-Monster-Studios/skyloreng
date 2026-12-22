@@ -1,0 +1,68 @@
+{
+  "loading_priority": 10,
+  "type": "origins:multiple",
+  "stride": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 5,
+    "modifier": {
+      "attribute": "minecraft:generic.movement_speed",
+      "operation": "multiply_total",
+      "value": 0.2,
+      "name": "Automaton overclock stride"
+    },
+    "condition": {
+      "type": "origins:relative_health",
+      "comparison": "<",
+      "compare_to": 0.3
+    }
+  },
+  "swing": {
+    "type": "origins:conditioned_attribute",
+    "tick_rate": 5,
+    "modifier": {
+      "attribute": "minecraft:generic.attack_speed",
+      "operation": "multiply_total",
+      "value": 0.25,
+      "name": "Automaton overclock swing"
+    },
+    "condition": {
+      "type": "origins:relative_health",
+      "comparison": "<",
+      "compare_to": 0.3
+    }
+  },
+  "cue": {
+    "type": "origins:action_over_time",
+    "interval": 5,
+    "rising_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:play_sound",
+          "sound": "minecraft:block.beacon.activate",
+          "volume": 0.6,
+          "pitch": 1.8
+        },
+        {
+          "type": "origins:spawn_particles",
+          "particle": "minecraft:electric_spark",
+          "count": 14,
+          "speed": 0.05,
+          "spread": {
+            "x": 0.35,
+            "y": 0.15,
+            "z": 0.35
+          },
+          "offset_y": 0.2
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:relative_health",
+      "comparison": "<",
+      "compare_to": 0.3
+    }
+  },
+  "name": "Overclock",
+  "description": "Below 30% health your safety limits switch themselves off. You move and swing faster until you are repaired."
+}

@@ -132,6 +132,8 @@
 
 	[origins."skylore:automaton"]
 		enabled = true
-		"skylore:automaton_iron_chassis" = true
-		"skylore:automaton_no_hunger" = true
+		"skylore:automaton_digestion" = true
+		"skylore:automaton_poison_immunity" = true
+		"skylore:automaton_overclock" = true
 		"skylore:automaton_water_rust" = true
+		"skylore:automaton_wet_joints" = true

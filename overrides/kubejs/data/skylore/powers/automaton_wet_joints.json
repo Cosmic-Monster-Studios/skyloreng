@@ -1,0 +1,51 @@
+{
+  "loading_priority": 10,
+  "type": "origins:conditioned_attribute",
+  "tick_rate": 10,
+  "modifier": {
+    "attribute": "minecraft:generic.movement_speed",
+    "operation": "multiply_total",
+    "value": -0.15,
+    "name": "Automaton rain drag"
+  },
+  "condition": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/automaton/weatherproofing",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/automaton/network_rig",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/automaton/deco_plating",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/automaton/sealed_hull",
+            "inverted": true
+          },
+          {
+            "type": "origins:power",
+            "power": "skylore_origins_screen:armor/automaton/mortal_shell",
+            "inverted": true
+          }
+        ]
+      },
+      {
+        "type": "origins:in_rain"
+      }
+    ]
+  },
+  "name": "Wet Joints",
+  "description": "Rain does not hurt, it only gums up the works. You move slower until you find a roof."
+}
