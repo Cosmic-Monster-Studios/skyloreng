@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:ingot_steel"
+    },
+    "title": "Have 16 steel ingots",
+    "description": "One stack.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got": {
       "trigger": "minecraft:inventory_changed",

@@ -1,0 +1,49 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanismgenerators:fission_reactor_casing"
+    },
+    "title": "Finish a Fission Reactor",
+    "description": "Right-click its casing. It opens only when it is whole.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "mekanismgenerators:fission_reactor_casing",
+                  "mekanismgenerators:fission_reactor_port",
+                  "mekanismgenerators:fission_reactor_logic_adapter"
+                ]
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:air"
+            }
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

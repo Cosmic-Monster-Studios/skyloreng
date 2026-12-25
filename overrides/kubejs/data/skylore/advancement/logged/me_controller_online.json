@@ -1,0 +1,33 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ae2:controller"
+    },
+    "title": "Open an online ME Controller",
+    "description": "It needs power: an Energy Acceptor touching it, and a cable into the acceptor.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "ae2:controller",
+                "state": {
+                  "state": "online"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

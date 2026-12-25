@@ -1,0 +1,20 @@
+[amanita.amanita]
+	hp = 900.0
+
+[amanita.hollow]
+	rematch = false
+
+[overhead.chassis]
+	hp = 900.0
+
+[overhead.yard]
+	rematch = false
+
+[static_deacon.deacon]
+	hp = 1200.0
+
+[static_deacon.crypt]
+	rematch = false
+
+[null_router.vault]
+	rematch = false

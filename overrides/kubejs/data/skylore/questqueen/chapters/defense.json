@@ -1,18 +1,18 @@
 {
   "id": "skylore:defense",
   "title": "Hold the Line",
-  "order": 8,
+  "order": 7,
   "icon": {
     "item": "minecraft:shield"
   },
   "theme": "paper_scroll",
   "grid_width": 7,
-  "grid_height": 6,
+  "grid_height": 7,
   "tiles": [
     {
       "id": "perimeter_orders",
       "title": "Perimeter Orders",
-      "description": "This is the perimeter. The first night already happened; this is for every night after it, which the Academy notes are getting worse.\n\nTwo lanes: what you carry, and what you build.",
+      "description": "**Perimeter Orders.** Tick this entry to open both lanes of the camp defense manual.\n\n---\n*Survival Log, Night 2.*\n\nThe first night already happened. This page is for every night after it, and the Academy's own margin note says they are getting worse.\n\nYou have noticed. The dark is louder than it was. Things stand where nothing stood a minute ago, and the planet does not explain itself.\n\nSome nights you think there is a shape past the torchlight, taller than a zombie and far stiller, {#8E5A9E}dusk-purple{/#} at the edges. It does not come closer. It watches the camp the way you would watch a weed you had not decided about.\n\nThe {#C4A35A}Camp Defense Manual{/#} has two lanes:\n- **What you carry:** shield, armor, bow.\n- **What you build:** SecurityCraft lights, lasers, cameras and locks.\n\nThe carry lane ends on a Chaos Night. The build lane ends at the sentry and its trophy system.",
       "icon": {
         "item": "minecraft:shield"
       },
@@ -24,7 +24,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 80
+          "amount": 10
         },
         {
           "type": "command",
@@ -33,13 +33,13 @@
       ],
       "pos": {
         "x": 1,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "craft_a_shield",
       "title": "Shield",
-      "description": "Block a hit with a {item:minecraft:shield} shield: hold right-click as it lands. The Academy issued you one when you stripped the wreck. This is for the next night.",
+      "description": "**Carry lane.** Block a hit with a {item:minecraft:shield} shield: hold right-click as it lands.\n\n---\nThe manual's first rule of personal defense: put something between you and whatever is coming.\n\nThe Academy never issued shields to survey crews. Survey crews were not expected to be hit. Atmos keeps no such expectations. This is for the next night.\n\n## Recipe (crafting table)\n- Top: plank, {item:minecraft:iron_ingot} iron ingot, plank\n- Middle: 3 {item:minecraft:oak_planks} planks\n- Bottom: empty, plank, empty\n\nThat is 1 iron ingot and 6 planks, any wood.",
       "icon": {
         "item": "minecraft:shield"
       },
@@ -56,18 +56,18 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 10
         }
       ],
       "pos": {
         "x": 2,
-        "y": 1
+        "y": 2
       }
     },
     {
-      "id": "iron_suit",
-      "title": "Iron, Head to Toe",
-      "description": "Craft and wear iron armor. Night spawns hit harder after the first night, and the protocol would like you to keep your organs.",
+      "id": "armory_clearance",
+      "title": "Armory Clearance",
+      "description": "**Clearance.** Craft a piece of {item:minecraft:iron_chestplate} iron armor: any piece counts.\n\n---\nThe manual will not sign off a firearm for anyone still fighting in a shirt. You are dressed for the next fight now, so the Academy quartermaster (you, signing for yourself, since nobody else is here to do it) approves the {#C4A35A}Armory Clearance{/#}.\n\nThe paperwork is a page you write and countersign alone. It still counts.\n\n**Now craftable:** Gun Smith Table, and SecurityCraft's {item:securitycraft:mine} mines, claymores, bouncing betties, tasers and cage traps.\n\n**Later:** Ignis Ascent opens once the galaxy is charted (Star Chart) and you have steel machines.",
       "icon": {
         "item": "minecraft:iron_chestplate"
       },
@@ -75,20 +75,53 @@
         {
           "type": "advancement",
           "advancement": "minecraft:story/obtain_armor"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:story/iron_tools"
         }
       ],
       "rewards": [
         {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
+          "type": "stage",
+          "stage": "firearms_license"
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 15
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Armory"
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "gunsmith_table",
+      "title": "Gun Smith Table",
+      "description": "*Optional.* Set down a {item:tacz:gun_smith_table} Gun Smith Table.\n\n---\nBuild your own guns at it. The table is legal now. Ammunition is still a moral position.\n\n## Recipe (crafting table)\n- Top: 3 logs\n- Middle: iron ingot, {item:minecraft:iron_block} block of iron, iron ingot\n- Bottom: iron ingot, empty, iron ingot\n\nThat is 13 iron in all. Spend it knowing your island's ore does not grow back.\n\n## Ammunition\n- It has a table of its own, the Ammo Assembly Table: 2 copper ingots on top, an iron ingot and an ammo box below.\n- The ammo box: 7 planks in a ring, an iron ingot in the top middle, nothing in the center.",
+      "icon": {
+        "item": "tacz:gun_smith_table"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/gun_smith_table_placed",
+          "icon": "tacz:gun_smith_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s tacz:ammo[minecraft:custom_data={AmmoId:\"tacz:9mm\"}] 32"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
         }
       ],
       "pos": {
@@ -99,7 +132,7 @@
     {
       "id": "bow_and_arrows",
       "title": "Bow and Arrows",
-      "description": "Craft a {item:minecraft:bow} bow and shoot something with it. Range keeps hostiles off the camp door.",
+      "description": "**Carry lane.** Craft a {item:minecraft:bow} bow and shoot something with it.\n\n---\nRange keeps hostiles off the camp door. On an island with an edge, the best fight is the one that ends before it reaches you.\n\nThe manual's line on archery is one sentence long: whatever you can hit from the doorway, you never have to meet on the cliff.\n\n## Recipe (crafting table)\n- 3 {item:minecraft:stick} sticks and 3 {item:minecraft:string} string. Press **R** over the bow for the shape.",
       "icon": {
         "item": "minecraft:bow"
       },
@@ -117,18 +150,18 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
         "x": 4,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "deflect",
       "title": "Not Today",
-      "description": "Block a projectile with your {item:minecraft:shield} shield. The shield is not decorative, whatever the Academy's uniform guide implies.",
+      "description": "**Carry lane.** Block a projectile with your {item:minecraft:shield} shield.\n\n---\nSkeletons do not come to the door. They stand in the dark and let the arrows do the walking.\n\nFace them with the shield up and the arrows stop at the wood. The shield is not decorative, whatever the Academy's uniform guide implies.",
       "icon": {
         "item": "minecraft:shield"
       },
@@ -145,18 +178,18 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
         "x": 5,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "sc_manual",
       "title": "SecurityCraft Manual",
-      "description": "Get the {item:securitycraft:sc_manual} SecurityCraft manual and read it. Everything in the build lane is in that book.",
+      "description": "**Build lane.** Craft the {item:securitycraft:sc_manual} SecurityCraft manual.\n\n---\nThe other half of the defense manual is not about holding a shield. It is about building a camp that holds itself: beams, codes, cameras, a gun that thinks.\n\nThen read it. Every build in this lane is in that book, recipes included. Beeping machinery is not folk craft.\n\n## Recipe (crafting table, shapeless)\n- {item:minecraft:book} Book + {item:minecraft:iron_bars} iron bars",
       "icon": {
         "item": "securitycraft:sc_manual"
       },
@@ -173,18 +206,18 @@
         },
         {
           "type": "xp",
-          "amount": 60
+          "amount": 5
         }
       ],
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 3
       }
     },
     {
       "id": "motion_light",
       "title": "Motion Light",
-      "description": "Craft a {item:securitycraft:motion_activated_light} motion-activated light and install it on the perimeter. Night movers trip it so you can see them coming.",
+      "description": "**Build lane, later.** Place a {item:securitycraft:motion_activated_light} motion-activated light.\n\n---\nA porch light for a camp nobody visits. It comes on when anything alive gets within five blocks, which out here means you, coming home in the dark, or whatever followed you.\n\nMount it on the perimeter. The manual likes a lit approach.\n\n## Recipe (crafting table)\n- Top: {item:minecraft:redstone_lamp} redstone lamp (4 redstone around a block of {item:minecraft:glowstone} glowstone)\n- Middle: {item:securitycraft:portable_radar} portable radar (7 iron, a redstone torch, 1 redstone)\n- Bottom: {item:minecraft:stick} stick\n\n**Later:** glowstone grows on Ignis. Atmos has it in pinches: a wreck's chest, a witch, a trader. This entry opens with What Ignis Was, in Ignis Ashes.",
       "icon": {
         "item": "securitycraft:motion_activated_light"
       },
@@ -201,18 +234,19 @@
         },
         {
           "type": "xp",
-          "amount": 90
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 2
-      }
+        "x": 4,
+        "y": 4
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "laser_block",
       "title": "Laser Fence",
-      "description": "Craft a {item:securitycraft:laser_block} laser block and pair two to make a beam. Crossing the beam trips your security.",
+      "description": "**Build lane.** Place a {item:securitycraft:laser_block} laser block.\n\n---\nOne laser block is expensive jewelry. Two, within five blocks of each other, draw a beam between them. It only glows until you sneak and right-click either block with a {item:securitycraft:redstone_module} redstone module; then anything but you that crosses it trips your security.\n\nA beam is a promise about a line on the ground. Fit the right module and it speaks up for anything that crosses, mob or person, however it arrived.\n\n## Recipe (crafting table)\n- Corners: 4 {item:minecraft:cobblestone} cobblestone (blackstone or cobbled deepslate also work)\n- Edges: 4 {item:minecraft:glass_pane} glass panes\n- Center: 1 {item:minecraft:redstone_block} block of redstone\n\nMake a spare: the block reinforcer eats one.",
       "icon": {
         "item": "securitycraft:laser_block"
       },
@@ -229,7 +263,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -240,15 +274,15 @@
     {
       "id": "block_reinforcer",
       "title": "Block Reinforcer",
-      "description": "Craft a {item:securitycraft:universal_block_reinforcer_lvl1} level-1 block reinforcer and right-click ordinary blocks. Reinforced walls take more to break.",
+      "description": "**Build lane.** Craft a {item:securitycraft:universal_block_reinforcer_lvl1} level-1 block reinforcer and reinforce a block with it.\n\n---\nOrdinary oak remembers every punch. Reinforced walls answer only to you: nobody else can break them.\n\nHold the reinforcer and break an ordinary block to reinforce it, or right-click the reinforcer, put blocks in its left slot and take them out on the right. The level-1 tool has 300 uses.\n\n## Recipe (crafting table)\n- Top: empty, {item:minecraft:diamond} diamond, {item:minecraft:glass} glass\n- Middle: {item:minecraft:redstone} redstone, {item:securitycraft:laser_block} laser block, diamond\n- Bottom: {item:minecraft:stick} stick, redstone, empty",
       "icon": {
         "item": "securitycraft:universal_block_reinforcer_lvl1"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "securitycraft:universal_block_reinforcer_lvl1",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/reinforced_a_block",
+          "icon": "securitycraft:universal_block_reinforcer_lvl1"
         }
       ],
       "rewards": [
@@ -258,18 +292,18 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 4
+        "x": 3,
+        "y": 3
       }
     },
     {
       "id": "security_camera",
       "title": "Security Camera",
-      "description": "Craft a {item:securitycraft:security_camera} security camera and watch the approaches. Hostiles show up on the feed.",
+      "description": "**Build lane.** Place a {item:securitycraft:security_camera} security camera.\n\n---\nWatch the approaches from inside, with the door shut. Bind the camera to a camera monitor and look through it from anywhere on Atmos.\n\nThe first time you check the feed at night, there will be something on it that was not there when you built the wall.\n\n## Recipe (crafting table)\n- 6 {item:minecraft:iron_ingot} iron, reinforced glass, a reinforced block of redstone and a stick. Make the reinforced parts with your reinforcer.",
       "icon": {
         "item": "securitycraft:security_camera"
       },
@@ -286,25 +320,26 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 3,
         "y": 5
       }
     },
     {
       "id": "keypad",
       "title": "Keypad",
-      "description": "Craft a {item:securitycraft:keypad} keypad and put a code on a door. Write the code down.",
+      "description": "**Build lane.** Fit a {item:securitycraft:keypad_item} Key Panel to a {item:securitycraft:keypad_frame} Frame.\n\n---\nPlace the Frame and right-click it with the Key Panel: the frame becomes a keypad. Right-click the keypad to set a code, and it sends a redstone signal when someone enters it. Wire it to a door.\n\nWrite the code down. Nobody on this planet can reset your password, and crews that keep codes in their heads end up besieging themselves.\n\n## Recipes (crafting table)\n- Frame: 7 iron ingots and 1 redstone\n- Key Panel: 8 {item:securitycraft:reinforced_stone_button} reinforced stone buttons around a {item:minecraft:heavy_weighted_pressure_plate} heavy weighted pressure plate\n- Reinforced buttons: put stone buttons in the block reinforcer's left slot and take them out on the right",
       "icon": {
         "item": "securitycraft:keypad"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/keypad_placed"
+          "advancement": "skylore:logged/keypad_fitted",
+          "icon": "securitycraft:keypad_item"
         }
       ],
       "rewards": [
@@ -314,36 +349,7 @@
         },
         {
           "type": "xp",
-          "amount": 90
-        }
-      ],
-      "pos": {
-        "x": 1,
-        "y": 4
-      }
-    },
-    {
-      "id": "portable_radar",
-      "title": "Portable Radar",
-      "description": "See them before they see the camp. Craft a {item:securitycraft:portable_radar} portable radar and carry it. A radar in a chest is a rumor.",
-      "icon": {
-        "item": "securitycraft:portable_radar"
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "securitycraft:portable_radar",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -352,16 +358,46 @@
       }
     },
     {
+      "id": "portable_radar",
+      "title": "Portable Radar",
+      "description": "**Build lane.** Set down a {item:securitycraft:portable_radar} portable radar.\n\n---\nAt the camp it messages you whenever another person comes within 25 blocks. A radar left in a chest is a rumor.\n\nOn this planet it mostly stays quiet. You keep it anyway, and you check it more than you would admit, and once in a while you could swear the silence has a shape.\n\nMotion Light and Sentry are each built around one, so make a second or break this one out again.\n\n## Recipe (crafting table)\n- 7 {item:minecraft:iron_ingot} iron around a {item:minecraft:redstone_torch} redstone torch, with 1 {item:minecraft:redstone} redstone at the bottom center.",
+      "icon": {
+        "item": "securitycraft:portable_radar"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/portable_radar_placed",
+          "icon": "securitycraft:portable_radar"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
       "id": "sentry",
       "title": "Sentry",
-      "description": "Craft a {item:securitycraft:sentry} sentry, arm it, and set who it should ignore. It covers the perimeter while you are inside.",
+      "description": "**Build lane, later.** Set down a {item:securitycraft:sentry} sentry.\n\n---\nA gun that thinks, and never runs out. Right-click it to pick a mode (hostile mobs only is the polite one), and it covers the perimeter while you are inside burning dinner.\n\n## Recipe (crafting table)\n- Top: redstone, {item:securitycraft:reinforced_dispenser} reinforced dispenser, redstone\n- Middle: iron ingot, {item:securitycraft:portable_radar} portable radar, iron ingot\n- Bottom: 3 {item:securitycraft:reinforced_iron_block} reinforced iron blocks\n\nThat is about 36 iron. The trophy system is built on one as well, so make a second or sneak and right-click this one to take it back.\n\n**Later:** this entry opens with Security Division, in Ordnance (Act IV).",
       "icon": {
         "item": "securitycraft:sentry"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/sentry"
+          "advancement": "skylore:logged/sentry_placed",
+          "icon": "securitycraft:sentry"
         }
       ],
       "rewards": [
@@ -371,18 +407,19 @@
         },
         {
           "type": "xp",
-          "amount": 220
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 4
-      }
+        "x": 5,
+        "y": 3
+      },
+      "required_stage": "ordnance_turrets"
     },
     {
       "id": "trophy_system",
       "title": "Trophy System",
-      "description": "Place a {item:securitycraft:trophy_system} trophy system. It shoots down what a sentry ignores. Read the manual for the recipe.",
+      "description": "**Build lane, later.** Place a {item:securitycraft:trophy_system} trophy system.\n\n---\nSentries shoot what comes at the camp on foot. The trophy system shoots incoming arrows and fireballs out of the air, after a half-second charge.\n\nThe night sends things that fly. Now the camp answers.\n\n## Recipe (crafting table)\n- Top: {item:securitycraft:sentry} sentry\n- Middle: {item:securitycraft:reinforced_iron_block} reinforced iron block\n- Bottom: 2 {item:minecraft:stick} sticks, one in each corner\n\nThe manual has the rest.\n\n**Later:** this entry opens with Security Division, in Ordnance (Act IV).",
       "icon": {
         "item": "securitycraft:trophy_system"
       },
@@ -399,24 +436,31 @@
         },
         {
           "type": "xp",
-          "amount": 220
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 4
-      }
+        "x": 6,
+        "y": 3
+      },
+      "required_stage": "ordnance_turrets"
     },
     {
       "id": "survive_a_chaos_night",
       "title": "Survive a Chaos Night",
-      "description": "Survival Log, addendum. The moon came up the wrong color and everything in the dark came out together.\n\nThe Chaos Moon is Atmos turning up the pressure. Hold the camp until sunrise, then claim this.\n\nThe Academy promised rescue in a week. The planet appears to have read the same memo and set its own deadline.",
+      "description": "*Optional.* **Hold.** Get through a Chaos Night alive: stay in the Overworld for at least half of it, without dying, until the moon sets. Kill ten hostile mobs with this entry open.\n\n---\n*Survival Log, addendum.*\n\n{#C4A35A}The moon came up the wrong color.{/#} Then everything in the dark came out at once, together, as if somebody had opened a gate.\n\nThe Chaos Moon is Atmos turning up the pressure. It is rare: at least 48 nights apart, so the binder cannot tell you when. Keep both lanes stocked and you will not need to know.\n\nIf you looked past the light that night, you may have seen the {#8E5A9E}dusk-purple{/#} shape, standing where it always stands. It did not help. It did not need to.\n\nThe Academy promised rescue in a week. The planet appears to have read the same memo and set its own deadline.",
       "icon": {
         "glyph": "skull"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/chaos_night_survived"
+        },
+        {
+          "type": "kill",
+          "tag": "skylore:hostiles",
+          "count": 10
         }
       ],
       "rewards": [
@@ -426,11 +470,11 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 6,
         "y": 2
       }
     }
@@ -443,11 +487,16 @@
     },
     {
       "from": "craft_a_shield",
-      "to": "iron_suit",
+      "to": "armory_clearance",
       "gate": "and"
     },
     {
-      "from": "iron_suit",
+      "from": "armory_clearance",
+      "to": "gunsmith_table",
+      "gate": "and"
+    },
+    {
+      "from": "armory_clearance",
       "to": "bow_and_arrows",
       "gate": "and"
     },
@@ -457,17 +506,17 @@
       "gate": "and"
     },
     {
+      "from": "deflect",
+      "to": "survive_a_chaos_night",
+      "gate": "and"
+    },
+    {
       "from": "perimeter_orders",
       "to": "sc_manual",
       "gate": "and"
     },
     {
       "from": "sc_manual",
-      "to": "motion_light",
-      "gate": "and"
-    },
-    {
-      "from": "motion_light",
       "to": "laser_block",
       "gate": "and"
     },
@@ -478,7 +527,7 @@
     },
     {
       "from": "block_reinforcer",
-      "to": "security_camera",
+      "to": "portable_radar",
       "gate": "and"
     },
     {
@@ -487,8 +536,13 @@
       "gate": "and"
     },
     {
-      "from": "block_reinforcer",
-      "to": "portable_radar",
+      "from": "keypad",
+      "to": "security_camera",
+      "gate": "and"
+    },
+    {
+      "from": "portable_radar",
+      "to": "motion_light",
       "gate": "and"
     },
     {
@@ -499,16 +553,6 @@
     {
       "from": "sentry",
       "to": "trophy_system",
-      "gate": "and"
-    },
-    {
-      "from": "deflect",
-      "to": "survive_a_chaos_night",
-      "gate": "and"
-    },
-    {
-      "from": "motion_light",
-      "to": "survive_a_chaos_night",
       "gate": "and"
     }
   ],

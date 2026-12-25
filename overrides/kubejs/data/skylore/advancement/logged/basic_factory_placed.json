@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:basic_smelting_factory"
+    },
+    "title": "Place a Basic Factory",
+    "description": "Smelting, enriching or crushing.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "placed": {
       "trigger": "minecraft:placed_block",

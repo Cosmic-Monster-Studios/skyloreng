@@ -1,7 +1,7 @@
 {
   "id": "skylore:medical",
   "title": "Field Medicine",
-  "order": 7,
+  "order": 8,
   "icon": {
     "glyph": "flask"
   },
@@ -12,7 +12,7 @@
     {
       "id": "medicine_reborn",
       "title": "Field Medicine",
-      "description": "Medicine is items you carry and use now: wraps first, then pills, then needles. The chapter walks you up the shelf one rung at a time, and past it to the people who make medicine a profession.",
+      "description": "**Open the kit.** Read the manual's first page: tick this entry.\n\n---\n*Academy Field Medicine, Section 1: Before Evacuation.*\n\nEvery procedure in the Academy's medical manual ends the same way: stabilize the patient, then hand them to a medevac crew within the hour.\n\nNobody is coming. You heard the static. That makes you the medevac crew.\n\nSo the manual gets shorter. Wraps for cuts. A needle for later. Pills for pain. A bed for the ward. And a page the Academy never wrote, about something living on Atmos that gets into people.\n\nLearn them in that order. When you want more than a manual can teach, the {#C4A35A}Doctor{/#} class in your skills (**O**) goes deeper.\n\n**Now open:** Wrap a Wound, Stock the Ward and The Blank Page.",
       "icon": {
         "item": "marbledsfirstaid:bandaid"
       },
@@ -24,7 +24,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         },
         {
           "type": "command",
@@ -39,15 +39,15 @@
     {
       "id": "first_wrap",
       "title": "Wrap a Wound",
-      "description": "Cloth and a steady hand beat a bare fist. The cheap {item:marbledsfirstaid:bandaid} band-aid is the first rung: carry a stack, because you will use more than you think. Next stop: the pills.",
+      "description": "**Section 2.** Make {item:marbledsfirstaid:bandaid} band-aids and put one on.\n\n---\nA wound you close stops costing you. A wound you ignore costs you all day.\n\nBand-aids are the cheapest thing in the kit: string and wool, which the black box and the local spiders have already handed you. Hold use until it is on; sneak while you look at somebody to treat them instead. Make more than one. Bad days come in groups.\n\n## Recipe (crafting table)\n- {item:marbledsfirstaid:cloth} Cloth: 2 {item:minecraft:string} string side by side.\n- Band-aid: cloth, {item:minecraft:white_wool} white wool, cloth, in a row.\n\n**Next:** The Needle.",
       "icon": {
         "item": "marbledsfirstaid:bandaid"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "marbledsfirstaid:bandaid",
-          "count": 2
+          "type": "advancement",
+          "advancement": "skylore:logged/used_a_bandaid",
+          "icon": "marbledsfirstaid:bandaid"
         }
       ],
       "rewards": [
@@ -58,7 +58,7 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
@@ -67,37 +67,9 @@
       }
     },
     {
-      "id": "quiet_the_pain",
-      "title": "Quiet the Pain",
-      "description": "Pain distracts; distraction kills. {item:marbledsfirstaid:pain_pills} Pain pills dull the edge so you can finish the fight and walk home. Keep one for the trip back.",
-      "icon": {
-        "item": "marbledsfirstaid:pain_pills"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/pain_pills"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 2
-      }
-    },
-    {
       "id": "the_needle",
       "title": "The Needle",
-      "description": "{item:marbledsfirstaid:syringe} Syringes act faster than anything you swallow. They cost more to make, and that is the trade. Doctors make them sing; anyone can make them work.",
+      "description": "**Section 3.** Craft or carry a {item:marbledsfirstaid:syringe} syringe.\n\n---\nAn empty syringe treats nothing. The manual is very firm about this, and for once it is right.\n\nIt is a container. Later, once you can brew, it carries the two drugs that buy minutes when minutes are all anyone has. Make them now, while glass is easy, and keep them in a clean chest.\n\n## Recipe (crafting table, makes 3)\n- 4 {item:minecraft:glass} glass, 1 {item:minecraft:iron_ingot} iron ingot, 1 {item:minecraft:iron_nugget} iron nugget.\n- Glass is smelted sand. Most crash islands have sand; if yours has none, this waits for the next island.\n\n**Next:** Quiet the Pain.",
       "icon": {
         "item": "marbledsfirstaid:syringe"
       },
@@ -114,7 +86,36 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "quiet_the_pain",
+      "title": "Quiet the Pain",
+      "description": "**Section 4.** Take {item:marbledsfirstaid:pain_pills} pain pills.\n\n---\nPain takes your attention, and attention is what keeps you on the island instead of beside it.\n\nThe pills need a fermented spider eye, and that needs sugar. Few crash islands grow sugar cane or keep bees. If yours has neither, this page waits for another island or a trade. Write it on the list and keep going.\n\n## Recipe\n- {item:marbledsfirstaid:pill_bottle} Pill bottle: 1 iron nugget over 2 glass.\n- {item:minecraft:fermented_spider_eye} Fermented spider eye: a spider eye, a brown mushroom and {item:minecraft:sugar} sugar.\n- Pain pills: the fermented spider eye over the pill bottle.\n\n**Next:** The Dark Kit, which opens later, in Act II: its morphine is brewed, and brewing needs what no crash island has.",
+      "icon": {
+        "item": "marbledsfirstaid:pain_pills"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/took_pain_pills",
+          "icon": "marbledsfirstaid:pain_pills"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
         }
       ],
       "pos": {
@@ -125,7 +126,7 @@
     {
       "id": "dark_kit",
       "title": "The Dark Kit",
-      "description": "The top of the shelf: the {item:marbledsfirstaid:medkit} medkit you hope you never need. Everything below this taught you to use it properly.\n\nThe needles past this point are the serious kit. Carry them for the crew, not just yourself.",
+      "description": "**Section 5.** Craft or carry a {item:marbledsfirstaid:medkit} medkit.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\nThe page every medic reads twice. The medkit is the kit you hope you never open, and it needs {item:marbledsfirstaid:morphine} morphine.\n\nMorphine is brewed, not crafted: an empty {item:marbledsfirstaid:medicine_bottle} medicine bottle below, an awkward potion on top, then a fermented spider eye. The potion needs nether wart, the stand a blaze rod. Neither is anywhere near your island.\n\n## Recipe (crafting table)\n- 4 {item:minecraft:leather} leather, 2 {item:marbledsfirstaid:bandages} bandages, 2 band-aids and 1 morphine.\n- Bandages: 4 white wool and 2 cloth.\n\n**Next:** The Drop.",
       "icon": {
         "item": "marbledsfirstaid:medkit"
       },
@@ -142,18 +143,19 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
         "x": 5,
         "y": 2
-      }
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "the_drop",
       "title": "The Drop",
-      "description": "Craft a {item:marbledsfirstaid:morphine_syringe} morphine syringe.\n\nThe needle that buys minutes when minutes are all anyone has. Pain is data, not a leash, but sometimes the data can wait.",
+      "description": "**Section 6.** Brew a {item:marbledsfirstaid:morphine_syringe} morphine syringe and carry it.\n\n---\nThis is what the empty syringes were for. A brewing stand fills them.\n\nMorphine buys minutes when minutes are all anyone has. Pain is information, the manual says, but sometimes the information can wait until everyone is home.\n\n## Filling a syringe (brewing stand)\n- First: an empty {item:marbledsfirstaid:syringe} syringe **below**, where the bottle goes, and an **Awkward Potion on top**, where the ingredient goes. That makes an awkward syringe.\n- Then: a {item:minecraft:fermented_spider_eye} fermented spider eye on top makes it morphine.\n\n**Next:** Adrenaline.",
       "icon": {
         "item": "marbledsfirstaid:morphine_syringe"
       },
@@ -170,18 +172,19 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
         "x": 6,
         "y": 2
-      }
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "adrenaline",
       "title": "Adrenaline",
-      "description": "Craft an {item:marbledsfirstaid:adrenaline_syringe} adrenaline syringe.\n\nFor the crew member who is down and still needs to walk home.\n\n**Skill Trial:** claiming this entry completes the Doctor Trial for Adrenal Override.",
+      "description": "**Section 7.** Brew an {item:marbledsfirstaid:adrenaline_syringe} adrenaline syringe and carry it.\n\n---\nFor the crew member who is down and still has to walk home. Brewed into a syringe, like morphine.\n\nCarry one for each person you fly with. You will not get to choose which day you need it.\n\n## Filling a syringe (brewing stand)\n- The same awkward syringe as for morphine, with a {item:minecraft:rabbit_foot} rabbit's foot on top.\n\n**Skill Trial:** claiming this entry completes the Doctor Trial for Adrenal Override.\n\nThat is the whole shelf, from string to stimulant. The manual ends here. You do not.",
       "icon": {
         "item": "marbledsfirstaid:adrenaline_syringe"
       },
@@ -198,7 +201,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "questqueen_skills:skill_flag",
@@ -209,40 +212,13 @@
       "pos": {
         "x": 7,
         "y": 2
-      }
-    },
-    {
-      "id": "find_the_clinic",
-      "title": "Find the Clinic",
-      "description": "Craft a {item:hospitals:hospital_bed} hospital bed. A clinic makes all of this easier: beds that heal, machines that clean, rooms that smell like iodine. Build one or commandeer one, then keep it stocked.",
-      "icon": {
-        "item": "hospitals:hospital_bed"
       },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/hospital_bed"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 1,
-        "y": 1
-      }
+      "required_stage": "ignis_history"
     },
     {
       "id": "stock_the_ward",
       "title": "Stock the Ward",
-      "description": "Place {item:hospitals:hospital_bed} hospital beds until the ward holds a crew. Six is a clinic; one is a cot.\n\nThe protocol checks that you placed one. The crew checks the rest.",
+      "description": "**Ward.** Place a {item:hospitals:hospital_bed} hospital bed.\n\n---\nA bedroll is where you sleep. A hospital bed is furniture: nobody sleeps or heals in it, but it says somebody was expected.\n\nOne bed counts. A ward is as many beds as crew you expect to carry in on the same bad night, and on a crash island one is already a decision: each bed eats twelve raw iron.\n\n## Recipe\n- Bed (crafting table): 1 {item:minecraft:white_wool} white wool and 2 {item:minecraft:light_blue_wool} light blue wool over 6 {item:hospitals:stainless_steel} stainless steel.\n- {item:hospitals:unprocessed_steel} Unprocessed steel: 2 {item:minecraft:raw_iron} raw iron and 2 {item:minecraft:coal} coal. Smelt it into stainless steel.\n- Six steel is 12 raw iron and 12 coal.\n\n**Next:** Blood Work.",
       "icon": {
         "item": "hospitals:hospital_bed"
       },
@@ -259,18 +235,18 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 1
       }
     },
     {
       "id": "blood_work",
       "title": "Blood Work",
-      "description": "Blood does not lie. Learn what the bags and the machines read, and you stop guessing when someone is bleeding out. Start with an empty {item:hospitals:bloodbagempty} blood bag.",
+      "description": "**Ward.** Craft or carry an empty {item:hospitals:bloodbagempty} blood bag.\n\n---\nBlood does not lie. An empty bag is only a start: four syringes of blood and a centrifuge fill it, and nothing on Atmos puts it back into anyone.\n\n## Recipe (crafting table)\n- {item:minecraft:string} String over {item:minecraft:glass} glass over a {item:minecraft:tripwire_hook} tripwire hook, in a column.\n\nA bed and a bag. That is a clinic, by crash-site standards, and it is yours.",
       "icon": {
         "item": "hospitals:bloodbagempty"
       },
@@ -287,18 +263,18 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 1
       }
     },
     {
       "id": "the_parasite",
-      "title": "The Parasite",
-      "description": "Something out there is patient. The Calyx does not kill fast; it kills eventually, and it spreads to those who stand too close. Learn its stages. Learn the itch before the wound. A scanner tells you what your eyes cannot.",
+      "title": "The Blank Page",
+      "description": "**Addendum.** Read your own notes: tick this entry. The kit comes with it.\n\n---\n*Survival Log, written in the margin of the manual.*\n\nAtmos has an organism the Academy never cataloged. The manual leaves a page blank for that sort of thing, so you have started filling it in.\n\nInfection is an accident, caught from something already carrying it. It is slow: left alone, it kills eventually. Treated early, it goes away. Every time. Past fifty percent the anti-parasitic stops working.\n\nIt shows itself as a sore throat, then a fever; the {item:immortuoscalyx:health_scanner} health scanner sees it sooner. Sneak and right-click it.\n\nTwo doses of {item:immortuoscalyx:anti_parasitic} anti-parasitic come with this page, because the cure needs kelp, sugar and honey, and few crash islands have even one of the three.\n\n## To use one\n- **Sneak and right-click** with it in your hand. Without sneaking, nothing happens.\n\n**Now open:** Treat Yourself.",
       "icon": {
         "item": "immortuoscalyx:health_scanner"
       },
@@ -314,8 +290,13 @@
           "count": 1
         },
         {
+          "type": "item",
+          "item": "immortuoscalyx:anti_parasitic",
+          "count": 2
+        },
+        {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "locked_style": "outline",
@@ -327,15 +308,14 @@
     {
       "id": "treat_yourself",
       "title": "Treat Yourself",
-      "description": "You do not need a doctor to live. Cures are cheap and the recipes are common, so carry two {item:immortuoscalyx:anti_parasitic} anti-parasitics **before** you need them. A self-treated patient is still a patient.",
+      "description": "*Optional.* Craft an {item:immortuoscalyx:anti_parasitic} anti-parasitic yourself. The doses from the kit do not count.\n\n---\nTwo doses are a start, not a supply. The next patient might be someone you fly with.\n\n## Recipe (crafting table)\n- 3 {item:minecraft:kelp} kelp, 4 {item:minecraft:sugar} sugar, 1 {item:minecraft:honey_block} honey block and 1 {item:immortuoscalyx:syringe} syringe (this one, not the first-aid kind).\n- The syringe: 5 glass and 1 iron ingot.\n- Kelp, sugar cane and bees are rare on crash islands. What yours lacks comes from another island or a trade.",
       "icon": {
         "item": "immortuoscalyx:anti_parasitic"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "immortuoscalyx:anti_parasitic",
-          "count": 2
+          "type": "advancement",
+          "advancement": "skylore:logged/crafted_anti_parasitic"
         }
       ],
       "rewards": [
@@ -346,7 +326,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -357,7 +337,7 @@
     {
       "id": "clean_cure",
       "title": "The Clean Cure",
-      "description": "Rough medicine works. Good medicine works without the hangover. A real kit buys you the version that leaves no debt behind: {item:immortuoscalyx:calyxanide} calyxanide, the cure that ends it cleanly.",
+      "description": "*Optional.* Craft or carry {item:immortuoscalyx:calyxanide} calyxanide.\n\n---\nThe anti-parasitic only works below fifty percent, fifteen points a dose. Calyxanide takes sixty off at any stage, without the hangover unless you waited past seventy: the cure that ends it cleanly.\n\n## Recipe (crafting table)\n- 1 anti-parasitic, 1 {item:immortuoscalyx:immortuos_eggs} Immortuos eggs, 2 honey blocks, 2 {item:minecraft:gold_ingot} gold ingots and 1 iron ingot.\n- The eggs: about one in four Immortuos Converted Humans drops them. Wear your armor for that errand.",
       "icon": {
         "item": "immortuoscalyx:calyxanide"
       },
@@ -374,7 +354,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -385,13 +365,14 @@
     {
       "id": "patient_zero",
       "title": "The Itch",
-      "description": "It starts small: an itch behind the eyes, a hunger that is not yours. The Calyx has found you. You do not need a doctor to survive this. The cures are cheap and the recipes common. Someone left supplies at your door.",
+      "description": "*Survival Log, addendum.* You caught it.\n\n---\nIt started small: an itch behind the eyes, a hunger that is not yours. It will not show among your effects. A {item:immortuoscalyx:health_scanner} health scanner counts it: sneak and right-click one.\n\nBreathe. It was an accident, and the cure works. Hold an {item:immortuoscalyx:anti_parasitic} anti-parasitic, **sneak and right-click**, and the itch goes with it.\n\nThis entry carries one more dose. Claim it, then go and make your own.",
       "icon": {
         "glyph": "skull"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/calyx_itch"
         }
       ],
       "rewards": [
@@ -402,12 +383,12 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "hidden_until": {
-        "type": "trigger",
-        "id": "calyx_itch"
+        "type": "advancement",
+        "id": "skylore:logged/calyx_itch"
       },
       "pos": {
         "x": 5,
@@ -423,16 +404,16 @@
     },
     {
       "from": "first_wrap",
-      "to": "quiet_the_pain",
-      "gate": "and"
-    },
-    {
-      "from": "quiet_the_pain",
       "to": "the_needle",
       "gate": "and"
     },
     {
       "from": "the_needle",
+      "to": "quiet_the_pain",
+      "gate": "and"
+    },
+    {
+      "from": "quiet_the_pain",
       "to": "dark_kit",
       "gate": "and"
     },
@@ -448,11 +429,6 @@
     },
     {
       "from": "medicine_reborn",
-      "to": "find_the_clinic",
-      "gate": "and"
-    },
-    {
-      "from": "find_the_clinic",
       "to": "stock_the_ward",
       "gate": "and"
     },
@@ -482,8 +458,8 @@
     "op": "and",
     "conditions": [
       {
-        "type": "stage",
-        "id": "camp_established"
+        "type": "quest_complete",
+        "id": "skylore:crash_landing_protocol/no_reply"
       }
     ]
   }

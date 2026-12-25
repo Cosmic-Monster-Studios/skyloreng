@@ -10,7 +10,7 @@
 // Species armor (skylore_origins_screen 1.2.0+): a worn Tenebris set changes some of these
 // numbers. tenebrisTuning(player) reads the set from WornSet.activeSetId(player) and returns its
 // row; with no set, another species' set, or the mod absent, it returns TENEBRIS_DEFAULT, which is
-// exactly the behaviour before armor existed. The armor's kill heal and siphon cooldown are not
+// exactly the behavior before armor existed. The armor's kill heal and siphon cooldown are not
 // here: they are variants in tenebris_lone_strain.json and tenebris_spore_siphon.json.
 //
 // The species stage 'tenebris' (origin_stages.js) gates both, and /skylore_siphon needs
@@ -86,7 +86,8 @@ function setLoneBonus(player, on, bonus) {
 	if (!attr) return
 	var current = attr.getModifier(LONE_MODIFIER_ID)
 	if (current && (!on || Number(current.amount()) !== bonus)) {
-		attr.removeModifier(LONE_MODIFIER_ID)
+		// By its full name: there are two removeModifier methods, and KubeJS refuses to choose between them.
+		attr['removeModifier(net.minecraft.resources.ResourceLocation)'](LONE_MODIFIER_ID)
 		current = null
 	}
 	if (on && !current) {

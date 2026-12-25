@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "brewinandchewin:jerky"
+    },
+    "title": "Eat a strip of jerky",
+    "description": "One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "brewinandchewin:jerky"
+        }
+      }
+    }
+  }
+}

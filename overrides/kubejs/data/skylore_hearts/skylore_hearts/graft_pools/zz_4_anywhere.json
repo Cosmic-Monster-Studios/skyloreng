@@ -1,0 +1,19 @@
+{
+  "biomes": [
+    "#minecraft:is_overworld"
+  ],
+  "fragments": [
+    {
+      "structure": "skylore_hearts:graft/plains",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/plains_2",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/plains_3",
+      "surface": 2
+    }
+  ]
+}

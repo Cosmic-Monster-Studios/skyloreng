@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore:star_chart"
+    },
+    "title": "Fly a Star Chart above 256",
+    "description": "Height 256, aboard your own Skydock ship.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "granted": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

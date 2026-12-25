@@ -1,0 +1,79 @@
+{
+  "id": "skylore:replication",
+  "title": "Replication",
+  "order": 407,
+  "icon": {
+    "glyph": "flask"
+  },
+  "theme": "copper_circuit",
+  "grid_width": 3,
+  "grid_height": 2,
+  "tiles": [
+    {
+      "id": "ray_soaked_ore",
+      "title": "Ray-Soaked Ore",
+      "description": "**Waiting.** This entry cannot be finished yet.\n\n---\n*Waiting: this part of the voyage is not built yet.*",
+      "icon": {
+        "glyph": "pickaxe"
+      },
+      "tasks": [
+        {
+          "type": "trigger",
+          "trigger": "skylore:waiting/ray_soaked_ore"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "replicator",
+      "title": "Replicator",
+      "description": "**Waiting.** This entry cannot be finished yet.\n\n---\n*Waiting: this part of the voyage is not built yet.*",
+      "icon": {
+        "glyph": "hammer"
+      },
+      "tasks": [
+        {
+          "type": "trigger",
+          "trigger": "skylore:waiting/replicator"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "ray_soaked_ore",
+      "to": "replicator",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_v",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:the_swarm/first_light"
+      }
+    ]
+  },
+  "hide_until_unlocked": true
+}

@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:book"
+    },
+    "title": "Learn your first skill",
+    "description": "On the Skills page of this book.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "granted": {
       "trigger": "minecraft:impossible"

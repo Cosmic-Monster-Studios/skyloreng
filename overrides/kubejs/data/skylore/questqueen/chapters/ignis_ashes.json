@@ -1,0 +1,400 @@
+{
+  "id": "skylore:ignis_ashes",
+  "title": "Ignis Ashes",
+  "parent": "skylore:act_ii",
+  "order": 106,
+  "icon": {
+    "item": "minecraft:polished_blackstone_bricks"
+  },
+  "theme": "ember_forge",
+  "grid_width": 5,
+  "grid_height": 4,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:ignis_ascent/land_on_ignis"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "same_silence",
+      "title": "Same Silence",
+      "description": "**On Ignis.** Place your {item:skylore:subspace_transmitter} Sub-Space Transmitter on Ignis.\n\n---\n*Survival Log, Ignis, Day 1.*\n\nYou set it on the hottest rock you have ever stood on and run the Academy call on every Fleet channel. Then again on the hour. Then once more, in case the first two were the heat.\n\n{size:16}{#C4A35A}Same silence.{/#}{/size}\n\nA different world, a different sky, and the same polite nothing. Not the hiss of distance. Not interference. The call goes out, and nothing comes back, exactly the way nothing came back on Atmos.\n\nThere is a reason. You do not have it yet. Write the date down; one day it will matter.\n\n**Next:** What Ignis Was.",
+      "icon": {
+        "item": "skylore:subspace_transmitter"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ignis_transmitter"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "what_ignis_was",
+      "title": "What Ignis Was",
+      "description": "**On Ignis.** Walk inside a kiln hall: a bastion or a fortress.\n\n---\nThe Pyrrhim built in dark brick and wrote on quartz. The tablets are still on the walls.\n\n*[...it came as a warmth with no face. It made the world gentle, and we were grateful...]*\n\n*[...the gentleness was not for us. We were the soil...]*\n\n{size:14}{#C4A35A}Ignis was the first world the Parasite infected.{/#}{/size}\n\nUntil its own people blew it up. The Pyrrhim burned their world rather than leave it to what they fought. The lava bowls hanging over the void are what was left. The weapon that did it was made from their own dead, and the dark halls still hold them.\n\n## Where to look\n- Bastions sit on big islands; one was about 350 blocks from a landing, on foot.\n- Fortresses often stand alone across open void. Bring a way over.\n\n## Before you fly home\n- For John: 8 {item:minecraft:polished_blackstone_bricks} polished blackstone bricks or {item:minecraft:nether_bricks} nether bricks, and 4 {item:minecraft:quartz} quartz.\n- Refuel the rocket.\n\n**Now open:** where their other orders are done, Turbine Engine (Windward), An Encore (Smoke and Steel), Teknari Cybernetics, the Church of Ender, Second Stage, Ostrum, Electric Chainsaw (Meta Industries Floor), Chargepad (Wired Up), and the rest of this page.",
+      "icon": {
+        "item": "minecraft:quartz"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/kiln_hall"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "ignis_history"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_what_ignis_was\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Ignis History"
+        }
+      ],
+      "scrolls": [
+        "skylore:ignis_ashes_what_ignis_was"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      },
+      "required_stage": "rocket_launch"
+    },
+    {
+      "id": "atmos_is_next",
+      "title": "Atmos Is Next",
+      "description": "*Optional.* Read the last tablet: tick this entry.\n\n---\n*[...when the field was spent, the Guest went looking for another...]*\n\n*Survival Log.* You think of Atmos from above. Ice beside jungle beside sand, every island in its own plot.\n\nYou put the tablet down, and do not finish the thought.\n\n**Now open:** Blaze Rod and Survey Scanner.",
+      "icon": {
+        "item": "minecraft:wheat"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "blaze_rod",
+      "title": "Blaze Rod",
+      "description": "*Optional.* Take a {item:minecraft:blaze_rod} blaze rod from a blaze.\n\n---\nBlazes keep the fortresses, turning in the heat like coals that learned to fly.\n\nTheir rods burn hotter than anything on Atmos. Skydock's turbine engine wants them, eyes of ender want them, and an Ignis furnace takes them when the lava runs out.",
+      "icon": {
+        "item": "minecraft:blaze_rod"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:nether/obtain_blaze_rod"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "find_an_eye_of_ender",
+      "title": "Eye of Ender",
+      "description": "*Optional.* Craft or carry an {item:minecraft:ender_eye} eye of ender.\n\n---\nBlaze powder and an {item:minecraft:ender_pearl} ender pearl. Throw one and it flies off toward something far away, then falls, as if it lost its nerve.\n\nThe Beryl have a word for what it points at, and John says it quietly. Keep this one. You will need more.",
+      "icon": {
+        "item": "minecraft:ender_eye"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ender_eye"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "scanner",
+      "title": "Survey Scanner",
+      "description": "*Optional.* Craft or carry a Scannable {item:scannable:scanner} scanner.\n\n---\nThe Pyrrhim read their world in quartz, and so can you: the scanner takes {item:minecraft:quartz} quartz, which is why it waited for Ignis.\n\nEmpty, it scans nothing. Sneak and right-click to open it, slot in a module, then hold right-click to scan. The two blank modules that come with this entry are for your first ones.\n\n**Now craftable:** scanner modules.\n\n![Sneak and right-click the scanner: modules go in the top row.](skylore:textures/quest/scanner_modules.png)",
+      "icon": {
+        "item": "scannable:scanner"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanner"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "survey_scanning"
+        },
+        {
+          "type": "item",
+          "item": "scannable:blank_module",
+          "count": 2
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Scanner Modules"
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "utility_modules",
+      "title": "Chest and Fluid Modules",
+      "description": "*Optional.* Scan with a {item:scannable:chest_module} chest module and a {item:scannable:fluid_module} fluid module in your scanner. Both can sit in it at once.\n\n---\nLoot an island before you leave it, and find the water and lava the next orders will ask for. On Ignis, the lava finds you.",
+      "icon": {
+        "item": "scannable:chest_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_chest_module",
+          "icon": "scannable:chest_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_fluid_module",
+          "icon": "scannable:fluid_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "ore_modules",
+      "title": "Ore Modules",
+      "description": "*Optional.* Scan with a {item:scannable:common_ores_module} common ores module and a {item:scannable:rare_ores_module} rare ores module in your scanner. Both can sit in it at once.\n\n---\nMine without guessing, and stop drilling the underside of your only island. The Academy calls this a prospecting survey. You call it not falling off.",
+      "icon": {
+        "item": "scannable:rare_ores_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_common_ores_module",
+          "icon": "scannable:common_ores_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_rare_ores_module",
+          "icon": "scannable:rare_ores_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "entity_modules",
+      "title": "Entity Modules",
+      "description": "*Optional.* Scan with a {item:scannable:hostile_entity_module} monster module and an {item:scannable:friendly_entity_module} animal module in your scanner. Both can sit in it at once.\n\n---\nOne marks monsters through walls. The other marks villagers and animals, so you stop flying past them.\n\nOn Atmos, things still appear where nothing stood. Now you see them coming.",
+      "icon": {
+        "item": "scannable:hostile_entity_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_hostile_entity_module",
+          "icon": "scannable:hostile_entity_module"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_friendly_entity_module",
+          "icon": "scannable:friendly_entity_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "range_module",
+      "title": "Range Module",
+      "description": "*Optional.* Scan with a {item:scannable:range_module} range module beside another one.\n\n---\nIt stretches every scan further. Islands are small, but the next one is not always in view.",
+      "icon": {
+        "item": "scannable:range_module"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scanned_with_range_module",
+          "icon": "scannable:range_module"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "required_stage": "ignis_history"
+    }
+  ],
+  "links": [
+    {
+      "from": "same_silence",
+      "to": "what_ignis_was",
+      "gate": "and"
+    },
+    {
+      "from": "what_ignis_was",
+      "to": "atmos_is_next",
+      "gate": "and"
+    },
+    {
+      "from": "atmos_is_next",
+      "to": "blaze_rod",
+      "gate": "and"
+    },
+    {
+      "from": "blaze_rod",
+      "to": "find_an_eye_of_ender",
+      "gate": "and"
+    },
+    {
+      "from": "atmos_is_next",
+      "to": "scanner",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "utility_modules",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "ore_modules",
+      "gate": "and"
+    },
+    {
+      "from": "ore_modules",
+      "to": "entity_modules",
+      "gate": "and"
+    },
+    {
+      "from": "scanner",
+      "to": "range_module",
+      "gate": "and"
+    }
+  ]
+}

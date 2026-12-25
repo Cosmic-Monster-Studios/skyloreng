@@ -1,0 +1,190 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanismgenerators:advanced_solar_generator"
+    },
+    "title": "Open an Advanced Solar by day",
+    "description": "The Advanced Solar Generator. It has to be making power: daylight and open sky.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -1,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -2,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -2,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -2,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -2,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -2,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -2,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -2,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -2,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -2,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:advanced_solar_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

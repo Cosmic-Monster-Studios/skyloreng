@@ -1,0 +1,415 @@
+{
+  "id": "skylore:the_church",
+  "title": "Church of Ender",
+  "order": 203,
+  "icon": {
+    "item": "irons_spellbooks:scroll_forge"
+  },
+  "theme": "end_chorus",
+  "grid_width": 6,
+  "grid_height": 5,
+  "tiles": [
+    {
+      "id": "the_violet_hour",
+      "title": "The Violet Hour",
+      "description": "**The Church, Lesson 1.** Bring John bricks from an Ignis hall: carry 8 {item:minecraft:polished_blackstone_bricks} polished blackstone bricks or 8 {item:minecraft:nether_bricks} nether bricks.\n\n---\n*Liturgy of the Violet Hour.* *When the sky turns violet, the faithful set down what they carried and say where they have been.*\n\nYou tell John where you have been. He does not look surprised. He looks like someone who has waited a long time for a visitor to say it out loud.\n\n{#9B7FD4}\"Bring me bricks from one of their halls. Not a story. Stories wear smooth. Bricks remember the kiln.\"{/#}\n\nHe gives you a book about the Static, the world the Beryl left. {#9B7FD4}\"So you know what I am, before I tell you what they were.\"{/#}\n\n## Where to look\n- Bastion halls are built of polished blackstone bricks, fortress halls of nether bricks. Either counts.\n- Bastions are the ones you can walk to. Bring a pickaxe, and the fuel to fly home.\n\n**Next:** What the Beryl Call It.",
+      "icon": {
+        "item": "minecraft:polished_blackstone_bricks"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/kiln_hall_brick"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_beryl_homeworld\"] 1"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "what_the_beryl_call_it",
+      "title": "What the Beryl Call It",
+      "description": "**The Church, Lesson 2.** Hand John 4 {item:minecraft:quartz} Nether quartz.\n\n---\nHe holds a crystal to the violet window. Script surfaces in it, fine as soot: Pyrrhim writing. He reads it twice, then sets it down, as if it might wake.\n\n{#9B7FD4}\"They called it the Guest. A warmth with no face. The Beryl have a name for it, and I have not said it in this room since I built the room.\"{/#}\n\n{size:18}{#9B7FD4}Immortuos Calyx. The Parasite.{/#}{/size}\n\n{#9B7FD4}\"Ignis was its first farm. Atmos was laid out like a field; now you know by whom. The infection in your medical kit is the same thing, scratch-sized: an accident, and curable. Never let anyone tell you otherwise.\"{/#}\n\n{#9B7FD4}\"And the Earth Spirit keeps putting you back on your feet. Not out of love. It wants the farm ended, and it needs someone alive to end it.\"{/#}\n\nHe presses four crying obsidian into your hands. {#9B7FD4}\"For the forge.\"{/#}\n\n**Next:** Scroll Forge.",
+      "icon": {
+        "item": "minecraft:quartz"
+      },
+      "tasks": [
+        {
+          "type": "submit",
+          "item": "minecraft:quartz",
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:crying_obsidian",
+          "count": 4
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "scrolls": [
+        "skylore:the_church_what_the_beryl_call_it"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "scroll_forge",
+      "title": "Scroll Forge",
+      "description": "**The Church, Lesson 3.** Set down a {item:irons_spellbooks:scroll_forge} Scroll Forge.\n\n---\n*Liturgy, the Act of Membership.* *Whoever writes for the Church is of the Church, whether they asked or not.*\n\n*In the margin:* {#9B7FD4}I did not ask either.{/#}\n\nThe forge takes ink, paper and a focus and writes a spell scroll. Take the scroll to the Inscription Table with a spellbook to slot the spell.\n\nJohn watches the first sheet curl out warm. {#9B7FD4}\"Now you know what the ink is for. We write down what it does, so it cannot edit what we remember.\"{/#}\n\n## Recipe\nFour crying obsidian (John's) and three polished deepslate.\n{recipe:irons_spellbooks:scroll_forge}\n\n![The Scroll Forge. Ink, paper and a focus on the left; spells on the right.](skylore:textures/quest/scroll_forge.png)\n\n**Now craftable:** school upgrade orbs and the Eldritch Manuscript.\n\n**Now open:** The Glow Fields, First Scroll and Fight the Man. The undercroft below this row opens once Fight the Man is done too.\n\nWith Noven's Teknari engineering clearance as well, {#C4A35A}Act IV: Automaton Network{/#} opens.",
+      "icon": {
+        "item": "irons_spellbooks:scroll_forge"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/scroll_forge_placed",
+          "icon": "irons_spellbooks:scroll_forge"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "church_of_ender"
+        },
+        {
+          "type": "stage",
+          "stage": "spellbooks_school_upgrades"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_arcanus_history\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        },
+        {
+          "type": "toast",
+          "message": "Church of Ender: Accepted"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 2500
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "first_scroll",
+      "title": "First Scroll",
+      "description": "*Optional.* Write a {item:irons_spellbooks:scroll} spell scroll at the Scroll Forge and cast it.\n\n---\nInk, paper, and a focus for the school you want. An {item:minecraft:ender_pearl} ender pearl is the Church's own focus. A scroll casts once, straight off the paper; slotted into a worn spellbook, it casts again and again.\n\n*In the margin:* {#9B7FD4}Your handwriting is worse than mine. The forge does not care. I do.{/#}",
+      "icon": {
+        "item": "irons_spellbooks:scroll"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cast_from_a_scroll",
+          "icon": "irons_spellbooks:scroll"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "fire_and_lightning",
+      "title": "Fire and Lightning Runes",
+      "description": "*Optional.* Carry a {item:irons_spellbooks:fire_rune} Fire Rune and a {item:irons_spellbooks:lightning_rune} Lightning Rune.\n\n---\nUse them on enemies, not dinner, and keep them off the machines.\n\n- Fire: eight {item:minecraft:blaze_rod} blaze rods around a blank runestone.\n- Lightning: eight {item:irons_spellbooks:lightning_bottle} bottles of lightning around another.",
+      "icon": {
+        "item": "irons_spellbooks:fire_rune"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fire_rune"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/lightning_rune"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "school_upgrade",
+      "title": "School Upgrade",
+      "description": "*Optional.* Carry an {item:irons_spellbooks:upgrade_orb} Upgrade Orb.\n\n---\nArcane ingots around a mithril core, sealed with {item:irons_spellbooks:cinder_essence} Cinder Essence. The essence drops from the Ancient Knights who still guard ruins on Ignis, so this is a hunt, not a recipe.\n\n{recipe:irons_spellbooks:upgrade_orb}\n\n{#9B7FD4}\"Knights who outlived their kingdom. I know the feeling.\"{/#}",
+      "icon": {
+        "item": "irons_spellbooks:upgrade_orb"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/upgrade_orb"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "advanced_spellbook",
+      "title": "Grimoire",
+      "description": "*Optional.* Wear a better spellbook: gold (the {item:irons_spellbooks:gold_spell_book} Apprentice's Spell Book), diamond (the {item:irons_spellbooks:diamond_spell_book} Enchanted Spell Book) or netherite (the {item:irons_spellbooks:netherite_spell_book} Ancient Codex).\n\n**Opens after claiming:** Ironbound Tome (John's Spellbooks).\n\n---\nIt goes in the spellbook slot beside your inventory. More slots, more mana, more spells at once. Gold and diamond books are bound in {item:irons_spellbooks:hogskin} hogskin from Ignis hoglins; netherite takes netherite.\n\nJohn owns a netherite one. He will not let you hold it.",
+      "icon": {
+        "item": "irons_spellbooks:diamond_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wore_a_grimoire",
+          "icon": "irons_spellbooks:gold_spell_book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      },
+      "required_stage": "spellbooks_grimoires"
+    },
+    {
+      "id": "fight_the_man",
+      "title": "Fight the Man",
+      "description": "**Trial.** Kill 10 piglins. Kills count only while this entry is open, so this means another trip to Ignis.\n\n**Opens after claiming:** Scroll Forge, on this page.\n\n---\n{#9B7FD4}\"They squat in a dead people's house and charge rent in gold. I have opinions about landlords.\"{/#}\n\nThe Deacon will make you clear its hall before it lets you near the altar. John would like you to practice on someone else's.\n\nWhen it is done, talk to John. He will give you a Trans-Relocator to the undercroft, where the Church keeps **the Static Deacon**: a caretaker nobody has paid in a very long time.",
+      "icon": {
+        "item": "minecraft:piglin_head"
+      },
+      "tasks": [
+        {
+          "type": "kill",
+          "entity": "minecraft:piglin",
+          "count": 10,
+          "icon": "minecraft:piglin_head"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/trial_john"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      },
+      "required_stage": "church_of_ender"
+    },
+    {
+      "id": "undercroft_key",
+      "title": "The Undercroft Key",
+      "description": "*Optional.* Talk to John and take his Trans-Relocator to the undercroft.\n\n---\nHe hands it over the way you would hand someone the key to a cellar you have not been down in years.\n\n{#9B7FD4}\"The tablets are filed under the altar. The caretaker files them again every night. Please do not argue with it about the system.\"{/#}\n\nUse the relocator to go, and use it again to come back.",
+      "icon": {
+        "item": "minecraft:trial_key"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/relocator_john"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      },
+      "required_stage": "church_of_ender"
+    },
+    {
+      "id": "static_deacon",
+      "title": "Case File: The Static Deacon",
+      "description": "*Optional.* Defeat the Static Deacon in the Church's undercroft.\n\n---\n{size:14}{#9B7FD4}The Static Deacon{/#}{/size}\n\nA Beryl caretaker grown out of static dust under the altar. Never ordained, never paid, never asked to leave. It guards the undercroft where the Beryl filed the Pyrrhim tablets, and it keeps the floor holy.\n\nJohn would prefer you not tell him about this.\n\n## What you are walking into\n- **The arena:** a nave floored with consecrated end stone, with pillars and choir stalls for cover. You land inside it, and that starts the fight.\n- **What hurts it:** while it stands on live floor, the floor heals and shields it. Break or cover one block of a flagstone and that whole stone dies. Strip the nave; when only the altar is left, it kneels there. Knock it off and finish it before the floor grows back.\n- **If it gets you:** your things stay in the crypt. Talk to John for another relocator.\n- **Getting back:** use the Trans-Relocator again. Fall out of the crypt and you are set back at the entrance.",
+      "icon": {
+        "item": "minecraft:end_stone"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:static_deacon/deacon_silenced"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "static_deacon_cleared"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "item",
+          "item": "skylore_bosses:static_thurible",
+          "count": 4
+        },
+        {
+          "type": "toast",
+          "message": "Record: The Static Deacon"
+        }
+      ],
+      "locked_style": "outline",
+      "pos": {
+        "x": 3,
+        "y": 4
+      },
+      "required_stage": "church_of_ender"
+    }
+  ],
+  "links": [
+    {
+      "from": "the_violet_hour",
+      "to": "what_the_beryl_call_it",
+      "gate": "and"
+    },
+    {
+      "from": "what_the_beryl_call_it",
+      "to": "scroll_forge",
+      "gate": "and"
+    },
+    {
+      "from": "scroll_forge",
+      "to": "first_scroll",
+      "gate": "and"
+    },
+    {
+      "from": "first_scroll",
+      "to": "fire_and_lightning",
+      "gate": "and"
+    },
+    {
+      "from": "first_scroll",
+      "to": "school_upgrade",
+      "gate": "and"
+    },
+    {
+      "from": "the_violet_hour",
+      "to": "advanced_spellbook",
+      "gate": "and"
+    },
+    {
+      "from": "what_the_beryl_call_it",
+      "to": "fight_the_man",
+      "gate": "and"
+    },
+    {
+      "from": "scroll_forge",
+      "to": "undercroft_key",
+      "gate": "and"
+    },
+    {
+      "from": "fight_the_man",
+      "to": "undercroft_key",
+      "gate": "and"
+    },
+    {
+      "from": "undercroft_key",
+      "to": "static_deacon",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iii",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "spellbooks_scroll_forging"
+      },
+      {
+        "type": "stage",
+        "id": "ignis_history"
+      }
+    ]
+  }
+}

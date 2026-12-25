@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "brewinandchewin:pizza"
+    },
+    "title": "Eat a slice of pizza",
+    "description": "Place the pizza, take a slice, eat it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "brewinandchewin:pizza_slice"
+        }
+      }
+    }
+  }
+}

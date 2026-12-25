@@ -1,0 +1,241 @@
+{
+  "id": "skylore:star_chart",
+  "title": "Star Chart",
+  "parent": "skylore:act_ii",
+  "order": 103,
+  "icon": {
+    "item": "skylore:star_chart"
+  },
+  "theme": "midnight_royalty",
+  "grid_width": 4,
+  "grid_height": 3,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "met_noven"
+      },
+      {
+        "type": "quest_complete",
+        "id": "skylore:windward/first_flight"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "stars_match_no_chart",
+      "title": "No Chart Matches",
+      "description": "**Navigation Order 1.** Take the sighting again: right-click your {item:skylore:sighting_post} Sighting Post.\n\n---\n*Survival Log.* You took the Sighting Post's numbers to Noven, because Noven owns the only desk on Atmos big enough to spread them out.\n\nHe read them upside down for a while, then the right way up. {#D4AF37}\"Kid, I have bought charts from four navies. Not one of them has these stars. That makes them rare, and rare is a market.\"{/#}\n\nThe {#C4A35A}Academy Flight Manual{/#}, chapter 12: a lost ship fixes its position from a steady deck above the weather, with a proper chart aboard. A post on the ground only gets you pieces.\n\nYou have a ship now. It flies above the weather.\n\n**Next:** Draw the Chart.",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "interact_block",
+          "block": "skylore:sighting_post",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 5
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "draw_the_chart",
+      "title": "Draw the Chart",
+      "description": "**Navigation Order 2.** Craft a {item:skylore:star_chart} Star Chart and place it.\n\n---\nThe Academy chart table is a brass monster bolted to a bridge. Yours is a Sighting Post married to a Skydock instrument panel, with lapis for the lenses and gold for the scale. It will do.\n\nIt belongs on your ship. Blocks will not set on a hull in flight, so place it on deck while the ship sits in its berth. The scan only counts a chart that flies with you.\n\n{recipe:skylore:star_chart}\n\n## What goes in\n- {item:skylore:sighting_post} a Sighting Post (a new one, or the one from Pieces of Atmos)\n- {item:skydock:instrument_panel} a Skydock instrument panel\n- glass panes, a gold ingot, lapis and copper\n\n**Next:** Galaxy Scan.",
+      "icon": {
+        "item": "skylore:star_chart"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/star_chart_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "galaxy_scan",
+      "title": "Galaxy Scan",
+      "description": "**Navigation Order 3.** Fly your Skydock ship, with a {item:skylore:star_chart} Star Chart aboard, to height 256 or higher (press F3: the Y number). Stay on board.\n\n---\nUp there the cloud floor is far below and nothing moves the sky but your own heading. The chart takes the whole dome in one slow sweep: every bright point, its drift, its distance.\n\n*Survival Log.* It takes most of a night. You sit on the deck and watch the needles, and you do not let yourself hope.\n\n{size:16}{#C4A35A}Ignis is the nearest world.{/#}{/size}\n\nNot a Fleet world. Not a world in any Academy catalog. A red planet close enough to reach with Noven's steel, and nothing nearer.\n\n**Now open:** Ignis Ascent, once you have also claimed Steel in Smoke and Steel.\n\n**Next:** The Nearest World.",
+      "icon": {
+        "item": "minecraft:spyglass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/galaxy_scan"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "galaxy_charted"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Galaxy Charted"
+        }
+      ],
+      "scrolls": [
+        "skylore:star_chart_galaxy_scan"
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      },
+      "required_stage": "skydock_scout"
+    },
+    {
+      "id": "nearest_world",
+      "title": "The Nearest World",
+      "description": "**Navigation Order 4.** Read the scan: right-click your {item:skylore:star_chart} Star Chart.\n\n---\nThe Academy has a rule for crews nobody can hear: go where a signal can carry. Every call you have made from Atmos has gone unanswered. Ignis is a whole other world, outside this sky. A signal might get out from there.\n\nThe obsidian frames on Atmos will not light; you have tried, or you will. The manual's answer to a world you cannot walk to is a rocket. Noven does not build rockets. Noven owns the steel rockets are built from, and he would love to discuss terms.\n\n*Survival Log.* A heading. That is more than you had on Day 1.\n\n**Next:** Ignis Ascent, which opens with Steel, in Smoke and Steel.",
+      "icon": {
+        "item": "minecraft:magma_block"
+      },
+      "tasks": [
+        {
+          "type": "interact_block",
+          "block": "skylore:star_chart",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "target": {
+        "chapter": "skylore:ignis_ascent",
+        "tile": "portals_stay_dark"
+      }
+    },
+    {
+      "id": "harbour_charts",
+      "title": "Harbor Charts",
+      "description": "*Optional.* Find a Skydock sky harbor and step inside it.\n\n---\nSkydock harbors are built in open air, high above the islands, where only ships can moor. Every one of them is a place other ships come to.\n\nThe manual says to log every safe anchorage. For once the manual and common sense agree.",
+      "icon": {
+        "item": "minecraft:lantern"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sky_harbour"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "chart_table",
+      "title": "Chart Table",
+      "description": "*Optional.* Set down a Skydock {item:skydock:chart_table} chart table.\n\n---\nThe Star Chart finds worlds. The chart table plots routes for your ship, across the sky you already have.\n\n{recipe:skydock:chart_table}\n\nThe cartography table needs paper. Few crash islands grow sugar cane: try cargo pods, or {item:farmersdelight:tree_bark} tree bark (cut a log on a cutting board with an axe; three bark make one paper).",
+      "icon": {
+        "item": "skydock:chart_table"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/chart_table_placed",
+          "icon": "skydock:chart_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "stars_match_no_chart",
+      "to": "draw_the_chart",
+      "gate": "and"
+    },
+    {
+      "from": "draw_the_chart",
+      "to": "galaxy_scan",
+      "gate": "and"
+    },
+    {
+      "from": "galaxy_scan",
+      "to": "nearest_world",
+      "gate": "and"
+    },
+    {
+      "from": "galaxy_scan",
+      "to": "harbour_charts",
+      "gate": "and"
+    },
+    {
+      "from": "galaxy_scan",
+      "to": "chart_table",
+      "gate": "and"
+    }
+  ]
+}

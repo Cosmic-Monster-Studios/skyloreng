@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "meta_steel_age",
+  "items": [
+    "skylore_origins_screen:fortis_stoneback_helmet",
+    "skylore_origins_screen:fortis_stoneback_chestplate",
+    "skylore_origins_screen:fortis_stoneback_leggings",
+    "skylore_origins_screen:fortis_stoneback_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

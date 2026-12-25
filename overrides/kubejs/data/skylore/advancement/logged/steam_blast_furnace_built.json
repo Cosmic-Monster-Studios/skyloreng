@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:steam_blast_furnace"
+    },
+    "title": "Finish a Steam Blast Furnace",
+    "description": "It counts the moment the structure forms.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "built": {
       "trigger": "modern_industrialization:built_multiblock",

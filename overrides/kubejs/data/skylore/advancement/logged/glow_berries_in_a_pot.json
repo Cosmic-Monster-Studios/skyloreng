@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:glow_berries"
+    },
+    "title": "Plant glow berries in a pot",
+    "description": "Right-click the pot. Soil goes in the lower slot, one berry in the upper one.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -12,7 +12,10 @@
     "mekanism:basic_injecting_factory",
     "mekanism:basic_infusing_factory",
     "mekanism:basic_sawing_factory",
-    "mekanism:basic_tier_installer"
+    "mekanism:basic_tier_installer",
+    "modularrouters:modular_router",
+    "modularrouters:blank_module",
+    "modularrouters:blank_upgrade"
   ],
   "actions": {
     "pickup": false,

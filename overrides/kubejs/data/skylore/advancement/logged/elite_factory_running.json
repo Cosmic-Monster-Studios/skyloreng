@@ -1,0 +1,52 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:elite_enriching_factory"
+    },
+    "title": "Run an Elite Factory",
+    "description": "Give it power and something to do. It counts while you have its window open.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "mekanism:elite_smelting_factory",
+                  "mekanism:elite_enriching_factory",
+                  "mekanism:elite_crushing_factory",
+                  "mekanism:elite_compressing_factory",
+                  "mekanism:elite_combining_factory",
+                  "mekanism:elite_purifying_factory",
+                  "mekanism:elite_injecting_factory",
+                  "mekanism:elite_infusing_factory",
+                  "mekanism:elite_sawing_factory"
+                ],
+                "state": {
+                  "active": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

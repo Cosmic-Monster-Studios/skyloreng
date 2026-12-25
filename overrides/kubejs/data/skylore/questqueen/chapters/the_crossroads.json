@@ -6,19 +6,21 @@
     "item": "minecraft:glow_berries"
   },
   "theme": "end_chorus",
-  "grid_width": 6,
+  "grid_width": 5,
   "grid_height": 4,
   "tiles": [
     {
       "id": "hear_the_two_paths",
       "title": "Hear the Two Paths",
-      "description": "These islands are a farm restocked by Immortuos Calyx, the Parasite. The Earth Spirit, the Ender Dragon, keeps bringing you back in the hope that you will end it.\n\nWhat follows is a stance, not a contract: neither path claims you or marks you, and infection stays an accident of the world, the same for every player.\n\nPurge the Parasite with the Earth Spirit, or take the glow-berry road and kill the Spirit that has been keeping you alive. Choose before you fight. The two paths are exclusive: take the first step on one and the other closes for good.\n\nThe reward below is a keepsake, not the choice. The choice is the next quest you take.",
+      "description": "**The Crossroads.** In the portal room, right-click an {item:minecraft:end_portal_frame} End portal frame.\n\n---\n{size:14}The Earth Spirit{/size}\n\nThe frame is warm. Then it is speaking.\n\nNot words. Weight. The dragon at the end of the world has been under you all along, and it is what brings you back.\n\n*Atmos is a farm.* The islands were set out like fields. Immortuos Calyx, the Parasite, restocks them with whatever falls. Ignis was the first field, until the Pyrrhim burned it rather than be kept.\n\nYour ship did not just fall. Atmos pulled it in, as it pulled every wreck. Your calls went into the Automaton's relay, and the Parasite made the relay a sink.\n\nThe Spirit anchored you here. It wants the farm ended without ending the world.\n\n{#C4A35A}Two paths.{/#} A stance, not an infection: neither marks you. Taking one closes the other for good. The reward below is a keepsake, not the choice.\n\n## Before you click\n- The frame only counts once this entry is open: claim Find the Stronghold first.\n- Any frame in the ring works, lit or not.\n\n## What each road asks\n- **Earth Spirit:** one {item:minecraft:nether_star} nether star.\n- **Calyx:** sixty-four {item:minecraft:glow_berries} glow berries now, a crate of sixty-four more at the end, and **The Ledger of the Crop** (Glow Fields, Act III) done first. It is not too late to go back for it.\n\n**Next:** Path of the Earth Spirit, or Path of the Calyx.",
       "icon": {
         "glyph": "star"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "interact_block",
+          "block": "minecraft:end_portal_frame",
+          "count": 1
         }
       ],
       "rewards": [
@@ -32,7 +34,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         },
         {
           "type": "choice",
@@ -50,15 +52,25 @@
           ]
         }
       ],
+      "fork": {
+        "tag": "QUEST COMPLETE",
+        "title": "TWO PATHS",
+        "subtitle": "A STANCE, NOT AN INFECTION",
+        "body": [
+          "TAKE ONE AND THE OTHER CLOSES FOR GOOD.",
+          "NOTHING IS CHOSEN YET. YOU CHOOSE BY FINISHING ONE OF THE TWO."
+        ],
+        "button": "UNDERSTOOD"
+      },
       "pos": {
         "x": 1,
-        "y": 1
+        "y": 2
       }
     },
     {
       "id": "path_of_the_earth_spirit",
       "title": "Path of the Earth Spirit",
-      "description": "Offer the Earth Spirit a {item:minecraft:nether_star} Nether Star. Do not kill the dragon. Nothing stops your hand but you; the Spirit is trusting you with that.\n\nThe Parasite is not native. The Proto-World is its oldest mixing ground, where it learned to blend every kind of life and then to keep them apart, like a farmer with fences. The Earth Spirit refuses the farm. It anchored your soul to Atmos and brought you back, every time, for this.\n\nCost: you refuse the glow-berry road and stay to put an end to the farm.",
+      "description": "**Choose.** Offer the Earth Spirit a {item:minecraft:nether_star} nether star: submit it.\n\n---\nThe star is the Wither's ember. The weapon that ended the first farm by ending a world.\n\nYou give it to the Spirit to use the way the Pyrrhim could not: on the Mother, not on the ground she planted.\n\nYou never go through the door. The dragon is not your enemy, and it does not want your blade. The way down runs through someone else.\n\n*Survival Log.* A rumor on the tracer that was not there an hour ago. Amanita.\n\n**Cost:** the Calyx road closes for good.\n\n**Now open:** Proto-World.",
       "icon": {
         "glyph": "shield"
       },
@@ -84,8 +96,12 @@
           "count": 1
         },
         {
+          "type": "advancement",
+          "advancement": "skylore:npc/rumor_amanita"
+        },
+        {
           "type": "xp",
-          "amount": 2000
+          "amount": 200
         },
         {
           "type": "toast",
@@ -93,94 +109,26 @@
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 1
-      }
-    },
-    {
-      "id": "proto_world",
-      "title": "The Proto-World",
-      "description": "Step inside the body the islands grew from.\n\nThe way in is not on any map the Academy owns. When you find it, the Calyx Bloom is at the heart.\n\nThe way in is the Trans-Relocator Amanita leaves at the rim of her hollow once you have beaten her.",
-      "icon": {
-        "item": "minecraft:crimson_nylium"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore_bosses:matris_calyx/enter_proto_world"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t5"
-        },
-        {
-          "type": "xp",
-          "amount": 500
-        }
-      ],
-      "locked_style": "outline",
-      "pos": {
-        "x": 3,
-        "y": 1
-      }
-    },
-    {
-      "id": "savior_of_atmos",
-      "title": "Savior of Atmos",
-      "description": "Sever the six appendages of Matris Calyx, the Parasite Mother, and destroy the Calyx Bloom.\n\nThe farm stops. Atmos keeps its people, and you keep living here, which, it turns out, was always the plan. Survival Log, closed.",
-      "icon": {
-        "item": "minecraft:nether_star"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore_bosses:matris_calyx/bloom_slain"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t5"
-        },
-        {
-          "type": "xp",
-          "amount": 4000
-        },
-        {
-          "type": "toast",
-          "message": "Savior of Atmos"
-        },
-        {
-          "type": "questqueen_skills:skill_xp",
-          "amount": 8000
-        }
-      ],
-      "locked_style": "outline",
-      "pos": {
-        "x": 4,
+        "x": 1,
         "y": 1
       }
     },
     {
       "id": "path_of_the_calyx",
       "title": "Path of the Calyx",
-      "description": "Kill the Earth Spirit, with sixty-four {item:minecraft:glow_berries} glow berries in your pack.\n\nThe Calyx's light never runs out. The Laevis have lived on it for centuries. You decided the dragon's crusade is archaic and that the galaxy deserves an energy source that never ends.\n\nThe descent is not contamination but consent: no mark, no claim. The Parasite edits ambition; the reasoning stays yours while the conclusions stop being.\n\nCost: you take the Parasite's crop and kill the being that has been bringing you back.\n\nTick the last box yourself. Choosing this path closes the other for good.",
+      "description": "**Choose.** Hand over sixty-four {item:minecraft:glow_berries} glow berries: submit them.\n\n---\nThe Calyx's light never runs out. The Laevis have lived on it for centuries. You read their ledger. You grew the crop. Now you pay your share of it.\n\nThis is consent, not contamination. No mark, no claim. The reasoning stays yours. The conclusions begin to lean.\n\nThe harvest opens the door the Spirit kept shut. On the other side it waits, and it will not stop you coming.\n\n**Cost:** the Spirit's road closes for good, and the thing that kept you alive becomes the thing you kill.\n\n## Needs\n- The Ledger of the Crop (Glow Fields) done first.\n\n**Next:** Through the Door.",
       "icon": {
         "glyph": "flask"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "minecraft:end/kill_dragon"
-        },
-        {
-          "type": "advancement",
           "advancement": "skylore:logged/glow_berries_64"
         },
         {
-          "type": "checkmark"
+          "type": "submit",
+          "item": "minecraft:glow_berries",
+          "count": 64
         }
       ],
       "rewards": [
@@ -189,28 +137,98 @@
           "stage": "path_calyx"
         },
         {
-          "type": "item",
-          "item": "minecraft:glow_berries",
-          "count": 64
-        },
-        {
           "type": "xp",
-          "amount": 2000
+          "amount": 200
         },
         {
           "type": "toast",
           "message": "Path of the Calyx"
         }
       ],
+      "requires": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "quest_complete",
+            "id": "skylore:glow_fields/ledger_of_the_crop"
+          }
+        ]
+      },
       "pos": {
         "x": 1,
-        "y": 2
+        "y": 3
+      }
+    },
+    {
+      "id": "through_the_door",
+      "title": "Through the Door",
+      "description": "**Path of the Calyx.** Enter the End.\n\n---\nThe ring lights. The dark beneath it is not empty.\n\nIf you die in there, you wake at home on Atmos. The Spirit is still keeping that promise, even now, even for you.\n\nThe totem is for when it stops.\n\n## What you are walking into\n- Light the ring first: put an eye of ender in every empty frame.\n- Pale stone over void, ringed by tall obsidian pillars.\n- No way out opens in there until the dragon dies. Until then, a Tempad, a {item:waystones:warp_scroll} warp scroll or death takes you home.\n\n**Next:** The Archaic Earth Spirit.",
+      "icon": {
+        "item": "minecraft:end_stone"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:story/enter_the_end"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "toast",
+          "message": "Through the Door"
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "the_archaic_earth_spirit",
+      "title": "The Archaic Earth Spirit",
+      "description": "**Path of the Calyx.** Kill the Ender Dragon. Only a kill made while this entry is open counts.\n\n---\n{size:14}The Archaic Earth Spirit{/size}\n\nIt brought you back every time. It does not bring itself back.\n\nIt does not plead. It fights the way old things fight, without hurry, as if it has done this before and lost.\n\n## What you are walking into\n- Arena: the End's main island. Crystals on the pillars heal it; break them first. Some sit in iron cages.\n- Way home: the exit portal opens at the center when it dies.\n- Already dead in this world? Four {item:minecraft:end_crystal} end crystals on the exit portal's edges call it back. Crystals need {item:minecraft:ghast_tear} ghast tears from Ignis.\n\n**Next:** Berry Futures, Realized.",
+      "icon": {
+        "item": "minecraft:dragon_head"
+      },
+      "tasks": [
+        {
+          "type": "kill",
+          "entity": "minecraft:ender_dragon",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 300
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 8000
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
       }
     },
     {
       "id": "the_egg",
       "title": "The Egg",
-      "description": "Take the {item:minecraft:dragon_egg} dragon egg.\n\nIt is warm. It is the last thing the Earth Spirit made. You are going to put it somewhere safe, and you are going to tell yourself that was your idea.",
+      "description": "*Optional.* Take the {item:minecraft:dragon_egg} dragon egg.\n\n---\nIt is warm. It is the last thing the Earth Spirit made.\n\nYou will put it somewhere safe, and tell yourself that was your idea.\n\n## Good to know\n- Only the first dragon a world loses leaves an egg.\n- Strike it and it jumps away. Push it with a piston, or break the block under it with a torch waiting below.",
       "icon": {
         "item": "minecraft:dragon_egg"
       },
@@ -227,18 +245,18 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "berry_futures_realised",
       "title": "Berry Futures, Realized",
-      "description": "Hand in sixty-four glow berries: the first crate.\n\nSurvival Log, final entry. The berries ship next quarter.\n\nEvery world gets a light that never goes out. It was the right call. You are sure it was the right call. You are fairly sure it was your call.",
+      "description": "**The Calyx ending.** Hand in sixty-four {item:minecraft:glow_berries} glow berries, the first crate. Then right-click your {item:skylore:subspace_transmitter} Sub-Space Transmitter and switch it off.\n\n---\n*Survival Log, final entry.*\n\nThe berries ship next quarter. Every world gets a light that never goes out.\n\nThe Pyrrhim cut a line into a tablet you once read: *the world became comfortable, but not for us.* It is comfortable now. You are the warmth in the soil.\n\nThe transmitter still works. You know exactly where the calls would go. You reach for the switch.\n\n{size:14}You stop calling.{/size}",
       "icon": {
         "glyph": "flask"
       },
@@ -247,25 +265,26 @@
           "type": "submit",
           "item": "minecraft:glow_berries",
           "count": 64
+        },
+        {
+          "type": "interact_block",
+          "block": "skylore:subspace_transmitter",
+          "count": 1
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 100
         },
         {
-          "type": "toast",
-          "message": "The farm grows."
-        },
-        {
-          "type": "questqueen_skills:skill_xp",
-          "amount": 8000
+          "type": "stage",
+          "stage": "epilogue_calyx"
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 2
+        "x": 4,
+        "y": 3
       }
     }
   ],
@@ -276,27 +295,27 @@
       "gate": "xor"
     },
     {
-      "from": "path_of_the_earth_spirit",
-      "to": "proto_world",
-      "gate": "and"
-    },
-    {
-      "from": "proto_world",
-      "to": "savior_of_atmos",
-      "gate": "and"
-    },
-    {
       "from": "hear_the_two_paths",
       "to": "path_of_the_calyx",
       "gate": "xor"
     },
     {
       "from": "path_of_the_calyx",
+      "to": "through_the_door",
+      "gate": "and"
+    },
+    {
+      "from": "through_the_door",
+      "to": "the_archaic_earth_spirit",
+      "gate": "and"
+    },
+    {
+      "from": "the_archaic_earth_spirit",
       "to": "the_egg",
       "gate": "and"
     },
     {
-      "from": "the_egg",
+      "from": "the_archaic_earth_spirit",
       "to": "berry_futures_realised",
       "gate": "and"
     }

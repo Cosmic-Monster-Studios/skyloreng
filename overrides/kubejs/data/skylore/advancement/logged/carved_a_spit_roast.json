@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "butchery:wooden_spit_rotisserie"
+    },
+    "title": "Roast a whole pig and carve it",
+    "description": "Use a knife or a cleaver on it once it has browned.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

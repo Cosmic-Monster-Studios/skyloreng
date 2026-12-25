@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "ae2_network_core",
+  "items": [
+    "skylore_origins_screen:automaton_network_rig_helmet",
+    "skylore_origins_screen:automaton_network_rig_chestplate",
+    "skylore_origins_screen:automaton_network_rig_leggings",
+    "skylore_origins_screen:automaton_network_rig_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

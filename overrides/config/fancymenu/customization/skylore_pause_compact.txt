@@ -2365,7 +2365,7 @@ element {
 
 element {
   interactable = false
-  source = Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"game_time"}/24000)+1","decimal":"false"}}, {"placeholder":"world_daytime_hour","values":{"twelve_hour_format":"false"}}:{"placeholder":"switch_case","values":{"value":"{"placeholder":"world_daytime_minute"}","cases":"0:00,1:01,2:02,3:03,4:04,5:05,6:06,7:07,8:08,9:09","default":"{"placeholder":"world_daytime_minute"}"}}
+  source = Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"world_daytime"}/24000)+1","decimal":"false"}}, {"placeholder":"world_daytime_hour","values":{"twelve_hour_format":"false"}}:{"placeholder":"switch_case","values":{"value":"{"placeholder":"world_daytime_minute"}","cases":"0:00,1:01,2:02,3:03,4:04,5:05,6:06,7:07,8:08,9:09","default":"{"placeholder":"world_daytime_minute"}"}}
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

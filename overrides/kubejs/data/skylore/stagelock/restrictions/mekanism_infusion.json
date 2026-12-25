@@ -3,7 +3,18 @@
   "requires": "mekanism_infusion",
   "items": [
     "mekanism:metallurgic_infuser",
-    "mekanismgenerators:heat_generator"
+    "mekanismgenerators:heat_generator",
+    "mekanismtools:osmium_helmet",
+    "mekanismtools:osmium_chestplate",
+    "mekanismtools:osmium_leggings",
+    "mekanismtools:osmium_boots",
+    "mekanismtools:osmium_sword",
+    "mekanismtools:osmium_pickaxe",
+    "mekanismtools:osmium_axe",
+    "mekanismtools:osmium_shovel",
+    "mekanismtools:osmium_hoe",
+    "mekanismtools:osmium_paxel",
+    "mekanismtools:osmium_shield"
   ],
   "actions": {
     "pickup": false,

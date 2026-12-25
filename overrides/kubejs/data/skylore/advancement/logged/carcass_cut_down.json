@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "butchery:iron_cleaver"
+    },
+    "title": "Cut a skinned carcass down",
+    "description": "Three more cuts once the hide is off, until the hook is empty.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

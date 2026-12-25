@@ -64,9 +64,9 @@ meteor_griefing:true
 #Should the meteors that come out of a bigger meteor when it's broken be able to destroy blocks on impact? | default= true | type= Boolean
 scatter_meteor_griefing:true
 #Should meteors spawn the meteor structure after impact? | default= true | type= Boolean
-meteor_structure:true
+meteor_structure:false
 #Should the meteors that come out of a bigger meteor when it's broken be able to destroy spawn structures on impact? | default= true | type= Boolean
-scatter_meteor_structure:true
+scatter_meteor_structure:false
 #Should the meteor structure only replace air blocks? | default= false | type= Boolean
 only_replace_air:false
 #Should the meteors that come out of a bigger meteor when it's broken only replace air blocks for their structure? | default= true | type= Boolean

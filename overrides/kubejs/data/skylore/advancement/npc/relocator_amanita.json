@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore:trans_relocator_matris_calyx"
+    },
+    "title": "Get Amanita's relocator",
+    "description": "Find her and talk to her.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "granted": {
       "trigger": "minecraft:impossible"

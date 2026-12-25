@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "scannable:friendly_entity_module"
+    },
+    "title": "Scan for animals",
+    "description": "Put its module in the top row of the scanner, then hold use until the scan goes out.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

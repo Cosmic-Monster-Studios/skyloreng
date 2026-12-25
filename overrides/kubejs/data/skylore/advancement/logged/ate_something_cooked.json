@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_porkchop"
+    },
+    "title": "Eat something you cooked",
+    "description": "Cooked meat, cooked fish or a baked potato. The black box bread does not count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#skylore:cooked_food"
+        }
+      }
+    }
+  }
+}

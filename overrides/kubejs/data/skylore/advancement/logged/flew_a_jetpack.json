@@ -1,0 +1,44 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:jetpack"
+    },
+    "title": "Fly with a Mekanism Jetpack",
+    "description": "Fill it with hydrogen, put it on and hold jump for a few seconds. Hover mode climbs too slowly to count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "up": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "items": [
+                    "mekanism:jetpack",
+                    "mekanism:jetpack_armored"
+                  ]
+                }
+              },
+              "movement": {
+                "y": {
+                  "min": 9.0
+                }
+              },
+              "flags": {
+                "is_on_ground": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

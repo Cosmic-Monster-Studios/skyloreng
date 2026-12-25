@@ -1,0 +1,14 @@
+{
+  "type": "stagelock:item",
+  "requires": "met_amanita",
+  "items": [
+    "neovitae:ara_vitae"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

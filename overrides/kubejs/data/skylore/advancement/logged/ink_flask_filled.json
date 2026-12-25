@@ -1,0 +1,33 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "spectrum:ink_flask"
+    },
+    "title": "Put ink in an ink flask",
+    "description": "Any color, any amount.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "spectrum:ink_flask",
+            "predicates": {
+              "spectrum:ink": {
+                "total": {
+                  "min": 1
+                },
+                "colors": {}
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

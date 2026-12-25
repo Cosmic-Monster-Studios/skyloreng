@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "butchery:butchers_apron_chestplate",
+              "butchery:bloody_butchers_apron_chestplate"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

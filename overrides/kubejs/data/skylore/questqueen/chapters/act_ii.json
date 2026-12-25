@@ -8,7 +8,7 @@
   "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act II: Teknari Industry\n## Noven's floor\n{#C4A35A}Survival Log, Day 30-something. A man in a cyan suit handed you a brick and called it an interview.{/#}\n\nNoven the Third built the Teknari corporation on one complaint: axes were not cool enough. It became an empire; then he came to Atmos looking for something he could not buy.\n\nSteam, steel, power, an assembly line, and, for the Good of All Teknari, implants.\n\n*Meta Industries is also here. They would like you to know that the drones are a feature.*"
+    "body": "# Act II: Teknari Industry\n## Steel, stars and a rocket\n{#C4A35A}Survival Log, Day 30-something. A man in a cyan suit handed you a brick and called it an interview.{/#}\n\nNoven the Third built the Teknari corporation on one complaint: axes were not cool enough. It became an empire; then he came to Atmos looking for something he could not buy. Now he has a floor, a license, and one employee.\n\nTwo jobs run side by side. Above the clouds, the **Star Chart** finishes what the Sighting Post started. On the ground, the **Meta floor** and **Smoke and Steel** turn island ore into steel, power and an assembly line. Where the two meet, there is a rocket.\n\n*Teknari Floor Management would like you to know that attendance is mandatory. Meta Industries would like you to know that the drones are a feature.*"
   },
   "hide_until_unlocked": true,
   "unlock": {

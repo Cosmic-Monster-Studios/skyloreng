@@ -1,0 +1,24 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "waystones:warp_plate"
+    },
+    "title": "Travel through a warp plate",
+    "description": "Stand on a plate that holds a shard from another plate.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "warp": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "waystones:warp_plate",
+        "state": {
+          "status": "warping"
+        }
+      }
+    }
+  }
+}

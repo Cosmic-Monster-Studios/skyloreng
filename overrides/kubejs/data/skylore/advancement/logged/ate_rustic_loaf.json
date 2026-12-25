@@ -1,0 +1,49 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "cookscollection:rustic_loaf"
+    },
+    "title": "Eat some rustic loaf",
+    "description": "Set it down and bite into it, or cut a slice with a knife and eat that.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "cookscollection:rustic_loaf_slice"
+        }
+      }
+    },
+    "bitten": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "cookscollection:rustic_loaf",
+                "state": {
+                  "bites": {
+                    "min": "1"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ate",
+      "bitten"
+    ]
+  ]
+}

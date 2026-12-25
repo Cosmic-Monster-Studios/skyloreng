@@ -1,0 +1,28 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "naturescompass:naturescompass"
+    },
+    "title": "Find a biome by compass",
+    "description": "Open the Nature's Compass, pick one from its list and let the search finish. It counts when the needle has a heading.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "naturescompass:naturescompass",
+            "components": {
+              "naturescompass:compass_state": 2
+            }
+          }
+        ]
+      }
+    }
+  }
+}

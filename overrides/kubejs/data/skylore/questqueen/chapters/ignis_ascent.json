@@ -1,30 +1,32 @@
 {
   "id": "skylore:ignis_ascent",
   "title": "Ignis Ascent",
-  "order": 109,
+  "order": 105,
   "icon": {
     "item": "ad_astra:tier_1_rocket"
   },
   "theme": "nether_scar",
-  "grid_width": 7,
+  "grid_width": 5,
   "grid_height": 4,
   "tiles": [
     {
       "id": "portals_stay_dark",
       "title": "Portals Stay Dark",
-      "description": "{item:minecraft:obsidian} Obsidian frames will not light. Ruined portals stay dead. Ignis is the Nether; the only way in is a Tier 1 Ad Astra rocket.",
+      "description": "**Launch Checklist, item 1.** Try it yourself: put {item:minecraft:flint_and_steel} flint and steel to a block of {item:minecraft:obsidian} obsidian.\n\n---\nThe chart says Ignis. The obsidian says no. Frames built on Atmos will not light, and the ruined portals you find stay dead however much fire you pour into them.\n\nThe {#C4A35A}Academy Flight Manual{/#} has a chapter for this: when there is no road, build a rocket. A Tier 1 Ad Astra rocket reaches Ignis. Nothing else does.\n\nA signal might get out from there. That is the whole reason to go.\n\n## Before you pack\n- Ignis has no oil and no coal ore. Every bucket of fuel you will need, you carry.\n- Furnaces there burn lava buckets or blaze rods. The wood that grows on Ignis does not burn.\n\n**Next:** Rocketry Clearance.",
       "icon": {
         "item": "minecraft:obsidian"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/portal_stays_dark",
+          "icon": "minecraft:flint_and_steel"
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -35,7 +37,7 @@
     {
       "id": "rocketry_clearance",
       "title": "Rocketry Clearance",
-      "description": "Hold sixteen {item:modern_industrialization:steel_ingot} steel ingots. Any steel counts, from the Meta Industries line or the Mekanism line.\n\nThe trap is iron: iron ingots do not count, however many you carry, and a furnace will not turn them into steel. It has to be real steel from one of those two lines.\n\n**Now craftable:** the steel engine, steel tank, rocket fin and rocket nose cone, plus the {item:ad_astra:nasa_workbench} NASA Workbench and the {item:ad_astra:etrionic_blast_furnace} Etrionic Blast Furnace.",
+      "description": "**Launch Checklist, item 2.** Hold sixteen {item:modern_industrialization:steel_ingot} steel ingots.\n\n---\nAny steel counts, from the Meta Industries floor or the Mekanism line. Iron does not, however much you carry, and no ordinary furnace turns iron into steel.\n\n{#D4AF37}\"Sixteen ingots, kid. That is not a rocket. That is a down payment on a rocket.\"{/#}\n\nThe manual calls this a clearance. Noven calls it a purchase order. Either way, the rocket shop opens.\n\n**Now craftable:** the steel engine, steel tank, rocket fin and rocket nose cone, plus the {item:ad_astra:nasa_workbench} NASA Workbench and the {item:ad_astra:etrionic_blast_furnace} Etrionic Blast Furnace.\n\n**Next:** Rocket Parts and NASA Workbench.",
       "icon": {
         "item": "modern_industrialization:steel_ingot"
       },
@@ -52,7 +54,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -62,19 +64,21 @@
       "pos": {
         "x": 2,
         "y": 1
-      }
+      },
+      "required_stage": "galaxy_charted"
     },
     {
       "id": "nasa_workbench",
       "title": "NASA Workbench",
-      "description": "Craft a {item:ad_astra:nasa_workbench} NASA Workbench from steel plates and a steel block. It is the only bench that builds a rocket.\n\n![The NASA Workbench. Every slot is one rocket part.](skylore:textures/quest/nasa_workbench.png)",
+      "description": "**Launch Checklist, item 3.** Set down a {item:ad_astra:nasa_workbench} NASA Workbench.\n\n---\nIt is the only bench that builds a rocket. Every slot on it is one part, and the rocket comes off it whole or not at all.\n\nThe manual pictures it in a hangar with a ground crew of forty. You have a patch of grass and yourself.\n\n{recipe:ad_astra:nasa_workbench}\n\n![The NASA Workbench. Every slot is one rocket part.](skylore:textures/quest/nasa_workbench.png)\n\n**Next:** Tier 1 Rocket.",
       "icon": {
         "item": "ad_astra:nasa_workbench"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/nasa_workbench"
+          "advancement": "skylore:logged/nasa_workbench_placed",
+          "icon": "ad_astra:nasa_workbench"
         }
       ],
       "rewards": [
@@ -84,7 +88,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -95,7 +99,7 @@
     {
       "id": "rocket_parts",
       "title": "Rocket Parts",
-      "description": "Craft a {item:ad_astra:steel_engine} steel engine, a {item:ad_astra:steel_tank} rocket tank, a {item:ad_astra:rocket_fin} fin, and a {item:ad_astra:rocket_nose_cone} nose cone.\n\nThese are rocket parts, not a rocket. The tank holds the fuel, so a bigger tank is a longer burn.\n\n**Now craftable:** the Tier 1 rocket, launch pad and fuel refinery.",
+      "description": "**Launch Checklist, item 4.** Craft a {item:ad_astra:steel_engine} steel engine, a {item:ad_astra:steel_tank} steel tank, a {item:ad_astra:rocket_fin} rocket fin and a {item:ad_astra:rocket_nose_cone} nose cone.\n\n---\nParts, not a rocket. The Tier 1 takes one engine, two tanks, four fins, a nose cone and six steel blocks on the bench. One of each proves you can make them; make the rest before you start the build.\n\n*Survival Log.* You lay the parts out on the grass in the order the manual draws them. It looks like a rocket the way a skeleton looks like a person.\n\n**Now craftable:** the Tier 1 rocket, the launch pad and the {item:ad_astra:fuel_refinery} fuel refinery. The oxygen distributor wants desh, so it waits for the Moon.\n\n**Next:** Launch Site and Tier 1 Rocket.",
       "icon": {
         "item": "ad_astra:steel_engine"
       },
@@ -124,7 +128,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
@@ -140,7 +144,7 @@
     {
       "id": "launch_site",
       "title": "Launch Site",
-      "description": "Craft a {item:ad_astra:launch_pad} launch pad and a {item:ad_astra:fuel_bucket} fuel bucket. Oil plus a refinery is the cheap fuel. The only fuel that needs no oil well is a bucket made of five coal blocks, two lava buckets and two iron ingots.\n\nA launch empties the tank, so one bucket is a one-way ticket.\n\n![A tier 1 rocket standing on its launch pad.](skylore:textures/quest/rocket_on_pad.png)",
+      "description": "**Launch Checklist, item 5.** Once this order is open, hold six {item:ad_astra:fuel_bucket} fuel buckets, two {item:ad_astra:launch_pad} launch pads and a {item:skylore:subspace_transmitter} Sub-Space Transmitter.\n\n---\nOne launch drinks a full tank: three buckets. Three fill the rocket on Atmos and three ride along for the trip home, because Ignis has no oil. A rocket only stands on the center of a launch pad, so a second pad flies with you. A pad already under your rocket is not in your hands and does not count here.\n\nThe transmitter is the reason for the whole trip. Pack it last, so it sits on top.\n\n## Fuel\n- Cheap: oil through a {item:ad_astra:fuel_refinery} fuel refinery.\n- No oil well: the camp bucket, made from five coal blocks, two lava buckets and two iron ingots.\n\n![A Tier 1 rocket standing on its launch pad.](skylore:textures/quest/rocket_on_pad.png)\n\n**Next:** Land on Ignis.",
       "icon": {
         "item": "ad_astra:launch_pad"
       },
@@ -152,6 +156,21 @@
         {
           "type": "advancement",
           "advancement": "skylore:logged/fuel_bucket"
+        },
+        {
+          "type": "obtain",
+          "item": "ad_astra:fuel_bucket",
+          "count": 6
+        },
+        {
+          "type": "obtain",
+          "item": "ad_astra:launch_pad",
+          "count": 2
+        },
+        {
+          "type": "obtain",
+          "item": "skylore:subspace_transmitter",
+          "count": 1
         }
       ],
       "rewards": [
@@ -161,7 +180,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -172,14 +191,15 @@
     {
       "id": "tier_1_rocket",
       "title": "Tier 1 Rocket",
-      "description": "Craft a {item:ad_astra:tier_1_rocket} Tier 1 Rocket and launch toward Ignis. That is the Nether, not Mars. Fuel is on the Launch Site page.",
+      "description": "**Launch Checklist, item 6.** Build a {item:ad_astra:tier_1_rocket} Tier 1 Rocket on the NASA Workbench and stand it on the center of a {item:ad_astra:launch_pad} launch pad.\n\n---\nIt is taller than your first shelter and a good deal better built. The manual gives you a page of pre-flight checks. Most of them assume a ground crew.\n\n*Survival Log.* You walk round it three times. You check the fins you made yourself. You think about the capsule, and about how the last thing you rode came down in pieces.\n\nThen you check the fins again.\n\n**Next:** Land on Ignis.",
       "icon": {
         "item": "ad_astra:tier_1_rocket"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/tier_1_rocket"
+          "advancement": "skylore:logged/tier_1_rocket_on_its_pad",
+          "icon": "ad_astra:tier_1_rocket"
         }
       ],
       "rewards": [
@@ -189,7 +209,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
@@ -200,14 +220,15 @@
     {
       "id": "land_on_ignis",
       "title": "Land on Ignis",
-      "description": "Survival Log, Ignis. Lava, quartz, no space suit required.\n\nSet the rocket on the launch pad, then sneak and right-click it to open its hold and put fuel buckets in the tank slot. Board it and launch. Hold jump in the lander on the way down to brake.\n\nA launch empties the tank. Carry a second {item:ad_astra:launch_pad} launch pad and three more buckets of fuel for the way home, or you are staying.\n\nIgnis is what everyone else calls the Nether. The Earth Spirit still owns respawn here. Die and you wake in the same bed, a long way up.",
+      "description": "**Launch.** Fly the rocket to Ignis and land.\n\n---\n*Survival Log, Ignis.*\n\nHeat like an open oven door. A red sky with no stars in it at all. Islands here too, hanging over nothing, veined with lava.\n\nYou can breathe. The suit the manual insists on is still only a page in the manual, and nobody here is checking. If you die, you still wake at home on Atmos, a very long way up.\n\nNobody arranged a welcome. Somebody, a long time ago, arranged everything else.\n\n## How to fly\n- Place the rocket on the center of a launch pad.\n- Sneak and right-click it to open the hold; put fuel buckets in the tank slot.\n- Board it, launch, and pick Ignis.\n- On the way down, let the lander fall and hold jump late to brake. Brake from the top and the fall takes minutes.\n\n**Now open:** Ignis Ashes.",
       "icon": {
         "item": "minecraft:netherrack"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "minecraft:story/enter_the_nether"
+          "advancement": "skylore:logged/feet_on_ignis",
+          "icon": "minecraft:netherrack"
         }
       ],
       "rewards": [
@@ -217,11 +238,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
-        },
-        {
-          "type": "command",
-          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_what_ignis_was\"] 1"
+          "amount": 50
         }
       ],
       "pos": {
@@ -230,37 +247,9 @@
       }
     },
     {
-      "id": "blaze_rod",
-      "title": "Blaze Rod",
-      "description": "Take a {item:minecraft:blaze_rod} blaze rod from a blaze.\n\nNoven's brass needs a superheated mixer and the turbine engine needs blaze rods. Everything warm in Act II starts here.",
-      "icon": {
-        "item": "minecraft:blaze_rod"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "minecraft:nether/obtain_blaze_rod"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 6,
-        "y": 2
-      }
-    },
-    {
       "id": "ostrum",
       "title": "Ostrum",
-      "description": "Mine {item:ad_astra:raw_ostrum} raw ostrum on Ignis islands and smelt 4 {item:ad_astra:ostrum_ingot} ostrum ingots.\n\n**Skill Trial:** claiming this entry completes the Geologist Trial for Crystal Plating.",
+      "description": "*Optional.* Hold 4 {item:ad_astra:ostrum_ingot} ostrum ingots.\n\n---\nMine {item:ad_astra:raw_ostrum} raw ostrum and smelt it: a metal the Ignis rock holds and Atmos does not. Opens once you have learned What Ignis Was.\n\nThe Academy assay kit would want a sample. You want armor.\n\n**Skill Trial:** claiming this entry completes the Geologist Trial for Crystal Plating.",
       "icon": {
         "item": "ad_astra:ostrum_ingot"
       },
@@ -277,7 +266,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "questqueen_skills:skill_flag",
@@ -288,35 +277,8 @@
       "pos": {
         "x": 4,
         "y": 3
-      }
-    },
-    {
-      "id": "fortress",
-      "title": "A Fortress in the Fire",
-      "description": "Find a Nether fortress.\n\nSomebody built this, too. On Atmos, somebody built everything.",
-      "icon": {
-        "item": "minecraft:nether_bricks"
       },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "minecraft:nether/find_fortress"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 2
-      }
+      "required_stage": "ignis_history"
     }
   ],
   "links": [
@@ -364,16 +326,6 @@
       "from": "land_on_ignis",
       "to": "ostrum",
       "gate": "and"
-    },
-    {
-      "from": "land_on_ignis",
-      "to": "fortress",
-      "gate": "and"
-    },
-    {
-      "from": "fortress",
-      "to": "blaze_rod",
-      "gate": "and"
     }
   ],
   "parent": "skylore:act_ii",
@@ -382,7 +334,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "firearms_license"
+        "id": "galaxy_charted"
       },
       {
         "type": "stage",

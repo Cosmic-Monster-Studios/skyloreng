@@ -1,0 +1,76 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ad_astra:oxygen_loader"
+    },
+    "title": "Fill a space suit with oxygen",
+    "description": "Power the loader and pour in twenty-five buckets of water as it works. The suit goes in last, top right.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "space_suit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ad_astra:space_suit",
+            "components": {
+              "ad_astra:fluids": [
+                {
+                  "id": "ad_astra:oxygen",
+                  "amount": 1000
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "netherite_space_suit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ad_astra:netherite_space_suit",
+            "components": {
+              "ad_astra:fluids": [
+                {
+                  "id": "ad_astra:oxygen",
+                  "amount": 2000
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "jet_suit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ad_astra:jet_suit",
+            "components": {
+              "ad_astra:fluids": [
+                {
+                  "id": "ad_astra:oxygen",
+                  "amount": 4000
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "space_suit",
+      "netherite_space_suit",
+      "jet_suit"
+    ]
+  ]
+}

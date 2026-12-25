@@ -70,7 +70,7 @@ explosion_power_multiplier = 1.0
 # Should meteors be able to destroy blocks on impact?
 meteor_griefing = true
 # Should meteors spawn the meteor structure after impact?
-meteor_structure = true
+meteor_structure = false
 # Should the meteor structure only replace air blocks?
 only_replace_air = false
 # Should scatter meteors be spawned when a Basic laser destroys a bigger meteor?
@@ -78,7 +78,7 @@ spawn_scatter_meteors = false
 # Should the meteors that come out of a bigger meteor when it's broken be able to destroy blocks on impact?
 scatter_meteor_griefing = true
 # Should the meteors that come out of a bigger meteor when it's broken be able to destroy spawn structures on impact?
-scatter_meteor_structure = true
+scatter_meteor_structure = false
 # Should the meteors that come out of a bigger meteor when it's broken only replace air blocks for their structure?
 scatter_only_replace_air = true
 # Should meteors explode when they come into contact with an entity? (if true you could use an arrow to make the meteor explode for example)

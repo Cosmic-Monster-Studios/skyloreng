@@ -3,6 +3,6 @@
   "display_name": "Survey: Scanner Modules",
   "icon": "minecraft:book",
   "requires": [
-    "camp_established"
+    "ignis_history"
   ]
 }

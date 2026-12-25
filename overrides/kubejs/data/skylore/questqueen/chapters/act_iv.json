@@ -9,7 +9,7 @@
   "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act IV: Automaton Network\n## Storage that thinks\n{#C4A35A}Survival Log. The machines on Atmos are waiting for someone to give them something to do.{/#}\n\nThe Automaton were the first minds that could do anything, and they got bored. Some shut themselves off. The rest found meaning in mortality, and in programming. Their network is how a stranded crew stops counting by hand.\n\nBuild it, route Anthon's gadgets across the islands, and arm the place.\n\n*Do not get the cables wet. Do not get the Automaton wet either.*"
+    "body": "# Act IV: Automaton Network\n## Storage that thinks\n> BOOT SEQUENCE\n> HALLS: EMPTY. NETWORK: DORMANT. QUEUE: [OVERFLOW]\n\n{#C4A35A}Survival Log. The machines on Atmos are waiting for someone to give them something to do.{/#}\n\nThe Automaton were the first minds that could do anything, and they got bored. Some shut themselves off. The rest found meaning in mortality, and in programming. Their network is how a stranded crew stops counting by hand.\n\nBuild one, the Automaton's or Anthon's. Then open the case file on the vault that answers nobody.\n\nAfter that: route Anthon's doors across the islands, and arm the place.\n\n*Do not get the cables wet. Do not get the Automaton wet either.*"
   },
   "hide_until_unlocked": true,
   "unlock": {

@@ -9,7 +9,8 @@
     "scannable:common_ores_module",
     "scannable:rare_ores_module",
     "scannable:fluid_module",
-    "scannable:friendly_entity_module"
+    "scannable:friendly_entity_module",
+    "scannable:hostile_entity_module"
   ],
   "actions": {
     "pickup": false,

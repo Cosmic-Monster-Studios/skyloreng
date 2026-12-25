@@ -12,29 +12,23 @@
     {
       "id": "anthon_s_routes",
       "title": "Anthon's Routes",
-      "description": "Anthon's real gadgets were never the jars. They were the doors.\n\n\"With all due respect, I am against dumb.\" He means walking. Craft a {item:waystones:waystone} waystone, then place one on every island you actually use.",
+      "description": "**Brief.** Hear Anthon out and tick this entry.\n\n---\n> ROUTE PLANNER: ANTHON'S ROUTES\n> CURRENT METHOD: WALKING\n> RATING: DUMB\n\n{#7FB3D5}\"With all due respect, I am against dumb.\"{/#} He means walking. Mostly he means falling.\n\nAnthon's real gadgets were never the jars. They were the doors: a pad that folds a corridor through time, stones that remember a place, scrolls that take you home once.\n\nHis catalog comes with this entry. Half the pages are crossed out. The other half say *patent pending*, to nobody.\n\n**Next:** Tempad.",
       "icon": {
         "item": "waystones:waystone"
       },
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "skylore:logged/waystone"
+          "type": "checkmark"
         }
       ],
       "rewards": [
-        {
-          "type": "item",
-          "item": "waystones:warp_stone",
-          "count": 1
-        },
         {
           "type": "command",
           "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_anthon_catalogue\"] 1"
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "scrolls": [
@@ -46,76 +40,9 @@
       }
     },
     {
-      "id": "recall_scrolls",
-      "title": "Warp Scrolls",
-      "description": "A {item:waystones:warp_scroll} Warp Scroll is the difference between a bad expedition and a bad expedition you walked away from.\n\nCarry four. The one time you carry one, you will need two.",
-      "icon": {
-        "item": "waystones:warp_scroll"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/warp_scroll_4"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "scrolls": [
-        "skylore:tempad_routes_emergency_recall_scrolls"
-      ],
-      "pos": {
-        "x": 1,
-        "y": 1
-      }
-    },
-    {
-      "id": "warp_plates",
-      "title": "Warp Plates",
-      "description": "{item:waystones:warp_plate} Warp Plates link two fixed points. Not a network, not a map: a door with a door on the other end.\n\nPlace a plate and put a {item:waystones:dormant_shard} Dormant Shard in it to attune, then carry the attuned shard to the other plate and insert it there. Skip that and you have built a very expensive tile.",
-      "icon": {
-        "item": "waystones:warp_plate"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/warp_plate_2"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/attuned_shard"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "waystones:attuned_shard",
-          "count": 4
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        }
-      ],
-      "scrolls": [
-        "skylore:tempad_routes_point_to_point_warp_plates"
-      ],
-      "pos": {
-        "x": 1,
-        "y": 3
-      }
-    },
-    {
       "id": "tempad",
       "title": "Tempad",
-      "description": "Craft a {item:tempad:tempad} Tempad. It teleports you; it does not move cargo, and it will not open a door into Ignis.\n\n**Now craftable:** location cards.",
+      "description": "**Clearance: Tempad Routes.** Craft a {item:tempad:tempad} Tempad.\n\n---\n> TEMPAD: EMPTY\n> PASSENGERS: ANYONE. CARGO: SUPPORTED\n\nA Tempad opens a door to a place you have saved and lets you walk through it. It moves you and everything you carry. A new one is empty. Anthon's charged cell comes with this entry and fills it for two doors.\n\nIt asks a lot: time steel (iron and netherite scrap), nether quartz, tinted glass, an ender pearl, a redstone lamp and a chronon battery. Ignis pays again.\n\n{#7FB3D5}\"Do not stand in the door when it closes. I have notes on that. Very short notes.\"{/#}\n\n**Now craftable:** location cards, waystones, warp scrolls and warp plates.\n**Now open:** Location Card, Waystone, Warp Plates.",
       "icon": {
         "item": "tempad:tempad"
       },
@@ -131,8 +58,12 @@
           "stage": "tempad_routes"
         },
         {
+          "type": "command",
+          "command": "give @s tempad:chronon_cell[tempad:chronon_content=2000] 1"
+        },
+        {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -147,7 +78,7 @@
     {
       "id": "location_card",
       "title": "Location Card",
-      "description": "Craft a {item:tempad:location_card} Location Card and right-click a block you trust. Name it for the room: slag pit, brass floor, camp.",
+      "description": "**Save a room.** Craft a {item:tempad:location_card} Location Card.\n\n---\n> LOCATION CARD: BLANK\n\nStand where you want to arrive, open the Tempad, save the spot in its New Location app and name it for the room: slag pit, brass floor, camp. Then click that entry in the Teleport app, pick the card up and click it onto the panel beside the list, and the card holds the place too, for a crewmate or for a door that stays put. A card is a promise that the place will still be there when you come back.\n\n**Next:** Two Routes.",
       "icon": {
         "item": "tempad:location_card"
       },
@@ -164,7 +95,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
@@ -175,14 +106,15 @@
     {
       "id": "two_routes",
       "title": "Two Routes",
-      "description": "Save two routes, such as factory to camp and camp to balloon pad, then test both. If you land in a wall, pick a clearer block.",
+      "description": "**Walk a route.** Open a door with your {item:tempad:tempad} Tempad and walk through it.\n\n---\n> ROUTES ON FILE: 2\n\nSave two rooms, factory and camp, then stand in one, pick the other in the Teleport app and press Teleport. If you land in a wall, save a clearer spot.\n\nA door costs 1,000 chronons. Anthon's cell holds two doors' worth: out, and home. After that, carry a {item:tempad:chronon_generator} Chronon Generator or a {item:tempad:chronometer} Chronometer beside the Tempad and it fills by itself, one door every thirty to forty minutes.",
       "icon": {
-        "item": "tempad:location_card"
+        "item": "tempad:tempad"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/location_card_2"
+          "advancement": "skylore:logged/walked_through_a_door",
+          "icon": "tempad:tempad"
         }
       ],
       "rewards": [
@@ -192,26 +124,114 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
         "x": 4,
         "y": 2
       }
+    },
+    {
+      "id": "waystone_network",
+      "title": "Waystone",
+      "description": "**Pin a place.** Set down a {item:waystones:waystone} Waystone.\n\n---\n> WAYSTONE: READY TO ANCHOR\n\nAtmos drifts; coordinates are a rumor. A waystone is a pin that holds. Right-click it and name it, and every waystone you have activated is a step away.\n\n## Recipe\n- {item:waystones:warp_stone} Warp stone: amethyst shards, ender pearls and an emerald.\n- Waystone: the warp stone, stone bricks and obsidian.\n\n**Next:** Warp Scrolls.",
+      "icon": {
+        "item": "waystones:waystone"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/waystone_placed",
+          "icon": "waystones:waystone"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "waystones:warp_stone",
+          "count": 1
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "recall_scrolls",
+      "title": "Warp Scrolls",
+      "description": "*Optional.* Carry 4 {item:waystones:warp_scroll} Warp Scrolls.\n\n---\n> EMERGENCY EXITS: 4\n\nA Warp Scroll is the difference between a bad expedition and a bad expedition you walked away from. Carry four. The one time you carry one, you will need two.",
+      "icon": {
+        "item": "waystones:warp_scroll"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/warp_scroll_4"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "scrolls": [
+        "skylore:tempad_routes_emergency_recall_scrolls"
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "warp_plates",
+      "title": "Warp Plates",
+      "description": "*Optional.* Set down two {item:waystones:warp_plate} Warp Plates, link them, and take one to the other.\n\n---\n> PLATES: 2. LINK: PENDING\n\nNot a network, not a map: a door with a door on the other end. Each new plate throws out its own {item:waystones:attuned_shard} attuned shard a moment after you place it. Pick it up, use it on the other plate, then stand on that one. Skip that and you have built a very expensive floor tile.",
+      "icon": {
+        "item": "waystones:warp_plate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/took_a_warp_plate",
+          "icon": "waystones:warp_plate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "waystones:attuned_shard",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "scrolls": [
+        "skylore:tempad_routes_point_to_point_warp_plates"
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
     }
   ],
   "links": [
-    {
-      "from": "anthon_s_routes",
-      "to": "recall_scrolls",
-      "gate": "and"
-    },
-    {
-      "from": "anthon_s_routes",
-      "to": "warp_plates",
-      "gate": "and"
-    },
     {
       "from": "anthon_s_routes",
       "to": "tempad",
@@ -226,6 +246,21 @@
       "from": "location_card",
       "to": "two_routes",
       "gate": "and"
+    },
+    {
+      "from": "tempad",
+      "to": "waystone_network",
+      "gate": "and"
+    },
+    {
+      "from": "waystone_network",
+      "to": "recall_scrolls",
+      "gate": "and"
+    },
+    {
+      "from": "tempad",
+      "to": "warp_plates",
+      "gate": "and"
     }
   ],
   "parent": "skylore:act_iv",
@@ -239,6 +274,10 @@
       {
         "type": "stage",
         "id": "church_of_ender"
+      },
+      {
+        "type": "stage",
+        "id": "teknari_engineering"
       }
     ]
   }

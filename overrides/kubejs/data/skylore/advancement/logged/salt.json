@@ -1,11 +1,22 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:salt"
+    },
+    "title": "Have salt",
+    "description": "Any salt counts.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "items": "cookscollection:salt"
+            "items": "#c:dusts/salt"
           }
         ]
       }

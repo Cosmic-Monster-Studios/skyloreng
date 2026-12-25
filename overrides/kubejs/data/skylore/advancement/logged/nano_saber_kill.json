@@ -1,0 +1,29 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "extended_industrialization:nano_saber"
+    },
+    "title": "Kill with a Nano Saber",
+    "description": "The last hit has to be with it in your main hand.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "items": "extended_industrialization:nano_saber"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

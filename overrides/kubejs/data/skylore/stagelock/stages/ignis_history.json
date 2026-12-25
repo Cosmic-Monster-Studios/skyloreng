@@ -1,0 +1,9 @@
+{
+  "id": "ignis_history",
+  "display_name": "Ignis: What Ignis Was",
+  "description": "The first world the Parasite took, until its own people blew it up.",
+  "icon": "minecraft:blackstone",
+  "requires": [
+    "rocket_launch"
+  ]
+}

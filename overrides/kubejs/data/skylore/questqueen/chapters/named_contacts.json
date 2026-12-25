@@ -1,18 +1,18 @@
 {
   "id": "skylore:named_contacts",
   "title": "Names Worth Knowing",
-  "order": 10,
+  "order": 6,
   "icon": {
     "item": "minecraft:name_tag"
   },
   "theme": "paper_scroll",
-  "grid_width": 7,
-  "grid_height": 8,
+  "grid_width": 8,
+  "grid_height": 5,
   "tiles": [
     {
       "id": "first_contact_orders",
       "title": "First Contact Protocol",
-      "description": "Five people on Atmos have names worth writing down.\n\nAcademy General Order 1 says do not interfere. Each of them wants something from you anyway, and each of them knows something you need. Meeting them is how the next acts open:\n\n- Noven the Third: Teknari industry (Act II)\n- John the Woken: the Church of Ender (Act III)\n- Viridis: a fox, and every color John leaves out (Act III)\n- Anthon: gadgets and routes\n- Amanita: you do not meet Amanita. Amanita meets you.\n\nNone of them is easy to find. Craft a {item:skylore:contact_tracer} Contact Tracer and use it: it gives you a bearing on anyone you have heard a rumour about. The Academy has one rumour on file, a hermit engineer. The others you get by talking to people.\n\n{recipe:skylore:contact_tracer}",
+      "description": "**First Contact Protocol.** Read your orders and take the {item:skylore:contact_tracer} Contact Tracer: tick this entry.\n\n---\n*Survival Log.* You flew. Not drifted, not fell: flew, under your own engine, and the sky got a great deal smaller.\n\nFive people on Atmos have names worth writing down. {#C4A35A}Academy General Order 1{/#} says do not interfere with local populations. Each of them wants something from you anyway, and each of them knows something you need. Meeting them is how the next acts open.\n\nThe Academy has a file on exactly one: a hermit engineer named {#7FB3D5}Anthon{/#}. The rest are a page of question marks. Four you can go and find. The fourth knows the way to the fifth.\n\nNone of them lives close. Fly your Skydock ship to them; a balloon will not survive the trip.\n\n## The Contact Tracer\nIt gives you a bearing on anyone you have heard a rumor about. For now that is Anthon. Each of them knows the next: ask before you leave.\n\nLost the tracer? Craft another.\n\n{recipe:skylore:contact_tracer}",
       "icon": {
         "glyph": "speech"
       },
@@ -23,8 +23,13 @@
       ],
       "rewards": [
         {
+          "type": "item",
+          "item": "skylore:contact_tracer",
+          "count": 1
+        },
+        {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         },
         {
           "type": "advancement",
@@ -37,9 +42,82 @@
       }
     },
     {
+      "id": "anthon_s_tower",
+      "title": "Anthon's Tower",
+      "description": "**Contact 1: Anthon.** Find his tower, a hermit's workshop full of half-finished gadgets.\n\n---\nAnthon came to Atmos to get rich and famous and became a hermit instead. He built a tower, filled it with inventions, and waited for someone to show them to.\n\nFollow the tracer until you see a crooked tower with a copper wind vane on its roof.\n\n![Anthon's tower. Look for the wind vane on top.](skylore:textures/quest/home_anthon.png)\n\n**Next:** Time with Friends.",
+      "icon": {
+        "item": "minecraft:clock"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/field_engineer_nest"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "time_with_friends",
+      "title": "Time with Friends",
+      "description": "**Contact 1: Anthon.** Talk to Anthon in his tower and share his witch's brew.\n\n---\n{#7FB3D5}\"Wow, a new person. It has been ages.\"{/#}\n\nHe talks the way people do who have not had anyone to talk to: fast, sideways, three stories at once. {#7FB3D5}\"Most people just want to stop by and take my gadgets. You can stay a minute first.\"{/#}\n\n{#7FB3D5}\"Take that glass, my friend. Cheers to life.\"{/#} The room spins for ten long seconds. That, he explains, is how you know it is working.\n\nWhen it stops, he writes your name in a ledger he will not let you read. His gadgets are yours to build now, and he knows a man in a penthouse who might like to meet you.\n\n**Now craftable:** Anthon's gadgets (jar, faucet, wind vane, cannon, bellows, speaker, clock, and the Building Gadgets copy-paste tools), and the fourth armor set for Automaton. See Fitted Kit.\n\n**Now open:** Anthon's Gadgets.\n\n**Next:** Noven's Terms.",
+      "icon": {
+        "item": "minecraft:potion"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/talked_anthon",
+          "icon": "minecraft:name_tag"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "met_anthon"
+        },
+        {
+          "type": "stage",
+          "stage": "anthon_gadgets"
+        },
+        {
+          "type": "command",
+          "command": "effect give @s minecraft:nausea 10 0"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        },
+        {
+          "type": "toast",
+          "message": "Contact: Anthon"
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
       "id": "noven_s_terms",
       "title": "Noven's Terms",
-      "description": "Find Noven the Third and talk to him. He keeps a penthouse bolted to the edge of an island, with a landing pad on the roof and his own billboard.\n\nNoven founded the Teknari corporation at ten and finished it at twenty. He came to Atmos because he ran out of things to want.\n\n\"If you want something from me, young man, you need to give me something first.\" He hands you the Block of Massive Mass. Carry it while you put on a show.\n\n![Noven's penthouse hangs off the edge of an island.](skylore:textures/quest/home_noven.png)",
+      "description": "**Contact 2: Noven the Third.** Find Noven and talk to him.\n\n---\nHe keeps a penthouse bolted to the edge of an island, with a landing pad on the roof and a blank billboard still waiting for his face, in case you came to the wrong penthouse.\n\nNoven founded the Teknari corporation at ten and finished it at twenty. He came to Atmos because he ran out of things to want.\n\n{#D4AF37}\"Do you know who I am? Take your time. Everyone gets there.\"{/#}\n\n{#D4AF37}\"If you want something from me, kid, you need to give me something first.\"{/#} He hands you the Block of Massive Mass. Carry it while you put on a show.\n\n![Noven's penthouse hangs off the edge of an island.](skylore:textures/quest/home_noven.png)\n\n**Next:** A Good Show.",
       "icon": {
         "item": "skylore:block_of_massive_mass"
       },
@@ -58,7 +136,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         },
         {
           "type": "command",
@@ -66,14 +144,14 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 4,
         "y": 3
       }
     },
     {
       "id": "a_good_show",
       "title": "A Good Show",
-      "description": "Earn four achievements Noven respects, with the Block of Massive Mass in your pack: Hot Stuff, What a Deal, Best Friends Forever, Ice Bucket Challenge. Anything you already earned counts. He asked for a record, not a rerun.\n\nThe block slows you every few minutes. That is the show.",
+      "description": "**Contact 2: Noven the Third.** With the Block of Massive Mass in your pack, earn two achievements Noven respects: **Hot Stuff** (a bucket of lava) and **Ice Bucket Challenge** (get a block of obsidian: pour water on lava, then mine it with a diamond pickaxe).\n\n---\n{#D4AF37}\"A show. Do things worth writing down. It slows you every few minutes. That is not a flaw. That is the show.\"{/#}\n\nAnything you already earned counts. He asked for a record, not a rerun.\n\n**Next:** Noven Files a Report.",
       "icon": {
         "item": "minecraft:lava_bucket"
       },
@@ -81,14 +159,6 @@
         {
           "type": "advancement",
           "advancement": "minecraft:story/lava_bucket"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:adventure/trade"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:husbandry/tame_an_animal"
         },
         {
           "type": "advancement",
@@ -107,18 +177,18 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 5,
         "y": 3
       }
     },
     {
       "id": "noven_files_a_report",
       "title": "Noven Files a Report",
-      "description": "Hand the Block of Massive Mass back.\n\nIt is off your back and on his desk, where it will become a line item. You are now, in Teknari terms, a \"valued asset\". Act II is open: Noven's engineering floor, steel, and the assembly line.\n\n\"Don't you know who I am?\" You do now.\n\n**Now craftable:** the fourth armor set for Teknari. See Fitted Kit.",
+      "description": "**Contact 2: Noven the Third.** Hand the Block of Massive Mass back, in person: submit it here, then talk to Noven.\n\n---\nIt comes off your back and goes onto his desk, where it will become a line item. You are now, in Teknari terms, a \"valued asset\".\n\nHe pours two drinks and only offers you one. Then he talks for an hour about steel, steam and assembly lines, and somewhere in the middle he mentions a priest in an observatory who refuses to pay him rent.\n\n{#D4AF37}\"Don't you know who I am?\"{/#} You do now.\n\n{size:14}{#C4A35A}Act II is open.{/#}{/size} Noven's engineering floor, steel and the assembly line.\n\n**Now craftable:** the fourth armor set for Teknari and the third for Laevis. See Fitted Kit.\n\n**Next:** John's Shopping List.",
       "icon": {
         "item": "minecraft:gold_block"
       },
@@ -127,6 +197,11 @@
           "type": "submit",
           "item": "skylore:block_of_massive_mass",
           "count": 1
+        },
+        {
+          "type": "npc_dialog",
+          "npc": "Noven the Third",
+          "icon": "minecraft:name_tag"
         }
       ],
       "rewards": [
@@ -150,7 +225,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         },
         {
           "type": "toast",
@@ -158,14 +233,14 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 6,
         "y": 3
       }
     },
     {
       "id": "johns_shopping_list",
       "title": "John's Shopping List",
-      "description": "Find John the Woken and talk to him. His observatory is a round purple chapel with a telescope through the roof.\n\nJohn is a Beryl wizard: soft-spoken, sheltered, and strongly opinionated about politics that do not exist on Atmos.\n\n\"Please find all the ingredients for a wand to begin your path to the violet light.\" Bring a copper spellbook and four {item:irons_spellbooks:common_ink} common ink. Ink comes from the islands' cobwebs and amethyst; the book from copper and leather.\n\n![John's observatory, under a purple dome.](skylore:textures/quest/home_john.png)",
+      "description": "**Contact 3: John the Woken.** Find John and talk to him, and craft a {item:irons_spellbooks:copper_spell_book} Flimsy Journal, a copper spell book.\n\n---\nHis observatory is a round purple chapel with a telescope through the roof. The door is open. {#9B7FD4}\"Oh. A visitor. Please wipe your feet, the floor is listening.\"{/#}\n\nJohn is a Beryl priest: soft-spoken, sheltered, and strongly opinionated about politics that do not exist on Atmos. He keeps the Church of Ender at what he calls a polite distance.\n\n{#9B7FD4}\"Please find all the ingredients for a wand to begin your path to the violet light.\"{/#}\n\n## The spell book\nTwo copper ingots, one string and six paper. Paper comes from {item:farmersdelight:tree_bark} tree bark (cut a log on a cutting board with an axe; three bark make one paper) or from wild cotton (three {item:rusticdelight:cotton_boll} cotton bolls make three paper).\n\n{recipe:irons_spellbooks:copper_spell_book}\n\n![John's observatory, under a purple dome.](skylore:textures/quest/home_john.png)\n\n**Next:** The Woken Approves.",
       "icon": {
         "item": "irons_spellbooks:copper_spell_book"
       },
@@ -178,10 +253,6 @@
         {
           "type": "advancement",
           "advancement": "skylore:logged/copper_spell_book"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/common_ink_4"
         }
       ],
       "rewards": [
@@ -191,18 +262,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 1,
-        "y": 1
+        "x": 6,
+        "y": 2
       }
     },
     {
       "id": "the_woken_approves",
       "title": "The Woken Approves",
-      "description": "Hand John the book and the ink.\n\nHe reads your spellbook the way a tax auditor reads a receipt: slowly, looking for the lie. He finds something worse, potential, and makes you a cane, which he insists is a wand. Act III is open.\n\n\"Smaller government and less taxes, I always say.\" Nobody asked.\n\n**Now craftable:** the fourth armor set for Beryl. See Fitted Kit.",
+      "description": "**Contact 3: John the Woken.** Hand John the {item:irons_spellbooks:copper_spell_book} Flimsy Journal, your copper spell book, in person: submit it here, then talk to him.\n\n---\nHe reads it the way a tax auditor reads a receipt: slowly, looking for the lie. He finds something worse, potential.\n\nHe makes you a cane, which he insists is a wand. {#9B7FD4}\"Some people will call it a cane. Ignore them.\"{/#}\n\nYou ask him about the stars. He goes quiet for a long moment, then says the Church has charts the Academy never saw, and that you are not ready to read them. On your way out he mentions a fox who keeps stealing colors from his windows, as if you might want to meet them.\n\n{#9B7FD4}\"Smaller government and less taxes, I always say.\"{/#} Nobody asked.\n\n{size:14}{#C4A35A}Act III is open.{/#}{/size}\n\n**Now craftable:** the fourth armor set for Beryl. See Fitted Kit.",
       "icon": {
         "item": "irons_spellbooks:artificer_cane"
       },
@@ -213,9 +284,9 @@
           "count": 1
         },
         {
-          "type": "submit",
-          "item": "irons_spellbooks:common_ink",
-          "count": 4
+          "type": "npc_dialog",
+          "npc": "John the Woken",
+          "icon": "minecraft:name_tag"
         }
       ],
       "rewards": [
@@ -239,7 +310,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         },
         {
           "type": "toast",
@@ -247,48 +318,14 @@
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 1
+        "x": 7,
+        "y": 2
       }
-    },
-    {
-      "id": "fight_the_man",
-      "title": "Fight the Man",
-      "description": "**Trial.** John would like fifteen iron golems retired.\n\n\"Keep your bureaucrats away from me.\" He means the golems. He also means the Academy.\n\nWhen it is done, talk to John. He will give you a Trans-Relocator to the undercroft, where the Church keeps **the Static Deacon**: a caretaker nobody has paid in a very long time.",
-      "icon": {
-        "item": "minecraft:iron_block"
-      },
-      "tasks": [
-        {
-          "type": "kill",
-          "entity": "minecraft:iron_golem",
-          "count": 15
-        }
-      ],
-      "rewards": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:npc/trial_john"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 1
-      },
-      "required_stage": "church_of_ender"
     },
     {
       "id": "seven_fox_blocks",
       "title": "Seven Fox Blocks",
-      "description": "Viridis is a fox: non-binary, mischievous, and in their own words the most wonderful fox that ever lived. They stowed away on the first Beryl mission and turned colorful in a Spectrum accident they describe as \"a promotion\".\n\nBring the seven colors of the spectrum in wool: red, orange, yellow, green, light blue, blue, purple.\n\n\"Reveille opens your gaze, bright iridescent visions.\"\n\n**Now craftable:** the fourth armor set for Enoki and Laevis. See Fitted Kit.\n\n![Viridis keeps a den under a green mound.](skylore:textures/quest/home_viridis.png)",
+      "description": "**Contact 4: Viridis.** Bring the seven colors of the spectrum in wool: red, orange, yellow, green, light blue, blue and purple. Then talk to Viridis.\n\n---\nViridis is a fox: non-binary, mischievous, and in their own words the most wonderful fox that ever lived. They stowed away on the first Beryl mission and turned colorful in a Spectrum accident they describe as \"a promotion\".\n\nThey speak in colors, in order, every time. You will start to hear it.\n\n{#6BBF59}\"Reveille opens your gaze, bright iridescent visions.\"{/#}\n\n**Now craftable:** the fourth armor set for Enoki and Laevis. See Fitted Kit.\n\n![Viridis keeps a den under a green mound.](skylore:textures/quest/home_viridis.png)",
       "icon": {
         "item": "minecraft:red_wool"
       },
@@ -327,6 +364,11 @@
           "type": "submit",
           "item": "minecraft:purple_wool",
           "count": 1
+        },
+        {
+          "type": "npc_dialog",
+          "npc": "Viridis",
+          "icon": "minecraft:name_tag"
         }
       ],
       "rewards": [
@@ -340,7 +382,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         },
         {
           "type": "toast",
@@ -348,14 +390,14 @@
         }
       ],
       "pos": {
-        "x": 1,
-        "y": 2
+        "x": 6,
+        "y": 1
       }
     },
     {
       "id": "lucky_you",
       "title": "Lucky You",
-      "description": "**Trial.** Find Viridis ten times. They wander; you follow.\n\n\"Oh you, going bravely into victorious respects.\"\n\nWhen it is done, talk to Viridis once more. They will give you lights that are hard to put out and a Trans-Relocator to the hollow where **Amanita** waits. Her fight is won by keeping the room lit.",
+      "description": "**Trial.** Talk to Viridis ten times. They stay put; the talk wanders.\n\n---\n{#6BBF59}\"Oh you, going bravely into victorious respects.\"{/#}\n\nWhen it is done, talk to Viridis once more. They will give you sixteen lanterns to hang up, and a Trans-Relocator to the hollow where **Amanita** waits. Her fight is won by keeping the room lit.",
       "icon": {
         "item": "minecraft:fox_spawn_egg"
       },
@@ -377,265 +419,19 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 2,
-        "y": 2
-      }
-    },
-    {
-      "id": "anthon_s_tower",
-      "title": "Anthon's Tower",
-      "description": "Find a field engineer's nest, a hermit's workshop full of half-finished gadgets.\n\nAnthon came to Atmos to get rich and famous and became a hermit instead. \"Wow, a new person. It has been ages. Most people just want to stop by and take my gadgets.\"\n\n![Anthon's tower. Look for the dish on top.](skylore:textures/quest/home_anthon.png)",
-      "icon": {
-        "item": "minecraft:clock"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/field_engineer_nest"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ],
-      "pos": {
-        "x": 1,
-        "y": 4
-      }
-    },
-    {
-      "id": "time_with_friends",
-      "title": "Time with Friends",
-      "description": "Talk to Anthon in his tower and share his witch's brew.\n\n\"Take that glass, my friend. Cheers to life.\" The room spins for a minute. Anthon writes your name in a ledger he will not let you read. His gadgets are yours to build now.\n\n**Now craftable:** the fourth armor set for Automaton. See Fitted Kit.",
-      "icon": {
-        "item": "minecraft:potion"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:npc/talked_anthon",
-          "icon": "minecraft:name_tag"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "met_anthon"
-        },
-        {
-          "type": "stage",
-          "stage": "anthon_gadgets"
-        },
-        {
-          "type": "command",
-          "command": "effect give @s minecraft:nausea 10 0"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2_field"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        },
-        {
-          "type": "toast",
-          "message": "Contact: Anthon"
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 4
-      }
-    },
-    {
-      "id": "anthon_s_gadgets",
-      "title": "Anthon's Gadgets",
-      "description": "Build three of Anthon's devices: a {item:supplementaries:jar} jar, a {item:supplementaries:faucet} faucet, and a {item:supplementaries:wind_vane} wind vane.\n\n\"Grumble grumble, this machine makes my belly rumble.\" He means the jar.",
-      "icon": {
-        "item": "supplementaries:jar"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/jar"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/faucet"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/wind_vane"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2_field"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 4
-      }
-    },
-    {
-      "id": "a_star_for_the_hermit",
-      "title": "A Star for the Hermit",
-      "description": "**Trial.** Bring Anthon a {item:minecraft:nether_star} nether star for his final creation.\n\n\"You do that for me and I will reward you with the knowledge of my gadgets.\" He does not immediately sell it. That is a friendship.\n\nThe final creation is the Trans-Relocator: a device that puts you somewhere else once and brings you back once. Every contact's relocator came off his bench. Talk to him for yours. It goes to the vault of the **Null Router**.",
-      "icon": {
-        "item": "minecraft:nether_star"
-      },
-      "tasks": [
-        {
-          "type": "submit",
-          "item": "minecraft:nether_star",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:npc/trial_anthon"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:totem_of_undying",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 800
-        }
-      ],
-      "required_stage": "met_anthon",
-      "pos": {
-        "x": 4,
-        "y": 4
-      }
-    },
-    {
-      "id": "a_record_for_anthon",
-      "title": "A Record for Anthon",
-      "description": "*Optional.* Find a music disc for Anthon, any disc. Having it on you is enough.\n\n\"Vroom vroom.\" He gives you a sword he made from a fence post and an argument.",
-      "icon": {
-        "item": "minecraft:music_disc_cat"
-      },
-      "tasks": [
-        {
-          "type": "item_tag",
-          "tag": "minecraft:music_discs",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "item",
-          "item": "minecraft:jukebox",
-          "count": 1
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 5
-      }
-    },
-    {
-      "id": "something_in_the_dark",
-      "title": "Something in the Dark",
-      "description": "Survival Log, addendum. Something in the dark took an interest in you during the Chaos Moon.\n\nA Tenebris: burnt-oak bark that drinks light, eyes with a violet glint. She does not talk. She hunts.",
-      "icon": {
-        "glyph": "skull"
-      },
-      "tasks": [
-        {
-          "type": "checkmark"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ],
-      "hidden_until": {
-        "type": "quest_complete",
-        "id": "skylore:defense/survive_a_chaos_night"
-      },
-      "pos": {
-        "x": 1,
-        "y": 6
-      }
-    },
-    {
-      "id": "amanita_withdraws",
-      "title": "Amanita Withdraws",
-      "description": "Clear twenty-five hostiles after the first sighting. Amanita is testing you through them.\n\nThe Tenebris does not lose. She withdraws, which in her language is the same sentence. Her dark arts are open to you now in Spill Blood, in Act III.\n\n**Now craftable:** the fourth armor set for Tenebris. See Fitted Kit.",
-      "icon": {
-        "item": "minecraft:wither_rose"
-      },
-      "tasks": [
-        {
-          "type": "kill",
-          "tag": "skylore:hostiles",
-          "count": 25
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "met_amanita"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 600
-        },
-        {
-          "type": "toast",
-          "message": "Contact: Amanita"
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 6
+        "x": 7,
+        "y": 1
       }
     },
     {
       "id": "the_hollow_bloom",
       "title": "Case File: The Hollow Bloom",
-      "description": "Optional, if her hollow is ever found. Defeat Amanita, the Hollow Bloom, by lighting the room she hides in.\n\nShe is untouchable in darkness. Bring light to her.\n\nThe way in is the Trans-Relocator Viridis gives you after Lucky You. Use it to go, and use it again to come back.\n\nAfterwards, go to her hollow and stand at the rim. She leaves a relocator of her own there, to somewhere much worse.\n\n**Skill Trial:** claiming this entry completes the Botanist Trial for World Tree.",
+      "description": "*Optional, if her hollow is ever found.* Defeat Amanita, the Hollow Bloom, by lighting the room she hides in.\n\n---\nEvery lantern on her rim was put out by hand. She is untouchable in darkness. Bring light to her.\n\nThe way in is the Trans-Relocator Viridis gives you after Lucky You. Use it to go, and use it again to come back. If she gets you, your things stay in her hollow, and Viridis has another relocator for you.\n\nBeating her is how you meet Amanita. The Tenebris do not lose; she withdraws, which in her language is the same sentence. Her dark arts are open to you now in Spill Blood, in Act III.\n\nMuch later, on the Path of the Earth Spirit, go to the rim of her hollow and talk to her. She has a relocator of her own, to somewhere much worse.\n\n**Now craftable:** the fourth armor set for Tenebris (see Fitted Kit), and the {item:neovitae:ara_vitae} Ara Vitae.\n\n**Skill Trial:** claiming this entry completes the Botanist Trial for World Tree.",
       "icon": {
         "item": "minecraft:torch"
       },
@@ -660,7 +456,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         },
         {
           "type": "item",
@@ -671,96 +467,106 @@
           "type": "questqueen_skills:skill_flag",
           "flag": "skylore:trial/world_tree",
           "name": "Botanist Trial: World Tree"
+        },
+        {
+          "type": "toast",
+          "message": "Contact: Amanita"
         }
       ],
       "locked_style": "outline",
       "pos": {
-        "x": 1,
-        "y": 7
+        "x": 8,
+        "y": 1
       }
     },
     {
-      "id": "the_block_returns",
-      "title": "The Block Returns",
-      "description": "Noven has a prototype he wrote off and never switched off, and he would like it gone without a memo. First he wants to know you are worth the paperwork.\n\nHe hands the Block of Massive Mass back. \"Same terms. Bigger show.\"",
+      "id": "anthon_s_gadgets",
+      "title": "Anthon's Gadgets",
+      "description": "**Anthon's bench.** Build three of his devices and set them down: a {item:supplementaries:jar} jar, a {item:supplementaries:faucet} faucet and a {item:supplementaries:wind_vane} wind vane.\n\n**Opens after claiming:** Time with Friends, on this page.\n\n---\nNothing in Anthon's tower does only one thing, and nothing is quite finished. He would like you to understand that both of those are features.\n\n{#7FB3D5}\"Grumble grumble, this machine makes my belly rumble.\"{/#} He means the jar. Sneak to set it down.\n\nHe pays with a {item:minecraft:jukebox} jukebox he built from a fence post and an argument. He has never had anything to put in it.",
       "icon": {
-        "item": "skylore:block_of_massive_mass"
+        "item": "supplementaries:jar"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/jar_placed",
+          "icon": "supplementaries:jar"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/faucet_placed",
+          "icon": "supplementaries:faucet"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wind_vane_placed",
+          "icon": "supplementaries:wind_vane"
         }
       ],
       "rewards": [
         {
           "type": "item",
-          "item": "skylore:block_of_massive_mass",
+          "item": "minecraft:jukebox",
           "count": 1
         },
         {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
           "type": "xp",
-          "amount": 100
+          "amount": 20
         }
       ],
-      "required_stage": "mekanism_steel_machines",
       "pos": {
-        "x": 5,
-        "y": 3
-      }
+        "x": 2,
+        "y": 4
+      },
+      "required_stage": "anthon_gadgets"
     },
     {
-      "id": "an_encore",
-      "title": "An Encore",
-      "description": "**Trial.** Earn four achievements Noven would actually clap for, with the Block of Massive Mass in your pack, then hand the block over:\n\n- Spooky Scary Skeleton: take a wither skeleton's skull.\n- Caves & Cliffs: fall from the top of the world to the bottom and live.\n- Sniper Duel: kill a skeleton from fifty blocks away.\n- Star Trader: trade with a villager at the build height limit.\n\nAnything you already earned counts. The block still slows you every few minutes. That is still the show.\n\nWhen it is done, talk to Noven. He will give you a Trans-Relocator to the yard where **Overhead** is still running.",
+      "id": "a_record_for_anthon",
+      "title": "A Record for Anthon",
+      "description": "*Optional.* Play a music disc in Anthon's tower, any disc. Set the {item:minecraft:jukebox} jukebox down inside, and use the disc on it.\n\n---\nThe tower is very quiet at night. He has asked twice whether it has always been this quiet.\n\n{#7FB3D5}\"Vroom vroom,\"{/#} he says, to the first song in a long time. You may take the disc home. He would rather you left the jukebox.",
       "icon": {
-        "glyph": "star"
+        "item": "minecraft:music_disc_cat"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "minecraft:nether/get_wither_skull"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:adventure/fall_from_world_height"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:adventure/sniper_duel"
-        },
-        {
-          "type": "advancement",
-          "advancement": "minecraft:adventure/trade_at_world_height"
-        },
-        {
-          "type": "submit",
-          "item": "skylore:block_of_massive_mass",
-          "count": 1
+          "advancement": "skylore:logged/played_a_record_for_anthon",
+          "icon": "minecraft:jukebox"
         }
       ],
       "rewards": [
         {
-          "type": "advancement",
-          "advancement": "skylore:npc/trial_noven"
-        },
-        {
           "type": "loot",
-          "table": "skylore:rewards/t4"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 3
+        "x": 2,
+        "y": 5
       }
     }
   ],
   "links": [
     {
       "from": "first_contact_orders",
+      "to": "anthon_s_tower",
+      "gate": "and"
+    },
+    {
+      "from": "anthon_s_tower",
+      "to": "time_with_friends",
+      "gate": "and"
+    },
+    {
+      "from": "time_with_friends",
       "to": "noven_s_terms",
       "gate": "and"
     },
@@ -775,7 +581,7 @@
       "gate": "and"
     },
     {
-      "from": "first_contact_orders",
+      "from": "noven_files_a_report",
       "to": "johns_shopping_list",
       "gate": "and"
     },
@@ -785,12 +591,7 @@
       "gate": "and"
     },
     {
-      "from": "the_woken_approves",
-      "to": "fight_the_man",
-      "gate": "and"
-    },
-    {
-      "from": "first_contact_orders",
+      "from": "johns_shopping_list",
       "to": "seven_fox_blocks",
       "gate": "and"
     },
@@ -800,53 +601,18 @@
       "gate": "and"
     },
     {
-      "from": "first_contact_orders",
-      "to": "anthon_s_tower",
+      "from": "lucky_you",
+      "to": "the_hollow_bloom",
       "gate": "and"
     },
     {
       "from": "anthon_s_tower",
-      "to": "time_with_friends",
-      "gate": "and"
-    },
-    {
-      "from": "time_with_friends",
       "to": "anthon_s_gadgets",
       "gate": "and"
     },
     {
       "from": "anthon_s_gadgets",
-      "to": "a_star_for_the_hermit",
-      "gate": "and"
-    },
-    {
-      "from": "time_with_friends",
       "to": "a_record_for_anthon",
-      "gate": "and"
-    },
-    {
-      "from": "first_contact_orders",
-      "to": "something_in_the_dark",
-      "gate": "and"
-    },
-    {
-      "from": "something_in_the_dark",
-      "to": "amanita_withdraws",
-      "gate": "and"
-    },
-    {
-      "from": "something_in_the_dark",
-      "to": "the_hollow_bloom",
-      "gate": "and"
-    },
-    {
-      "from": "noven_files_a_report",
-      "to": "the_block_returns",
-      "gate": "and"
-    },
-    {
-      "from": "the_block_returns",
-      "to": "an_encore",
       "gate": "and"
     }
   ],
@@ -856,11 +622,7 @@
     "conditions": [
       {
         "type": "quest_complete",
-        "id": "skylore:crash_landing_protocol/no_reply"
-      },
-      {
-        "type": "stage",
-        "id": "camp_established"
+        "id": "skylore:windward/first_flight"
       }
     ]
   }

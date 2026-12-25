@@ -3,6 +3,7 @@
   "display_name": "Church of Ender: Member",
   "icon": "minecraft:book",
   "requires": [
-    "spellbooks_scroll_forging"
+    "spellbooks_scroll_forging",
+    "ignis_history"
   ]
 }

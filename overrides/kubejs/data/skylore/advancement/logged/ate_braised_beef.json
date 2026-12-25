@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "rusticdelight:coffee_braised_beef"
+    },
+    "title": "Eat coffee-braised beef",
+    "description": "One bowl.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "rusticdelight:coffee_braised_beef"
+        }
+      }
+    }
+  }
+}

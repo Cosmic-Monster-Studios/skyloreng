@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:lv_steam_turbine"
+    },
+    "title": "Place an LV generator",
+    "description": "A steam turbine or a diesel generator.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "placed": {
       "trigger": "minecraft:placed_block",

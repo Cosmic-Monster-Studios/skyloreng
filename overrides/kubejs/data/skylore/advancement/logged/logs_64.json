@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_log"
+    },
+    "title": "Have a stack of 64 logs",
+    "description": "One full stack of one kind.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got": {
       "trigger": "minecraft:inventory_changed",

@@ -3,7 +3,14 @@
   "requires": "skydock_dreadnought",
   "items": [
     "skydock:dreadnought_dock_controller",
-    "skydock:engine_aether"
+    "skydock:engine_aether",
+    "skydock:aether_engine_breech",
+    "skydock:aether_frame",
+    "skydock:aether_resonator",
+    "skydock:aether_outlet",
+    "skydock:aether_conduit",
+    "skydock:aether_jet",
+    "skydock:crystal_rack"
   ],
   "actions": {
     "pickup": false,

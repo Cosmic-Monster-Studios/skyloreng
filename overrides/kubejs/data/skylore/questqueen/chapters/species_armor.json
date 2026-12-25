@@ -1,7 +1,7 @@
 {
   "id": "skylore:species_armor",
   "title": "Fitted Kit",
-  "order": 14,
+  "order": 13,
   "icon": {
     "item": "skylore_origins_screen:fortis_hearthguard_chestplate"
   },
@@ -9,12 +9,37 @@
   "grid_width": 6,
   "grid_height": 7,
   "parent": "skylore:act_i",
+  "hide_until_unlocked": true,
   "unlock": {
-    "op": "and",
+    "op": "or",
     "conditions": [
       {
         "type": "stage",
-        "id": "crash_survivor"
+        "id": "fortis"
+      },
+      {
+        "type": "stage",
+        "id": "enoki"
+      },
+      {
+        "type": "stage",
+        "id": "tenebris"
+      },
+      {
+        "type": "stage",
+        "id": "teknari"
+      },
+      {
+        "type": "stage",
+        "id": "beryl"
+      },
+      {
+        "type": "stage",
+        "id": "automaton"
+      },
+      {
+        "type": "stage",
+        "id": "laevis"
       }
     ]
   },
@@ -22,14 +47,14 @@
     {
       "id": "fortis_t1",
       "title": "Exile's Wraps",
-      "description": "Make all four pieces of Exile's Wraps: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_exiles_wraps_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:apple} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:fortis_exiles_wraps_chestplate} Exile's Wraps: helmet, chestplate, leggings and boots.\n\n---\nYour people have been thrown out of better places than this. They kept the coats.\n\nEach piece is the ordinary armor shape in {item:minecraft:leather} leather, with one {item:minecraft:apple} apple set into it.\n\n**Worn together:** Hits knock enemies back further.",
       "icon": {
         "item": "skylore_origins_screen:fortis_exiles_wraps_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_exiles_wraps"
+          "advancement": "skylore:logged/armor/wore_fortis_exiles_wraps"
         }
       ],
       "rewards": [
@@ -39,7 +64,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -55,14 +80,14 @@
     {
       "id": "fortis_t2",
       "title": "Hearthguard",
-      "description": "Make all four pieces of Hearthguard: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_hearthguard_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:golden_carrot} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:fortis_hearthguard_chestplate} Hearthguard (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:golden_carrot} golden carrot set into it.\n\n**Worn together:** +10% attack speed, softening Clumsy Hands. Fire burns for half as long.",
       "icon": {
         "item": "skylore_origins_screen:fortis_hearthguard_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_hearthguard"
+          "advancement": "skylore:logged/armor/fought_in_fortis_hearthguard"
         }
       ],
       "rewards": [
@@ -72,7 +97,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -86,26 +111,26 @@
       }
     },
     {
-      "id": "fortis_t3",
-      "title": "Stoneback",
-      "description": "Make all four pieces of Stoneback: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_stoneback_chestplate}\n\nEach piece is the ordinary armor shape in steel ingots, with one {item:minecraft:stone} set into it.",
+      "id": "fortis_t4",
+      "title": "Wayfarer's Mail",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:fortis_wayfarers_mail_chestplate} Wayfarer's Mail (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:minecraft:prismarine_shard} prismarine shard set into it.\n\n**Worn together:** Removes the slow stride. Faster swimming and longer breath.\n\n**Unlocks after claiming:** **First Night** (Crash Landing).",
       "icon": {
-        "item": "skylore_origins_screen:fortis_stoneback_chestplate"
+        "item": "skylore_origins_screen:fortis_wayfarers_mail_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_stoneback"
+          "advancement": "skylore:logged/armor/fought_in_fortis_wayfarers_mail"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 40
         }
       ],
       "pos": {
@@ -119,26 +144,26 @@
       }
     },
     {
-      "id": "fortis_t4",
-      "title": "Wayfarer's Mail",
-      "description": "Make all four pieces of Wayfarer's Mail: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_wayfarers_mail_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:prismarine_shard} set into it.\n\nThis set stays out of reach until your camp is established.",
+      "id": "fortis_t3",
+      "title": "Stoneback",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:fortis_stoneback_chestplate} Stoneback (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in steel ingots, with one {item:minecraft:stone} stone set into it.\n\n**Worn together:** Haste I while holding a tool. Extra knockback resistance.\n\n**Unlocks after claiming:** **First Coke** (Meta Industries Floor).",
       "icon": {
-        "item": "skylore_origins_screen:fortis_wayfarers_mail_chestplate"
+        "item": "skylore_origins_screen:fortis_stoneback_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_wayfarers_mail"
+          "advancement": "skylore:logged/armor/fought_in_fortis_stoneback"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 20
         }
       ],
       "pos": {
@@ -154,14 +179,14 @@
     {
       "id": "fortis_t5",
       "title": "Fellowship Plate",
-      "description": "Make all four pieces of Fellowship Plate: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_fellowship_plate_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_glowstone} and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:fortis_fellowship_plate_chestplate} Fellowship Plate (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_glowstone} refined glowstone ingot and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Allies within 8 blocks gain Resistance I. +1 attack damage per ally nearby, up to +4.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:fortis_fellowship_plate_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_fellowship_plate"
+          "advancement": "skylore:logged/armor/fought_in_fortis_fellowship_plate"
         }
       ],
       "rewards": [
@@ -171,7 +196,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -187,14 +212,14 @@
     {
       "id": "fortis_t6",
       "title": "Unified Plate",
-      "description": "Make all four pieces of Unified Plate: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:fortis_unified_plate_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_obsidian} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:fortis_unified_plate_chestplate} Unified Plate (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:ingot_refined_obsidian} refined obsidian ingot and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** A lesser form of all five sets before it. Ability, Pillar Stand: 6 seconds unmovable, 50% less damage, hostile mobs within 5 blocks thrown outward. 90 second cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:fortis_unified_plate_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/fortis_unified_plate"
+          "advancement": "skylore:logged/armor/fought_in_fortis_unified_plate"
         }
       ],
       "rewards": [
@@ -204,7 +229,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -220,14 +245,14 @@
     {
       "id": "enoki_t1",
       "title": "Barkweave",
-      "description": "Make all four pieces of Barkweave: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_barkweave_chestplate}\n\nEach piece is the ordinary armor shape in planks, with one {item:minecraft:brown_mushroom} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:enoki_barkweave_chestplate} Barkweave: helmet, chestplate, leggings and boots.\n\n---\nNobody in your family has ever dressed alone. There is nobody here to help with the buckles, so the tree will have to do.\n\nEach piece is the ordinary armor shape in planks, with one {item:minecraft:brown_mushroom} brown mushroom set into it.\n\n**Worn together:** The Spore Chorus pulses more often.",
       "icon": {
         "item": "skylore_origins_screen:enoki_barkweave_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_barkweave"
+          "advancement": "skylore:logged/armor/wore_enoki_barkweave"
         }
       ],
       "rewards": [
@@ -237,7 +262,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -253,14 +278,14 @@
     {
       "id": "enoki_t2",
       "title": "Galley Apron",
-      "description": "Make all four pieces of Galley Apron: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_galley_apron_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:red_mushroom} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:enoki_galley_apron_chestplate} Galley Apron (helmet, chestplate, leggings and boots) and eat a meal in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:red_mushroom} red mushroom set into it.\n\n**Worn together:** Food restores 25% more hunger and saturation.",
       "icon": {
         "item": "skylore_origins_screen:enoki_galley_apron_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_galley_apron"
+          "advancement": "skylore:logged/armor/ate_in_enoki_galley_apron"
         }
       ],
       "rewards": [
@@ -270,7 +295,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -284,26 +309,26 @@
       }
     },
     {
-      "id": "enoki_t3",
-      "title": "Sporecloak",
-      "description": "Make all four pieces of Sporecloak: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_sporecloak_chestplate}\n\nEach piece is the ordinary armor shape in {item:farmersdelight:canvas}, with one {item:ars_nouveau:magebloom_fiber} set into it.",
+      "id": "enoki_t4",
+      "title": "Choir Vestments",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:enoki_choir_vestments_chestplate} Choir Vestments (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:ars_nouveau:source_gem} source gem set into it.\n\n**Worn together:** The chorus clears Poison and Wither from allies. Peace Tax weakness lasts half as long.\n\n**Unlocks after claiming:** **Seven Fox Blocks** (Names Worth Knowing).",
       "icon": {
-        "item": "skylore_origins_screen:enoki_sporecloak_chestplate"
+        "item": "skylore_origins_screen:enoki_choir_vestments_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_sporecloak"
+          "advancement": "skylore:logged/armor/fought_in_enoki_choir_vestments"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 40
         }
       ],
       "pos": {
@@ -317,26 +342,26 @@
       }
     },
     {
-      "id": "enoki_t4",
-      "title": "Choir Vestments",
-      "description": "Make all four pieces of Choir Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_choir_vestments_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:ars_nouveau:source_gem} set into it.\n\nThis set stays out of reach until you have met Viridis.",
+      "id": "enoki_t3",
+      "title": "Sporecloak",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:enoki_sporecloak_chestplate} Sporecloak (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:farmersdelight:canvas} canvas, with one {item:ars_nouveau:magebloom_fiber} magebloom fiber set into it.\n\n**Worn together:** Spore Chorus reaches 8 blocks, up from 5.\n\n**Unlocks after claiming:** **First Glyph** (Spore Sorcery).",
       "icon": {
-        "item": "skylore_origins_screen:enoki_choir_vestments_chestplate"
+        "item": "skylore_origins_screen:enoki_sporecloak_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_choir_vestments"
+          "advancement": "skylore:logged/armor/fought_in_enoki_sporecloak"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 20
         }
       ],
       "pos": {
@@ -352,14 +377,14 @@
     {
       "id": "enoki_t5",
       "title": "Elder Grove",
-      "description": "Make all four pieces of Elder Grove: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_elder_grove_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ars_nouveau:source_gem_block} and a {item:skylore_bosses:hollow_bloom_cap} from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:enoki_elder_grove_chestplate} Elder Grove (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:ars_nouveau:source_gem_block} source gem block and a {item:skylore_bosses:hollow_bloom_cap} hollow bloom cap from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Fire damage +35%, down from +75%. Attackers who hit you are slowed by roots.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:enoki_elder_grove_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_elder_grove"
+          "advancement": "skylore:logged/armor/fought_in_enoki_elder_grove"
         }
       ],
       "rewards": [
@@ -369,7 +394,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -385,14 +410,14 @@
     {
       "id": "enoki_t6",
       "title": "Heartwood Chorus",
-      "description": "Make all four pieces of Heartwood Chorus: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:enoki_heartwood_chorus_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:ars_nouveau:wilden_tribute} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:enoki_heartwood_chorus_chestplate} Heartwood Chorus (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:ars_nouveau:wilden_tribute} wilden tribute and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** Chorus gives Regeneration II and some Absorption. Ability, Last Bloom: survive a killing hit. 5 minute cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:enoki_heartwood_chorus_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/enoki_heartwood_chorus"
+          "advancement": "skylore:logged/armor/fought_in_enoki_heartwood_chorus"
         }
       ],
       "rewards": [
@@ -402,7 +427,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -418,14 +443,14 @@
     {
       "id": "tenebris_t1",
       "title": "Ashbark",
-      "description": "Make all four pieces of Ashbark: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_ashbark_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:stick}, with one {item:minecraft:charcoal} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:tenebris_ashbark_chestplate} Ashbark: helmet, chestplate, leggings and boots.\n\n---\nThe choir would have stitched this for you. You did not ask the choir.\n\nEach piece is the ordinary armor shape in {item:minecraft:stick} stick, with one {item:minecraft:charcoal} charcoal set into it.\n\n**Worn together:** Larger damage bonus in darkness.",
       "icon": {
         "item": "skylore_origins_screen:tenebris_ashbark_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_ashbark"
+          "advancement": "skylore:logged/armor/wore_tenebris_ashbark"
         }
       ],
       "rewards": [
@@ -435,7 +460,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -451,14 +476,14 @@
     {
       "id": "tenebris_t2",
       "title": "Gloamhide",
-      "description": "Make all four pieces of Gloamhide: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_gloamhide_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:bone} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:tenebris_gloamhide_chestplate} Gloamhide (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:bone} bone set into it.\n\n**Worn together:** While sneaking in darkness, mobs notice you from much closer only.",
       "icon": {
         "item": "skylore_origins_screen:tenebris_gloamhide_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_gloamhide"
+          "advancement": "skylore:logged/armor/fought_in_tenebris_gloamhide"
         }
       ],
       "rewards": [
@@ -468,7 +493,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -484,14 +509,14 @@
     {
       "id": "tenebris_t3",
       "title": "Inkcap Shroud",
-      "description": "Make all four pieces of Inkcap Shroud: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_inkcap_shroud_chestplate}\n\nEach piece is the ordinary armor shape in {item:irons_spellbooks:arcane_ingot}, with one {item:minecraft:brown_mushroom} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:tenebris_inkcap_shroud_chestplate} Inkcap Shroud (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:irons_spellbooks:arcane_ingot} arcane ingot, with one {item:minecraft:brown_mushroom} brown mushroom set into it.\n\n**Worn together:** Spore Siphon cooldown 15 seconds, down from 20.\n\n**Unlocks after claiming:** **Inscription Table** (John's Spellbooks).",
       "icon": {
         "item": "skylore_origins_screen:tenebris_inkcap_shroud_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_inkcap_shroud"
+          "advancement": "skylore:logged/armor/fought_in_tenebris_inkcap_shroud"
         }
       ],
       "rewards": [
@@ -501,7 +526,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -517,14 +542,14 @@
     {
       "id": "tenebris_t4",
       "title": "Hollow Mantle",
-      "description": "Make all four pieces of Hollow Mantle: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_hollow_mantle_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:fermented_spider_eye} set into it.\n\nThis set stays out of reach until you have met Amanita.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:tenebris_hollow_mantle_chestplate} Hollow Mantle (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:minecraft:fermented_spider_eye} fermented spider eye set into it.\n\n**Worn together:** Lone Strain bonus +30%, up from +20%. Kills heal 2.5 hearts.\n\n**Unlocks after claiming:** **Case File: The Hollow Bloom** (Names Worth Knowing).",
       "icon": {
         "item": "skylore_origins_screen:tenebris_hollow_mantle_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_hollow_mantle"
+          "advancement": "skylore:logged/armor/fought_in_tenebris_hollow_mantle"
         }
       ],
       "rewards": [
@@ -534,7 +559,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
@@ -550,14 +575,14 @@
     {
       "id": "tenebris_t5",
       "title": "Eclipse Carapace",
-      "description": "Make all four pieces of Eclipse Carapace: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_eclipse_carapace_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:blood_rune} and a {item:skylore_bosses:hollow_bloom_cap} from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:tenebris_eclipse_carapace_chestplate} Eclipse Carapace (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:blood_rune} blood rune and a {item:skylore_bosses:hollow_bloom_cap} hollow bloom cap from Amanita, the Hollow Bloom. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** No Slowness in open sun. Natural regen still stops.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:tenebris_eclipse_carapace_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_eclipse_carapace"
+          "advancement": "skylore:logged/armor/fought_in_tenebris_eclipse_carapace"
         }
       ],
       "rewards": [
@@ -567,7 +592,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -583,14 +608,14 @@
     {
       "id": "tenebris_t6",
       "title": "Lone Strain Regalia",
-      "description": "Make all four pieces of Lone Strain Regalia: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:tenebris_lone_strain_regalia_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:mithril_ingot} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:tenebris_lone_strain_regalia_chestplate} Lone Strain Regalia (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:mithril_ingot} mithril ingot and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** Spore Siphon reaches further and heals more. Ability, Unbecoming: step through shadow. 30 second cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:tenebris_lone_strain_regalia_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/tenebris_lone_strain_regalia"
+          "advancement": "skylore:logged/armor/fought_in_tenebris_lone_strain_regalia"
         }
       ],
       "rewards": [
@@ -600,7 +625,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -616,14 +641,14 @@
     {
       "id": "teknari_t1",
       "title": "Company Issue",
-      "description": "Make all four pieces of Company Issue: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_company_issue_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:copper_ingot} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:teknari_company_issue_chestplate} Company Issue: helmet, chestplate, leggings and boots.\n\n---\nThe handbook says an employee out of uniform is a customer. You are the only employee for some distance.\n\nEach piece is the ordinary armor shape in {item:minecraft:leather} leather, with one {item:minecraft:copper_ingot} copper ingot set into it.\n\n**Worn together:** +1 heart and a little more XP.",
       "icon": {
         "item": "skylore_origins_screen:teknari_company_issue_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_company_issue"
+          "advancement": "skylore:logged/armor/wore_teknari_company_issue"
         }
       ],
       "rewards": [
@@ -633,7 +658,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -649,14 +674,14 @@
     {
       "id": "teknari_t2",
       "title": "Sales Floor Suit",
-      "description": "Make all four pieces of Sales Floor Suit: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_sales_floor_suit_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:clock} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:teknari_sales_floor_suit_chestplate} Sales Floor Suit (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:clock} clock set into it.\n\n**Worn together:** Villagers near you give a 30% discount and throw gifts. Not wandering traders.",
       "icon": {
         "item": "skylore_origins_screen:teknari_sales_floor_suit_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_sales_floor_suit"
+          "advancement": "skylore:logged/armor/fought_in_teknari_sales_floor_suit"
         }
       ],
       "rewards": [
@@ -666,7 +691,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -680,26 +705,26 @@
       }
     },
     {
-      "id": "teknari_t3",
-      "title": "Engineer's Rig",
-      "description": "Make all four pieces of Engineer's Rig: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_engineers_rig_chestplate}\n\nEach piece is the ordinary armor shape in {item:mekanism:alloy_infused}, with one {item:minecraft:repeater} set into it.",
+      "id": "teknari_t4",
+      "title": "Test Pilot Harness",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:teknari_test_pilot_harness_chestplate} Test Pilot Harness (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:minecraft:phantom_membrane} phantom membrane set into it.\n\n**Worn together:** Slow Falling when a fall would hurt badly. No damage from flying into a wall.\n\n**Unlocks after claiming:** **Noven Files a Report** (Names Worth Knowing).",
       "icon": {
-        "item": "skylore_origins_screen:teknari_engineers_rig_chestplate"
+        "item": "skylore_origins_screen:teknari_test_pilot_harness_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_engineers_rig"
+          "advancement": "skylore:logged/armor/fought_in_teknari_test_pilot_harness"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 40
         }
       ],
       "pos": {
@@ -713,26 +738,26 @@
       }
     },
     {
-      "id": "teknari_t4",
-      "title": "Test Pilot Harness",
-      "description": "Make all four pieces of Test Pilot Harness: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_test_pilot_harness_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:phantom_membrane} set into it.\n\nThis set stays out of reach until you have met Noven.",
+      "id": "teknari_t3",
+      "title": "Engineer's Rig",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:teknari_engineers_rig_chestplate} Engineer's Rig (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:mekanism:alloy_infused} infused alloy, with one {item:minecraft:repeater} redstone repeater set into it.\n\n**Worn together:** Haste I and one block of extra reach.\n\n**Unlocks after claiming:** **Noven's First Product** (Smoke and Steel).",
       "icon": {
-        "item": "skylore_origins_screen:teknari_test_pilot_harness_chestplate"
+        "item": "skylore_origins_screen:teknari_engineers_rig_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_test_pilot_harness"
+          "advancement": "skylore:logged/armor/fought_in_teknari_engineers_rig"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 20
         }
       ],
       "pos": {
@@ -748,14 +773,14 @@
     {
       "id": "teknari_t5",
       "title": "Executive Graft",
-      "description": "Make all four pieces of Executive Graft: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_executive_graft_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:alloy_reinforced} and a {item:skylore_bosses:targeting_core} from Overhead. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:teknari_executive_graft_chestplate} Executive Graft (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:mekanism:alloy_reinforced} reinforced alloy and a {item:skylore_bosses:targeting_core} overhead targeting core from Overhead. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Removes the melee penalty. +2 hearts.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:teknari_executive_graft_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_executive_graft"
+          "advancement": "skylore:logged/armor/fought_in_teknari_executive_graft"
         }
       ],
       "rewards": [
@@ -765,7 +790,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -781,14 +806,14 @@
     {
       "id": "teknari_t6",
       "title": "Chairman's Lifeset",
-      "description": "Make all four pieces of Chairman's Lifeset: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:teknari_chairmans_lifeset_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:alloy_atomic} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:teknari_chairmans_lifeset_chestplate} Chairman's Lifeset (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:mekanism:alloy_atomic} atomic alloy and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** Hunger drains half as fast. Armor repairs from your XP. Ability, Golden Parachute: absorbs 10 hearts. 2 minute cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:teknari_chairmans_lifeset_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/teknari_chairmans_lifeset"
+          "advancement": "skylore:logged/armor/fought_in_teknari_chairmans_lifeset"
         }
       ],
       "rewards": [
@@ -798,7 +823,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -814,14 +839,14 @@
     {
       "id": "beryl_t1",
       "title": "Pilgrim's Lattice",
-      "description": "Make all four pieces of Pilgrim's Lattice: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_pilgrims_lattice_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:end_stone} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:beryl_pilgrims_lattice_chestplate} Pilgrim's Lattice: helmet, chestplate, leggings and boots.\n\n---\nCrystal chips. Nobody mentions this at the seminary. A pilgrim dresses for the road, and the road here is mostly edge.\n\nEach piece is the ordinary armor shape in {item:minecraft:leather} leather, with one {item:minecraft:end_stone} end stone set into it.\n\n**Worn together:** Brittle Lattice: +15% damage taken, down from +20%.\n\n## Where to look\n- End stone stands in the tall obelisks on far islands. An Explorer's Compass finds one: search for *endo obelisk*.",
       "icon": {
         "item": "skylore_origins_screen:beryl_pilgrims_lattice_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_pilgrims_lattice"
+          "advancement": "skylore:logged/armor/wore_beryl_pilgrims_lattice"
         }
       ],
       "rewards": [
@@ -831,7 +856,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -847,14 +872,14 @@
     {
       "id": "beryl_t2",
       "title": "Acolyte's Habit",
-      "description": "Make all four pieces of Acolyte's Habit: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_acolytes_habit_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:amethyst_shard} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:beryl_acolytes_habit_chestplate} Acolyte's Habit (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:amethyst_shard} amethyst shard set into it.\n\n**Worn together:** Faster mana regeneration.",
       "icon": {
         "item": "skylore_origins_screen:beryl_acolytes_habit_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_acolytes_habit"
+          "advancement": "skylore:logged/armor/fought_in_beryl_acolytes_habit"
         }
       ],
       "rewards": [
@@ -864,7 +889,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -878,26 +903,26 @@
       }
     },
     {
-      "id": "beryl_t3",
-      "title": "Purpur Cassock",
-      "description": "Make all four pieces of Purpur Cassock: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_purpur_cassock_chestplate}\n\nEach piece is the ordinary armor shape in {item:irons_spellbooks:magic_cloth}, with one {item:minecraft:purpur_block} set into it.",
+      "id": "beryl_t4",
+      "title": "Church Vestments",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:beryl_church_vestments_chestplate} Church Vestments (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:irons_spellbooks:arcane_essence} arcane essence set into it.\n\n**Worn together:** More spell power and shorter spell cooldowns.\n\n**Unlocks after claiming:** **The Woken Approves** (Names Worth Knowing).",
       "icon": {
-        "item": "skylore_origins_screen:beryl_purpur_cassock_chestplate"
+        "item": "skylore_origins_screen:beryl_church_vestments_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_purpur_cassock"
+          "advancement": "skylore:logged/armor/fought_in_beryl_church_vestments"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 40
         }
       ],
       "pos": {
@@ -911,26 +936,26 @@
       }
     },
     {
-      "id": "beryl_t4",
-      "title": "Church Vestments",
-      "description": "Make all four pieces of Church Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_church_vestments_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:irons_spellbooks:arcane_essence} set into it.\n\nThis set stays out of reach until you have met John.",
+      "id": "beryl_t3",
+      "title": "Purpur Cassock",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:beryl_purpur_cassock_chestplate} Purpur Cassock (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:irons_spellbooks:magic_cloth} arcane cloth, with one {item:minecraft:purpur_block} purpur block set into it.\n\n**Worn together:** The Covenant reaches 16 blocks, up from 10.\n\n## Where to look\n- Purpur: John's observatory is built from it. Take an iron pickaxe, and ask nicely.\n\n**Unlocks after claiming:** **Inscription Table** (John's Spellbooks).",
       "icon": {
-        "item": "skylore_origins_screen:beryl_church_vestments_chestplate"
+        "item": "skylore_origins_screen:beryl_purpur_cassock_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_church_vestments"
+          "advancement": "skylore:logged/armor/fought_in_beryl_purpur_cassock"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 20
         }
       ],
       "pos": {
@@ -946,14 +971,14 @@
     {
       "id": "beryl_t5",
       "title": "Deacon's Mantle",
-      "description": "Make all four pieces of Deacon's Mantle: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_deacons_mantle_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:holy_rune} and a {item:skylore_bosses:static_thurible} from the Static Deacon. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:beryl_deacons_mantle_chestplate} Deacon's Mantle (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:irons_spellbooks:holy_rune} holy rune and a {item:skylore_bosses:static_thurible} static thurible from the Static Deacon. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Half the Covenant's armor applies everywhere, the full amount near End stone.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:beryl_deacons_mantle_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_deacons_mantle"
+          "advancement": "skylore:logged/armor/fought_in_beryl_deacons_mantle"
         }
       ],
       "rewards": [
@@ -963,7 +988,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -979,14 +1004,14 @@
     {
       "id": "beryl_t6",
       "title": "Dragon-breath Vestments",
-      "description": "Make all four pieces of Dragon-breath Vestments: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:beryl_dragon_breath_vestments_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:dragonskin} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:beryl_dragon_breath_vestments_chestplate} Dragon-breath Vestments (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:irons_spellbooks:dragonskin} dragonskin and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** The full Covenant applies everywhere. Brittle Lattice +5%. Ability, Spirit Drift: blink up to 16 blocks. 20 second cooldown.\n\n## Where to look\n- {item:irons_spellbooks:dragonskin} Dragon skin comes from the End. The Earth Spirit's road closes that door, and pays four pieces instead: see Savior of Atmos.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:beryl_dragon_breath_vestments_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/beryl_dragon_breath_vestments"
+          "advancement": "skylore:logged/armor/fought_in_beryl_dragon_breath_vestments"
         }
       ],
       "rewards": [
@@ -996,7 +1021,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -1012,14 +1037,14 @@
     {
       "id": "automaton_t1",
       "title": "Spare Chassis",
-      "description": "Make all four pieces of Spare Chassis: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_spare_chassis_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_nugget}, with one {item:minecraft:redstone} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:automaton_spare_chassis_chestplate} Spare Chassis: helmet, chestplate, leggings and boots.\n\n---\nYou used to have a spare body a thought away. Here you have iron nuggets.\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_nugget} iron nugget, with one {item:minecraft:redstone} redstone dust set into it.\n\n**Worn together:** +2 armor and a little knockback resistance.",
       "icon": {
         "item": "skylore_origins_screen:automaton_spare_chassis_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_spare_chassis"
+          "advancement": "skylore:logged/armor/wore_automaton_spare_chassis"
         }
       ],
       "rewards": [
@@ -1029,7 +1054,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -1045,14 +1070,14 @@
     {
       "id": "automaton_t2",
       "title": "Weatherproofing",
-      "description": "Make all four pieces of Weatherproofing: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_weatherproofing_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:redstone} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:automaton_weatherproofing_chestplate} Weatherproofing (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with one {item:minecraft:redstone} redstone dust set into it.\n\n**Worn together:** Rain no longer slows you. Standing in water still hurts.",
       "icon": {
         "item": "skylore_origins_screen:automaton_weatherproofing_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_weatherproofing"
+          "advancement": "skylore:logged/armor/fought_in_automaton_weatherproofing"
         }
       ],
       "rewards": [
@@ -1062,7 +1087,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -1076,26 +1101,26 @@
       }
     },
     {
-      "id": "automaton_t3",
-      "title": "Network Rig",
-      "description": "Make all four pieces of Network Rig: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_network_rig_chestplate}\n\nEach piece is the ordinary armor shape in {item:ae2:silicon}, with one {item:ae2:logic_processor} set into it.",
+      "id": "automaton_t4",
+      "title": "Deco Plating",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:automaton_deco_plating_chestplate} Deco Plating (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:ae2:engineering_processor} engineering processor set into it.\n\n**Worn together:** Attackers who hit you in melee take a small shock. More knockback resistance.\n\n**Unlocks after claiming:** **Time with Friends** (Names Worth Knowing).",
       "icon": {
-        "item": "skylore_origins_screen:automaton_network_rig_chestplate"
+        "item": "skylore_origins_screen:automaton_deco_plating_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_network_rig"
+          "advancement": "skylore:logged/armor/fought_in_automaton_deco_plating"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t2"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 40
         }
       ],
       "pos": {
@@ -1109,26 +1134,26 @@
       }
     },
     {
-      "id": "automaton_t4",
-      "title": "Deco Plating",
-      "description": "Make all four pieces of Deco Plating: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_deco_plating_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:ae2:engineering_processor} set into it.\n\nThis set stays out of reach until you have met Anthon.",
+      "id": "automaton_t3",
+      "title": "Network Rig",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:automaton_network_rig_chestplate} Network Rig (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:ae2:silicon} silicon, with one {item:ae2:logic_processor} logic processor set into it.\n\n**Worn together:** Items and XP within 6 blocks are pulled to you (not items you just dropped).\n\n**Unlocks after claiming:** **Processors** (Modular Expression).",
       "icon": {
-        "item": "skylore_origins_screen:automaton_deco_plating_chestplate"
+        "item": "skylore_origins_screen:automaton_network_rig_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_deco_plating"
+          "advancement": "skylore:logged/armor/fought_in_automaton_network_rig"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t3"
+          "table": "skylore:rewards/t2"
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 20
         }
       ],
       "pos": {
@@ -1144,14 +1169,14 @@
     {
       "id": "automaton_t5",
       "title": "Sealed Hull",
-      "description": "Make all four pieces of Sealed Hull: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_sealed_hull_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:fluix_pearl} and a {item:skylore_bosses:closed_ticket} from the Null Router. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:automaton_sealed_hull_chestplate} Sealed Hull (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:fluix_pearl} fluix pearl and a {item:skylore_bosses:closed_ticket} closed ticket from the boss at the end of Act IV. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Water damage starts after 5 seconds and is halved.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:automaton_sealed_hull_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_sealed_hull"
+          "advancement": "skylore:logged/armor/fought_in_automaton_sealed_hull"
         }
       ],
       "rewards": [
@@ -1161,7 +1186,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -1177,14 +1202,14 @@
     {
       "id": "automaton_t6",
       "title": "Mortal Shell",
-      "description": "Make all four pieces of Mortal Shell: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:automaton_mortal_shell_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:ae2:singularity} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:automaton_mortal_shell_chestplate} Mortal Shell (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:ae2:singularity} singularity and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** Water damage is a quarter of normal. Ability, Spare Self: rise again at 30% health. 10 minute cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:automaton_mortal_shell_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/automaton_mortal_shell"
+          "advancement": "skylore:logged/armor/fought_in_automaton_mortal_shell"
         }
       ],
       "rewards": [
@@ -1194,7 +1219,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -1210,14 +1235,14 @@
     {
       "id": "laevis_t1",
       "title": "Sunchaser",
-      "description": "Make all four pieces of Sunchaser: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_sunchaser_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:leather}, with one {item:minecraft:glow_berries} set into it.",
+      "description": "**Fitted Kit.** Make and wear all four pieces of {item:skylore_origins_screen:laevis_sunchaser_chestplate} Sunchaser: helmet, chestplate, leggings and boots.\n\n---\nYour people stopped trusting metal a long time ago. Leather, light and one good berry. Start there.\n\nEach piece is the ordinary armor shape in {item:minecraft:leather} leather, with {item:minecraft:glow_berries} glow berries set into it.\n\n**Worn together:** The sun's Regen pulse comes more often.",
       "icon": {
         "item": "skylore_origins_screen:laevis_sunchaser_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_sunchaser"
+          "advancement": "skylore:logged/armor/wore_laevis_sunchaser"
         }
       ],
       "rewards": [
@@ -1227,7 +1252,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         }
       ],
       "pos": {
@@ -1243,14 +1268,14 @@
     {
       "id": "laevis_t2",
       "title": "Berry-dyed Linens",
-      "description": "Make all four pieces of Berry-dyed Linens: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_berry_dyed_linens_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot}, with one {item:minecraft:sweet_berries} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:laevis_berry_dyed_linens_chestplate} Berry-dyed Linens (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:iron_ingot} iron ingot, with {item:minecraft:sweet_berries} sweet berries set into it.\n\n**Worn together:** Short trips into the dark slow you for less time.",
       "icon": {
         "item": "skylore_origins_screen:laevis_berry_dyed_linens_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_berry_dyed_linens"
+          "advancement": "skylore:logged/armor/fought_in_laevis_berry_dyed_linens"
         }
       ],
       "rewards": [
@@ -1260,7 +1285,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -1276,14 +1301,14 @@
     {
       "id": "laevis_t3",
       "title": "Glider Harness",
-      "description": "Make all four pieces of Glider Harness: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_glider_harness_chestplate}\n\nEach piece is the ordinary armor shape in {item:modern_industrialization:bronze_ingot}, with one {item:minecraft:phantom_membrane} set into it.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:laevis_glider_harness_chestplate} Glider Harness (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:modern_industrialization:bronze_ingot} bronze ingot, with one {item:minecraft:phantom_membrane} phantom membrane set into it.\n\n**Worn together:** Faster glide-flying at any hour. -80% fall damage.\n\n**Unlocks after claiming:** **Noven Files a Report** (Names Worth Knowing).",
       "icon": {
         "item": "skylore_origins_screen:laevis_glider_harness_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_glider_harness"
+          "advancement": "skylore:logged/armor/fought_in_laevis_glider_harness"
         }
       ],
       "rewards": [
@@ -1293,7 +1318,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -1309,14 +1334,14 @@
     {
       "id": "laevis_t4",
       "title": "Canopy Guard",
-      "description": "Make all four pieces of Canopy Guard: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_canopy_guard_chestplate}\n\nEach piece is the ordinary armor shape in {item:minecraft:diamond}, with one {item:minecraft:big_dripleaf} set into it.\n\nThis set stays out of reach until you have met Viridis.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:laevis_canopy_guard_chestplate} Canopy Guard (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nEach piece is the ordinary armor shape in {item:minecraft:diamond} diamond, with one {item:minecraft:big_dripleaf} big dripleaf set into it.\n\n**Worn together:** Solar Engine keeps working for 60 seconds after you leave the sun.\n\n**Unlocks after claiming:** **Seven Fox Blocks** (Names Worth Knowing).",
       "icon": {
         "item": "skylore_origins_screen:laevis_canopy_guard_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_canopy_guard"
+          "advancement": "skylore:logged/armor/fought_in_laevis_canopy_guard"
         }
       ],
       "rewards": [
@@ -1326,7 +1351,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
@@ -1342,14 +1367,14 @@
     {
       "id": "laevis_t5",
       "title": "Amber Vein",
-      "description": "Make all four pieces of Amber Vein: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_amber_vein_chestplate}\n\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:engineering_processor} and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\nIt needs the automaton network running first.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:laevis_amber_vein_chestplate} Amber Vein (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table work. Each piece takes the matching netherite piece, one {item:ae2:engineering_processor} engineering processor and a trophy from any of the four act bosses. The boss quests pay out four trophies, one per piece.\n\n**Worn together:** Night penalties are halved. Night vision. The armor glows.\n\n**Unlocks after claiming:** the boss quest at the end of Act IV and **What Ignis Was** (Ignis Ashes).",
       "icon": {
         "item": "skylore_origins_screen:laevis_amber_vein_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_amber_vein"
+          "advancement": "skylore:logged/armor/fought_in_laevis_amber_vein"
         }
       ],
       "rewards": [
@@ -1359,7 +1384,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -1375,14 +1400,14 @@
     {
       "id": "laevis_t6",
       "title": "Solstice Regalia",
-      "description": "Make all four pieces of Solstice Regalia: helmet, chestplate, leggings and boots. {item:skylore_origins_screen:laevis_solstice_regalia_chestplate}\n\nSmithing table again. Each piece takes the matching netherite piece, one {item:paraglider:spirit_orb} and a {item:cataclysm:witherite_block}, which only the Harbinger drops.\n\nNothing above this exists.",
+      "description": "**Fitted Kit.** Make the full set of {item:skylore_origins_screen:laevis_solstice_regalia_chestplate} Solstice Regalia (helmet, chestplate, leggings and boots) and win a fight in it.\n\n---\nSmithing table again. Each piece takes the matching netherite piece, one {item:paraglider:spirit_orb} spirit orb and a {item:cataclysm:witherite_block} witherite block, which only the Harbinger drops.\n\nNothing above this exists.\n\n**Worn together:** Stored sunlight lasts 5 minutes. Ability, Noon: blinding flash, Solar Engine anywhere. 2 minute cooldown.\n\n**Unlocks after claiming:** **The Harbinger** (Sealed Beyond).",
       "icon": {
         "item": "skylore_origins_screen:laevis_solstice_regalia_chestplate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/armor/laevis_solstice_regalia"
+          "advancement": "skylore:logged/armor/fought_in_laevis_solstice_regalia"
         }
       ],
       "rewards": [
@@ -1392,7 +1417,7 @@
         },
         {
           "type": "xp",
-          "amount": 3000
+          "amount": 300
         }
       ],
       "pos": {
@@ -1414,11 +1439,6 @@
     },
     {
       "from": "fortis_t2",
-      "to": "fortis_t3",
-      "gate": "and"
-    },
-    {
-      "from": "fortis_t3",
       "to": "fortis_t4",
       "gate": {
         "op": "and",
@@ -1432,6 +1452,19 @@
     },
     {
       "from": "fortis_t4",
+      "to": "fortis_t3",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "meta_steel_age"
+          }
+        ]
+      }
+    },
+    {
+      "from": "fortis_t3",
       "to": "fortis_t5",
       "gate": {
         "op": "and",
@@ -1439,6 +1472,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1463,11 +1500,6 @@
     },
     {
       "from": "enoki_t2",
-      "to": "enoki_t3",
-      "gate": "and"
-    },
-    {
-      "from": "enoki_t3",
       "to": "enoki_t4",
       "gate": {
         "op": "and",
@@ -1481,6 +1513,19 @@
     },
     {
       "from": "enoki_t4",
+      "to": "enoki_t3",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "ars_source_magic"
+          }
+        ]
+      }
+    },
+    {
+      "from": "enoki_t3",
       "to": "enoki_t5",
       "gate": {
         "op": "and",
@@ -1488,6 +1533,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1513,7 +1562,15 @@
     {
       "from": "tenebris_t2",
       "to": "tenebris_t3",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "spellbooks_ink"
+          }
+        ]
+      }
     },
     {
       "from": "tenebris_t3",
@@ -1537,6 +1594,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1561,11 +1622,6 @@
     },
     {
       "from": "teknari_t2",
-      "to": "teknari_t3",
-      "gate": "and"
-    },
-    {
-      "from": "teknari_t3",
       "to": "teknari_t4",
       "gate": {
         "op": "and",
@@ -1579,6 +1635,19 @@
     },
     {
       "from": "teknari_t4",
+      "to": "teknari_t3",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "mekanism_infusion"
+          }
+        ]
+      }
+    },
+    {
+      "from": "teknari_t3",
       "to": "teknari_t5",
       "gate": {
         "op": "and",
@@ -1586,6 +1655,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1610,11 +1683,6 @@
     },
     {
       "from": "beryl_t2",
-      "to": "beryl_t3",
-      "gate": "and"
-    },
-    {
-      "from": "beryl_t3",
       "to": "beryl_t4",
       "gate": {
         "op": "and",
@@ -1628,6 +1696,19 @@
     },
     {
       "from": "beryl_t4",
+      "to": "beryl_t3",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "spellbooks_ink"
+          }
+        ]
+      }
+    },
+    {
+      "from": "beryl_t3",
       "to": "beryl_t5",
       "gate": {
         "op": "and",
@@ -1635,6 +1716,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1659,11 +1744,6 @@
     },
     {
       "from": "automaton_t2",
-      "to": "automaton_t3",
-      "gate": "and"
-    },
-    {
-      "from": "automaton_t3",
       "to": "automaton_t4",
       "gate": {
         "op": "and",
@@ -1677,6 +1757,19 @@
     },
     {
       "from": "automaton_t4",
+      "to": "automaton_t3",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "ae2_network_core"
+          }
+        ]
+      }
+    },
+    {
+      "from": "automaton_t3",
       "to": "automaton_t5",
       "gate": {
         "op": "and",
@@ -1684,6 +1777,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }
@@ -1709,7 +1806,15 @@
     {
       "from": "laevis_t2",
       "to": "laevis_t3",
-      "gate": "and"
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "stage",
+            "id": "met_noven"
+          }
+        ]
+      }
     },
     {
       "from": "laevis_t3",
@@ -1733,6 +1838,10 @@
           {
             "type": "stage",
             "id": "automaton_network"
+          },
+          {
+            "type": "stage",
+            "id": "ignis_history"
           }
         ]
       }

@@ -60,8 +60,10 @@ BlockEvents.rightClicked(event => {
 		block = ''
 	}
 	if (block !== 'minecraft:obsidian' && block !== 'minecraft:nether_portal') return
-	event.cancel()
+	// Tell and record first: event.cancel() ends the handler, so nothing after it runs.
 	tellPortalLocked(event.player)
+	if (event.player && typeof global.grantAdvancement === 'function') global.grantAdvancement(event.player, 'skylore:logged/portal_stays_dark')
+	event.cancel()
 })
 
 BlockEvents.placed('minecraft:nether_portal', event => {

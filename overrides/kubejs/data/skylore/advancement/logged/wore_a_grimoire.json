@@ -1,0 +1,27 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "irons_spellbooks:gold_spell_book"
+    },
+    "title": "Wear a better spellbook",
+    "description": "Gold, diamond or netherite. It goes in the spellbook slot beside your inventory.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "worn": {
+      "trigger": "curios:equip_curio",
+      "conditions": {
+        "item": {
+          "items": [
+            "irons_spellbooks:gold_spell_book",
+            "irons_spellbooks:diamond_spell_book",
+            "irons_spellbooks:netherite_spell_book"
+          ]
+        }
+      }
+    }
+  }
+}

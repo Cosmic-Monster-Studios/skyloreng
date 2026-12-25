@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:flint_knife"
+    },
+    "title": "Have a kitchen knife",
+    "description": "Flint or better.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got": {
       "trigger": "minecraft:inventory_changed",

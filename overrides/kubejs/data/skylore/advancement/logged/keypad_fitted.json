@@ -1,0 +1,36 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "securitycraft:keypad_item"
+    },
+    "title": "Fit a Key Panel to a Frame",
+    "description": "Right-click a placed Frame with it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "used_on": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "securitycraft:keypad"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "securitycraft:keypad_item"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:name_tag"
+    },
+    "title": "Talk to Noven",
+    "description": "Find him and right-click him.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "granted": {
       "trigger": "minecraft:impossible"

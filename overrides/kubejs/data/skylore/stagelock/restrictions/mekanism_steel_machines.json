@@ -4,7 +4,25 @@
   "items": [
     "mekanism:steel_casing",
     "mekanism:energized_smelter",
-    "mekanismgenerators:solar_generator"
+    "mekanismgenerators:solar_generator",
+    "mekanismtools:steel_helmet",
+    "mekanismtools:steel_chestplate",
+    "mekanismtools:steel_leggings",
+    "mekanismtools:steel_boots",
+    "mekanismtools:steel_sword",
+    "mekanismtools:steel_pickaxe",
+    "mekanismtools:steel_axe",
+    "mekanismtools:steel_shovel",
+    "mekanismtools:steel_hoe",
+    "mekanismtools:steel_paxel",
+    "mekanismtools:steel_shield",
+    "pipez:item_pipe",
+    "pipez:fluid_pipe",
+    "pipez:energy_pipe",
+    "pipez:universal_pipe",
+    "pipez:basic_upgrade",
+    "pipez:improved_upgrade",
+    "pipez:advanced_upgrade"
   ],
   "actions": {
     "pickup": false,

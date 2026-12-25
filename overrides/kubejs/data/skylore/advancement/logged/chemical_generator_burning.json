@@ -1,0 +1,45 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanismgenerators:gas_burning_generator"
+    },
+    "title": "Open a burning generator",
+    "description": "Gas-Burning or Bio, either will do. Feed it and watch it burn.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "mekanismgenerators:gas_burning_generator",
+                  "mekanismgenerators:bio_generator"
+                ],
+                "state": {
+                  "active": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

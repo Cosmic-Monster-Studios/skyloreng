@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "immersive_aircraft:industrial_gears"
+    },
+    "title": "Have an aircraft upgrade",
+    "description": "Industrial gears, sturdy pipes or improved landing gear.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got": {
       "trigger": "minecraft:inventory_changed",

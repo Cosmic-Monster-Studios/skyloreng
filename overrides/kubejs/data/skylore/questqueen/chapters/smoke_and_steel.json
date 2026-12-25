@@ -12,7 +12,7 @@
     {
       "id": "read_noven_s_axe_ad",
       "title": "Noven's First Product",
-      "description": "A flyer, decades old, Teknari cyan: THE GAMER AXE. FOR THE MAN WHOSE AXE IS NOT COOL ENOUGH.\n\nThat axe paid for a laser, the laser paid for modular armor, and the armor became a species. Noven licenses Teknari machines to people who already run a floor, and you run one.\n\nHand over sixteen {item:modern_industrialization:steel_plate} Steel Plates with SUBMIT. The fee is the plates, and he keeps them. Make all sixteen before you press it.\n\n**Now craftable:** {item:mekanism:metallurgic_infuser} Metallurgic Infuser and {item:mekanismgenerators:heat_generator} Heat Generator. Power them from Meta cable or from the Heat Generator.",
+      "description": "**MEMO 5-A: Re: Your License Fee.** Hand over sixteen {item:modern_industrialization:steel_plate} Steel Plates with SUBMIT.\n\n---\nPinned above the memo is a flyer, decades old, in Teknari cyan: **THE GAMER AXE. FOR THE MAN WHOSE AXE IS NOT COOL ENOUGH.**\n\nThat axe paid for a laser, the laser paid for modular armor, and the armor became a species. Mr. Noven licenses Teknari machines only to people who already run a floor. You run one. Congratulations on your promotion to Licensee (unpaid).\n\n{#D4AF37}\"The fee is the plates, kid. I keep the plates. That is what makes it a fee.\"{/#}\n\nMake all sixteen before you press SUBMIT.\n\n**Now craftable:** {item:mekanism:metallurgic_infuser} Metallurgic Infuser and {item:mekanismgenerators:heat_generator} Heat Generator.\n\n**Next memo:** Metallurgic Infuser.",
       "icon": {
         "item": "minecraft:paper"
       },
@@ -30,7 +30,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         },
         {
           "type": "command",
@@ -49,14 +49,15 @@
     {
       "id": "metallurgic_infuser",
       "title": "Metallurgic Infuser",
-      "description": "Craft a {item:mekanism:metallurgic_infuser} Metallurgic Infuser from 4 iron ingots, 2 furnaces, 2 redstone and 1 osmium ingot. Osmium ore was plentiful on the crash-site island, and the Steam Quarry digs it.\n\nA dust or an item in the extra slot is infused into the item in the main slot. Redstone on a copper ingot is an infused alloy; redstone on an osmium ingot is a basic control circuit. The next tile asks for both.\n\nIt will not run on nothing. Power it from Meta cable, or craft a {item:mekanismgenerators:heat_generator} Heat Generator and put the infuser against its front: it gives power only through the side that faced you when you placed it. The generator takes 3 iron ingots, 2 planks, 1 osmium ingot, 2 copper ingots and 1 furnace.\n\n![The Metallurgic Infuser.](skylore:textures/quest/infuser.png)",
+      "description": "**MEMO 5-B: Re: Infusion.** Set down a {item:mekanism:metallurgic_infuser} Metallurgic Infuser.\n\n---\nA dust or item in the extra slot is infused into the item in the main slot. Redstone on a copper ingot is infused alloy; redstone on an osmium ingot is a basic control circuit. The next memo asks for both.\n\nIt will not run on nothing. Teknari machines are, in the memo's words, \"premium\".\n\n## Recipe and power\n- 4 iron ingots, 2 furnaces, 2 redstone and 1 osmium ingot. Osmium ore was plentiful on the crash-site island, and the Steam Quarry digs it.\n- Power it from Meta cable, or craft a {item:mekanismgenerators:heat_generator} Heat Generator (3 iron ingots, 2 planks, 1 osmium ingot, 2 copper ingots, 1 furnace) and put the infuser against its front: it gives power only through the side that faced you when you placed it.\n\n![The Metallurgic Infuser.](skylore:textures/quest/infuser.png)\n\n**Next memo:** Steel.",
       "icon": {
         "item": "mekanism:metallurgic_infuser"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/metallurgic_infuser"
+          "advancement": "skylore:logged/metallurgic_infuser_placed",
+          "icon": "mekanism:metallurgic_infuser"
         }
       ],
       "rewards": [
@@ -66,7 +67,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
@@ -77,7 +78,7 @@
     {
       "id": "steel",
       "title": "Steel",
-      "description": "Put redstone in the extra slot of the {item:mekanism:metallurgic_infuser} Metallurgic Infuser and a copper ingot in the main slot for one {item:mekanism:alloy_infused} Infused Alloy. Make eight. Then put redstone on an osmium ingot for one {item:mekanism:basic_control_circuit} Basic Control Circuit. Make four.\n\nThe trap: infused alloy is made from copper, not iron. Osmium shows up on the islands; you need it here and in every tile after.\n\n**Now craftable:** {item:mekanism:steel_casing} Steel Casing, Energized Smelter and Solar Generator. Also open: Wired Up, and Ignis Ascent once the armory is cleared.",
+      "description": "**MEMO 6-A: Re: Steel Machines.** Carry eight {item:mekanism:alloy_infused} Infused Alloy and four {item:mekanism:basic_control_circuit} Basic Control Circuits.\n\n---\n*Survival Log, Day ?.*\n\nThe infuser hums like it is thinking. Red dust goes in and a copper ingot comes out glowing. Nobody is coming to do this for you, so you might as well get good at it.\n\n## Floor notes\n- Infused alloy: redstone in the extra slot, a copper ingot in the main slot.\n- Basic control circuit: redstone on an osmium ingot.\n- {#C4A35A}The trap:{/#} infused alloy is made from copper, not iron. You need osmium here and in every memo after.\n\n**Now craftable:** {item:mekanism:steel_casing} Steel Casing, Energized Smelter and Solar Generator.\n\n**Also open:** Wired Up, The Block Returns, and Ignis Ascent once the galaxy is charted (Star Chart).\n\n**Next memo:** Steel Casing.",
       "icon": {
         "item": "mekanism:ingot_steel"
       },
@@ -103,7 +104,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         },
         {
           "type": "toast",
@@ -119,7 +120,7 @@
     {
       "id": "steel_casing",
       "title": "Steel Casing",
-      "description": "Craft a {item:mekanism:steel_casing} Steel Casing: 4 steel ingots in the corners, 4 glass on the edges and 1 osmium ingot in the middle. Meta's steel is the steel; any steel ingot works. Every loud machine in this chapter sits on one.\n\n**Now craftable:** the ore line: {item:mekanism:enrichment_chamber} Enrichment Chamber, {item:mekanism:crusher} Crusher and {item:mekanism:osmium_compressor} Osmium Compressor.",
+      "description": "**MEMO 7-A: Re: Casings.** Craft a {item:mekanism:steel_casing} Steel Casing.\n\n---\nEvery loud machine in this chapter sits on one. Meta's steel is the steel; any steel ingot works. Mr. Noven does not like admitting that. The memo has been edited to say \"compatible\".\n\n## Recipe\n- 4 steel ingots in the corners, 4 glass on the edges and 1 osmium ingot in the middle.\n\n**Now craftable:** the ore line: {item:mekanism:enrichment_chamber} Enrichment Chamber, {item:mekanism:crusher} Crusher and {item:mekanism:osmium_compressor} Osmium Compressor.\n\n**Next memo:** Ore Line.",
       "icon": {
         "item": "mekanism:steel_casing"
       },
@@ -140,7 +141,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         },
         {
           "type": "toast",
@@ -159,7 +160,7 @@
     {
       "id": "ore_line",
       "title": "Ore Line",
-      "description": "Place an {item:mekanism:enrichment_chamber} Enrichment Chamber and an {item:mekanism:energized_smelter} Energized Smelter in the world. Carrying them does not count.\n\nAn ore block in the Enrichment Chamber gives two dusts, and three raw ore give four; the Energized Smelter makes each dust an ingot. That is the ore line: up to two ingots out of one ore instead of one.\n\nThe trap: ore straight into the smelter gives one ingot and wastes the whole line.",
+      "description": "**MEMO 7-B: Re: Yield.** Place an {item:mekanism:enrichment_chamber} Enrichment Chamber and an {item:mekanism:energized_smelter} Energized Smelter.\n\n---\nAn ore block in the Enrichment Chamber gives two dusts, and three raw ore give four; the Energized Smelter makes each dust an ingot. Up to two ingots out of one ore instead of one.\n\nOn an island whose ore never grows back, that is not efficiency. That is the difference between a rocket and a very nice shed.\n\n## Floor notes\n- Carrying them does not count. Both must stand in the world.\n- {#C4A35A}The trap:{/#} ore straight into the smelter gives one ingot and wastes the whole line.\n\n**Next memo:** Advanced Circuits.",
       "icon": {
         "item": "mekanism:enrichment_chamber"
       },
@@ -185,7 +186,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -196,7 +197,7 @@
     {
       "id": "advanced_circuits",
       "title": "Advanced Circuits",
-      "description": "Make two {item:mekanism:ingot_refined_obsidian} Refined Obsidian Ingots: crush obsidian in the Crusher, infuse the dust with diamond in the Metallurgic Infuser, then compress the refined dust with osmium in the Osmium Compressor.\n\nInfuse infused alloy with diamond for four {item:mekanism:alloy_reinforced} Reinforced Alloy. Then craft four {item:mekanism:advanced_control_circuit} Advanced Control Circuits, each an infused alloy on both sides of a basic control circuit. In all that is 12 infused alloy and 4 basic control circuits.\n\nThe trap: reinforced alloy is made from infused alloy, so the alloy for the circuits is not spare.\n\n**Now craftable:** Basic Factories (smelting, enriching, crushing, compressing, combining, purifying, injecting, infusing and sawing), the {item:mekanism:digital_miner} Digital Miner and the Basic Tier Installer.",
+      "description": "**MEMO 8-A: Re: Factories.** Carry four {item:mekanism:advanced_control_circuit} Advanced Control Circuits, four {item:mekanism:alloy_reinforced} Reinforced Alloy and two {item:mekanism:ingot_refined_obsidian} Refined Obsidian Ingots.\n\n---\nThis clearance turns machines into factories. Floor Management has printed a banner: WE ARE SCALING. The banner is larger than the workforce.\n\n## The chain\n- Refined obsidian: crush obsidian in the Crusher, infuse the dust with diamond in the Metallurgic Infuser, then compress the refined dust with osmium in the Osmium Compressor.\n- Reinforced alloy: infuse infused alloy with diamond.\n- Advanced control circuit: an infused alloy on both sides of a basic control circuit.\n- In all, 12 infused alloy and 4 basic control circuits. {#C4A35A}The trap:{/#} the alloy for the circuits is not spare.\n\n**Now craftable:** Basic Smelting, Enriching, Crushing, Compressing and Infusing Factories (the combining, purifying, injecting and sawing kinds once Gases unlocks their machines), the {item:mekanism:digital_miner} Digital Miner, the Basic Tier Installer, and the {item:modularrouters:modular_router} Modular Router.\n\n**Next memo:** Basic Factory.",
       "icon": {
         "item": "mekanism:advanced_control_circuit"
       },
@@ -225,7 +226,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         },
         {
           "type": "toast",
@@ -241,7 +242,7 @@
     {
       "id": "basic_factory",
       "title": "Basic Factory",
-      "description": "Craft a {item:mekanism:basic_enriching_factory} Basic Enriching Factory, or a Basic Smelting or Basic Crushing Factory. Any one of the three counts. Same job as the single machine, with three slots.\n\n**Now craftable:** {item:mekanism:electrolytic_separator} Electrolytic Separator, Chemical Oxidizer, {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber, {item:mekanism:basic_chemical_tank} Basic Chemical Tank, Gas-Burning Generator and Bio-Generator. The Reaction Chamber turns one coal, 100 mB of water and 100 mB of oxygen into sulfur. Meta's Mixer turns that sulfur and synthetic oil into the liquid rubber its coil cables want (Meta Industries Floor, Coil Winding).\n\nThe Separator keeps the hydrogen and oxygen it makes in its own tanks and vents nothing.",
+      "description": "**MEMO 9-A: Re: Gases.** Craft a {item:mekanism:basic_enriching_factory} Basic Enriching Factory, or a Basic Smelting or Basic Crushing Factory.\n\n---\nSame job as the single machine, with three slots. Three slots, one worker. The memo calls this a \"force multiplier\".\n\nThe Pressurized Reaction Chamber unlocked here turns one coal, 100 mB of water and 100 mB of oxygen into sulfur. Meta's Mixer turns that sulfur and synthetic oil into the liquid rubber its coil cables want (Meta Industries Floor, Coil Winding). The two floors finally talk to each other. Through you.\n\n**Now craftable:** {item:mekanism:electrolytic_separator} Electrolytic Separator, Chemical Oxidizer, {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber, {item:mekanism:basic_chemical_tank} Basic Chemical Tank, Gas-Burning Generator and Bio-Generator. The Separator keeps the hydrogen and oxygen it makes in its own tanks and vents nothing.\n\n**Next memos:** Engineering License, and Gases if you want the advanced tier.",
       "icon": {
         "item": "mekanism:basic_enriching_factory"
       },
@@ -258,7 +259,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
@@ -277,7 +278,7 @@
     {
       "id": "gases",
       "title": "Gases",
-      "description": "Make eight {item:mekanism:hdpe_pellet} HDPE Pellets in the {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber. The {item:mekanism:electrolytic_separator} Electrolytic Separator splits water into hydrogen and oxygen.\n\nFirst reaction: 2 bio fuel, 10 mB of water and 100 mB of hydrogen make one substrate and 100 mB of ethene. Second reaction: one substrate, 50 mB of ethene and 10 mB of oxygen make one HDPE pellet. Bio fuel is crops through the Crusher.\n\nThe trap: hydrogen and oxygen come out of opposite sides of the Separator, so keep the tanks straight.\n\n**Now craftable:** Purification Chamber, Chemical Injection Chamber, Combiner, Precision Sawmill, Chemical Infuser, the advanced factories, and the Advanced Tier Installer, with advanced bins, energy cubes and induction cells.",
+      "description": "*Optional.* **MEMO 10-A: Re: Advanced Tier.** Carry eight {item:mekanism:hdpe_pellet} HDPE Pellets.\n\n---\nPlastic, from water and crops, on an island in the sky. The memo calls it \"a miracle of Teknari chemistry\". It is two reactions and a lot of tanks.\n\n## The reactions\n- The {item:mekanism:electrolytic_separator} Electrolytic Separator splits water into hydrogen and oxygen. {#C4A35A}The trap:{/#} they come out of opposite sides, so keep the tanks straight.\n- In the {item:mekanism:pressurized_reaction_chamber} Pressurized Reaction Chamber, 2 bio fuel, 10 mB of water and 100 mB of hydrogen make one substrate and 100 mB of ethene.\n- Then one substrate, 50 mB of liquid ethene (the gas, run through a {item:mekanism:rotary_condensentrator} Rotary Condensentrator) and 10 mB of oxygen make one HDPE pellet.\n- Bio fuel is crops through the Crusher.\n\n**Now craftable:** Purification Chamber, Chemical Injection Chamber, Combiner, Precision Sawmill, Chemical Infuser, the advanced factories, and the Advanced Tier Installer, with advanced bins (advanced energy cubes wait for Grid Clearance in Wired Up, induction cells for that and the Elite tier's Chemical Crystallizer). Second Stage (after Ignis) wants this clearance too.",
       "icon": {
         "item": "mekanism:electrolytic_separator"
       },
@@ -302,7 +303,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -314,14 +315,15 @@
     {
       "id": "noven_s_lifeset",
       "title": "Noven's Modular Lifeset",
-      "description": "Build a Mekanism {item:mekanism:jetpack} jetpack. The full MekaSuit comes much later, at the Ultimate tier.\n\nModular armor was Noven's first real creation, built so he would never again have to stop to eat or charge his communicator. Every Teknari cyborg is a descendant of this suit. He will want it back for inspection. Do not give it back.",
+      "description": "*Optional.* **MEMO 10-B: Re: The Lifeset.** Craft a Mekanism {item:mekanism:jetpack} Jetpack, fill it with hydrogen, and fly.\n\n---\n\nIt fills in the hydrogen slot of an {item:mekanism:electrolytic_separator} Electrolytic Separator. Fly in Regular mode, not Hover, and hold jump for a few seconds.\n\nModular armor was the first thing Mr. Noven built that he was proud of, made so he would never again have to stop to eat or charge his communicator. Every Teknari cyborg descends from it.\n\nHe will want it back for inspection. Do not give it back. The full MekaSuit comes much later, at the Ultimate tier.",
       "icon": {
         "item": "mekanism:jetpack"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/mekanism_jetpack"
+          "advancement": "skylore:logged/flew_a_jetpack",
+          "icon": "mekanism:jetpack"
         }
       ],
       "rewards": [
@@ -331,7 +333,7 @@
         },
         {
           "type": "xp",
-          "amount": 800
+          "amount": 80
         }
       ],
       "pos": {
@@ -342,18 +344,20 @@
     {
       "id": "ore_tools",
       "title": "Crusher and Compressor",
-      "description": "Craft a {item:mekanism:crusher} Crusher and an {item:mekanism:osmium_compressor} Osmium Compressor. Enrich the ore, then smelt what comes out; the crusher turns spare ingots back into dust. Running ore straight into a smelter is how you stay poor on a small island.",
+      "description": "*Optional.* **MEMO 7-C: Re: Recycling.** Put a {item:mekanism:crusher} Crusher and an {item:mekanism:osmium_compressor} Osmium Compressor to work, and watch each one run.\n\n---\nThe Crusher turns spare ingots back into dust; the Compressor finishes refined obsidian. Running ore straight into a smelter is how you stay poor on a small island. Floor Management has a poster about it.",
       "icon": {
         "item": "mekanism:crusher"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/crusher"
+          "advancement": "skylore:logged/crusher_running",
+          "icon": "mekanism:crusher"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/osmium_compressor"
+          "advancement": "skylore:logged/osmium_compressor_running",
+          "icon": "mekanism:osmium_compressor"
         }
       ],
       "rewards": [
@@ -363,7 +367,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -374,14 +378,15 @@
     {
       "id": "digital_miner",
       "title": "Digital Miner",
-      "description": "Build a {item:mekanism:digital_miner} Digital Miner.\n\nSet filters, feed it power, and let it mine the chunk. The island restocks; you still need the energy.",
+      "description": "*Optional.* **MEMO 8-B: Re: Automated Excavation.** Start a {item:mekanism:digital_miner} Digital Miner and watch it dig.\n\n---\nOpen its config, add a filter for each ore you want, then set the lowest and highest Y around your island: a new miner digs only from Y 0 to 60, and much of your island hangs above that. It covers ten blocks each way. Do not filter for stone or dirt, or it digs your own island away. The memo lists it as \"headcount: +1\". It is the first coworker who digs, and it is very hungry for power.",
       "icon": {
         "item": "mekanism:digital_miner"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/digital_miner"
+          "advancement": "skylore:logged/digital_miner_running",
+          "icon": "mekanism:digital_miner"
         }
       ],
       "rewards": [
@@ -391,7 +396,7 @@
         },
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 100
         }
       ],
       "pos": {
@@ -402,18 +407,20 @@
     {
       "id": "ore_multiplication",
       "title": "Ore x4",
-      "description": "Build a {item:mekanism:purification_chamber} Purification Chamber and a {item:mekanism:chemical_injection_chamber} Chemical Injection Chamber.\n\nOxygen and hydrogen chloride turn one ore into three, then four. On an island with one vein, this is the difference between a factory and a hobby.",
+      "description": "*Optional.* **MEMO 10-C: Re: Ore x4.** Put a {item:mekanism:purification_chamber} Purification Chamber and a {item:mekanism:chemical_injection_chamber} Chemical Injection Chamber to work, and watch each one run.\n\n---\nOxygen and hydrogen chloride turn one ore into three, then four. Flint in a chamber's chemical slot makes the oxygen, and salt makes the hydrogen chloride. On an island whose ore never grows back, this is the difference between a factory and a hobby.\n\n**Next memo:** Combiner and Sawmill, for whatever the chambers leave behind.",
       "icon": {
         "item": "mekanism:chemical_injection_chamber"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/purification_chamber"
+          "advancement": "skylore:logged/purification_chamber_running",
+          "icon": "mekanism:purification_chamber"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/chemical_injection_chamber"
+          "advancement": "skylore:logged/injection_chamber_running",
+          "icon": "mekanism:chemical_injection_chamber"
         }
       ],
       "rewards": [
@@ -423,39 +430,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
-        }
-      ],
-      "pos": {
-        "x": 8,
-        "y": 4
-      }
-    },
-    {
-      "id": "combiner_and_sawmill",
-      "title": "Combiner and Sawmill",
-      "description": "Build a {item:mekanism:combiner} Combiner and a {item:mekanism:precision_sawmill} Precision Sawmill.\n\nThe Combiner turns dust and cobble back into ore blocks; the Sawmill gets every plank and stick out of a log. Teknari efficiency, Teknari smugness.",
-      "icon": {
-        "item": "mekanism:precision_sawmill"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/combiner"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/precision_sawmill"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 300
+          "amount": 40
         }
       ],
       "pos": {
@@ -464,16 +439,22 @@
       }
     },
     {
-      "id": "advanced_factory",
-      "title": "Advanced Factory",
-      "description": "Upgrade any Basic Factory to an Advanced one with a factory installer, or craft one outright.\n\nFive slots instead of three. Noven calls it \"scaling\". Accounting calls it \"finally\".",
+      "id": "combiner_and_sawmill",
+      "title": "Combiner and Sawmill",
+      "description": "*Optional.* **MEMO 10-D: Re: Waste Not.** Put a {item:mekanism:combiner} Combiner and a {item:mekanism:precision_sawmill} Precision Sawmill to work, and watch each one run.\n\n---\nThe Combiner turns eight raw ore (twenty if it is copper) and a cobblestone back into an ore block. For a cheap first job, flint and cobblestone make gravel. The Sawmill gets every plank and stick out of a log. Teknari efficiency. Teknari smugness. Both included at no extra charge.",
       "icon": {
-        "item": "mekanism:advanced_enriching_factory"
+        "item": "mekanism:precision_sawmill"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/advanced_factory"
+          "advancement": "skylore:logged/combiner_running",
+          "icon": "mekanism:combiner"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/precision_sawmill_running",
+          "icon": "mekanism:precision_sawmill"
         }
       ],
       "rewards": [
@@ -483,7 +464,36 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 9,
+        "y": 1
+      }
+    },
+    {
+      "id": "advanced_factory",
+      "title": "Advanced Factory",
+      "description": "*Optional.* **MEMO 10-E: Re: Scaling.** Put an Advanced Factory to work, an {item:mekanism:advanced_enriching_factory} Advanced Enriching Factory or any other kind, and watch it run.\n\n---\nFive slots instead of three. A factory installer upgrades a Basic Factory where it stands. Mr. Noven calls it \"scaling\". Accounting calls it \"finally\". Accounting is also you.",
+      "icon": {
+        "item": "mekanism:advanced_enriching_factory"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/advanced_factory_running",
+          "icon": "mekanism:advanced_enriching_factory"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 50
         }
       ],
       "pos": {
@@ -494,7 +504,7 @@
     {
       "id": "elite_clearance",
       "title": "Elite Clearance",
-      "description": "Make sixteen clumps of any metal: ore and oxygen in the Purification Chamber give three clumps per ore block, two per raw ore. Then make four {item:mekanism:alloy_atomic} Atomic Alloy by infusing reinforced alloy with refined obsidian.\n\nNeeds CLEARANCE: Automaton Network (Act IV).\n\n**Now craftable:** the elite factories, bins, energy cubes and induction, QIO storage, the Teleporter, the Quantum Entangloporter, the turbine, fission, and the x5 machines: Chemical Dissolution Chamber, Chemical Washer and Chemical Crystallizer.",
+      "description": "*Later (Act IV).* **MEMO 11-A: Re: Elite Tier.** Carry sixteen clumps of any metal and four {item:mekanism:alloy_atomic} Atomic Alloy.\n\n**Opens after claiming:** the boss quest at the end of Act IV.\n\n---\nThe memo is stamped HOLD: AUTOMATON NETWORK. Somebody upstairs wants a bigger network before this floor gets bigger toys.\n\n## Floor notes\n- Clumps: ore and oxygen in the Purification Chamber, three per ore block, two per raw ore.\n- Atomic alloy: infuse reinforced alloy with refined obsidian.\n\n**Now craftable:** the elite factories and bins, energy cubes and induction (with Grid Clearance, in Wired Up), QIO storage, the Teleporter, the Quantum Entangloporter, the turbine, fission, and the x5 machines: Chemical Dissolution Chamber, Chemical Washer and Chemical Crystallizer.",
       "icon": {
         "item": "mekanism:alloy_atomic"
       },
@@ -519,7 +529,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         },
         {
           "type": "toast",
@@ -535,14 +545,15 @@
     {
       "id": "elite_factory",
       "title": "Elite Factory",
-      "description": "Craft an Elite Factory. Seven slots and no excuses.",
+      "description": "*Later (Act IV).* **MEMO 11-B: Re: Seven Slots.** Put an Elite Factory to work, an {item:mekanism:elite_enriching_factory} Elite Enriching Factory or any other kind, and watch it run.\n\n---\nSeven slots and no excuses. The memo has run out of words for \"scaling\" and has started writing \"more\".",
       "icon": {
         "item": "mekanism:elite_enriching_factory"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/elite_factory"
+          "advancement": "skylore:logged/elite_factory_running",
+          "icon": "mekanism:elite_enriching_factory"
         }
       ],
       "rewards": [
@@ -552,7 +563,7 @@
         },
         {
           "type": "xp",
-          "amount": 700
+          "amount": 70
         }
       ],
       "pos": {
@@ -563,18 +574,20 @@
     {
       "id": "qio",
       "title": "QIO",
-      "description": "Build a {item:mekanism:qio_dashboard} QIO Dashboard and a Drive Array. It is Mekanism's answer to the Automaton network, and a much louder one.",
+      "description": "*Later (Act IV).* **MEMO 11-C: Re: Storage.** Set down a {item:mekanism:qio_drive_array} QIO Drive Array, and open a {item:mekanism:qio_dashboard} QIO Dashboard that is on a frequency.\n\n---\nTeknari's answer to the Automaton network, and a much louder one. The memo insists it is \"not a copy\". The memo protests too much.\n\nPut a drive in the array and give both blocks the same frequency: that is the whole network. The frequency is the top left tab in each window. Type a name and click the tick.",
       "icon": {
         "item": "mekanism:qio_dashboard"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/qio_dashboard"
+          "advancement": "skylore:logged/qio_drive_array_placed",
+          "icon": "mekanism:qio_drive_array"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/qio_drive_array"
+          "advancement": "skylore:logged/qio_online",
+          "icon": "mekanism:qio_dashboard"
         }
       ],
       "rewards": [
@@ -584,7 +597,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         }
       ],
       "pos": {
@@ -595,7 +608,7 @@
     {
       "id": "ultimate_clearance",
       "title": "Ultimate Clearance",
-      "description": "Make sixteen crystals of any metal: ore and sulfuric acid in the Chemical Dissolution Chamber, then the Chemical Washer, then the Chemical Crystallizer. Then craft four {item:mekanism:ultimate_control_circuit} Ultimate Control Circuits, each an atomic alloy on both sides of an elite control circuit.\n\nNeeds CLEARANCE: The Gateway (Act V).\n\n**Now craftable:** the ultimate factories and storage, the SPS, the {item:mekanism:meka_tool} Meka-Tool, the MekaSuit and fusion. Fusion frames and the suit need polonium, which only fission waste gives.",
+      "description": "*Later (Act V).* **MEMO 12-A: Re: Ultimate Tier.** Carry sixteen crystals of any metal and four {item:mekanism:ultimate_control_circuit} Ultimate Control Circuits.\n\n---\nStamped HOLD: THE GATEWAY. The last clearance on the floor, filed behind a door you have not found yet.\n\n## Floor notes\n- Crystals: ore and sulfuric acid in the Chemical Dissolution Chamber, then the Chemical Washer, then the Chemical Crystallizer.\n- Ultimate control circuit: an atomic alloy on both sides of an elite control circuit.\n- Fusion frames, the SPS, the Meka-Tool and the suit need polonium, which only fission waste gives.\n\n**Now craftable:** the ultimate factories and storage, the SPS, the {item:mekanism:meka_tool} Meka-Tool, the MekaSuit and fusion. The energy cube, induction, the tool and the suit also want Power Grid clearance (Wired Up).",
       "icon": {
         "item": "mekanism:ultimate_control_circuit"
       },
@@ -620,7 +633,7 @@
         },
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 100
         },
         {
           "type": "toast",
@@ -636,14 +649,15 @@
     {
       "id": "mekasuit",
       "title": "The Full Lifeset",
-      "description": "Build a MekaSuit chestplate.\n\nThis is what Noven meant by modular armor all along: a suit that never needs you to stop. He would like it back for inspection. He is not getting it back.",
+      "description": "*Later (Act V).* **MEMO 12-B: Re: The Full Lifeset.** Craft a {item:mekanism:mekasuit_bodyarmor} MekaSuit Bodyarmor and put it on.\n\n---\nThis is what Mr. Noven meant by modular armor all along: a suit that never needs you to stop. It takes a netherite chestplate.\n\nHe would like it back for inspection. He is not getting it back.\n\n**Needs CLEARANCE:** Power Grid (Grid Clearance, in Wired Up).",
       "icon": {
         "item": "mekanism:mekasuit_bodyarmor"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/mekasuit_bodyarmor"
+          "advancement": "skylore:logged/wore_the_mekasuit",
+          "icon": "mekanism:mekasuit_bodyarmor"
         }
       ],
       "rewards": [
@@ -653,7 +667,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -664,14 +678,15 @@
     {
       "id": "teknari_blade",
       "title": "Teknari Steel",
-      "description": "Forge a steel, osmium, or refined-obsidian sword from Mekanism Tools.\n\nThe Gamer Axe was never a good weapon. Its descendants are. Refined obsidian outlasts everything else in this chapter, including your patience.",
+      "description": "*Optional.* **MEMO 6-B: Re: Descendants of the Axe.** Craft a steel or osmium sword from Mekanism Tools, such as a {item:mekanismtools:steel_sword} Steel Sword, and kill something with it.\n\n---\nThe Gamer Axe was never a good weapon. Its descendants are. Refined obsidian (after the advanced tier, Gases) outlasts everything else in this chapter, including your patience.\n\nOne of Mr. Noven's old prototypes still guards a yard somewhere. Carry a blade worth showing it.",
       "icon": {
         "item": "mekanismtools:steel_sword"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/teknari_blade"
+          "advancement": "skylore:logged/teknari_blade_kill",
+          "icon": "mekanismtools:steel_sword"
         }
       ],
       "rewards": [
@@ -681,7 +696,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -692,14 +707,15 @@
     {
       "id": "atomic_disassembler",
       "title": "Atomic Disassembler",
-      "description": "Build an {item:mekanism:atomic_disassembler} Atomic Disassembler.\n\nIt mines, it chops, it hits things very hard, and it charges on the Chargepad. Teknari marketing calls it \"the last tool\". It is not the last tool.",
+      "description": "*Later (Act IV).* **MEMO 11-D: Re: The Last Tool.** Craft an {item:mekanism:atomic_disassembler} Atomic Disassembler, charge it, and kill something with it.\n\n---\nIt mines, it chops, it hits things very hard. Teknari marketing calls it \"the last tool\". It is not the last tool.\n\nCharge it on a {item:mekanism:chargepad} chargepad or in an energy cube.\n\n**Needs CLEARANCE:** Power Grid (Grid Clearance, in Wired Up).",
       "icon": {
         "item": "mekanism:atomic_disassembler"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/atomic_disassembler"
+          "advancement": "skylore:logged/atomic_disassembler_kill",
+          "icon": "mekanism:atomic_disassembler"
         }
       ],
       "rewards": [
@@ -709,7 +725,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         }
       ],
       "pos": {
@@ -720,14 +736,15 @@
     {
       "id": "meka_tool",
       "title": "Meka-Tool",
-      "description": "Build a {item:mekanism:meka_tool} Meka-Tool and install modules. That one is the last tool.",
+      "description": "*Later (Act V).* **MEMO 12-C: Re: The Actual Last Tool.** Craft a {item:mekanism:meka_tool} Meka-Tool and break sixty-four blocks with it.\n\n---\nIt comes empty: charge it on a {item:mekanism:chargepad} chargepad or in an energy cube. Install modules and it does everything the disassembler promised. Marketing has quietly retired the phrase \"the last tool\".\n\n**Needs CLEARANCE:** Power Grid (Grid Clearance, in Wired Up).",
       "icon": {
         "item": "mekanism:meka_tool"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/meka_tool"
+          "advancement": "skylore:logged/worked_with_a_meka_tool",
+          "icon": "mekanism:meka_tool"
         }
       ],
       "rewards": [
@@ -737,7 +754,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -748,7 +765,7 @@
     {
       "id": "engineering_license",
       "title": "Engineering License",
-      "description": "Build Meta's {item:modern_industrialization:electric_blast_furnace} Electric Blast Furnace, smelt sixteen aluminum ingots in it, and place a Teknari factory: a Basic Smelting, Enriching or Crushing Factory in the world. Carrying one does not count.\n\nNoven signs when both floors run. Bauxite dust is the aluminum: one dust in the furnace is a nugget in 10 seconds, and nine dust crafted into a bauxite block are an ingot in 100 seconds. Sixteen ingots that way are 144 dust, about 32 ore, and 27 minutes of furnace time.\n\nThe trap: one dust is a nugget, not an ingot.\n\nNeeds CLEARANCE: Assembly Line (Meta Industries Floor).\n\n**Now open:** Teknari Cybernetics; with the Church of Ender's trust, Act IV.",
+      "description": "**MEMO 9-L: Re: Your Engineering License.** Build Meta's {item:modern_industrialization:electric_blast_furnace} Electric Blast Furnace, make sixteen aluminum ingots, and place a Basic Smelting, Enriching or Crushing Factory.\n\n---\n*Survival Log, Day ?.*\n\nNoven signs when both floors run. He signs with a fountain pen worth more than your capsule, and he signs slowly, so you notice.\n\n{#D4AF37}\"Congratulations, kid. You are management. Of you.\"{/#}\n\nThe license goes in a frame. The frame goes on a wall of a camp that is starting to look like a company town with a population of one.\n\n## Floor notes\n- Needs CLEARANCE: Assembly Line (Meta Industries Floor).\n- A factory in your pack does not count; it must stand in the world.\n- One bauxite dust in the furnace is a nugget in 10 seconds; nine dust as a bauxite block are an ingot in 100 seconds. Sixteen ingots that way are 144 dust (about 32 ore, if you dig it with Silk Touch and macerate it twice) and 27 minutes of furnace time.\n\n**Now open:** Teknari Cybernetics (after What Ignis Was); with the Church of Ender's trust, Act IV.",
       "icon": {
         "item": "modern_industrialization:electric_blast_furnace"
       },
@@ -759,7 +776,8 @@
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/aluminum_ingot_16"
+          "advancement": "skylore:logged/made_aluminum_16",
+          "icon": "modern_industrialization:aluminum_ingot"
         },
         {
           "type": "advancement",
@@ -777,7 +795,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         },
         {
           "type": "questqueen_skills:skill_xp",
@@ -795,9 +813,89 @@
       }
     },
     {
+      "id": "the_block_returns",
+      "title": "The Block Returns",
+      "description": "*Optional.* **MEMO 6-C: Re: An Unscheduled Delivery.** Tick this memo to take the {item:skylore:block_of_massive_mass} Block of Massive Mass back.\n\n**Opens after claiming:** Steel, on this page.\n\n---\nThe Block comes back the way it left: on a trolley, with a memo taped to it.\n\n{#D4AF37}\"I have a prototype I wrote off and never switched off, kid. I want it gone without a memo. First I want to know you are worth the paperwork.\"{/#}\n\n{#D4AF37}\"Same terms. Bigger show.\"{/#}\n\n**Next:** An Encore (after What Ignis Was).",
+      "icon": {
+        "item": "skylore:block_of_massive_mass"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "skylore:block_of_massive_mass",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "required_stage": "mekanism_steel_machines",
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "an_encore",
+      "title": "An Encore",
+      "description": "*Optional trial.* **MEMO 6-D: Re: An Encore.** Earn four achievements, then hand over the {item:skylore:block_of_massive_mass} Block of Massive Mass:\n\n- **Spooky Scary Skeleton:** take a {item:minecraft:wither_skeleton_skull} wither skeleton's skull.\n- **Caught by the Sky:** fall into the void from height 300 or more, with nothing slowing you, and let Atmos catch you.\n- **Sniper Duel:** kill a skeleton from fifty blocks away with a bow or a crossbow. Bullets do not count.\n- **Star Trader:** trade with a villager at the build height limit.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\n{#D4AF37}\"A skull from another world, a fall from the sky, a long shot, and a sale on the roof of the world. Now that is a show, kid.\"{/#}\n\nThe skull comes from the dark-brick halls on Ignis. Noven does not ask how you got it. He asks whether it photographs well.\n\nAnything you already earned counts. The Block still slows you every few minutes while you carry it. That is still the show.\n\n**Then:** talk to Noven. He hands you a Trans-Relocator to the yard where **Overhead** is still running.",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:nether/get_wither_skull"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/caught_by_the_sky",
+          "icon": "minecraft:feather"
+        },
+        {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/sniper_duel"
+        },
+        {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/trade_at_world_height"
+        },
+        {
+          "type": "submit",
+          "item": "skylore:block_of_massive_mass",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/trial_noven"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 4
+      },
+      "required_stage": "ignis_history"
+    },
+    {
       "id": "overhead",
       "title": "Case File: Overhead",
-      "description": "*Optional.* If you ever trip a Teknari yard's lockdown. Destroy Overhead, Noven's decommissioned prototype.\n\nFour {item:skylore_bosses:generator_pylon} generator pylons; break them for damage windows. Noven describes the prototype as 'a learning experience'. The prototype describes you as 'a target'.\n\nThe way in is the Trans-Relocator Noven gives you after An Encore, in Names Worth Knowing. Use it to go, and use it again to come back.\n\n**Skill Trial:** claiming this entry completes the Engineer Trial for Mech Frame.",
+      "description": "*Optional boss.* **CASE FILE: OVERHEAD.** Destroy Overhead, Mr. Noven's decommissioned prototype.\n\n---\n{size:14}{#C4A35A}The prototype was never switched off.{/#}{/size}\n\nThe memo trail ends here. Overhead is a hovering artillery chassis built to guard a Teknari yard. Somebody wrote it off and nobody turned it off. Mr. Noven describes it as \"a learning experience\". It describes you as \"a target\".\n\n## What you are walking into\n- **The way in:** the Trans-Relocator Noven hands you after An Encore. It sets you down inside the gates, and the fight starts as you land. Arm up before you use it.\n- **What hurts it:** four corner {item:skylore_bosses:generator_pylon} generator pylons shield it. Each pylon you break drops it to the floor for a ten-second window; with all four down it is wide open until it re-arms.\n- **The way back:** use the relocator again.\n- **If it gets you:** your things stay in the yard. Talk to Mr. Noven for another relocator.\n\n**Skill Trial:** claiming this entry completes the Engineer Trial for Mech Frame.",
       "icon": {
         "item": "skylore_bosses:generator_pylon"
       },
@@ -814,7 +912,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         },
         {
           "type": "item",
@@ -892,11 +990,6 @@
     },
     {
       "from": "gases",
-      "to": "combiner_and_sawmill",
-      "gate": "and"
-    },
-    {
-      "from": "gases",
       "to": "advanced_factory",
       "gate": "and"
     },
@@ -948,6 +1041,26 @@
     {
       "from": "teknari_blade",
       "to": "overhead",
+      "gate": "and"
+    },
+    {
+      "from": "metallurgic_infuser",
+      "to": "the_block_returns",
+      "gate": "and"
+    },
+    {
+      "from": "the_block_returns",
+      "to": "an_encore",
+      "gate": "and"
+    },
+    {
+      "from": "an_encore",
+      "to": "overhead",
+      "gate": "and"
+    },
+    {
+      "from": "ore_multiplication",
+      "to": "combiner_and_sawmill",
       "gate": "and"
     }
   ],

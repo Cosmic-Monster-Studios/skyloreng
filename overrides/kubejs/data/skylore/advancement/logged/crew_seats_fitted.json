@@ -1,0 +1,49 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skydock:seat"
+    },
+    "title": "Fit two crew seats",
+    "description": "Placed by hand, or part of the ship you are standing on.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "seat": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "stats": [
+                  {
+                    "type": "minecraft:used",
+                    "stat": "skydock:seat",
+                    "value": {
+                      "min": 2
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "seat",
+      "done"
+    ]
+  ]
+}

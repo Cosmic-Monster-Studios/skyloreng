@@ -1,0 +1,79 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:rich_soil"
+    },
+    "title": "Plant something in rich soil",
+    "description": "A crop or a sapling on top of it, or anything in a botany pot that is filled with it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#minecraft:crops"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "farmersdelight:rich_soil",
+                  "farmersdelight:rich_soil_farmland"
+                ]
+              }
+            },
+            "offsetY": -1
+          }
+        ]
+      }
+    },
+    "placed_2": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#minecraft:saplings"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "farmersdelight:rich_soil",
+                  "farmersdelight:rich_soil_farmland"
+                ]
+              }
+            },
+            "offsetY": -1
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "placed",
+      "placed_2",
+      "done"
+    ]
+  ]
+}

@@ -6,7 +6,17 @@
     "skydock:helm",
     "skydock:engine",
     "skydock:lift_cell",
-    "skydock:ballast"
+    "skydock:ballast",
+    "skydock:steam_engine_controls",
+    "skydock:boiler_plating",
+    "skydock:steam_cylinder",
+    "skydock:steam_outlet",
+    "skydock:steam_pipe",
+    "skydock:steam_jet",
+    "skydock:fuel_bunker",
+    "skydock:mooring_clamp",
+    "skydock:seat",
+    "skylore:star_chart"
   ],
   "actions": {
     "pickup": false,

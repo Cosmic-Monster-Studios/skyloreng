@@ -1,0 +1,32 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanismtools:steel_sword"
+    },
+    "title": "Kill with a Teknari blade",
+    "description": "A steel or an osmium sword. The last hit has to be with it in your main hand.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "items": [
+                  "mekanismtools:steel_sword",
+                  "mekanismtools:osmium_sword"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -7,7 +7,8 @@
     "cyber_ware_port:cyberlimbs_cyberleg_right",
     "cyber_ware_port:cyberlimbs_cyberarm_left",
     "cyber_ware_port:cyberlimbs_cyberarm_right",
-    "cyber_ware_port:dense_battery"
+    "cyber_ware_port:dense_battery",
+    "augment:modification_chamber"
   ],
   "actions": {
     "pickup": false,

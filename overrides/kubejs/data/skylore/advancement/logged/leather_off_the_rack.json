@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "butchery:skin_rack"
+    },
+    "title": "Take leather off a skin rack",
+    "description": "Hide, salt, wet rag, a minute and a half, then an empty hand.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

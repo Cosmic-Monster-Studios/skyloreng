@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "butchery:cooked_sausage"
+    },
+    "title": "Eat a cooked sausage",
+    "description": "One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "butchery:cooked_sausage"
+        }
+      }
+    }
+  }
+}

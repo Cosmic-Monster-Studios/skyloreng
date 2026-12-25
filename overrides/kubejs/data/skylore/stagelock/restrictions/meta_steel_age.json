@@ -24,7 +24,14 @@
     "extended_industrialization:steel_honey_extractor",
     "extended_industrialization:steel_waste_collector",
     "extended_industrialization:large_steam_furnace",
-    "extended_industrialization:large_steam_macerator"
+    "extended_industrialization:large_steam_macerator",
+    "moderndynamics:item_pipe",
+    "moderndynamics:fluid_pipe",
+    "moderndynamics:extractor",
+    "moderndynamics:attractor",
+    "moderndynamics:filter",
+    "moderndynamics:inhibitor",
+    "moderndynamics:machine_extender"
   ],
   "actions": {
     "pickup": false,

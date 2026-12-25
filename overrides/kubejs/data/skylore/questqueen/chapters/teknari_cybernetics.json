@@ -12,7 +12,7 @@
     {
       "id": "start_cybernetics",
       "title": "For the Good of All Teknari",
-      "description": "The Teknari did not become cyborgs to be stronger. They did it to live longer and keep their nice things. Noven would like you to join them, and has prepared a brochure.\n\nCraft {item:cyber_ware_port:neuropozyne} Neuropozyne first. Without it, implants hurt.",
+      "description": "**MEMO C-1: Re: For the Good of All Teknari.** Craft {item:cyber_ware_port:neuropozyne} Neuropozyne.\n\n---\nThe Teknari did not become cyborgs to be stronger. They did it to live longer and keep their nice things. Mr. Noven would like you to join them, and has prepared a brochure.\n\n{#D4AF37}\"Every Teknari you ever met is mostly warranty, kid. Best decision we ever made.\"{/#}\n\nNeuropozyne first. Take in too many implants and your body fights them, and one dose keeps it quiet for a day. The brochure puts that part in very small print.\n\n**Next memo:** Cyberware Workbench.",
       "icon": {
         "item": "cyber_ware_port:neuropozyne"
       },
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         },
         {
           "type": "command",
@@ -44,18 +44,20 @@
     {
       "id": "surgery",
       "title": "Surgery Station",
-      "description": "Craft a {item:cyber_ware_port:robo_surgeon} Robo Surgeon and a {item:cyber_ware_port:surgery_chamber} Surgery Chamber. The surgeon goes directly above the chamber. Set your implants in the surgeon, then step into the chamber and close the door.",
+      "description": "**MEMO C-3: Re: Your Appointment.** Set down a {item:cyber_ware_port:surgery_chamber} Surgery Chamber, with a {item:cyber_ware_port:robo_surgeon} Robo Surgeon directly above it.\n\n---\nThe surgeon takes nether bricks and a quartz block, which is why this floor waited for Ignis. It also takes cyberware components: two actuators, two titanium and a microelectric. They only come out of the {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench, salvaged from what cyber mobs drop. The brochure calls the Robo Surgeon \"your new family doctor\". It has a great many arms.\n\n## How surgery works\n- Set your implants in the surgeon, then step into the chamber and close the door. It takes five seconds and two and a half hearts.\n\n**Next memos:** Cybereyes, Cyber Legs, Cyber Arms.",
       "icon": {
         "item": "cyber_ware_port:robo_surgeon"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/robo_surgeon"
+          "advancement": "skylore:logged/robo_surgeon_placed",
+          "icon": "cyber_ware_port:robo_surgeon"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/surgery_chamber"
+          "advancement": "skylore:logged/surgery_chamber_placed",
+          "icon": "cyber_ware_port:surgery_chamber"
         }
       ],
       "rewards": [
@@ -65,25 +67,26 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "cyberware_workbench",
       "title": "Cyberware Workbench",
-      "description": "Craft implants and tear down mistakes at the {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench. Do not lie on it; that is the chamber.\n\n**Now craftable:** Cybereyes, Cyberlegs, Cyberarms, the Ultradense Capacitor.",
+      "description": "**MEMO C-2: Re: Implants.** Set down a {item:cyber_ware_port:cyberware_workbench} Cyberware Workbench.\n\n---\nA {item:cyber_ware_port:scanner} Scanner with paper turns a spare implant into its blueprint about half the time, and into nothing the other half. Craft implants from blueprints and tear down mistakes here. Do not lie on it; that is the next memo.\n\nComponents come from salvaging the cyberware that cyber mobs drop, so expect to wait on the drops. The brochure calls them \"pre-owned\".\n\n**Now craftable:** Cybereyes, Cyberlegs, Cyberarms, the Ultradense Capacitor and the Modification Chamber.\n\n**Next memo:** Surgery Station.",
       "icon": {
         "item": "cyber_ware_port:cyberware_workbench"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cyberware_workbench"
+          "advancement": "skylore:logged/cyberware_workbench_placed",
+          "icon": "cyber_ware_port:cyberware_workbench"
         }
       ],
       "rewards": [
@@ -97,7 +100,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         },
         {
           "type": "toast",
@@ -105,21 +108,22 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
     {
       "id": "cybereyes",
       "title": "Cybereyes",
-      "description": "Craft {item:cyber_ware_port:cybereyes} Cybereyes and install them in the chamber. They add a HUD and zoom.",
+      "description": "*Optional.* **MEMO C-4: Re: Vision.** Have {item:cyber_ware_port:cybereyes} Cybereyes installed.\n\n---\nThe chamber does it in one sitting. On their own the eyes only keep you from being blinded. They are the socket for upgrades: the Hudjack that comes with this entry adds the HUD, in one more sitting. Eyes and arms run on power, and one crafted Cyberleg makes enough for all of them. A salvaged leg makes half, so take both. The brochure promises you will never miss a deadline again, and shows a clock in the corner of your eye. Forever.",
       "icon": {
         "item": "cyber_ware_port:cybereyes"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cybereyes"
+          "advancement": "skylore:logged/cybereyes_installed",
+          "icon": "cyber_ware_port:cybereyes"
         }
       ],
       "rewards": [
@@ -130,7 +134,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -141,18 +145,20 @@
     {
       "id": "battery_and_skin",
       "title": "Ultradense Capacitor and Solarskin",
-      "description": "Craft a {item:cyber_ware_port:dense_battery} Ultradense Capacitor and {item:cyber_ware_port:skin_upgrades_solar_skin} Solarskin, then install both. The skin charges from sunlight so the battery lasts longer.\n\nThat is the whole brochure. Noven files you under 'substantially improved' and does not say compared to what.",
+      "description": "*Optional.* **MEMO C-7: Re: The Whole Brochure.** Have an {item:cyber_ware_port:dense_battery} Ultradense Capacitor and {item:cyber_ware_port:skin_upgrades_solar_skin} Solarskin installed.\n\n---\nThe skin charges from sunlight, so the battery lasts longer. Solarskin takes nether quartz.\n\nThat is the whole brochure. Mr. Noven files you under \"substantially improved\" and does not say compared to what.",
       "icon": {
         "item": "cyber_ware_port:dense_battery"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/dense_battery"
+          "advancement": "skylore:logged/dense_battery_installed",
+          "icon": "cyber_ware_port:dense_battery"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/skin_upgrades_solar_skin"
+          "advancement": "skylore:logged/solarskin_installed",
+          "icon": "cyber_ware_port:skin_upgrades_solar_skin"
         }
       ],
       "rewards": [
@@ -163,7 +169,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         }
       ],
       "pos": {
@@ -174,14 +180,15 @@
     {
       "id": "cyber_legs",
       "title": "Cyber Legs",
-      "description": "Craft a {item:cyber_ware_port:cyberlimbs_cyberleg_left} Left or Right Cyberleg and install it in the chamber. Fall damage drops and jump height goes up.",
+      "description": "*Optional.* **MEMO C-5: Re: Mobility.** Have a {item:cyber_ware_port:cyberlimbs_cyberleg_left} Left or Right Cyberleg installed.\n\n---\nA leg makes power for your other implants and carries upgrades. The Fall Bracers that come with this entry take four blocks off every fall, and they need both legs. On an island in the sky the brochure's tagline writes itself: *Land like you meant it.*",
       "icon": {
         "item": "cyber_ware_port:cyberlimbs_cyberleg_left"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cyber_leg"
+          "advancement": "skylore:logged/cyberleg_installed",
+          "icon": "cyber_ware_port:cyberlimbs_cyberleg_left"
         }
       ],
       "rewards": [
@@ -192,7 +199,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -203,14 +210,15 @@
     {
       "id": "cyber_arms",
       "title": "Cyber Arms",
-      "description": "Craft a {item:cyber_ware_port:cyberlimbs_cyberarm_left} Left or Right Cyberarm and install it in the chamber. Reach and swing improve.",
+      "description": "*Optional.* **MEMO C-6: Re: Reach.** Have a {item:cyber_ware_port:cyberlimbs_cyberarm_left} Left or Right Cyberarm installed.\n\n---\nAn arm is a platform: it draws a little power and does nothing by itself. The Reinforced Fist that comes with this entry lets a bare hand mine stone, and it needs both arms. The brochure shows a Teknari shaking hands across a very wide desk.",
       "icon": {
         "item": "cyber_ware_port:cyberlimbs_cyberarm_left"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cyber_arm"
+          "advancement": "skylore:logged/cyberarm_installed",
+          "icon": "cyber_ware_port:cyberlimbs_cyberarm_left"
         }
       ],
       "rewards": [
@@ -221,7 +229,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -232,15 +240,15 @@
     {
       "id": "company_colours",
       "title": "Company Colors",
-      "description": "Optional vanity. Dye leather armor Teknari cyan and wear it. Cyan is one of the corporation's marketing colors, and Noven treats it as a uniform.\n\nThe task checks the leather. The cyan is on your honor, which Noven does not believe in.",
+      "description": "*Optional.* **MEMO C-8: Re: Dress Code.** Wear a {item:minecraft:leather_chestplate} leather chestplate dyed {item:minecraft:cyan_dye} cyan.\n\n---\nCyan is one of the corporation's marketing colors, and Mr. Noven treats it as a uniform.\n\nPlain leather and cyan dye, nothing mixed in. Mr. Noven has a swatch, and he does not believe in honor.",
       "icon": {
         "item": "minecraft:leather_chestplate"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "minecraft:leather_chestplate",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/wore_company_cyan",
+          "icon": "minecraft:leather_chestplate"
         }
       ],
       "rewards": [
@@ -250,7 +258,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -260,21 +268,6 @@
     }
   ],
   "links": [
-    {
-      "from": "start_cybernetics",
-      "to": "surgery",
-      "gate": "and"
-    },
-    {
-      "from": "surgery",
-      "to": "cyberware_workbench",
-      "gate": "and"
-    },
-    {
-      "from": "cyberware_workbench",
-      "to": "cybereyes",
-      "gate": "and"
-    },
     {
       "from": "cyber_legs",
       "to": "battery_and_skin",
@@ -286,18 +279,33 @@
       "gate": "and"
     },
     {
-      "from": "cyberware_workbench",
-      "to": "cyber_legs",
-      "gate": "and"
-    },
-    {
-      "from": "cyberware_workbench",
-      "to": "cyber_arms",
+      "from": "start_cybernetics",
+      "to": "company_colours",
       "gate": "and"
     },
     {
       "from": "start_cybernetics",
-      "to": "company_colours",
+      "to": "cyberware_workbench",
+      "gate": "and"
+    },
+    {
+      "from": "cyberware_workbench",
+      "to": "surgery",
+      "gate": "and"
+    },
+    {
+      "from": "surgery",
+      "to": "cybereyes",
+      "gate": "and"
+    },
+    {
+      "from": "surgery",
+      "to": "cyber_legs",
+      "gate": "and"
+    },
+    {
+      "from": "surgery",
+      "to": "cyber_arms",
       "gate": "and"
     }
   ],
@@ -308,6 +316,10 @@
       {
         "type": "stage",
         "id": "teknari_engineering"
+      },
+      {
+        "type": "stage",
+        "id": "ignis_history"
       }
     ]
   }

@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "cyber_ware_port:cyberlimbs_cyberleg_left"
+    },
+    "title": "Install a Cyberleg",
+    "description": "The Robo Surgeon has to put it in. Made and carried does not count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

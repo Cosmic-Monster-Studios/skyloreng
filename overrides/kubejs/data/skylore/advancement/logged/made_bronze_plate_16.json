@@ -1,0 +1,59 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:bronze_plate"
+    },
+    "title": "Make sixteen Bronze Plates",
+    "description": "Yours or from a machine you set down, even when a pipe takes it away. Sixteen in your pack count too.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "made_bronze_plate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "stats": [
+                  {
+                    "type": "minecraft:crafted",
+                    "stat": "modern_industrialization:bronze_plate",
+                    "value": {
+                      "min": 16
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "carried": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "modern_industrialization:bronze_plate",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "made_bronze_plate",
+      "carried"
+    ]
+  ]
+}

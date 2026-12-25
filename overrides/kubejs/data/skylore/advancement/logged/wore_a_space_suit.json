@@ -1,0 +1,58 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ad_astra:space_helmet"
+    },
+    "title": "Wear a full space suit",
+    "description": "Helmet, suit, pants and boots, all four at once. A netherite or jet suit counts.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "worn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": [
+                    "ad_astra:space_helmet",
+                    "ad_astra:netherite_space_helmet",
+                    "ad_astra:jet_suit_helmet"
+                  ]
+                },
+                "chest": {
+                  "items": [
+                    "ad_astra:space_suit",
+                    "ad_astra:netherite_space_suit",
+                    "ad_astra:jet_suit"
+                  ]
+                },
+                "legs": {
+                  "items": [
+                    "ad_astra:space_pants",
+                    "ad_astra:netherite_space_pants",
+                    "ad_astra:jet_suit_pants"
+                  ]
+                },
+                "feet": {
+                  "items": [
+                    "ad_astra:space_boots",
+                    "ad_astra:netherite_space_boots",
+                    "ad_astra:jet_suit_boots"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

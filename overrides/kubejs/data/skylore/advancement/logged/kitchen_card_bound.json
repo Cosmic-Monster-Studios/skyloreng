@@ -1,0 +1,36 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedcooking:kitchen_network_card"
+    },
+    "title": "Link a card to a Kitchen Station",
+    "description": "Use a Kitchen Network Card on it. The card remembers the station you touch with it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "used_on": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "refinedcooking:kitchen_station"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "refinedcooking:kitchen_network_card"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

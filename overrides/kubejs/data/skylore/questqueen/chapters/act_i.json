@@ -9,6 +9,6 @@
   "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act I: Stranded on Atmos\n## Academy Fleet Survival Protocol\n{#C4A35A}Survival Log, Day 1. Hull integrity: no. Crew status: you.{/#}\n\nThe Academy trained you for this, in the sense that it printed a binder. The binder is now in effect: seven orders, from water to a distress call. Follow them in order along Crash Landing; anything you already did is already logged.\n\n*Then wait for rescue. That is the last page of the binder.*"
+    "body": "# Act I: Stranded on Atmos\n## Academy Fleet Survival Protocol\n{#C4A35A}Survival Log, Day 1. Hull integrity: no. Crew status: you.{/#}\n\nThe *Phlox* is in pieces across the sky, and your piece came down on grass.\n\nThe Academy trained you for this, in the sense that it printed a binder. The binder is now in effect: shelter, fire, a first night, water, food, a signal fire, and last of all a Sub-Space Transmitter to call the Fleet. Follow the orders in order along Crash Landing; anything you already did is already logged.\n\n*Then wait for rescue. That is the last page of the binder.*"
   }
 }

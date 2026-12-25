@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:trial_key"
+    },
+    "title": "Get John's undercroft key",
+    "description": "Talk to him.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "granted": {
       "trigger": "minecraft:impossible"

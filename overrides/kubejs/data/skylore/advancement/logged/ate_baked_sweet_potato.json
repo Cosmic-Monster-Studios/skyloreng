@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "expandeddelight:baked_sweet_potato"
+    },
+    "title": "Eat a baked sweet potato",
+    "description": "One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "expandeddelight:baked_sweet_potato"
+        }
+      }
+    }
+  }
+}

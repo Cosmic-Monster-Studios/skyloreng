@@ -1,0 +1,43 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ae2:crafting_unit"
+    },
+    "title": "Open a finished crafting CPU",
+    "description": "Crafting blocks in a solid box, with at least one crafting storage among them, on the network.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "ae2:crafting_unit",
+                  "ae2:crafting_accelerator",
+                  "ae2:1k_crafting_storage",
+                  "ae2:4k_crafting_storage",
+                  "ae2:16k_crafting_storage",
+                  "ae2:64k_crafting_storage",
+                  "ae2:256k_crafting_storage",
+                  "ae2:crafting_monitor"
+                ],
+                "state": {
+                  "formed": "true",
+                  "powered": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "paraglider:paraglider"
+    },
+    "title": "Glide with a paraglider",
+    "description": "Hold it and step off something tall. It counts while it is open.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "glide": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "mainhand": {
+                  "items": "paraglider:paraglider",
+                  "components": {
+                    "paraglider:paragliding": {}
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "glide_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "offhand": {
+                  "items": "paraglider:paraglider",
+                  "components": {
+                    "paraglider:paragliding": {}
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "glide",
+      "glide_2"
+    ]
+  ]
+}

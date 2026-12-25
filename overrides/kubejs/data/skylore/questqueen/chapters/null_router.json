@@ -1,0 +1,266 @@
+{
+  "id": "skylore:null_router",
+  "title": "Null Router",
+  "order": 305,
+  "icon": {
+    "item": "skylore_bosses:channel_console"
+  },
+  "theme": "midnight_royalty",
+  "grid_width": 6,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "case_file_null_router",
+      "title": "Case File: Null Router",
+      "description": "**Open the case file.** Read it and tick this entry.\n\n---\n{#C4A35A}CASE FILE: NULL ROUTER{/#}\n**Filed by:** Anthon, by hand, in pencil.\n**Subject:** an Automaton relay vault. **Status:** running. **Owner:** gone.\n\n{#7FB3D5}\"There is a vault under the islands that answers nobody. I mean that exactly. Things go in. Nothing comes back. Not even an error.\"{/#}\n\nThe Automaton built relays to carry messages between their halls. When the halls emptied, one relay kept working. It has been taking tickets for a guild that left, and it has never closed a single one.\n\n{#7FB3D5}\"I can build you a way in. First I need to know you can hold a network together, or it will eat you like it eats everything else.\"{/#}\n\n**Next:** A Part for the Hermit.",
+      "icon": {
+        "glyph": "book"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "a_star_for_the_hermit",
+      "title": "A Part for the Hermit",
+      "description": "**Trial: Anthon.** Craft or carry a storage controller: an {item:ae2:controller} ME Controller or a {item:refinedstorage:controller} Refined Storage controller.\n\n---\n{#7FB3D5}\"My final creation needs one part I cannot make myself. Not a gear, not a crystal. A controller you built, with your own hands. Proof you can keep a network alive.\"{/#}\n\nHe looks at your controller for longer than he needs to. He does not try to sell you anything. That is a friendship.\n\nThe final creation is the {#C4A35A}Trans-Relocator{/#}: one trip out, one trip back. Every contact's relocator came off his bench. This one goes to the Null Router's vault.\n\n{#7FB3D5}\"Come and see me when you are ready. Not before. I mean it, my friend.\"{/#}\n\n**Next:** The Hermit's Relocator.\n\n## Needs\n- Time with Friends (Names Worth Knowing): meet Anthon first.",
+      "icon": {
+        "item": "ae2:controller"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/storage_core",
+          "icon": "refinedstorage:controller"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/trial_anthon"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 80
+        }
+      ],
+      "required_stage": "met_anthon",
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "the_hermit_s_relocator",
+      "title": "The Hermit's Relocator",
+      "description": "**Collect it.** Talk to Anthon in his tower and take the Trans-Relocator.\n\n---\n{#7FB3D5}\"Use it once and you are in the vault. Use it again and you are home. That is the whole manual. I wrote a longer one, but it was mostly apologies.\"{/#}\n\nThe device is warm in your hand and hums a note just under hearing.\n\n{#7FB3D5}\"If you lose it in there, come back. I keep spares for friends. I have never needed them before, which is a sentence I am choosing not to think about.\"{/#}\n\n## How it works\n- Anthon hands it over once his trial is done and you hold a network clearance.\n- Lose it before the Null Router is beaten and he gives you another.\n\n**Next:** Into the Vault.",
+      "icon": {
+        "item": "skylore:trans_relocator_null_router"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/relocator_anthon",
+          "icon": "skylore:trans_relocator_null_router"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "into_the_vault",
+      "title": "Into the Vault",
+      "description": "**Go in.** Use the Trans-Relocator to enter the Null Router's vault, then step off the pad toward the router. That starts the fight.\n\n---\n{size:14}{#C4A35A}Null Router, the Unacked{/#}{/size}\n\n> SESSION REQUEST RECEIVED\n> QUEUE DEPTH: [OVERFLOW]\n> PLEASE HOLD\n\nA white router rack hangs over a docking pad, a cyan lens ringed in amber lights. It is a hologram until you give it a reason not to be.\n\nIt has been holding for a very long time.\n\n## What you are walking into\n- **ACK window:** set the three consoles to the glyphs on the bright lamp row. The chassis docks, solid, and only then does damage clear its queue.\n- **Retry packets** flip matched consoles back. **The dim row** is a stale request: match it and you are misrouted.\n- **Water:** later, a dry chassis barely feels a hit. Bring water to the pad during the window (the coolant vents fill four basins), but keep it off the floor between windows: there, it shorts you.\n- **Stall** and the retry storm comes.\n- **Getting back:** use the relocator again. Leave early and you keep it.\n- **If it gets you:** your things stay in the vault. Talk to Anthon for another relocator.\n\n**Next:** Queue Zero.",
+      "icon": {
+        "item": "skylore_bosses:request_lamp"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:null_router/enter_vault",
+          "icon": "skylore_bosses:request_lamp"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "queue_zero",
+      "title": "Queue Zero",
+      "description": "**Clear the queue.** Defeat the Null Router, and craft or carry an {item:ae2:molecular_assembler} ME Molecular Assembler or a {item:refinedstorage:autocrafter} Refined Storage Autocrafter.\n\n---\n> QUEUE DEPTH: 0\n> DUMPING HELD TICKETS...\n\n{size:24}{#C4A35A}No Reply was never silence.{/#}{/size}\n\nThe log scrolls for a long time. Distress calls, thousands of them, from every wreck on every island. Every one received. Every one held.\n\nSix of the voices are from the *Phlox*. They called every night, same as you.\n\nThe Automaton built the Null Router to hold calls until someone could answer. Then the Parasite reached it, and *hold* became *keep*: a sink with a polite queue on top.\n\nYour transmitter's first night is in there. So is every call you made after it. So are the calls from Ignis, because the Parasite strung its net from its first farm.\n\nThe log ends on a line it has never had cause to print.\n\n> NETWORK: AWAKE\n\n## Either order\n- The fight and the crafting network both count from the past: fight first or build first.\n\n**Now open:** Act V: Cosmic Crossroads, Mars, and Elite Clearance in Smoke and Steel.",
+      "icon": {
+        "item": "skylore_bosses:closed_ticket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:null_router/queue_zero",
+          "icon": "skylore_bosses:closed_ticket"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/network_crafter",
+          "icon": "ae2:molecular_assembler"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "automaton_network"
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_automaton_on_boredom\"] 1"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "item",
+          "item": "skylore_bosses:closed_ticket",
+          "count": 4
+        },
+        {
+          "type": "xp",
+          "amount": 150
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 2000
+        },
+        {
+          "type": "toast",
+          "message": "Automaton Network: Online"
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "clean_routing",
+      "title": "Clean Routing",
+      "description": "*Optional.* Defeat the Null Router without a single misroute.\n\n---\n> MISROUTES: 0\n> PACKET LOSS: 0\n\nIt has mislabeled every message it was ever given. You did not mislabel one. Somewhere in its last log, an old process writes a line nobody asked it for: *thank you.*\n\n## A second try\n- Won with a misroute? The relocator keeps working until this entry is done. If you lose it, Anthon builds another.",
+      "icon": {
+        "item": "skylore_bosses:routing_gate"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:null_router/no_misroute",
+          "icon": "skylore_bosses:routing_gate"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "case_file_null_router",
+      "to": "a_star_for_the_hermit",
+      "gate": {
+        "op": "and",
+        "conditions": [
+          {
+            "type": "quest_complete",
+            "id": "skylore:named_contacts/time_with_friends"
+          }
+        ]
+      }
+    },
+    {
+      "from": "a_star_for_the_hermit",
+      "to": "the_hermit_s_relocator",
+      "gate": "and"
+    },
+    {
+      "from": "the_hermit_s_relocator",
+      "to": "into_the_vault",
+      "gate": "and"
+    },
+    {
+      "from": "into_the_vault",
+      "to": "queue_zero",
+      "gate": "and"
+    },
+    {
+      "from": "the_hermit_s_relocator",
+      "to": "clean_routing",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iv",
+  "unlock": {
+    "op": "or",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "ae2_autocrafting"
+      },
+      {
+        "type": "stage",
+        "id": "refined_storage_network"
+      }
+    ]
+  }
+}

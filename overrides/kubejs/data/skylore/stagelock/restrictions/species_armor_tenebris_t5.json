@@ -2,7 +2,8 @@
   "type": "stagelock:item",
   "requires": [
     "met_amanita",
-    "automaton_network"
+    "automaton_network",
+    "ignis_history"
   ],
   "items": [
     "skylore_origins_screen:tenebris_eclipse_carapace_helmet",

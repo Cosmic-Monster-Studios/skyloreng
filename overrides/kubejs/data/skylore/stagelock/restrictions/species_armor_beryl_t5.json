@@ -1,6 +1,9 @@
 {
   "type": "stagelock:item",
-  "requires": "automaton_network",
+  "requires": [
+    "automaton_network",
+    "ignis_history"
+  ],
   "items": [
     "skylore_origins_screen:beryl_deacons_mantle_helmet",
     "skylore_origins_screen:beryl_deacons_mantle_chestplate",

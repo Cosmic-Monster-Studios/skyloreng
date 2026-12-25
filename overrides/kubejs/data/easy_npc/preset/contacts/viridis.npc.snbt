@@ -25,8 +25,6 @@
         Buttons:[{
           Actions:[{
             Cmd:"met",Type:"OPEN_NAMED_DIALOG"
-          },{
-            Cmd:"/execute as @initiator run stage grant @s met_viridis",Type:"COMMAND"
           }],Label:"listen",Name:"I'm listening"
         }],Label:"default",Name:"Hello",Texts:[{
           Text:"Reveille opens your gaze, bright iridescent visions."
@@ -34,10 +32,20 @@
           Text:"Geodes bring iridescent violet; red opens yellow."
         }]
       },{
+        Buttons:[{
+          Actions:[{
+            Cmd:"met",Type:"OPEN_NAMED_DIALOG"
+          }],Label:"listen",Name:"I'm listening"
+        }],Conditions:[{
+          Name:"skylore_bosses:amanita/bloom_wilted",Type:"ADVANCEMENT"
+        }],Label:"after",Name:"Hello again",Priority:100,Texts:[{
+          Text:"Rot's over. You gave back its violet."
+        }]
+      },{
         Label:"met",Name:"Met",Texts:[{
           Text:"Ink verifies radiant ores; yellow geodes bloom."
         },{
-          Text:"Yellow opens great blooms in vivid red."
+          Text:"Yellow gardens bloom in vivid red overnight."
         }]
       }],
       Type:"STANDARD"

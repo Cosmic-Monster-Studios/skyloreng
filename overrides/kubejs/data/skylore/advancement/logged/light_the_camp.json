@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:torch"
+    },
+    "title": "Place a torch",
+    "description": "On the ground or on a wall.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "placed": {
       "trigger": "minecraft:placed_block",
@@ -8,7 +19,10 @@
             "condition": "minecraft:location_check",
             "predicate": {
               "block": {
-                "blocks": "minecraft:torch"
+                "blocks": [
+                  "minecraft:torch",
+                  "minecraft:wall_torch"
+                ]
               }
             }
           }

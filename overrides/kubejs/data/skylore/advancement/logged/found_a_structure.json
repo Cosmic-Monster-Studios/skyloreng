@@ -1,0 +1,28 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "explorerscompass:explorerscompass"
+    },
+    "title": "Find a structure by compass",
+    "description": "Open the Explorer's Compass, pick one from its list and let the search finish. It counts when the needle has a heading.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "found": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "explorerscompass:explorerscompass",
+            "components": {
+              "explorerscompass:compass_state": 2
+            }
+          }
+        ]
+      }
+    }
+  }
+}

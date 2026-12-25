@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": "Find a survivor shelter",
+    "description": "Walk inside.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "there": {
       "trigger": "minecraft:location",

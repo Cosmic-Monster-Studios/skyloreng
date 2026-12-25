@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "cookscollection:fried_potato"
+    },
+    "title": "Eat a fried potato",
+    "description": "One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "cookscollection:fried_potato"
+        }
+      }
+    }
+  }
+}

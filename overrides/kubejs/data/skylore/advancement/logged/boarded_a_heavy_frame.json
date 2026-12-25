@@ -1,0 +1,35 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "immersive_aircraft:cargo_airship"
+    },
+    "title": "Climb aboard a heavy frame",
+    "description": "A cargo airship, a bamboo hopper or a warship. Sitting in it is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "aboard": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "vehicle": {
+                "type": [
+                  "immersive_aircraft:cargo_airship",
+                  "immersive_aircraft:bamboo_hopper",
+                  "immersive_aircraft:warship"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

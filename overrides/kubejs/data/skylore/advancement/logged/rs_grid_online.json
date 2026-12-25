@@ -1,0 +1,50 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedstorage:grid"
+    },
+    "title": "Open an online Grid",
+    "description": "It needs a cable to a controller with power.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "refinedstorage:grid",
+                  "refinedstorage:white_grid",
+                  "refinedstorage:orange_grid",
+                  "refinedstorage:magenta_grid",
+                  "refinedstorage:yellow_grid",
+                  "refinedstorage:lime_grid",
+                  "refinedstorage:pink_grid",
+                  "refinedstorage:gray_grid",
+                  "refinedstorage:light_gray_grid",
+                  "refinedstorage:cyan_grid",
+                  "refinedstorage:purple_grid",
+                  "refinedstorage:blue_grid",
+                  "refinedstorage:brown_grid",
+                  "refinedstorage:green_grid",
+                  "refinedstorage:red_grid",
+                  "refinedstorage:black_grid"
+                ],
+                "state": {
+                  "active": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

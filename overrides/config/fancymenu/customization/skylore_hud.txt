@@ -4378,7 +4378,7 @@ element {
 
 element {
   interactable = false
-  source = ^^^%n%RESCUE PROTOCOL ARMS AT Y -40%n%^^^
+  source = ^^^%n%RESCUE PROTOCOL ARMS AT Y -64%n%^^^
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -7047,7 +7047,7 @@ element {
 
 element {
   interactable = false
-  source = ^^^%n%Welcome back, survivor. Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"game_time"}/24000)+1","decimal":"false"}}.%n%^^^
+  source = ^^^%n%Welcome back, survivor. Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"world_daytime"}/24000)+1","decimal":"false"}}.%n%^^^
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -8419,7 +8419,7 @@ element {
 
 element {
   interactable = false
-  source = {"placeholder":"switch_case","values":{"value":"{"placeholder":"getvariable","values":{"name":"skylore_act"}}","cases":"1:Build shelter and a fire,2:Forge steel and build a rocket,3:Learn the Beryl ink,4:Wake the Automaton network,5:Kill the Wither. Find the door","default":"Build shelter and a fire"}}
+  source = {"placeholder":"switch_case","values":{"value":"{"placeholder":"getvariable","values":{"name":"skylore_goal"}}","cases":"1:Build shelter and a fire,2:Call the Fleet,3:Listen for a reply,4:Read the stars,5:Get above the clouds,6:Reach another island,7:Build an aircraft,8:Build a ship and fly her,9:Find Anthon,10:Give Noven a show,11:Forge steel for Noven,12:Chart the sky,13:Build a rocket to Ignis,14:Find out what Ignis was,15:Find John,16:Learn the Beryl ink,17:Build a scroll forge,18:Become an engineer,19:Wake the network,20:Kill the Wither,21:Find the door,22:Touch the frame,23:Finish it,24:The list is done. Fly","default":"Build shelter and a fire"}}
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -8692,7 +8692,7 @@ element {
 
 element {
   interactable = false
-  source = Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"game_time"}/24000)+1","decimal":"false"}} · {"placeholder":"world_daytime_hour","values":{"twelve_hour_format":"false"}}:{"placeholder":"switch_case","values":{"value":"{"placeholder":"world_daytime_minute"}","cases":"0:00,1:01,2:02,3:03,4:04,5:05,6:06,7:07,8:08,9:09","default":"{"placeholder":"world_daytime_minute"}"}}
+  source = Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"world_daytime"}/24000)+1","decimal":"false"}} · {"placeholder":"world_daytime_hour","values":{"twelve_hour_format":"false"}}:{"placeholder":"switch_case","values":{"value":"{"placeholder":"world_daytime_minute"}","cases":"0:00,1:01,2:02,3:03,4:04,5:05,6:06,7:07,8:08,9:09","default":"{"placeholder":"world_daytime_minute"}"}}
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

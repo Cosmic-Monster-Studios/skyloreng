@@ -1,0 +1,19 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "spectrum:paintbrush"
+    },
+    "title": "Paint a block with the paintbrush",
+    "description": "Sneak and use the brush to pick a color, then use it on a block. It spends one pigment.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "painted": {
+      "trigger": "spectrum:block_colored",
+      "conditions": {}
+    }
+  }
+}

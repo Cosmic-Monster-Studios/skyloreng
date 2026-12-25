@@ -4,7 +4,14 @@
   "items": [
     "skydock:cruiser_dock_controller",
     "skydock:engine_turbine",
-    "skydock:signal_flag"
+    "skydock:signal_flag",
+    "skydock:turbine_engine_controls",
+    "skydock:turbine_casing",
+    "skydock:turbine_rotor_housing",
+    "skydock:exhaust_outlet",
+    "skydock:exhaust_trunk",
+    "skydock:exhaust_jet",
+    "skydock:oil_tank"
   ],
   "actions": {
     "pickup": false,

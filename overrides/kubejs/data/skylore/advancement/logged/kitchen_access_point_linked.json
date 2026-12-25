@@ -1,0 +1,34 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedcooking:kitchen_access_point"
+    },
+    "title": "Open the linked Access Point",
+    "description": "The Kitchen Access Point, on the network and powered. Put the card in, then open it again.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "refinedcooking:kitchen_access_point",
+                "state": {
+                  "connected": "true",
+                  "has_card": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

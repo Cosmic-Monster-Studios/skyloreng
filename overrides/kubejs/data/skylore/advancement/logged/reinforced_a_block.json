@@ -1,0 +1,32 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "securitycraft:universal_block_reinforcer_lvl1"
+    },
+    "title": "Reinforce a block",
+    "description": "It counts when the reinforcer in your pack has been used.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "securitycraft:universal_block_reinforcer_lvl1",
+            "predicates": {
+              "minecraft:damage": {
+                "damage": {
+                  "min": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

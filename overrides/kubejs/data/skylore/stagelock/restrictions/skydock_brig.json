@@ -3,9 +3,7 @@
   "requires": "skydock_brig",
   "items": [
     "skydock:brig_dock_controller",
-    "skydock:engine_reinforced",
-    "skydock:mooring_clamp",
-    "skydock:seat"
+    "skydock:engine_reinforced"
   ],
   "actions": {
     "pickup": false,

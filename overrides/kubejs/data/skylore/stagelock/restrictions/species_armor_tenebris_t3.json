@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "spellbooks_ink",
+  "items": [
+    "skylore_origins_screen:tenebris_inkcap_shroud_helmet",
+    "skylore_origins_screen:tenebris_inkcap_shroud_chestplate",
+    "skylore_origins_screen:tenebris_inkcap_shroud_leggings",
+    "skylore_origins_screen:tenebris_inkcap_shroud_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

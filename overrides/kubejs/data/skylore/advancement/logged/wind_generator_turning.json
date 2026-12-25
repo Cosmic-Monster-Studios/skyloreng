@@ -1,0 +1,106 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanismgenerators:wind_generator"
+    },
+    "title": "Open a turning Wind Generator",
+    "description": "It needs open sky above it, the higher the better.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:wind_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -1,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:wind_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -2,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:wind_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -3,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:wind_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -4,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanismgenerators:wind_generator",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

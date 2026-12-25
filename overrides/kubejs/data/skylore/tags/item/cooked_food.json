@@ -1,0 +1,219 @@
+{
+  "values": [
+    "#c:foods/cooked_meat",
+    "#c:foods/cooked_fish",
+    "minecraft:baked_potato",
+    {
+      "id": "butchery:cooked_sirloin_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_rump_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_ribeye_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_tbone_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_chuck_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_pork_loin",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_pork_shoulder",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_pork_belly",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_pork_leg",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lamb_loin",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lamb_rib",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lamb_shoulder",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lamb_sirloin",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_leg_of_lamb",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_chicken_leg",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_chicken_wing",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_ham",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_beef_mince",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lamb_mince",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_sausage",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_sausages",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_blood_sausage",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_blood_sausages",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_heart",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_kidney",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_liver",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_lungs",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_stomach",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_intestines",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_horse_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_donkey_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_mule_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_llama_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_camel_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_fox_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_wolf_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_polar_bear_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_panda_steak",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_turtle_meat",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_cod_fillet",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_salmon",
+      "required": false
+    },
+    {
+      "id": "butchery:cooked_pufferfish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_amethyst_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_coal_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_copper_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_debris_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_diamond_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_emerald_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_gold_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_iron_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_lapis_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_quartz_fish",
+      "required": false
+    },
+    {
+      "id": "fisharecool:cooked_redstone_fish",
+      "required": false
+    }
+  ]
+}

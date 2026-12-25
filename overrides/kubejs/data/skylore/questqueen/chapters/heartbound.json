@@ -1,0 +1,451 @@
+{
+  "id": "skylore:heartbound",
+  "title": "Heartbound",
+  "order": 15,
+  "icon": {
+    "item": "skylore_hearts:heart_seed"
+  },
+  "theme": "verdant_grove",
+  "grid_width": 7,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "the_seed",
+      "title": "The Seed",
+      "description": "**Keep it.** Carry the {item:skylore_hearts:heart_seed} Heartseed. Nothing on this page is required.\n\n---\n*Survival Log, Day ?.*\n\nSomething with wings came down out of the clouds, and it spoke. You have written that sentence four times now, and it does not get any better.\n\nIt left you this. The seed is warm. Set it down and it rolls over until its point faces the ground, every time.\n\n{#C4A35A}Academy General Order 4{/#} covers unknown biological samples: seal, label, do not plant.\n\nThere is nobody here to hand a sealed sample to.\n\n**No seed yet?** Claim Assembled, Not Grown, in Pieces of Atmos. Then go outside and stand under open sky, on Atmos.\n\n**Next:** It Wakes.",
+      "icon": {
+        "item": "skylore_hearts:heart_seed"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/heart_seed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 5
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "it_wakes",
+      "title": "It Wakes",
+      "description": "**Plant it.** Grow the seed on your island until a Heart wakes.\n\n---\nThe spot where it goes in starts to shine. After that it is building work: a floor, eight pillars, four fires, as if the island had always been meant to have one of these and was only waiting for somebody with hands.\n\nOn the third day something under the stone beats, once. Then it does not stop.\n\nFrom now on, when you die, this is where you wake. Not in your bed.\n\n## How to plant it\n- Use the seed on the ground, then right-click the sparkling spot. Ghost blocks show the shrine: 105 {item:minecraft:stone_bricks} stone bricks, 8 {item:minecraft:chiseled_stone_bricks} chiseled stone bricks, 4 {item:minecraft:stone_brick_stairs} stone brick stairs and 4 {item:minecraft:campfire} campfires. Each goes exactly where its ghost is.\n- Put a {item:skylore_hearts:ritual_altar} Ritual Altar on the middle of the plinth, and right-click it with 16 {item:minecraft:bone_meal} bone meal.\n- Stay on this island for three days, about an hour. If you leave or the shrine breaks, it waits.\n- On the way it asks for one small thing. Right-click the altar to hear what. Bring it, and the wait gets shorter.\n\n{recipe:skylore_hearts:ritual_altar}\n\n**Choose the island well.** An island holds one Heart, and a Heart never moves. On a big island, plant it near the middle, not at the far end.\n\n**Next:** First Desire.",
+      "icon": {
+        "item": "skylore_hearts:ritual_altar"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/heart_woken"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "first_desire",
+      "title": "First Desire",
+      "description": "**It wants something.** Meet one of your Heart's Desires.\n\n---\nRight-click it and it opens like a book, if books looked back.\n\nIt does not ask the way a person asks. *\"I miss the wind.\"* You stand there with a fistful of feathers, feeling like a fool. Then the light jumps, and you understand that it is pleased, and that you are too.\n\nYou have been alone on this rock for a while. You notice you have started saying good morning.\n\n## How it works\n- The **Desires** tab shows what it wants, up to three things at a time. At first it speaks in riddles; the better it knows you, the plainer it gets.\n- It pulses every five minutes, only while you are on its island. New Desires come with a pulse, so give a new Heart a little time.\n- Most are small: something in your hand and a right-click, a crop, an animal, a night spent here.\n\n**Now open:** Rooted and Its Temper.",
+      "icon": {
+        "glyph": "speech"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/first_desire"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "rooted",
+      "title": "Rooted",
+      "description": "**Stage two.** Grow your Heart to Rooted.\n\n---\nIt wants company. Not yours: company in general. Carrots, a tree, hens. It counts *kinds*, not numbers. A hundred wheat is one thing to it.\n\nThe Academy's survey manual has a page against growing only one crop. It was written by somebody who never ate the same soup for nine days.\n\nSo you plant what you never bothered with, and the island gets louder.\n\n## What it asks for\n- **Diversity 20.** Every kind of life that has settled counts 2, and every new group 4 more. Two crops, one flower and one tree make 20.\n- A kind settles when there is enough of it (8 of a crop, 4 of a flower, 2 grown trees, 3 animals you bred) and it lasts three pulses.\n- **Vitality 40** out of 100. It starts at 50, and life pushes it up.\n- Both for 3 pulses in a row: one every five minutes, only while you are on its island. Then right-click it with 8 {item:minecraft:bone_block} bone blocks in one hand.\n\nStuck? Ask it *What do you lack?* on the **Commune** tab. A Rooted Heart heals you when you stand within 8 blocks of it.\n\n**Next:** First Graft.",
+      "icon": {
+        "item": "minecraft:bone_block"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/rooted"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "first_graft",
+      "title": "First Graft",
+      "description": "**Grow the island.** Plant a {item:skylore_hearts:graft_seed} Graft Seed in your Heart.\n\n---\nIt hands you a seed of its own. Smaller, greener, and it smells like the ground you are standing on.\n\nYou give it back, and at the edge of the island the stone begins to *grow*. Not up. Out. New ground, over nothing at all, with plants already on it.\n\nEvery survey chart the Academy owns assumes that land is finished.\n\n## How to graft\n- Open the Heart and take the seed from its **Grafts** tab. It owes you one for every stage from Rooted on.\n- Right-click the Heart with the seed. The land grows out from the rim of the island.\n- The new land grows one pod at its outer edge, about four pulses later. Ripe, it holds another Graft Seed.\n\n**Now open:** Flourishing and A Second Heart.",
+      "icon": {
+        "item": "skylore_hearts:graft_seed"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/graft_planted"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "flourishing",
+      "title": "Flourishing",
+      "description": "**Stage three.** Grow your Heart to Flourishing.\n\n---\nYou know its moods by now. It goes dim when something dies, and it blazes when the first calf stands up.\n\nYou came here with a binder on how to outlast a planet. Nothing in it says what to do when a piece of the planet starts rooting for you.\n\n## What it asks for\n- **Diversity 50.** Six groups with two kinds each, and one kind more, make 50.\n- The groups are crops, trees, flowers, livestock, wild creatures, water life, bees, mushrooms, and life from other islands.\n- **Vitality 60** out of 100, and both for 6 pulses in a row.\n- Then right-click it with a {item:minecraft:golden_apple} golden apple.\n\nIts nature forms now, from what you have built and grown around it, and gives you a blessing to match while you are home. It also has room for a second graft.\n\n**Now open:** Ancient and Harvest Moon.",
+      "icon": {
+        "item": "minecraft:golden_apple"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/flourishing"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "ancient",
+      "title": "Ancient",
+      "description": "**Stage four.** Grow your Heart to Ancient.\n\n---\nThere was nothing here when you fell. A rock, some grass, a hole where a capsule went in. Now there are frogs.\n\nYou used to write \"the crash island\" in the log. Some time ago you started writing \"home\", and you did not notice until today.\n\n## What it asks for\n- **Diversity 80.** Eight groups with three kinds each make 80. Bees only have two.\n- Life from other islands is a group too. Press it with a {item:skylore_hearts:herbarium} Herbarium out there, and show the specimens at home in {item:skylore_hearts:specimen_case} Specimen Cases. Each island counts once.\n- **Vitality 80** out of 100, and both for 12 pulses in a row. That is an hour.\n- Then right-click it with a {item:minecraft:heart_of_the_sea} heart of the sea. The caches on small islands, spires and atolls can hold one.\n\nIt has room for a third graft now, and something to ask you.\n\n**Next:** What It Becomes, once you know what Ignis was.",
+      "icon": {
+        "item": "minecraft:heart_of_the_sea"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/ancient"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
+    },
+    {
+      "id": "what_it_becomes",
+      "title": "What It Becomes",
+      "description": "**Answer it.** Bring your Ancient Heart one of two offerings, and stay until it is done.\n\n---\nIt asks. That is the part you keep coming back to. Everything else that ever happened to this island simply happened to it.\n\nYou have stood on Ignis. You know what becomes of a world that nobody asks.\n\nWhatever you answer, it will be that for good.\n\n## The two offerings\n- **A Sanctuary:** 8 {item:minecraft:ender_eye} eyes of ender, then 3 pulses by day. Nothing that hunts islands can touch it again, and it never withers.\n- **The other way:** 32 {item:minecraft:glow_berries} glow berries (16 if you are a Laevis), then 3 pulses by night. The island rots, and the rot makes you strong while you stand on it. It never marks *you*.\n- Hold the whole offering in one hand and right-click the Heart twice within 30 seconds. The first time it only tells you what that means.\n- Pulses only count while you are on the island. A consecrated Heart asks for 4 eyes and 1 pulse, and refuses the berries.\n\n**This cannot be undone.** No Harvest Moon comes for a Heart that has chosen, so if you want that page, do it first.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).",
+      "icon": {
+        "item": "minecraft:ender_eye"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/heart_became"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 75
+        }
+      ],
+      "required_stage": "ignis_history",
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "its_temper",
+      "title": "Its Temper",
+      "description": "*Optional.* **Get to know it.** Find out your Heart's temperament.\n\n---\nIslands have moods. The Academy has four forms for weather and none for sulking.\n\nYours gives itself away a little at a time, in what it asks for and in what it says when it thinks you are busy. Some are kind. Some play tricks. A few are plain mean, and those are the ones that blow your lanterns out.\n\n## When it tells you\n- Once you have seen three of its habits, or when it is Rooted at the latest.\n- The **Heart** tab shows the name. Until then it only shows question marks.\n\n**Now open:** First Memory.",
+      "icon": {
+        "glyph": "flame"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/temperament_revealed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "first_memory",
+      "title": "First Memory",
+      "description": "*Optional.* **Listen.** Hear one of your Heart's memories.\n\n---\nIt tells you something it remembers. You were not there. As far as you can tell, neither was anybody else.\n\nYou write it down anyway. Somebody should.\n\n## When it tells you\n- After it has named its temper, and only if it trusts you. It starts out trusting you enough.\n- Meeting its Desires builds trust. Letting them lapse, or letting things die, costs it. It has more to tell a friend.\n- The **Chronicle** tab keeps every memory.",
+      "icon": {
+        "glyph": "book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/memory_first"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "a_second_heart",
+      "title": "A Second Heart",
+      "description": "*Optional.* **Wake another.** Grow a second Heart, on another island.\n\n---\nThe first was a gift. You keep telling yourself there will not be a second.\n\nThen there is one at the bottom of a trader's list, priced like a ship. Or it is raining, and something next to your boot is warm.\n\n## Where seeds come from\n- One wandering trader in a hundred sells one, for 64 {item:minecraft:emerald} emeralds and a {item:minecraft:diamond_block} diamond block.\n- One rainstorm in a hundred leaves one at your feet, if you stand on grass under the open sky.\n- It is luck. Do not wait for it.",
+      "icon": {
+        "item": "skylore_hearts:heart_seed"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/second_heart"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "harvest_moon",
+      "title": "Harvest Moon",
+      "description": "*Optional.* **Cut it off.** Sever a tendril under a Harvest Moon.\n\n---\nThe moon comes up the wrong color, low and swollen and green, and your Heart goes quiet.\n\nSomething has noticed how well you are doing. It comes up through the ground next to the Heart, pale and wet and as thick as your arm. It is not attacking. It is *picking*.\n\n## What you are walking into\n- A Harvest Moon rises at a full moon, at least 24 nights after the last. The **Vitals** tab counts down to it.\n- It only comes for an island that does well: on the **Heart** tab, attention must read rising or hungry.\n- Be home that night, and awake. One or two tendrils grow near the Heart, and infected come for you from the edge.\n- Break a tendril by hand or with an axe. One left standing takes root by morning and poisons the Heart.",
+      "icon": {
+        "item": "minecraft:iron_axe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/tendril_severed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "consecrated",
+      "title": "Consecrated",
+      "description": "*Optional, for a Beryl.* **Give it to the Church.** Consecrate your Heart.\n\n---\nYou have known the litany since you could speak. You never had anything to say it over.\n\nThe Heart listens to all of it. Then its light settles, the way a room does when the last bench is quiet.\n\n## How to do it\n- The Heart must be Rooted, and yours.\n- Hold 4 {item:minecraft:ender_pearl} ender pearls in one hand and right-click it twice within 30 seconds. The first time it only asks if you mean it.\n- A consecrated Heart heals from corruption twice as fast, and asks half as much to become a Sanctuary. It refuses the other offering for good.",
+      "icon": {
+        "item": "minecraft:ender_pearl"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_hearts:heartbound/consecrated"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "hidden_until": {
+        "type": "stage",
+        "id": "beryl"
+      },
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "the_seed",
+      "to": "it_wakes",
+      "gate": "and"
+    },
+    {
+      "from": "it_wakes",
+      "to": "first_desire",
+      "gate": "and"
+    },
+    {
+      "from": "first_desire",
+      "to": "rooted",
+      "gate": "and"
+    },
+    {
+      "from": "rooted",
+      "to": "first_graft",
+      "gate": "and"
+    },
+    {
+      "from": "first_graft",
+      "to": "flourishing",
+      "gate": "and"
+    },
+    {
+      "from": "flourishing",
+      "to": "ancient",
+      "gate": "and"
+    },
+    {
+      "from": "ancient",
+      "to": "what_it_becomes",
+      "gate": "and"
+    },
+    {
+      "from": "first_desire",
+      "to": "its_temper",
+      "gate": "and"
+    },
+    {
+      "from": "its_temper",
+      "to": "first_memory",
+      "gate": "and"
+    },
+    {
+      "from": "rooted",
+      "to": "consecrated",
+      "gate": "and"
+    },
+    {
+      "from": "first_graft",
+      "to": "a_second_heart",
+      "gate": "and"
+    },
+    {
+      "from": "flourishing",
+      "to": "harvest_moon",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:pieces_of_atmos/assembled_not_grown"
+      }
+    ]
+  }
+}

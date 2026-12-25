@@ -1,5 +1,12 @@
 {
   "planet.ad_astra.ignis": "Ignis",
   "gui.ad_astra.text.ignis": "Ignis",
-  "planet.minecraft.the_nether": "Ignis"
+  "planet.minecraft.the_nether": "Ignis",
+  "planet.minecraft.overworld": "Atmos",
+  "planet.ad_astra.earth_orbit": "Atmos Orbit",
+  "dimension.ad_astra.earth_orbit": "Atmos Orbit",
+  "block.ad_astra.earth_globe": "Atmos Globe",
+  "painting.ad_astra.earth.title": "Atmos",
+  "solar_system.ad_astra.solar_system": "Uncharted System",
+  "solar_system.ad_astra.proxima_centauri": "Unnamed Star"
 }

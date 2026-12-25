@@ -1,0 +1,250 @@
+{
+  "id": "skylore:neighbours",
+  "title": "Neighbors",
+  "order": 14,
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 4,
+  "grid_height": 4,
+  "tiles": [
+    {
+      "id": "neighbours_orders",
+      "title": "Neighbors",
+      "description": "**Neighbors.** Tick this entry. Nothing on this page is required.\n\n---\n*Survival Log, addendum.* You landed somewhere that was not your island, and somebody had already built a fence there.\n\nAtmos is full of people who were here long before the crash: villagers, sky dwellers, Enoki traders. They have harvests, feuds and trade routes, and none of it waited for you.\n\n{#C4A35A}Academy General Order 1{/#} forbids interference with native cultures. The native cultures have a price list.\n\nYou are the newcomer here, the one who fell out of the sky with a binder. Go and meet the neighbors.",
+      "icon": {
+        "glyph": "speech"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "a_village",
+      "title": "Villages Below the Clouds",
+      "description": "*Optional.* **Find a village.**\n\n---\nBells, fields, a well, somebody's chickens loose in the lane. They have harvests, {item:minecraft:bell} bells, and grudges older than your Academy.\n\nThey watch you the way any village watches a stranger who arrived from above: politely, and from a little further off than they need to.\n\nDo not ask them what is under the island. They look at you as if you had asked what is under the floor.",
+      "icon": {
+        "item": "minecraft:bell"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/village"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "what_a_deal",
+      "title": "What a Deal",
+      "description": "*Optional.* **Trade with a villager.**\n\n---\nThey take {item:minecraft:emerald} emeralds, and they will sell you things your island never grew.\n\nYour first trade is clumsy. Theirs is not. They have been doing this for generations, with people who were not you, and they are patient with the new arrival the way you are patient with weather.",
+      "icon": {
+        "item": "minecraft:emerald"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:adventure/trade"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "sky_village",
+      "title": "Villages Above",
+      "description": "*Optional.* Find a Sky Village, a village built on small stone islets joined by bridges.\n\n---\nThey float far apart, about a thousand blocks between them, so this is a long flight.\n\nEngineers who never fell, and lanterns that never went out. They built on the one thing you were sure nobody could build on, and they did it a long time ago.",
+      "icon": {
+        "item": "minecraft:white_wool"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sky_village"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "new_ground",
+      "title": "New Ground",
+      "description": "*Optional.* **Stand in a biome that should not be next to yours:** aspen parkland, kousa, laurel, dunes, rainforest, scrubland, grimwoods, spiny thicket, hot springs. Their variants count too, but either way F3 has to call it atmospheric.\n\n---\nFly until the trees change color. Then fly until they change again, which on Atmos is about a minute.\n\nRainforest beside snowy scrub beside steaming springs. No climate does that. Whoever put these islands side by side did not care what the weather thought.\n\nThe people who live on them do not find this strange. So far you are the only one who does.\n\nIf you crashed in one of these, it is already logged.",
+      "icon": {
+        "item": "atmospheric:aspen_log"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/new_ground"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      }
+    },
+    {
+      "id": "fungal_market",
+      "title": "Fungal Market",
+      "description": "*Optional.* **Find a fungal market.**\n\n---\nAn Enoki trading post on a sky island, which means somebody brought mushrooms across the void and opened a shop. That is either faith or marketing. With the Enoki it is usually lunch.\n\nOf everyone on Atmos, they seem the gladdest to see a stranger. They feed you first and ask where you came from over the second bowl.",
+      "icon": {
+        "item": "minecraft:red_mushroom"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/fungal_market"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "relay_tower",
+      "title": "Relay Tower",
+      "description": "*Optional.* **Find a relay tower.**\n\n---\nA transmitter, on Atmos, built by someone who also wanted to be heard. Yours gives you static. This one still has a voice.\n\nRead the terminal at its foot. Somebody is telling survivors to hold position, over and over. It started the night your ship came down, and nobody has signed it.\n\nYou leave it on. You do not hold position.",
+      "icon": {
+        "item": "minecraft:lightning_rod"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/relay_tower"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "neighbours_orders",
+      "to": "a_village",
+      "gate": "and"
+    },
+    {
+      "from": "a_village",
+      "to": "what_a_deal",
+      "gate": "and"
+    },
+    {
+      "from": "a_village",
+      "to": "sky_village",
+      "gate": "and"
+    },
+    {
+      "from": "neighbours_orders",
+      "to": "new_ground",
+      "gate": "and"
+    },
+    {
+      "from": "new_ground",
+      "to": "relay_tower",
+      "gate": "and"
+    },
+    {
+      "from": "relay_tower",
+      "to": "fungal_market",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:leaving_the_island/landfall"
+      }
+    ]
+  }
+}

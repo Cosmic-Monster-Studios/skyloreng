@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "rusticdelight:coffee"
+    },
+    "title": "Drink a coffee",
+    "description": "One bottle. Brew two: Coffee-Braised Beef takes one.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "rusticdelight:coffee"
+        }
+      }
+    }
+  }
+}

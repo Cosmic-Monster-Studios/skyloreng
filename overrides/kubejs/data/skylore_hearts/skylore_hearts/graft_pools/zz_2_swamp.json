@@ -1,0 +1,19 @@
+{
+  "biomes": [
+    "#c:is_swamp"
+  ],
+  "fragments": [
+    {
+      "structure": "skylore_hearts:graft/swamp",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/swamp_2",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/swamp_3",
+      "surface": 2
+    }
+  ]
+}

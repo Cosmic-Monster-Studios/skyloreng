@@ -1,0 +1,59 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:cupronickel_coil"
+    },
+    "title": "Make sixteen Cupronickel Coils",
+    "description": "Yours or from a machine you set down, even when a pipe takes it away. Sixteen in your pack count too.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "made_cupronickel_coil": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "stats": [
+                  {
+                    "type": "minecraft:crafted",
+                    "stat": "modern_industrialization:cupronickel_coil",
+                    "value": {
+                      "min": 16
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "carried": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "modern_industrialization:cupronickel_coil",
+            "count": {
+              "min": 16
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "made_cupronickel_coil",
+      "carried"
+    ]
+  ]
+}

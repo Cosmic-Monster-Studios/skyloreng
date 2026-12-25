@@ -1,0 +1,49 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:chocolate_pie"
+    },
+    "title": "Eat some chocolate pie",
+    "description": "Set it down and bite into it, or cut a slice with a knife and eat that.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "farmersdelight:chocolate_pie_slice"
+        }
+      }
+    },
+    "bitten": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "farmersdelight:chocolate_pie",
+                "state": {
+                  "bites": {
+                    "min": "1"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ate",
+      "bitten"
+    ]
+  ]
+}

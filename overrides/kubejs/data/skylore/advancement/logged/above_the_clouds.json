@@ -1,0 +1,35 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore:sighting_post"
+    },
+    "title": "Place a post at height 200",
+    "description": "A Sighting Post, that high or higher.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "skylore:sighting_post"
+              },
+              "position": {
+                "y": {
+                  "min": 200
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

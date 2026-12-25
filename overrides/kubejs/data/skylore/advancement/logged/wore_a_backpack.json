@@ -1,0 +1,61 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "sophisticatedbackpacks:backpack"
+    },
+    "title": "Put on a backpack",
+    "description": "In the back slot beside your inventory, or in the chest armor slot.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "back": {
+      "trigger": "curios:equip_curio",
+      "conditions": {
+        "item": {
+          "items": [
+            "sophisticatedbackpacks:backpack",
+            "sophisticatedbackpacks:copper_backpack",
+            "sophisticatedbackpacks:iron_backpack",
+            "sophisticatedbackpacks:gold_backpack",
+            "sophisticatedbackpacks:diamond_backpack",
+            "sophisticatedbackpacks:netherite_backpack"
+          ]
+        }
+      }
+    },
+    "worn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "items": [
+                    "sophisticatedbackpacks:backpack",
+                    "sophisticatedbackpacks:copper_backpack",
+                    "sophisticatedbackpacks:iron_backpack",
+                    "sophisticatedbackpacks:gold_backpack",
+                    "sophisticatedbackpacks:diamond_backpack",
+                    "sophisticatedbackpacks:netherite_backpack"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "back",
+      "worn"
+    ]
+  ]
+}

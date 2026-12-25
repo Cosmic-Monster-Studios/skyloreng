@@ -5,7 +5,8 @@
     "immersive_aircraft:boiler",
     "immersive_aircraft:engine",
     "immersive_aircraft:propeller",
-    "immersive_aircraft:sail"
+    "immersive_aircraft:sail",
+    "woodenjetpack:wooden_jetpack_chestplate"
   ],
   "actions": {
     "pickup": false,

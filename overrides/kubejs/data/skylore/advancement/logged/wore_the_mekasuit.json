@@ -1,0 +1,33 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:mekasuit_bodyarmor"
+    },
+    "title": "Put on the MekaSuit Bodyarmor",
+    "description": "It counts while you wear it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "worn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "items": "mekanism:mekasuit_bodyarmor"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

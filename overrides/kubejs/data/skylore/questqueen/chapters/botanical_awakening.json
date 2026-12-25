@@ -1,25 +1,25 @@
 {
   "id": "skylore:botanical_awakening",
   "title": "Windowsill Farm",
-  "order": 6,
+  "order": 12,
   "icon": {
     "item": "botanypots:terracotta_hopper_botany_pot"
   },
   "theme": "verdant_grove",
-  "grid_width": 7,
-  "grid_height": 4,
+  "grid_width": 6,
+  "grid_height": 3,
   "tiles": [
     {
       "id": "craft_a_botany_pot",
       "title": "Botany Pot",
-      "description": "Enoki hydroponics. A terracotta {item:botanypots:terracotta_botany_pot} botany pot grows a crop without a field. Soil and seed go in; you harvest the top.",
+      "description": "**First pot.** Craft or carry any {item:botanypots:terracotta_botany_pot} botany pot.\n\n---\nRight. Galley's open, and a kitchen eats faster than one island's dirt can feed it.\n\nA pot is a field that fits on a shelf. Soil in the bottom, seed on top, and it grows while you do something useful. It never floods, never gets trampled, and never blows off the edge in a storm.\n\nSlower than a good field, yes. But a pot by the stove means there is always something to throw in the pan.\n\n## Recipe (crafting table)\n- 5 {item:minecraft:terracotta} terracotta around a {item:minecraft:flower_pot} flower pot (3 bricks).\n- Colored or glazed terracotta, concrete, or a brick block in place of the terracotta makes the same pot in another look.\n- Terracotta and bricks are fired clay. No clay on your island? {item:minecraft:gravel} Gravel, {item:minecraft:dirt} dirt and a {item:minecraft:water_bucket} water bucket make four balls of it, and you keep the bucket.\n\n**Now open:** Enoki Hydroponics, Rich Soil.",
       "icon": {
         "item": "botanypots:terracotta_botany_pot"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/terracotta_botany_pot"
+          "advancement": "skylore:logged/botany_pot"
         }
       ],
       "rewards": [
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "scrolls": [
@@ -41,44 +41,16 @@
       }
     },
     {
-      "id": "make_rich_soil",
-      "title": "Rich Soil",
-      "description": "Craft Farmer's Delight {item:farmersdelight:organic_compost} organic compost from leftovers, set it down, and wait for it to rot into {item:farmersdelight:rich_soil} Rich Soil. Harvest 8. It speeds pots and fields when island dirt runs out.",
-      "icon": {
-        "item": "farmersdelight:rich_soil"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/rich_soil_8"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2_field"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 1
-      }
-    },
-    {
       "id": "enoki_hydroponics",
       "title": "Enoki Hydroponics",
-      "description": "Harvest 16 {item:minecraft:wheat} wheat, out of a pot instead of a field.\n\nThe Enoki filed their approval in triplicate.\n\n**Now craftable:** {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pots.\n\nThey dump crops into a chest so you stop harvesting by hand.",
+      "description": "**Clearance.** Place a botany pot.\n\n---\nAny Enoki will tell you: a pot in a chest is a hope, and a pot on the floor is a garden. Put it somewhere it can stay, where you walk past it every morning.\n\nThe Enoki grow food in racks and corners and windowsills, anywhere light lands. They call it hydroponics. Their grandmothers called it not wasting a good shelf.\n\n**Now craftable:** every {item:botanypots:terracotta_hopper_botany_pot} hopper botany pot, in every color and stone.\n\nThis clearance is also the first thing Ars Nouveau's starter glyphs ask for, a long way down the road.\n\n**Now open:** Hopper Botany Pot.",
       "icon": {
         "item": "botanypots:terracotta_botany_pot"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/wheat_16"
+          "advancement": "skylore:logged/botany_pot_placed"
         }
       ],
       "rewards": [
@@ -88,7 +60,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -96,21 +68,22 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 1
       }
     },
     {
       "id": "hopper_botany_pot",
       "title": "Hopper Botany Pot",
-      "description": "Place a {item:botanypots:terracotta_hopper_botany_pot} Hopper Botany Pot over a chest with soil and a seed. Crops drop in on their own, so the farm keeps running while you cook.\n\n![A hopper botany pot empties into the chest under it.](skylore:textures/quest/hopper_botany_pot.png)",
+      "description": "**Hands off.** Set down a {item:botanypots:terracotta_hopper_botany_pot} hopper botany pot.\n\n---\nPicking by hand is for cooks with nothing on the stove. A hopper pot drops every harvest straight down into whatever sits under it.\n\nBest set over a chest. Plant it, walk away, and come back to a chest of carrots. The garden keeps working while you cook, sleep or dig.\n\n## Recipe (crafting table)\n- Any botany pot and a {item:minecraft:hopper} hopper, shapeless.\n- Hopper: 5 {item:minecraft:iron_ingot} iron ingots around a {item:minecraft:chest} chest. Crash-island iron does not grow back, so make this pot count.\n\n![A hopper botany pot empties into the chest under it.](skylore:textures/quest/hopper_botany_pot.png)\n\n**Now open:** Grow a Forest in a Pot, Grow Glow Berries.",
       "icon": {
         "item": "botanypots:terracotta_hopper_botany_pot"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/terracotta_hopper_botany_pot"
+          "advancement": "skylore:logged/hopper_botany_pot_placed",
+          "icon": "botanypots:terracotta_hopper_botany_pot"
         }
       ],
       "rewards": [
@@ -120,22 +93,27 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 1
       }
     },
     {
       "id": "grow_64_oak_logs",
       "title": "Grow a Forest in a Pot",
-      "description": "Grow a sapling in a hopper pot on rich soil until you have 64 logs. Island trees are finite. The pot is not.",
+      "description": "**Timber.** Plant a {item:minecraft:oak_sapling} sapling in a botany pot, and carry a full stack of 64 {item:minecraft:oak_log} logs, all one kind of wood.\n\n---\nYour island has every tree it will ever have, and the furnace burns through them. A sapling in a pot does not care.\n\nRight-click a pot to open it: dirt goes in the lower slot, the sapling in the upper one. A hopper pot over a chest grows logs, drops them, and starts again. No stump, no bare hillside, no long walk with an axe. Cut or grown, any full stack counts.\n\nWhen the chest is full of wood you will never run short of fuel, planks or charcoal again. That is a kitchen that can feed a crew.\n\n**Now open:** Bio-Fuel, once Mekanism ore processing is cleared.",
       "icon": {
         "item": "minecraft:oak_log"
       },
       "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sapling_in_a_pot",
+          "icon": "minecraft:oak_sapling"
+        },
         {
           "type": "advancement",
           "advancement": "skylore:logged/logs_64"
@@ -149,46 +127,18 @@
         },
         {
           "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 1
-      }
-    },
-    {
-      "id": "grow_glow_berries",
-      "title": "Grow Glow Berries",
-      "description": "Grow {item:minecraft:glow_berries} glow berries in a pot until you have sixteen.\n\nThey light the farm and double as food. The Laevis eat nothing else, which is either a diet or a warning.",
-      "icon": {
-        "item": "minecraft:glow_berries"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/glow_berries_16"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
+          "amount": 30
         }
       ],
       "pos": {
         "x": 4,
-        "y": 2
+        "y": 1
       }
     },
     {
       "id": "make_bio_fuel",
       "title": "Bio-Fuel",
-      "description": "Crush leftover crops in a Mekanism crusher for Bio-Fuel.\n\nThe Enoki once healed a whole Teknari planet and asked for one thing in return: a power source you can grow instead of dig. This is it.",
+      "description": "**Grow your power.** Carry 16 {item:mekanism:bio_fuel} Bio-Fuel.\n\n---\nNothing from a garden is waste. Peelings, spare seeds, the saplings you will never plant: run them through a Mekanism crusher and they come out as Bio-Fuel.\n\nIt burns in a Bio-Generator, once Mr. Noven clears you for one, so the same pots that feed the crew start lighting the camp. Power you grow instead of dig is power that never runs out.\n\n**Needs:** the Mekanism ore processing clearance (Smoke and Steel), and a {item:mekanism:crusher} crusher: crops, seeds or saplings in, Bio-Fuel out.\n\nThat is the windowsill done. From a single pot to a farm that runs itself and fuels the lights. Not bad for a shelf.",
       "icon": {
         "item": "mekanism:bio_fuel"
       },
@@ -206,24 +156,77 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "required_stage": "mekanism_ore_processing",
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 1
+      }
+    },
+    {
+      "id": "make_rich_soil",
+      "title": "Rich Soil",
+      "description": "*Optional.* Make {item:farmersdelight:rich_soil} rich soil and plant something in it.\n\n---\nGood soil is made, not found. Mix up {item:farmersdelight:organic_compost} organic compost, set it down, and leave it alone. It rots into rich soil in its own time, patch by patch. Do something else while it works.\n\nIt grows crops faster, in a pot or a field: put it in the lower slot of a botany pot, or hoe it and sow.\n\n## Organic compost (crafting table, shapeless)\n- 1 dirt, 2 {item:farmersdelight:straw} straw, 2 bone meal and 4 {item:farmersdelight:tree_bark} tree bark, or\n- 1 dirt, 2 straw, 4 bone meal and 2 {item:minecraft:rotten_flesh} rotten flesh.\n- Straw: a knife on grass or wheat. Bark: an axe on a log on the cutting board.",
+      "icon": {
+        "item": "farmersdelight:rich_soil"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/planted_in_rich_soil",
+          "icon": "farmersdelight:rich_soil"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "grow_glow_berries",
+      "title": "Grow Glow Berries",
+      "description": "*Optional.* Plant a {item:minecraft:glow_berries} glow berry in a botany pot.\n\n---\nGlow berries grow wild in lush caves, and not every crash island has one. Find a single vine, though, and a pot does the rest: dirt in the lower slot, one berry in the upper one.\n\nThey light the pantry shelf and you can eat them on the walk home. A cook likes food that does two jobs.",
+      "icon": {
+        "item": "minecraft:glow_berries"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/glow_berries_in_a_pot",
+          "icon": "minecraft:glow_berries"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
       }
     }
   ],
   "links": [
     {
       "from": "craft_a_botany_pot",
-      "to": "make_rich_soil",
-      "gate": "and"
-    },
-    {
-      "from": "make_rich_soil",
       "to": "enoki_hydroponics",
       "gate": "and"
     },
@@ -238,13 +241,18 @@
       "gate": "and"
     },
     {
-      "from": "hopper_botany_pot",
-      "to": "grow_glow_berries",
+      "from": "grow_64_oak_logs",
+      "to": "make_bio_fuel",
       "gate": "and"
     },
     {
-      "from": "grow_64_oak_logs",
-      "to": "make_bio_fuel",
+      "from": "craft_a_botany_pot",
+      "to": "make_rich_soil",
+      "gate": "and"
+    },
+    {
+      "from": "hopper_botany_pot",
+      "to": "grow_glow_berries",
       "gate": "and"
     }
   ],

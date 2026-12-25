@@ -1,0 +1,31 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:compass"
+    },
+    "title": "Find a Sky Harbor",
+    "description": "Walk onto the docks.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "there": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "skydock:sky_harbour"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

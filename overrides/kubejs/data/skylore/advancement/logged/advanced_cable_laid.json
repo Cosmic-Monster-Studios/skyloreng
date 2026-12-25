@@ -1,0 +1,70 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:advanced_universal_cable"
+    },
+    "title": "Lay eight Advanced Cable",
+    "description": "Or upgrade what you have: Infused Alloy used on basic cable turns it into Advanced where it lies.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "advanced_universal_cable": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "stats": [
+                  {
+                    "type": "minecraft:used",
+                    "stat": "mekanism:advanced_universal_cable",
+                    "value": {
+                      "min": 8
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "used_on": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "mekanism:basic_universal_cable",
+                  "mekanism:advanced_universal_cable"
+                ]
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "mekanism:alloy_infused"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "advanced_universal_cable",
+      "used_on"
+    ]
+  ]
+}

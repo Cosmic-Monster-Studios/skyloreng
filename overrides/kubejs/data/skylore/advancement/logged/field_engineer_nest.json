@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:name_tag"
+    },
+    "title": "Find Anthon's tower",
+    "description": "Walk right up to it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "there": {
       "trigger": "minecraft:location",
@@ -9,7 +20,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structures": "skylore_structures:field_engineer_nest"
+                "structures": "#skylore:contact/anthon"
               }
             }
           }

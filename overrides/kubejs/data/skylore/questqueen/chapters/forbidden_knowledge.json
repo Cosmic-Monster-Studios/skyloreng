@@ -6,26 +6,32 @@
     "item": "irons_spellbooks:iron_spell_book"
   },
   "theme": "end_chorus",
-  "grid_width": 8,
-  "grid_height": 6,
+  "grid_width": 6,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "inscription_table",
       "title": "Inscription Table",
-      "description": "John binds ink to paper at an {item:irons_spellbooks:inscription_table} Inscription Table, not in a crafting grid. Craft one.\n\n\"Walk in the light of the earth spirit.\"\n\n**Now craftable:** the Alchemist Cauldron and better ink.\n\n![The Inscription Table.](skylore:textures/quest/inscription_table.png)",
+      "description": "**Lesson 1 of 3.** Set down an {item:irons_spellbooks:inscription_table} Inscription Table.\n\n---\n*Catechism of the Violet Hour, the First Question.* What is a spell? *A sentence the world agrees to finish.*\n\nJohn does not bind spells in a crafting grid. He binds them at a table, slowly, scroll by scroll, the way his order has since before the Beryl left the Static.\n\n{#9B7FD4}\"I have a spare cauldron. Please do not ask why a priest has a spare cauldron.\"{/#} He hands it over with four bottles of common ink and his catechism, and asks you to read the catechism first.\n\n*In the margin, in violet ink:* {#9B7FD4}Nobody reads the catechism first.{/#}\n\n## Recipe\n{recipe:irons_spellbooks:inscription_table}\n\n![The Inscription Table.](skylore:textures/quest/inscription_table.png)\n\n**Now craftable:** uncommon and rare ink, and the Tenebris Inkcap Shroud armor. The cauldron's own recipe needs Cinder Essence, which nothing on Atmos drops, so look after John's.\n\n**Next:** Place the Cauldron.",
       "icon": {
         "item": "irons_spellbooks:inscription_table"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/inscription_table"
+          "advancement": "skylore:logged/inscription_table_placed",
+          "icon": "irons_spellbooks:inscription_table"
         }
       ],
       "rewards": [
         {
           "type": "stage",
           "stage": "spellbooks_ink"
+        },
+        {
+          "type": "item",
+          "item": "irons_spellbooks:alchemist_cauldron",
+          "count": 1
         },
         {
           "type": "item",
@@ -38,7 +44,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -50,20 +56,20 @@
       ],
       "pos": {
         "x": 1,
-        "y": 3
+        "y": 2
       }
     },
     {
       "id": "alchemist_cauldron",
-      "title": "Alchemist Cauldron",
-      "description": "Craft an {item:irons_spellbooks:alchemist_cauldron} Alchemist Cauldron. Water, ingredients, and time turn common ink into uncommon. John drinks tea, not this.",
+      "title": "Place the Cauldron",
+      "description": "**Lesson 2 of 3.** Place the {item:irons_spellbooks:alchemist_cauldron} Alchemist Cauldron John gave you.\n\n---\n*The Second Question.* Where does power gather? *Near end stone, and near anyone patient enough to wait for water to boil.*\n\nThe cauldron needs no fire; it boils whatever is in it. Four bottles of ink fill it, and an ingot makes them better ink, so keep the water out. Water is for boiling old scrolls back into ink. What it does to a mob that stands in it, John prefers not to name at dinner.\n\n{#9B7FD4}\"Common ink is a sentence. Uncommon ink is a paragraph. Rare ink is a sermon, and nobody likes those.\"{/#}\n\nHe pays you four more bottles. He drinks tea, not this.\n\n**Next:** Uncommon Ink.",
       "icon": {
         "item": "irons_spellbooks:alchemist_cauldron"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/alchemist_cauldron"
+          "advancement": "skylore:logged/alchemist_cauldron_placed"
         }
       ],
       "rewards": [
@@ -74,18 +80,18 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
         "x": 2,
-        "y": 3
+        "y": 2
       }
     },
     {
       "id": "uncommon_ink",
       "title": "Uncommon Ink",
-      "description": "Promote {item:irons_spellbooks:common_ink} common ink to {item:irons_spellbooks:uncommon_ink} uncommon in the cauldron: four bottles of common and one copper ingot make one bottle of uncommon.\n\nJohn's last two errands paid you eight bottles of common ink. Spare scrolls can be recycled in the cauldron as well.\n\nInk tiers are how John measures devotion.\n\n**Now craftable:** the Scroll Forge.",
+      "description": "**Lesson 3 of 3.** Brew a bottle of {item:irons_spellbooks:uncommon_ink} uncommon ink.\n\n---\n*The Third Question.* What is Atmos? *Eden, when we are brave. A farm, when we are honest.*\n\n*In the margin:* {#9B7FD4}Underline \"brave\". Do not underline the other one.{/#}\n\nYou ask what the second half means. John closes the book. {#9B7FD4}\"The Church answers that in the Church, not in my kitchen. Go and stand on Ignis first. Then bring me something from it.\"{/#}\n\n## Brewing\n- Four bottles of {item:irons_spellbooks:common_ink} common ink and one {item:minecraft:copper_ingot} copper ingot in the boiling cauldron make one bottle of uncommon.\n- John has paid you eight bottles. Spare scrolls boil back into ink.\n\n**Now craftable:** the Scroll Forge. It eats crying obsidian; John says he has some.\n\n**Opens after Ignis:** Church of Ender.",
       "icon": {
         "item": "irons_spellbooks:uncommon_ink"
       },
@@ -102,7 +108,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -111,89 +117,13 @@
       ],
       "pos": {
         "x": 3,
-        "y": 3
-      }
-    },
-    {
-      "id": "scroll_forge",
-      "title": "Scroll Forge",
-      "description": "Craft a {item:irons_spellbooks:scroll_forge} Scroll Forge. Feed it ink, paper, and a focus for the school you want, and it writes a scroll. Take the scroll to the Inscription Table with a spellbook to slot the spell.\n\nThe Church of Ender considers you a member now, whether you asked or not.\n\n**Now craftable:** school upgrade orbs.\n\nWith the Church's blessing and Noven's Assembly clearance both in hand, Act IV: Automaton Network opens.\n\n![The Scroll Forge. Ink, paper and a focus on the left; spells on the right.](skylore:textures/quest/scroll_forge.png)",
-      "icon": {
-        "item": "irons_spellbooks:scroll_forge"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/scroll_forge"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "spellbooks_school_upgrades"
-        },
-        {
-          "type": "stage",
-          "stage": "church_of_ender"
-        },
-        {
-          "type": "command",
-          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_arcanus_history\"] 1"
-        },
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 250
-        },
-        {
-          "type": "toast",
-          "message": "Church of Ender: Accepted"
-        },
-        {
-          "type": "questqueen_skills:skill_xp",
-          "amount": 2500
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 3
-      }
-    },
-    {
-      "id": "field_casting",
-      "title": "Field Casting",
-      "description": "Craft a {item:irons_spellbooks:copper_spell_book} Flimsy Journal from copper, string and paper if you have no spellbook yet. Inscribe a scroll into it at the Inscription Table, equip it, and cast.\n\nMissing mana means you wait. John would like you to arrive quietly.",
-      "icon": {
-        "item": "irons_spellbooks:iron_spell_book"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_equip"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 3
+        "y": 2
       }
     },
     {
       "id": "iron_spell_book",
       "title": "Ironbound Tome",
-      "description": "Craft an {item:irons_spellbooks:iron_spell_book} Ironbound Tome. It holds more than the Flimsy Journal and does not fall apart mid-incantation.\n\n**Now craftable:** gold, diamond and netherite books, and the Arcane Anvil.",
+      "description": "*Optional.* Craft an {item:irons_spellbooks:iron_spell_book} Ironbound Tome.\n\n---\nThe copper journal was a pamphlet. This is a hymnal: more slots, and it does not fall apart in the middle of a verse.\n\n*In the margin:* {#9B7FD4}Tanned leather is fine. The book does not ask where the leather has been.{/#}\n\n**Now craftable:** the Arcane Anvil, and gold, diamond and netherite books. Gold and diamond are bound in hogskin, a hoglin's hide, so those wait for Ignis.",
       "icon": {
         "item": "irons_spellbooks:iron_spell_book"
       },
@@ -210,7 +140,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         },
         {
           "type": "toast",
@@ -218,21 +148,50 @@
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 4
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "field_casting",
+      "title": "Field Casting",
+      "description": "*Optional.* Equip a spellbook in your spellbook slot.\n\n---\nA spellbook in a backpack is a bookmark. On your hip it is a promise. Inscribe scrolls into it at the Inscription Table whenever you have them.\n\n{#9B7FD4}\"Mana comes back. Patience is the spell under every spell.\"{/#}",
+      "icon": {
+        "item": "irons_spellbooks:iron_spell_book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_equip"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
       }
     },
     {
       "id": "arcane_anvil",
       "title": "Arcane Anvil",
-      "description": "Craft an {item:irons_spellbooks:arcane_anvil} Arcane Anvil to upgrade scroll tier and fuse gear. John will nod, then flinch.",
+      "description": "*Optional.* Set down an {item:irons_spellbooks:arcane_anvil} Arcane Anvil.\n\n---\nIt raises a scroll's level and fuses scrolls and upgrade orbs into gear. John watches you use it the way a cook watches a stranger salt the soup.\n\n{recipe:irons_spellbooks:arcane_anvil}",
       "icon": {
         "item": "irons_spellbooks:arcane_anvil"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "irons_spellbooks:irons_spellbooks/make_arcane_anvil"
+          "advancement": "skylore:logged/arcane_anvil_placed",
+          "icon": "irons_spellbooks:arcane_anvil"
         }
       ],
       "rewards": [
@@ -243,190 +202,18 @@
         },
         {
           "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 5
-      }
-    },
-    {
-      "id": "advanced_spellbook",
-      "title": "Grimoire",
-      "description": "Craft a gold, diamond, or netherite spellbook. More slots, more mana, more spells at once.\n\nJohn owns a netherite one. He will not let you hold it.",
-      "icon": {
-        "item": "irons_spellbooks:diamond_spell_book"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/grimoire"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t5"
-        },
-        {
-          "type": "xp",
-          "amount": 600
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 4
-      }
-    },
-    {
-      "id": "ender_rune",
-      "title": "Ender Rune",
-      "description": "Hold an {item:irons_spellbooks:ender_rune} Ender Rune. Teleport, recall, and portal sit on this school, the Church of Ender's own color.",
-      "icon": {
-        "item": "irons_spellbooks:ender_rune"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/ender_rune"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
+          "amount": 30
         }
       ],
       "pos": {
         "x": 4,
-        "y": 2
-      }
-    },
-    {
-      "id": "holy_rune",
-      "title": "Holy Rune",
-      "description": "Hold a {item:irons_spellbooks:holy_rune} Holy Rune. Heal and wisp keep a group standing. It is the Enoki version of a church.",
-      "icon": {
-        "item": "irons_spellbooks:holy_rune"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/holy_rune"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 1
-      }
-    },
-    {
-      "id": "fire_and_lightning",
-      "title": "Fire and Lightning Runes",
-      "description": "Hold a {item:irons_spellbooks:fire_rune} Fire Rune and a {item:irons_spellbooks:lightning_rune} Lightning Rune. Use them on enemies, not dinner, and keep them off the machines.",
-      "icon": {
-        "item": "irons_spellbooks:fire_rune"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/fire_rune"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/lightning_rune"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "pos": {
-        "x": 6,
         "y": 3
-      }
-    },
-    {
-      "id": "nature_rune",
-      "title": "Nature Rune",
-      "description": "Hold a {item:irons_spellbooks:nature_rune} Nature Rune. Roots, oakskin, bloom: Enoki pots with a spell attached.",
-      "icon": {
-        "item": "irons_spellbooks:nature_rune"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/nature_rune"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 4
-      }
-    },
-    {
-      "id": "blood_or_eldritch",
-      "title": "Blood or Eldritch",
-      "description": "*Optional.* Hold a {item:irons_spellbooks:blood_rune} Blood Rune or an {item:irons_spellbooks:eldritch_manuscript} Eldritch Manuscript.\n\nBoth schools hurt people and do not belong at dinner. The Enoki will leave the table.",
-      "icon": {
-        "item": "irons_spellbooks:blood_rune"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/blood_or_eldritch"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 180
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 5
       }
     },
     {
       "id": "crystal_observatory",
       "title": "The Crystal Watchtower",
-      "description": "*Optional.* Find a crystal watchtower. Beryl architecture is all angles and static.\n\n\"Oh, excuse me. You scared me.\" Beryl build where the sky is closest to the Earth Spirit.",
+      "description": "*Optional.* Walk into a crystal watchtower.\n\n---\nThe Beryl build where the sky is closest to the Earth Spirit: thin towers, all angles, humming with static the way their homeworld hummed.\n\nWhoever kept the watch is gone; the tower is empty when you come in. Nobody is left to tell you what it watches for.",
       "icon": {
         "item": "minecraft:amethyst_cluster"
       },
@@ -443,46 +230,96 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
         "x": 1,
-        "y": 4
+        "y": 3
       }
     },
     {
-      "id": "static_deacon",
-      "title": "Case File: The Static Deacon",
-      "description": "Optional, if you ever find a Church of Ender undercroft. Defeat the Static Deacon.\n\nIt heals off the consecrated endstone floor. Deny it the floor. John would prefer you not tell him about this.\n\nThe way in is the Trans-Relocator John gives you after Fight the Man, in Names Worth Knowing. Use it to go, and use it again to come back.",
+      "id": "ender_rune",
+      "title": "Ender Rune",
+      "description": "*Optional.* Carry an {item:irons_spellbooks:ender_rune} Ender Rune.\n\n---\nTeleport, recall, portal: the Church's own school, the color of end stone at dusk.\n\n## Recipe\n- A {item:irons_spellbooks:blank_rune} blank runestone ringed by eight {item:minecraft:ender_pearl} ender pearls.\n- New blank runestones only turn up as loot, so keep every one you find. A {item:irons_spellbooks:shriving_stone} shriving stone wipes a finished rune blank.",
       "icon": {
-        "item": "minecraft:end_stone"
+        "item": "irons_spellbooks:ender_rune"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore_bosses:static_deacon/deacon_silenced"
+          "advancement": "skylore:logged/ender_rune"
         }
       ],
       "rewards": [
         {
           "type": "loot",
-          "table": "skylore:rewards/t4"
+          "table": "skylore:rewards/t3"
         },
         {
           "type": "xp",
-          "amount": 1500
-        },
-        {
-          "type": "item",
-          "item": "skylore_bosses:static_thurible",
-          "count": 4
+          "amount": 15
         }
       ],
-      "locked_style": "outline",
       "pos": {
         "x": 1,
-        "y": 5
+        "y": 1
+      }
+    },
+    {
+      "id": "holy_rune",
+      "title": "Holy or Nature Rune",
+      "description": "*Optional.* Carry a {item:irons_spellbooks:holy_rune} Holy Rune or a {item:irons_spellbooks:nature_rune} Nature Rune.\n\n---\nHeal and wisp, roots and oakskin: the two schools the Enoki would approve of, if the Enoki approved of runes.\n\n## Eight around a blank runestone\n- Holy: {item:irons_spellbooks:divine_pearl} divine pearls, each a gold ingot and an amethyst shard.\n- Nature: {item:minecraft:poisonous_potato} poisonous potatoes.",
+      "icon": {
+        "item": "irons_spellbooks:holy_rune"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/holy_or_nature_rune"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "blood_or_eldritch",
+      "title": "Blood Rune",
+      "description": "*Optional.* Carry a {item:irons_spellbooks:blood_rune} Blood Rune.\n\n---\nBlood magic hurts people and does not belong at dinner. The Enoki leave the table.\n\n## Recipe\n- Eight {item:irons_spellbooks:blood_vial} blood vials around a blank runestone. A mob standing in the cauldron fills it with blood. Glass bottles take it out.\n\n*In the margin:* {#9B7FD4}The Eldritch school is worse. It waits for the Church. So does my opinion of it.{/#}",
+      "icon": {
+        "item": "irons_spellbooks:blood_rune"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/blood_rune"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
       }
     }
   ],
@@ -499,17 +336,12 @@
     },
     {
       "from": "uncommon_ink",
-      "to": "scroll_forge",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "field_casting",
-      "gate": "and"
-    },
-    {
-      "from": "uncommon_ink",
       "to": "iron_spell_book",
+      "gate": "and"
+    },
+    {
+      "from": "iron_spell_book",
+      "to": "field_casting",
       "gate": "and"
     },
     {
@@ -518,43 +350,23 @@
       "gate": "and"
     },
     {
-      "from": "iron_spell_book",
-      "to": "advanced_spellbook",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "ender_rune",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "holy_rune",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "fire_and_lightning",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "nature_rune",
-      "gate": "and"
-    },
-    {
-      "from": "scroll_forge",
-      "to": "blood_or_eldritch",
-      "gate": "and"
-    },
-    {
       "from": "inscription_table",
       "to": "crystal_observatory",
       "gate": "and"
     },
     {
-      "from": "crystal_observatory",
-      "to": "static_deacon",
+      "from": "inscription_table",
+      "to": "ender_rune",
+      "gate": "and"
+    },
+    {
+      "from": "ender_rune",
+      "to": "holy_rune",
+      "gate": "and"
+    },
+    {
+      "from": "alchemist_cauldron",
+      "to": "blood_or_eldritch",
       "gate": "and"
     }
   ],

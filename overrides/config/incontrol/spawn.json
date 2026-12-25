@@ -34,6 +34,17 @@
 	{
 		"dimension": "minecraft:overworld",
 		"hostile": true,
+		"phase": "chaos",
+		"maxcount": {
+			"amount": 140,
+			"hostile": true,
+			"perplayer": true
+		},
+		"result": "default"
+	},
+	{
+		"dimension": "minecraft:overworld",
+		"hostile": true,
 		"mincount": {
 			"amount": 55,
 			"hostile": true,

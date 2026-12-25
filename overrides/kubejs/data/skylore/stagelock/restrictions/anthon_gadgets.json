@@ -8,7 +8,10 @@
     "supplementaries:speaker_block",
     "supplementaries:wind_vane",
     "supplementaries:clock_block",
-    "supplementaries:bellows"
+    "supplementaries:bellows",
+    "buildinggadgets2:gadget_copy_paste",
+    "buildinggadgets2:gadget_cut_paste",
+    "buildinggadgets2:template_manager"
   ],
   "actions": {
     "pickup": false,

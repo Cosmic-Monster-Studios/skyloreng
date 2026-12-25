@@ -1,0 +1,91 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedstorage:controller"
+    },
+    "title": "Open a powered Controller",
+    "description": "Any energy cable from your floors feeds it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "refinedstorage:controller",
+                  "refinedstorage:white_controller",
+                  "refinedstorage:orange_controller",
+                  "refinedstorage:magenta_controller",
+                  "refinedstorage:yellow_controller",
+                  "refinedstorage:lime_controller",
+                  "refinedstorage:pink_controller",
+                  "refinedstorage:gray_controller",
+                  "refinedstorage:light_gray_controller",
+                  "refinedstorage:cyan_controller",
+                  "refinedstorage:purple_controller",
+                  "refinedstorage:blue_controller",
+                  "refinedstorage:brown_controller",
+                  "refinedstorage:green_controller",
+                  "refinedstorage:red_controller",
+                  "refinedstorage:black_controller"
+                ],
+                "state": {
+                  "energy_type": "on"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "opened_2": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "refinedstorage:controller",
+                  "refinedstorage:white_controller",
+                  "refinedstorage:orange_controller",
+                  "refinedstorage:magenta_controller",
+                  "refinedstorage:yellow_controller",
+                  "refinedstorage:lime_controller",
+                  "refinedstorage:pink_controller",
+                  "refinedstorage:gray_controller",
+                  "refinedstorage:light_gray_controller",
+                  "refinedstorage:cyan_controller",
+                  "refinedstorage:purple_controller",
+                  "refinedstorage:blue_controller",
+                  "refinedstorage:brown_controller",
+                  "refinedstorage:green_controller",
+                  "refinedstorage:red_controller",
+                  "refinedstorage:black_controller"
+                ],
+                "state": {
+                  "energy_type": "near_on"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "opened_2"
+    ]
+  ]
+}

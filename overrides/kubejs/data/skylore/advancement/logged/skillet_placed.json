@@ -1,0 +1,30 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:skillet"
+    },
+    "title": "Set down a skillet",
+    "description": "Sneak while you place it: standing, you cook with it in your hand.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "farmersdelight:skillet"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

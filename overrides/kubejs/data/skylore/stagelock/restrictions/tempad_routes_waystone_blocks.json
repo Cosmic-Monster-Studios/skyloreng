@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:block",
+  "requires": "tempad_routes",
+  "blocks": [
+    "#waystones:waystones",
+    "#waystones:sharestones",
+    "#waystones:portstones",
+    "waystones:warp_plate"
+  ],
+  "actions": {
+    "break": true,
+    "interact": true,
+    "place": true,
+    "drops": false
+  },
+  "message": "The stone hums, but it will not answer you yet."
+}

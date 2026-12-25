@@ -1,0 +1,8 @@
+{
+  "type": "stagelock:dimension",
+  "requires": "rocket_launch",
+  "dimensions": [
+    "minecraft:the_nether"
+  ],
+  "message": "Ignis is rocket-only."
+}

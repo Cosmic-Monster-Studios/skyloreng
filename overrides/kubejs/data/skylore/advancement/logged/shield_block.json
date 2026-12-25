@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Block a hit with a shield",
+    "description": "Hold right-click as it lands.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "blocked": {
       "trigger": "minecraft:impossible"

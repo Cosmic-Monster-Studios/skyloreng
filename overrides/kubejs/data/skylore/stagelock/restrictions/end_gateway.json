@@ -1,8 +1,11 @@
 {
   "type": "stagelock:dimension",
-  "requires": "end_gateway",
+  "requires": [
+    "end_gateway",
+    "path_calyx"
+  ],
   "dimensions": [
     "minecraft:the_end"
   ],
-  "message": "The door stays shut. Bring twelve eyes to the Gateway first."
+  "message": "The door stays shut. Only those who chose the Calyx go through."
 }

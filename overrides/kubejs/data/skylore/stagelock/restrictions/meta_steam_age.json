@@ -13,7 +13,18 @@
     "extended_industrialization:bronze_bending_machine",
     "extended_industrialization:bronze_composter",
     "extended_industrialization:bronze_waste_collector",
-    "extended_industrialization:steam_farmer"
+    "extended_industrialization:steam_farmer",
+    "mekanismtools:bronze_helmet",
+    "mekanismtools:bronze_chestplate",
+    "mekanismtools:bronze_leggings",
+    "mekanismtools:bronze_boots",
+    "mekanismtools:bronze_sword",
+    "mekanismtools:bronze_pickaxe",
+    "mekanismtools:bronze_axe",
+    "mekanismtools:bronze_shovel",
+    "mekanismtools:bronze_hoe",
+    "mekanismtools:bronze_paxel",
+    "mekanismtools:bronze_shield"
   ],
   "actions": {
     "pickup": false,

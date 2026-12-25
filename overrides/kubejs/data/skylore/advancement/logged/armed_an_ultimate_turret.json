@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "tacz_turrets:ultimate_turret"
+    },
+    "title": "Arm an Ultimate Turret",
+    "description": "Set it down, right-click it, and put a gun in the left slot.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

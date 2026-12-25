@@ -1,0 +1,233 @@
+{
+  "id": "skylore:second_stage",
+  "title": "Second Stage",
+  "parent": "skylore:act_ii",
+  "order": 109,
+  "icon": {
+    "item": "ad_astra:space_helmet"
+  },
+  "theme": "frost_peak",
+  "grid_width": 6,
+  "grid_height": 2,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "ignis_history"
+      },
+      {
+        "type": "stage",
+        "id": "mekanism_advanced_tier"
+      }
+    ]
+  },
+  "tiles": [
+    {
+      "id": "suit_up",
+      "title": "Suit Up",
+      "description": "**Flight Manual, Part Two, item 1.** Put on a full space suit: {item:ad_astra:space_helmet} helmet, {item:ad_astra:space_suit} suit, {item:ad_astra:space_pants} pants and {item:ad_astra:space_boots} boots.\n\n---\nIgnis let you breathe, which the manual calls luck and forbids you to count on twice. The next stop will not: the Moon has no air and sits at 173 degrees below freezing.\n\nThe Tier 1 rocket that took you to Ignis reaches it too. The manual calls it a second stage: the first world you visit for what it has, not for what it might tell you.\n\n*Survival Log.* Part Two of the manual opens with a photograph of a smiling crew in matching suits. You make one suit, for one.\n\n## What goes in\n- Steel plates throughout, glass for the visor, wool for the lining.\n- The suit itself needs {item:ad_astra:oxygen_gear} oxygen gear and two {item:ad_astra:gas_tank} gas tanks.\n\n**Next:** Oxygen Supply.",
+      "icon": {
+        "item": "ad_astra:space_helmet"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/wore_a_space_suit",
+          "icon": "ad_astra:space_helmet"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "oxygen_supply",
+      "title": "Oxygen Supply",
+      "description": "**Flight Manual, Part Two, item 2.** Fill a space suit with oxygen in an {item:ad_astra:oxygen_loader} Oxygen Loader.\n\n---\nA suit is a bottle. Something has to fill it. The loader makes oxygen out of water, and a suit takes twenty-five buckets of it. That buys you ten minutes.\n\n- It needs power: run an energy cable to it. One suit costs 7,500 FE.\n- Water goes in at the top left, by the bucket or through a pipe on any side. The tank holds three buckets at a time, so keep pouring while it works: twenty-five in all.\n- Let the loader finish first. The suit goes in last, at the top right: it takes whatever is there and drops out, full or not.\n- Set the suit in by hand. Shift-click sends it to the water side.\n\nThe manual's pre-flight check, in full: *Is the suit full? Check again.*\n\n{recipe:ad_astra:oxygen_loader}\n\n**Next:** Return Ticket.",
+      "icon": {
+        "item": "ad_astra:oxygen_loader"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/filled_a_space_suit",
+          "icon": "ad_astra:oxygen_loader"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "return_ticket",
+      "title": "Return Ticket",
+      "description": "**Flight Manual, Part Two, item 3.** Once this order is open, hold two {item:ad_astra:launch_pad} launch pads and six {item:ad_astra:fuel_bucket} fuel buckets.\n\n---\nSame arithmetic as Ignis. Three buckets fill the tank to leave Atmos; three ride along to leave the Moon. One pad stays at home; the other flies out with you, because a rocket only stands on a pad.\n\n*Survival Log.* You did this once already and came back. The manual says that is called experience. It feels more like luck you have not paid for yet.\n\n**Next:** Land on the Moon.",
+      "icon": {
+        "item": "ad_astra:fuel_bucket"
+      },
+      "tasks": [
+        {
+          "type": "obtain",
+          "item": "ad_astra:launch_pad",
+          "count": 2
+        },
+        {
+          "type": "obtain",
+          "item": "ad_astra:fuel_bucket",
+          "count": 6
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "land_on_the_moon",
+      "title": "Land on the Moon",
+      "description": "**Flight Manual, Part Two, item 4.** Fly to the Moon.\n\n---\n*Survival Log, the Moon.*\n\nGray dust. A black sky. No sound but your own breathing, loud inside the helmet.\n\nAnd stars: hard and bright, more than Atmos ever shows through its clouds. You know before you check. Not one of them matches a chart.\n\nThe manual's last page on lunar landings says *plant the Fleet flag*. You did not bring one. You stand there a while anyway.\n\n## How to fly\n- Same as Ignis: rocket on a pad, fuel in the tank slot, board and pick the Moon.\n- Wear the full suit, filled, before you launch.\n\n**Next:** Desh Seam.",
+      "icon": {
+        "item": "ad_astra:moon_globe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ad_astra:moon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "desh_seam",
+      "title": "Desh Seam",
+      "description": "*Optional.* Hold 16 {item:ad_astra:desh_ingot} desh ingots.\n\n---\nThe Moon looks empty. Dig under the dust and it is not: orange seams of raw desh, a metal none of your manuals list.\n\nIt is lighter than steel and it holds more push. The first stage got you off Atmos. This is what the second is made of.\n\n**Next:** Tier 2 Rocket.",
+      "icon": {
+        "item": "ad_astra:desh_ingot"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/desh_ingot_16"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "required_stage": "mekanism_advanced_tier"
+    },
+    {
+      "id": "tier_2_rocket",
+      "title": "Tier 2 Rocket",
+      "description": "*Optional.* Build a {item:ad_astra:tier_2_rocket} Tier 2 Rocket and stand it on a launch pad.\n\n---\nThe manual has a drawing of this one. You have stopped checking the manual.\n\nSame shape as the first, more of everything. You will not need it for a while. It is good to have it standing there.\n\n**Later:** its first long flight is in Act IV.",
+      "icon": {
+        "item": "ad_astra:tier_2_rocket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/tier_2_rocket_on_its_pad",
+          "icon": "ad_astra:tier_2_rocket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 60
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      },
+      "required_stage": "mekanism_advanced_tier"
+    }
+  ],
+  "links": [
+    {
+      "from": "suit_up",
+      "to": "oxygen_supply",
+      "gate": "and"
+    },
+    {
+      "from": "oxygen_supply",
+      "to": "return_ticket",
+      "gate": "and"
+    },
+    {
+      "from": "return_ticket",
+      "to": "land_on_the_moon",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_the_moon",
+      "to": "desh_seam",
+      "gate": "and"
+    },
+    {
+      "from": "desh_seam",
+      "to": "tier_2_rocket",
+      "gate": "and"
+    }
+  ]
+}

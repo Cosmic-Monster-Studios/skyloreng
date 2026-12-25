@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "cyber_ware_port:dense_battery"
+    },
+    "title": "Install an Ultradense Capacitor",
+    "description": "The Robo Surgeon has to put it in. Made and carried does not count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

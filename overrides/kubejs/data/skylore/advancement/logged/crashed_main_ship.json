@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_block"
+    },
+    "title": "Find the crashed main ship",
+    "description": "Walk inside the wreck.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "there": {
       "trigger": "minecraft:location",

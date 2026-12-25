@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "modern_industrialization:coke_oven"
+    },
+    "title": "Finish a Coke Oven",
+    "description": "It counts the moment the structure forms.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "built": {
       "trigger": "modern_industrialization:built_multiblock",

@@ -1,7 +1,7 @@
 {
   "id": "skylore:pantry",
   "title": "Larder & Keg",
-  "order": 3,
+  "order": 10,
   "icon": {
     "item": "cookscollection:oven"
   },
@@ -12,14 +12,15 @@
     {
       "id": "bake_with_an_oven",
       "title": "Oven",
-      "description": "An {item:cookscollection:oven} oven turns flour and a warm fire into bread that lasts. Craft one and bake something in it.\n\nCreate can later work your pots and boards with Mechanical Arms (Create: Central Kitchen).",
+      "description": "**Station.** Set down an {item:cookscollection:oven} oven over a fire: a lit stove or a campfire.\n\n---\n*Chef Aurelio, in the margin:* A stove feeds tonight. A larder feeds next week. This chapter is next week.\n\nThe oven turns dough into bread that keeps. Five brick blocks, two stone bricks and an iron ingot. Clay is short on most islands, so make your own again: gravel, dirt and a water bucket on the grid give four clay balls.\n\nMost of what follows needs milk, honey or sugar, and islands like yours are poor in all three. I will tell you on each card. Cook what you can, and keep a list of what you are waiting for.\n\n{recipe:cookscollection:oven}\n\n**Now open:** Salt, Cask Cheese, Pour a Drink and Pie Crust.",
       "icon": {
         "item": "cookscollection:oven"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/oven"
+          "advancement": "skylore:logged/oven_placed",
+          "icon": "cookscollection:oven"
         }
       ],
       "rewards": [
@@ -29,7 +30,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         },
         {
           "type": "command",
@@ -44,7 +45,7 @@
     {
       "id": "find_salt",
       "title": "Salt",
-      "description": "{item:cookscollection:salt} Salt keeps meat and finishes almost every recipe in this chapter. It comes out of the ground in dripstone caves: mine {item:cookscollection:salt_block} salt blocks there and break each into four, or run salt spikes through a Create millstone for more. If there is no dripstone under your island, this one is a trip.",
+      "description": "**Gather.** Carry any salt: {item:modern_industrialization:salt_dust} salt dust or {item:cookscollection:salt} salt.\n\n---\nSalt keeps meat and finishes almost every dish on this page.\n\nGood news for once: islands like yours have {item:modern_industrialization:salt_ore} salt ore in their stone. Mine it and it drops salt dust, and the recipes take that just as happily as kitchen salt.\n\nSalt first, then the tools. That is the oldest rule in my galley.\n\n**Now open:** Rustic Loaf, Fried Potato and Baked Sweet Potato.",
       "icon": {
         "item": "cookscollection:salt"
       },
@@ -61,7 +62,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -72,14 +73,15 @@
     {
       "id": "bake_a_rustic_loaf",
       "title": "Rustic Loaf",
-      "description": "Bake a {item:cookscollection:rustic_loaf} rustic loaf in the oven: two wheat dough, sugar and salt. Slow bread for slow evenings. It keeps for days, which on Atmos is a long-term plan.",
+      "description": "**Recipe.** Bake a {item:cookscollection:rustic_loaf} rustic loaf in the oven, set it down, and eat some.\n\n---\nTwo wheat dough, a sugar and a salt.\n\nThe sugar is the trouble. Few islands like yours grow sugar cane, and few keep bees. If yours has neither, sugar comes from another island or a trade.\n\nWhen you do bake it, it keeps for days. On Atmos, that counts as a long-term plan.",
       "icon": {
         "item": "cookscollection:rustic_loaf"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/rustic_loaf"
+          "advancement": "skylore:logged/ate_rustic_loaf",
+          "icon": "cookscollection:rustic_loaf"
         }
       ],
       "rewards": [
@@ -89,7 +91,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -100,7 +102,7 @@
     {
       "id": "press_cheese",
       "title": "Cask Cheese",
-      "description": "Make {item:expandeddelight:cheese_wheel} a cheese wheel from a cask. Craft the cask (4 iron ingots, 2 planks, 2 barrels and a bucket), pour a milk bucket into it, and wait. The milk ferments through 8 stages on random ticks: about 90 minutes bare, about 15 minutes with 26 mushroom or mycelium blocks around it. When it turns to cheese, right-click to take the wheel and keep the cask.\n\nThis is the cask's wheel, not the keg cheese further along. It leads straight into the mac and cheese.\n\nCheese is milk that made a long-term plan.",
+      "description": "**Recipe.** Make a {item:expandeddelight:cheese_wheel} cheese wheel in a cask.\n\n---\nCraft the cask: 4 iron ingots, 2 planks, 2 barrels and a bucket. Pour a milk bucket into it and walk away. The milk ferments through 8 stages on random ticks: about 90 minutes bare, about 15 minutes with 26 small mushrooms or mycelium blocks around it. When it turns, right-click to take the wheel and keep the cask.\n\nMilk means a cow, and cows are rare on islands like yours.\n\nThis is the cask's wheel, not the keg cheese further along. Sliced on the board, it goes into mac and cheese. Cheese is milk that made a long-term plan.\n\n**Now open:** Mac and Cheese.",
       "icon": {
         "item": "expandeddelight:cheese_wheel"
       },
@@ -117,7 +119,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -128,14 +130,15 @@
     {
       "id": "cook_mac_and_cheese",
       "title": "Mac and Cheese",
-      "description": "Cook {item:expandeddelight:mac_and_cheese} mac and cheese in the cooking pot: milk, cheese, pasta and salt. Pasta, cheese and patience. The Academy issues none of these.",
+      "description": "**Recipe.** Cook and eat {item:expandeddelight:mac_and_cheese} mac and cheese.\n\n---\nIn the pot, with a bowl: goat's milk (not cow's), a slice of cask cheese, pasta and salt.\n\nPasta, cheese and patience. The Academy issues none of these. Make it on a bad day. That is what it is for.",
       "icon": {
         "item": "expandeddelight:mac_and_cheese"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/mac_and_cheese"
+          "advancement": "skylore:logged/ate_mac_and_cheese",
+          "icon": "expandeddelight:mac_and_cheese"
         }
       ],
       "rewards": [
@@ -145,7 +148,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -156,7 +159,7 @@
     {
       "id": "pour_a_drink",
       "title": "Pour a Drink",
-      "description": "Craft a {item:brewinandchewin:tankard} tankard. A tankard is the start of every good night on the islands.\n\n**Now craftable:** Keg, Heating Cask, Ice Crate.",
+      "description": "**Clearance.** Craft a {item:brewinandchewin:tankard} tankard.\n\n---\nPlanks and iron nuggets, and you get four. One for you, three for whoever shows up.\n\nA tankard is the start of every good evening. It is also the brewing clearance, so the keg and its two neighbors open now.\n\n{#C4A35A}Now craftable:{/#} {item:brewinandchewin:keg} Keg, {item:brewinandchewin:ice_crate} Ice Crate and, with blaze powder from Ignis, {item:brewinandchewin:heating_cask} Heating Cask.\n\n**Now open:** Keg.",
       "icon": {
         "item": "brewinandchewin:tankard"
       },
@@ -173,7 +176,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -188,14 +191,15 @@
     {
       "id": "craft_a_keg",
       "title": "Keg",
-      "description": "A {item:brewinandchewin:keg} keg ferments beer, mead and wine. It needs water in the recipe, so keep a condenser running.\n\n![The keg. Four ingredients, a liquid, and patience.](skylore:textures/quest/keg.png)",
+      "description": "**Station.** Set down a {item:brewinandchewin:keg} keg.\n\n---\nIron, planks and a honeycomb. The honeycomb is the problem: few islands like yours have a bee nest. If yours has none, it comes from another island.\n\nOnce you have one, the keg ferments beer, mead, cheese and jerky. Most brews start on a liquid. Beer runs on water, so keep a condenser going beside it.\n\n![The keg. Four ingredients, a liquid, and patience.](skylore:textures/quest/keg.png)\n\nSome brews want it warmer or colder. The keg shows you what it needs. A lit stove, a campfire or an ice crate beside it sets the mood.\n\n**Now open:** Beer, Cheese Wheel and Jerky. Mead follows the beer.",
       "icon": {
         "item": "brewinandchewin:keg"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/keg"
+          "advancement": "skylore:logged/keg_placed",
+          "icon": "brewinandchewin:keg"
         }
       ],
       "rewards": [
@@ -205,7 +209,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -216,14 +220,15 @@
     {
       "id": "brew_beer",
       "title": "Beer",
-      "description": "Ferment {item:brewinandchewin:beer} beer in the keg and pour it into a tankard. Wheat, water, time. The keg does the work; you do the waiting.",
+      "description": "**Recipe.** Brew {item:brewinandchewin:beer} beer in the keg and drink it.\n\n---\nWheat, wheat seeds and a brown mushroom, on water. Pour it into a tankard.\n\nThe keg does the work. You do the waiting, which is harder.\n\n**Now open:** Mead. Same keg, honey where the water was.",
       "icon": {
         "item": "brewinandchewin:beer"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/beer"
+          "advancement": "skylore:logged/drank_beer",
+          "icon": "brewinandchewin:beer"
         }
       ],
       "rewards": [
@@ -233,7 +238,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -244,14 +249,15 @@
     {
       "id": "brew_mead",
       "title": "Mead",
-      "description": "Ferment {item:brewinandchewin:mead} mead in the keg, on honey instead of water, and pour it into a tankard. Honey and patience. Mostly patience.",
+      "description": "**Recipe.** Brew {item:brewinandchewin:mead} mead in the keg and drink it.\n\n---\nWheat, wheat seeds and sweet berries, on honey instead of water. Pour it into a tankard.\n\nHoney means bees, and they are rare on islands like yours. Bring four bottles back from somewhere sweeter.",
       "icon": {
         "item": "brewinandchewin:mead"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/mead"
+          "advancement": "skylore:logged/drank_mead",
+          "icon": "brewinandchewin:mead"
         }
       ],
       "rewards": [
@@ -261,25 +267,26 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 6,
         "y": 4
       }
     },
     {
       "id": "age_a_cheese_wheel",
       "title": "Cheese Wheel",
-      "description": "Ferment milk into flaxen cheese in the keg, pour it out with honeycomb, then set the unripe wheel down and let it ripen into a {item:brewinandchewin:flaxen_cheese_wheel} cheese wheel. Cheese is milk that made a long-term plan.",
+      "description": "**Recipe.** Ripen a {item:brewinandchewin:flaxen_cheese_wheel} flaxen cheese wheel and cut a wedge from it with a knife.\n\n---\nIn a keg warmed by a lit stove, ferment milk with a brown mushroom, pumpkin seeds and sugar into flaxen cheese. Pour it out onto a honeycomb, set the unripe wheel down, and let it ripen.\n\nMilk, sugar and honeycomb: three things islands like yours are short of. A wedge is what the pizza wants.",
       "icon": {
         "item": "brewinandchewin:flaxen_cheese_wheel"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/flaxen_cheese_wheel"
+          "advancement": "skylore:logged/cut_a_flaxen_wheel",
+          "icon": "brewinandchewin:flaxen_cheese_wheel"
         }
       ],
       "rewards": [
@@ -289,7 +296,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -300,14 +307,15 @@
     {
       "id": "make_jerky",
       "title": "Jerky",
-      "description": "Cure three cuts of raw meat in the keg for {item:brewinandchewin:jerky} jerky. Dried meat travels well across the cloud sea.",
+      "description": "**Recipe.** Cure {item:brewinandchewin:jerky} jerky in the keg and eat a strip.\n\n---\nThree cuts of raw meat, no liquid, in a keg warmed by a lit stove. You get three strips back.\n\nDried meat crosses the cloud sea in a pocket and does not care about the weather. Pack it before every long flight.",
       "icon": {
         "item": "brewinandchewin:jerky"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/jerky"
+          "advancement": "skylore:logged/ate_jerky",
+          "icon": "brewinandchewin:jerky"
         }
       ],
       "rewards": [
@@ -317,18 +325,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
         "x": 5,
-        "y": 5
+        "y": 4
       }
     },
     {
       "id": "pie_crust",
       "title": "Pie Crust",
-      "description": "Craft {item:farmersdelight:pie_crust} a pie crust on the crafting table: wheat on the left and right of the top row, a milk bucket between them, and one wheat under the left one. You get the bucket back.\n\nThe crust is the whole job. The filling is the next tile.",
+      "description": "**Recipe.** Craft a {item:farmersdelight:pie_crust} pie crust.\n\n---\nWheat on the left and right of the top row, a milk bucket between them, and one wheat under the milk. You get the bucket back.\n\nMilk means a cow, and cows are rare out here. The crust is the whole job. The filling is the next card.\n\n**Now open:** Chocolate Pie.",
       "icon": {
         "item": "farmersdelight:pie_crust"
       },
@@ -345,7 +353,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -356,14 +364,15 @@
     {
       "id": "chocolate_pie",
       "title": "Chocolate Pie",
-      "description": "Craft {item:farmersdelight:chocolate_pie} a chocolate pie: three cocoa beans across the top, three milk buckets under them, and a pie crust in the bottom middle with a sugar on each side. The buckets come back empty, so pour them out again.\n\nA celebration for surviving the fall. Bake it before you need it.",
+      "description": "**Recipe.** Make a {item:farmersdelight:chocolate_pie} chocolate pie, set it down, and eat some.\n\n---\nIn the oven: three cocoa beans across the top, three milk buckets under them, and the pie crust in the bottom middle with a sugar on each side. The buckets come back empty.\n\nCocoa is rare out here, and sugar rarer. This is a celebration, and you will have earned it by the time you can bake it.",
       "icon": {
         "item": "farmersdelight:chocolate_pie"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/chocolate_pie"
+          "advancement": "skylore:logged/ate_chocolate_pie",
+          "icon": "farmersdelight:chocolate_pie"
         }
       ],
       "rewards": [
@@ -373,7 +382,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -384,14 +393,15 @@
     {
       "id": "fried_potato",
       "title": "Fried Potato",
-      "description": "Cook {item:cookscollection:fried_potato} a fried potato in the cooking pot: a potato, {item:cookscollection:salt} salt from the tile before this one, and {item:cookscollection:cooking_oil} cooking oil. Craft the oil from a glass bottle and 4 sunflowers. The pot needs 20 seconds.\n\nIt is the most civilized meal on Atmos, and the Teknari will tell you so at length.",
+      "description": "**Recipe.** Cook and eat a {item:cookscollection:fried_potato} fried potato.\n\n---\nIn the pot: a potato, salt, and {item:cookscollection:cooking_oil} cooking oil. Craft the oil from a glass bottle and 4 sunflowers. The pot needs 20 seconds.\n\nSunflowers grow on plenty of islands; potatoes are harder to find.\n\nThe Teknari call it the most civilized meal on Atmos, and they will tell you so at length.",
       "icon": {
         "item": "cookscollection:fried_potato"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/fried_potato"
+          "advancement": "skylore:logged/ate_fried_potato",
+          "icon": "cookscollection:fried_potato"
         }
       ],
       "rewards": [
@@ -401,7 +411,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -412,14 +422,15 @@
     {
       "id": "baked_sweet_potato",
       "title": "Baked Sweet Potato",
-      "description": "Bake a {item:expandeddelight:baked_sweet_potato} sweet potato in a furnace, smoker or campfire. Underrated, filling, and it grows well in pots.",
+      "description": "**Recipe.** Bake and eat a {item:expandeddelight:baked_sweet_potato} sweet potato.\n\n---\nIn a furnace, a smoker or on a campfire.\n\nUnderrated and filling, and it grows happily on tilled soil near water. Find one sweet potato and you need never find another.",
       "icon": {
         "item": "expandeddelight:baked_sweet_potato"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/baked_sweet_potato"
+          "advancement": "skylore:logged/ate_baked_sweet_potato",
+          "icon": "expandeddelight:baked_sweet_potato"
         }
       ],
       "rewards": [
@@ -429,12 +440,12 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
         "x": 3,
-        "y": 1
+        "y": 5
       }
     }
   ],
@@ -476,11 +487,6 @@
     },
     {
       "from": "craft_a_keg",
-      "to": "brew_mead",
-      "gate": "and"
-    },
-    {
-      "from": "craft_a_keg",
       "to": "age_a_cheese_wheel",
       "gate": "and"
     },
@@ -505,8 +511,13 @@
       "gate": "and"
     },
     {
-      "from": "bake_with_an_oven",
+      "from": "find_salt",
       "to": "baked_sweet_potato",
+      "gate": "and"
+    },
+    {
+      "from": "brew_beer",
+      "to": "brew_mead",
       "gate": "and"
     }
   ],

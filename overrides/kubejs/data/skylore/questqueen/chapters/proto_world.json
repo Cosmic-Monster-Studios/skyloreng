@@ -1,0 +1,230 @@
+{
+  "id": "skylore:proto_world",
+  "title": "Proto-World",
+  "order": 405,
+  "icon": {
+    "item": "minecraft:crimson_nylium"
+  },
+  "theme": "nether_scar",
+  "grid_width": 6,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "the_first_draft",
+      "title": "The First Draft",
+      "description": "**Proto-World.** Put your hand on the {item:minecraft:end_portal_frame} frame once more: right-click it, and hear the Spirit's last account.\n\n---\n*Survival Log.*\n\nBefore Atmos, before Ignis, there was a first draft.\n\nThe Spirit showed you a world where the Parasite learned its trade. Every kind of life thrown together, then sorted, then fenced. A farmer's practice field.\n\nThe Mother still lives there. Matris Calyx. Every field she ever planted grew out of her.\n\nThe way in is not on any map the Academy owns. Someone on Atmos holds the key, and has been holding it a long time.\n\n**Next:** Amanita's Relocator.",
+      "icon": {
+        "glyph": "book"
+      },
+      "tasks": [
+        {
+          "type": "interact_block",
+          "block": "minecraft:end_portal_frame",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "amanita_s_relocator",
+      "title": "Amanita's Relocator",
+      "description": "**Proto-World.** Find Amanita and receive her {item:skylore:trans_relocator_matris_calyx} Trans-Relocator.\n\n---\nShe is waiting at the rim of her hollow, as if she knew the day.\n\nAmanita is Tenebris: the spore that fought back. The Mother made her kind, and she has spent her life refusing to be a crop.\n\nShe does not speak. She puts the relocator in your hand and closes your fingers over it. Then she looks at you a long moment, the way you look at a blade before you trust it.\n\nShe wants the Mother dead too. She only needed someone the Spirit would keep bringing back.\n\n## Where to look\n- Follow the {item:skylore:contact_tracer} Contact Tracer. The Spirit's path left her rumor on it.\n- Lost the relocator? Go back to her while you hold none. She has another for as long as the Mother lives, or your things are still in there.\n\n**Next:** The Proto-World.",
+      "icon": {
+        "item": "skylore:trans_relocator_matris_calyx"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:npc/relocator_amanita"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "proto_world",
+      "title": "The Proto-World",
+      "description": "**Proto-World.** Use the relocator and step inside.\n\n---\nThe ground is soft. The walls breathe. The sky has ribs.\n\nYou are standing in what the islands grew from. Somewhere ahead, something enormous has not noticed you yet.\n\n## Coming home\n- Use the relocator again from inside to return to where you left.\n- It is spent only once the Mother is dead. Leave early and you keep it.\n- If you die in there, your things stay where you fell. Amanita has another relocator for you.\n\n**Next:** Savior of Atmos.",
+      "icon": {
+        "item": "minecraft:crimson_nylium"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:matris_calyx/enter_proto_world"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "savior_of_atmos",
+      "title": "Savior of Atmos",
+      "description": "**The Earth Spirit ending.** Sever Matris Calyx's six arms, then destroy the Calyx Bloom.\n\n---\n{size:14}Matris Calyx, the Parasite Mother{/size}\n\nShe is mostly indifferent to you. Then she notices.\n\nThe Pyrrhim had one weapon and one target, and they chose the world. You gave the Spirit their ember so the choice would not have to be made again.\n\nCut the farmer. Leave the field.\n\n## What you are walking into\n- **You have to fly.** Six arms rise on islands of their own around the heart, with sixty blocks and more of open void between them. Bring an aircraft. When all six are severed, the Bloom opens.\n- **Spores:** this air infects you. At 100 they take you, and you wake at the anchor. A {item:skylore_bosses:purgative_syringe} Purgative Syringe clears 40: right-click it. The {item:immortuoscalyx:anti_parasitic} anti-parasitic and the {item:immortuoscalyx:calyxanide} calyxanide you know from the island clear 25 each: sneak and right-click. Food clears some too: a golden apple 25, an enchanted one 60, milk 15, honey 10.\n- **Way home:** use the relocator again. You can leave, rest and come back.\n\n{recipe:skylore_bosses:purgative_syringe}\n\n**Next:** The Farm Stops.",
+      "icon": {
+        "item": "minecraft:nether_star"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:matris_calyx/bloom_slain"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 400
+        },
+        {
+          "type": "toast",
+          "message": "Savior of Atmos"
+        },
+        {
+          "type": "questqueen_skills:skill_xp",
+          "amount": 8000
+        },
+        {
+          "type": "item",
+          "item": "irons_spellbooks:dragonskin",
+          "count": 4
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "the_farm_stops",
+      "title": "The Farm Stops",
+      "description": "**Epilogue.** Go home and answer it: right-click your {item:skylore:subspace_transmitter} Sub-Space Transmitter, then claim this entry to hear the reply.\n\n---\n*Survival Log, last entry.*\n\nThe ground under the islands goes still.\n\nNothing is restocked. The fields stay fields, and the people on them stay people. Noven will call it a market correction. John will say the floor has stopped listening.\n\nAtmos will not be the next Ignis.\n\nAt home, on the bench, the transmitter has started to click.\n\n{size:14}The queue drains. Something is waiting for you.{/size}\n\n## Good to know\n- Any Sub-Space Transmitter answers. Lost yours? Craft another.\n\n{recipe:skylore:subspace_transmitter}",
+      "icon": {
+        "glyph": "flag"
+      },
+      "tasks": [
+        {
+          "type": "interact_block",
+          "block": "skylore:subspace_transmitter",
+          "count": 1
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        },
+        {
+          "type": "stage",
+          "stage": "epilogue_spirit"
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 2
+      }
+    },
+    {
+      "id": "six_arms",
+      "title": "Six Wounds",
+      "description": "*Optional.* Sever all six of Matris Calyx's arms.\n\n---\nSix arms, and every one of them has held a field.\n\nWhen the last one falls, she stops being a landscape and becomes a wound.",
+      "icon": {
+        "item": "skylore_bosses:rib_bone"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore_bosses:matris_calyx/all_arms"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "the_first_draft",
+      "to": "amanita_s_relocator",
+      "gate": "and"
+    },
+    {
+      "from": "amanita_s_relocator",
+      "to": "proto_world",
+      "gate": "and"
+    },
+    {
+      "from": "proto_world",
+      "to": "savior_of_atmos",
+      "gate": "and"
+    },
+    {
+      "from": "savior_of_atmos",
+      "to": "the_farm_stops",
+      "gate": "and"
+    },
+    {
+      "from": "proto_world",
+      "to": "six_arms",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_v",
+  "hide_until_unlocked": true,
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "path_spirit"
+      }
+    ]
+  }
+}

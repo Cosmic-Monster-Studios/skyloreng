@@ -1,0 +1,116 @@
+{
+  "id": "skylore:mars",
+  "title": "Mars",
+  "order": 307,
+  "icon": {
+    "item": "ad_astra:mars_globe"
+  },
+  "theme": "desert_oasis",
+  "grid_width": 5,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "red_orders",
+      "title": "Red Orders",
+      "description": "**Read the orders.** Tick this entry.\n\n---\n> INCOMING MEMO. PRIORITY: GOLD\n> FROM: NOVEN THE THIRD\n> RE: THE RED ONE\n\n{#D4AF37}\"Kid, I hear you got the machines talking. Swell. Now point them at Mars. Ostrum, kid. Ignis has it in scraps. Mars has it by the wall, and the next rocket does not get built without it.\"{/#}\n\nThe network files the memo under *pending*. After the Null Router, it knows what that word can cost.\n\n**Next:** Land on Mars.",
+      "icon": {
+        "glyph": "rocket"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "land_on_mars",
+      "title": "Land on Mars",
+      "description": "**Land on Mars.** Reach Mars in a {item:ad_astra:tier_2_rocket} Tier 2 Rocket (Second Stage), with a filled space suit on.\n\n---\n*Survival Log, Mars.*\n\nRed dust, and a sky the color of old brass. You have now stood on more worlds than anyone who trained you.\n\nThe call you sent on the way down went out clean. Nothing swallowed it. It will take a long time to land anywhere, and for once that is only distance.\n\n**Next:** Ostrum Seam.",
+      "icon": {
+        "item": "ad_astra:mars_globe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ad_astra:mars",
+          "icon": "ad_astra:mars_globe"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "ostrum_seam",
+      "title": "Ostrum Seam",
+      "description": "**Mine ostrum.** Carry 32 {item:ad_astra:ostrum_ingot} ostrum ingots.\n\n---\nOn Ignis you scraped it off the rock. Here it runs in seams, dark and heavy, and it does not mind being found.\n\nThirty-two ingots is a start. The hull takes fifty-four, the whole rocket sixty-nine, all for the last flight on the chart.\n\n**Later:** the Tier 3 Rocket, in The Swarm (Act V).\n\n**Needs CLEARANCE:** Elite tier (Elite Clearance, in Smoke and Steel).",
+      "icon": {
+        "item": "ad_astra:ostrum_ingot"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ostrum_ingot_32"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 50
+        }
+      ],
+      "required_stage": "mekanism_elite_tier",
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "red_orders",
+      "to": "land_on_mars",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_mars",
+      "to": "ostrum_seam",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_iv",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "automaton_network"
+      }
+    ]
+  }
+}

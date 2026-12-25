@@ -4,6 +4,7 @@
   "description": "Netherite and a nether star. The Academy has questions.",
   "icon": "skydock:dreadnought_dock_controller",
   "requires": [
-    "skydock_cruiser"
+    "skydock_cruiser",
+    "ignis_history"
   ]
 }

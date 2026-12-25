@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": "Place a chest",
+    "description": "Any kind.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "placed": {
       "trigger": "minecraft:placed_block",

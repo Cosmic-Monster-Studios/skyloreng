@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ars_nouveau:glyph_ignite"
+    },
+    "title": "Cast a spell with Ignite in it",
+    "description": "Any spell from your book that has the Ignite glyph in it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

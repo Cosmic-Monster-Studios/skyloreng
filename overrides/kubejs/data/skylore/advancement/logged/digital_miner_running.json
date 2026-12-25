@@ -1,0 +1,288 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:digital_miner"
+    },
+    "title": "Run a Digital Miner",
+    "description": "Give it power, a filter and a height with ore in it. Press start and watch it dig.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": 0,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": 0,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": 0,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -1,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -1,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": -1,
+                "offsetY": -1,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": 0,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -1,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -1,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 0,
+                "offsetY": -1,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": 0,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": 0,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": 0,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -1,
+                "offsetZ": -1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -1,
+                "offsetZ": 0,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:location_check",
+                "offsetX": 1,
+                "offsetY": -1,
+                "offsetZ": 1,
+                "predicate": {
+                  "block": {
+                    "blocks": "mekanism:digital_miner",
+                    "state": {
+                      "active": "true"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "done"
+    ]
+  ]
+}

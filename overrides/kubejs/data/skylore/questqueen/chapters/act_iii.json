@@ -9,7 +9,7 @@
   "theme": "paper_scroll",
   "intro": {
     "image": "skylore:textures/gui/intro/placeholder.png",
-    "body": "# Act III: Church of Ender\n## The Earth Spirit, and what it is not\n{#C4A35A}Survival Log. A Beryl wizard and a colorful fox have opinions about the sky.{/#}\n\nThe Beryl call Atmos their Eden and the Ender Dragon their Earth Spirit. John the Woken will teach you their ink. Viridis will teach you color. The Enoki will teach you magic you cook with, and Amanita will teach you the kind you do not.\n\nSomewhere between the sermons and the glow-berry fields is the truth about the farm."
+    "body": "# Act III: Church of Ender\n## Ink, color, and the things people pray to\n{#C4A35A}Survival Log. A Beryl priest and a colorful fox both have opinions about the sky.{/#}\n\nThe Beryl call Atmos their Eden and the Ender Dragon their Earth Spirit. John the Woken will teach you their ink. His Church waits until you have stood on Ignis and come back with something to show him.\n\nViridis will teach you color, in order. The Enoki will teach you magic you cook with. Amanita, if you beat her, will teach you the kind you do not.\n\nSomewhere between the sermons and the glow-berry fields, someone is going to say a name out loud."
   },
   "hide_until_unlocked": true,
   "unlock": {

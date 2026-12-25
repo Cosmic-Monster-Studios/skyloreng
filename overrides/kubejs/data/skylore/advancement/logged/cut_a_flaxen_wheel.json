@@ -1,0 +1,35 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "brewinandchewin:flaxen_cheese_wheel"
+    },
+    "title": "Cut a ripe flaxen cheese wheel",
+    "description": "Set the ripe wheel down and cut a wedge off it with a knife.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "brewinandchewin:flaxen_cheese_wheel",
+                "state": {
+                  "servings": {
+                    "max": "2"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

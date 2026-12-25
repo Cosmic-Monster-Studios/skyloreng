@@ -1,0 +1,30 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore_islands:black_box"
+    },
+    "title": "Open the black box",
+    "description": "Right-click it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "skylore_islands:black_box"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

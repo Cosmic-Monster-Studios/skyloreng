@@ -1,0 +1,41 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedstorage:controller"
+    },
+    "title": "Have a storage controller",
+    "description": "From Applied Energistics or Refined Storage.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "me_controller": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:controller"
+          }
+        ]
+      }
+    },
+    "rs_controller": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#refinedstorage:controllers"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "me_controller",
+      "rs_controller"
+    ]
+  ]
+}

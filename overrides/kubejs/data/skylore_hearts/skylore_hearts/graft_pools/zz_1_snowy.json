@@ -1,0 +1,23 @@
+{
+  "biomes": [
+    "#c:is_snowy",
+    "#c:is_icy",
+    "minecraft:frozen_river",
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
+  ],
+  "fragments": [
+    {
+      "structure": "skylore_hearts:graft/snowy",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/snowy_2",
+      "surface": 2
+    },
+    {
+      "structure": "skylore_hearts:graft/snowy_3",
+      "surface": 2
+    }
+  ]
+}

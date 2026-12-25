@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_eye"
+    },
+    "title": "Answer your Heart",
+    "description": "Bring one of the two offerings and stay until it is done.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "chosen": {
+      "trigger": "skylore_hearts:ending_chosen"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ae2:sky_stone_block"
+    },
+    "title": "Have sky stone or a press",
+    "description": "Any inscriber press. Both come out of a meteorite.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "sky_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:sky_stone_block"
+          }
+        ]
+      }
+    },
+    "silicon_press": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:silicon_press"
+          }
+        ]
+      }
+    },
+    "calculation_press": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:calculation_processor_press"
+          }
+        ]
+      }
+    },
+    "engineering_press": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:engineering_processor_press"
+          }
+        ]
+      }
+    },
+    "logic_press": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:logic_processor_press"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "sky_stone",
+      "silicon_press",
+      "calculation_press",
+      "engineering_press",
+      "logic_press"
+    ]
+  ]
+}

@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:grass_block"
+    },
+    "title": "Stand in a new biome",
+    "description": "Any biome the card names. Their variants count too.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "there": {
       "trigger": "minecraft:location",
@@ -18,7 +29,14 @@
                   "atmospheric:scrubland",
                   "atmospheric:grimwoods",
                   "atmospheric:spiny_thicket",
-                  "atmospheric:hot_springs"
+                  "atmospheric:hot_springs",
+                  "atmospheric:flourishing_dunes",
+                  "atmospheric:petrified_dunes",
+                  "atmospheric:rocky_dunes",
+                  "atmospheric:rainforest_basin",
+                  "atmospheric:sparse_rainforest",
+                  "atmospheric:sparse_rainforest_basin",
+                  "atmospheric:snowy_scrubland"
                 ]
               }
             }

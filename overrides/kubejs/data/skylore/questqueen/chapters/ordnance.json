@@ -12,7 +12,7 @@
     {
       "id": "security_division",
       "title": "Security Division",
-      "description": "The surge is coming. Infected things drop out of nowhere more often now, and the Chaos Moon is no longer an event. It is a schedule.\n\nCraft a Steel Casing (4 steel ingots, 4 glass, 1 osmium ingot) if you have not already; the quest takes the one you made for the ore line. Sign for the clearance and the Academy lets you use a turret. It needs Mekanism steel machines first.\n\nUntil you sign, a turret in your hands will not go down: the game answers 'You don't know how to use' it.\n\nNoven would like it on the record that a corporate security division is 'just a department'. Departments do not usually come with a power budget and a field of fire.\n\n**Now craftable:** turrets: {item:tacz_turrets:basic_turret} Basic, {item:tacz_turrets:advanced_turret} Advanced, {item:tacz_turrets:elite_turret} Elite and {item:tacz_turrets:ultimate_turret} Ultimate Turret. The next four entries build them in order.",
+      "description": "**Clearance: Ordnance.** Craft a {item:mekanism:steel_casing} Steel Casing. The one you made for the ore line counts.\n\n---\n> SECURITY DIVISION: STAFFED (1)\n> THREAT LEVEL: SCHEDULED\n\nInfected things drop out of nowhere more often now, and the Chaos Moon is no longer an event. It is a schedule.\n\nSign for the clearance and you may use a turret. Until you do, a turret in your hands will not go down: you do not know how to use it yet.\n\nNoven would like it on the record that a corporate security division is \"just a department\". Departments do not usually come with a power budget and a field of fire.\n\n## Recipe\n- Steel Casing: 4 steel ingots, 4 glass, 1 osmium ingot.\n\n**Needs CLEARANCE:** Mekanism steel machines.\n**Now craftable:** turrets: {item:tacz_turrets:basic_turret} Basic, {item:tacz_turrets:advanced_turret} Advanced, {item:tacz_turrets:elite_turret} Elite and {item:tacz_turrets:ultimate_turret} Ultimate, plus the scrap, industrial, modern and tactical turrets, and SecurityCraft's Sentry. Its IMS takes bouncing betties, so it wants CLEARANCE: Armory too (Hold the Line).\n**Next:** Basic Turret.",
       "icon": {
         "item": "mekanism:steel_casing"
       },
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
@@ -45,14 +45,15 @@
     {
       "id": "basic_turret",
       "title": "Basic Turret",
-      "description": "Craft a {item:tacz_turrets:basic_turret} Basic Turret. Turrets are not made in a crafting grid. Craft a Turret Workbench (iron bars across the top, iron ingot, crafting table, iron ingot in the middle row, iron ingots in the bottom corners), place it, right-click it and open the Turrets tab. The Basic Turret costs 24 steel ingots, 8 osmium ingots, 2 basic control circuits and 1 steel casing.\n\nPlacing it: right-click the ground with the turret, then right-click the turret to open its screen. Put a TACZ gun in the left slot and ammunition in the ten slots below; guns and ammunition are made at the Gun Smith Table. It shot the zombie and the skeleton that came near it, and its owner standing in the line of fire took no damage. Three buttons set it: Always On (cycles Redstone On, Redstone Off, Always Off), Aggressive (Conservative, Adaptive) and Retaliate (Always Target, Never Target) for players. Sneak and right-click it with an empty hand to pick it up: the turret, its gun and its ammunition all come back to you.\n\nThe trap is power. A Basic Turret has an energy bar and a 10,000 FE buffer, and with the bar empty it does not fire. It draws power only from the block it stands on, and only through that block's top face. A plain block gives nothing, and neither did a Universal Cable under it. A Mekanism Energy Cube works once you open its Energy Config tab and set its top face to output (only its front face outputs by default); with that done a turret on top filled in a few seconds. Feed the cube from a generator.\n\n**Now craftable:** the Basic Turret, and the Turret Workbench recipes for the rest of the ladder.",
+      "description": "**Build the first gun.** Build a {item:tacz_turrets:basic_turret} Basic Turret at the Turret Workbench and set it down.\n\n---\n> TURRET 1: ONLINE\n> BUFFER: 0 OF 10,000 FE\n> STATUS: DECORATIVE\n\nAn empty turret is a statue. The log means *decorative* as an insult.\n\n## Turret Workbench\n- Not a crafting-grid item. Craft a Turret Workbench: iron bars across the top; iron ingot, crafting table, iron ingot in the middle row; iron ingots in the bottom corners. Place it and open its Turrets tab.\n- The Basic Turret costs 24 steel ingots, 8 osmium ingots, 2 basic control circuits and 1 steel casing.\n\n## Placing and arming\n- Right-click the ground to place it, then right-click it: a TACZ gun in the left slot, ammunition in the ten below. The Gun Smith Table makes the gun and needs CLEARANCE: Armory, in Hold the Line. Ammunition has a table of its own, the Ammo Assembly Table.\n- Three buttons set it: Always On (cycles Redstone On, Redstone Off, Always Off), Aggressive (Conservative, Adaptive) and Retaliate (Always Target, Never Target) for players.\n- Sneak and right-click it with an empty hand to pick it up: turret, gun and ammunition all come back.\n- It shoots what comes at the camp and holds its fire when you walk through.\n\n## Power (the trap)\n- It holds 10,000 FE and does not fire with the bar empty. It draws power only from the block it stands on, through that block's top face. A plain block gives nothing, and neither did a Universal Cable under it.\n- A Mekanism Energy Cube works once you open its Energy Config tab and set its top face to output (only its front face outputs by default). A turret on top filled in a few seconds. Feed the cube from a generator.\n\n**Next:** Advanced Turret.",
       "icon": {
         "item": "tacz_turrets:basic_turret"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/basic_turret"
+          "advancement": "skylore:logged/basic_turret_placed",
+          "icon": "tacz_turrets:basic_turret"
         }
       ],
       "rewards": [
@@ -62,7 +63,7 @@
         },
         {
           "type": "xp",
-          "amount": 350
+          "amount": 35
         }
       ],
       "pos": {
@@ -73,7 +74,7 @@
     {
       "id": "advanced_turret",
       "title": "Advanced Turret",
-      "description": "Upgrade to an {item:tacz_turrets:advanced_turret} Advanced Turret. Pick your Basic Turret up first (sneak, right-click, empty hand), then at the Turret Workbench craft the Advanced Turret from it, 4 infused alloy and 2 advanced control circuits. The workbench takes the turret from your inventory; the gun and ammunition you got back go into the new one.\n\nWhat you buy: 250 health instead of 200, a longer reach (72 blocks against 64) and a slightly faster reload. Infused alloy comes from the Metallurgic Infuser.\n\nThe trap is crafting a second Basic Turret and expecting it to be promoted. Upgrades are a recipe, not a button. It needs the same power as the first.\n\n**Now craftable:** the Advanced Turret.",
+      "description": "**Upgrade it.** Craft an {item:tacz_turrets:advanced_turret} Advanced Turret from your Basic Turret.\n\n---\n> TURRET 1: REVISION B\n> HEALTH: 250 (WAS 200). RANGE: 72 (WAS 64)\n> RELOAD: SLIGHTLY FASTER\n\nUpgrades are a recipe, not a button. The trap is crafting a second Basic Turret and waiting for it to be promoted. It needs the same power as the first.\n\n## Recipe\n- Pick the Basic Turret up first (sneak, right-click, empty hand). At the Turret Workbench: the turret, 4 infused alloy and 2 advanced control circuits. The workbench takes the turret from your inventory; put the gun and ammunition you got back into the new one.\n- Infused alloy comes from the Metallurgic Infuser.\n\n**Next:** Elite Turret.",
       "icon": {
         "item": "tacz_turrets:advanced_turret"
       },
@@ -90,7 +91,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
@@ -101,7 +102,7 @@
     {
       "id": "elite_turret",
       "title": "Elite Turret",
-      "description": "Upgrade to an {item:tacz_turrets:elite_turret} Elite Turret. Same drill: pick the Advanced Turret up, then craft from it, 4 reinforced alloy and 2 elite control circuits at the Turret Workbench.\n\nElite turrets have 300 health, reach 80 blocks and miss less. Reinforced alloy and elite circuits are Elite-tier work, so this entry waits for you to climb.\n\nA turret that reaches 80 blocks is a turret that wakes things up from 80 blocks. Mind where you put it.\n\n**Now craftable:** the Elite Turret.",
+      "description": "**Upgrade it again.** Craft an {item:tacz_turrets:elite_turret} Elite Turret from your Advanced Turret.\n\n---\n> TURRET 1: REVISION C\n> HEALTH: 300. RANGE: 80\n> MISSES: FEWER\n\nA turret that reaches 80 blocks is a turret that wakes things up from 80 blocks away. Mind where you put it.\n\n## Recipe\n- Pick the Advanced Turret up, then at the Turret Workbench: the turret, 4 reinforced alloy and 2 elite control circuits.\n\n**Needs CLEARANCE:** Elite tier (Elite Clearance, in Smoke and Steel).\n**Next:** Mount It.",
       "icon": {
         "item": "tacz_turrets:elite_turret"
       },
@@ -118,25 +119,27 @@
         },
         {
           "type": "xp",
-          "amount": 450
+          "amount": 45
         }
       ],
       "pos": {
         "x": 4,
         "y": 1
-      }
+      },
+      "required_stage": "mekanism_elite_tier"
     },
     {
       "id": "mount_the_gun",
       "title": "Mount It",
-      "description": "Upgrade to an {item:tacz_turrets:ultimate_turret} Ultimate Turret. Pick the Elite Turret up, then craft from it, 4 atomic alloy and 2 ultimate control circuits at the Turret Workbench.\n\nUltimate is the top of the ladder: 400 health, 14 armor, a reach of 96 blocks and the tightest aim of the four. Atomic alloy and ultimate circuits are the last things the Teknari tiers can give you.\n\nNoven's memo on the subject is one line long: 'Point it away from the building.'\n\n**Skill Trial:** claiming this entry completes the Captain Trial for Broadside.",
+      "description": "**Top of the ladder.** Build an {item:tacz_turrets:ultimate_turret} Ultimate Turret from your Elite Turret, set it down, and give it a gun.\n\n---\n> TURRET 1: REVISION FINAL\n> HEALTH: 400. ARMOR: 14. RANGE: 96\n> AIM: TIGHTEST ON FILE\n\nAtomic alloy and ultimate circuits are the last things the Teknari tiers can give you, and this is where they go.\n\nNoven's memo on the subject is one line long: {#D4AF37}\"Point it away from the building.\"{/#}\n\n## Recipe\n- Pick the Elite Turret up, then at the Turret Workbench: the turret, 4 atomic alloy and 2 ultimate control circuits.\n\n**Needs CLEARANCE:** Elite tier, and Armory for the gun (Armory Clearance, in Hold the Line).\n**Skill Trial:** claiming this entry completes the Captain Trial for Broadside.",
       "icon": {
         "item": "tacz_turrets:ultimate_turret"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/ultimate_turret"
+          "advancement": "skylore:logged/armed_an_ultimate_turret",
+          "icon": "tacz_turrets:ultimate_turret"
         }
       ],
       "rewards": [
@@ -146,7 +149,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         },
         {
           "type": "questqueen_skills:skill_flag",
@@ -157,7 +160,8 @@
       "pos": {
         "x": 5,
         "y": 1
-      }
+      },
+      "required_stage": "mekanism_elite_tier"
     }
   ],
   "links": [

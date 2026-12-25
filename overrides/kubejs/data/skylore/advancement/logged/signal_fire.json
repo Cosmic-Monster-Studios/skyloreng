@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": "Place a signal fire",
+    "description": "A campfire on top of a hay bale.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "placed": {
       "trigger": "minecraft:placed_block",

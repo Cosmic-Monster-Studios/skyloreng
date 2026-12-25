@@ -5,7 +5,8 @@
 // it. If someone is already in that arena the player joins them and nothing is rebuilt.
 // Second use, from inside an arena dimension: sends the player back. The device is used up only
 // if the boss is beaten; leaving early keeps it.
-// Matris Calyx has its own dimension (skylore_bosses:proto_world); the boss mod starts that fight itself.
+// Matris Calyx has its own dimension (skylore_bosses:proto_world); the boss mod starts that fight itself. It never
+// restarts a fight that was won, so the relocator does that for a player who still needs it.
 //
 // The hand-over itself is in 23_contacts.js. Arenas sit 1000 blocks apart on the x axis.
 
@@ -17,7 +18,7 @@ var RELOC_BOSSES = {
 	amanita: { name: 'Amanita, the Hollow Bloom', cmd: 'skyloreamanita', x: 0, adv: 'skylore_bosses:amanita/bloom_wilted' },
 	overhead: { name: 'Overhead', cmd: 'skyloreoverhead', x: 1000, adv: 'skylore_bosses:overhead/prototype_down' },
 	static_deacon: { name: 'the Static Deacon', cmd: 'skyloredeacon', x: 2000, adv: 'skylore_bosses:static_deacon/deacon_silenced' },
-	null_router: { name: 'the Null Router', cmd: 'skylorenullrouter', x: 3000, adv: 'skylore_bosses:null_router/queue_zero' },
+	null_router: { name: 'the Null Router', cmd: 'skylorenullrouter', x: 3000, adv: 'skylore_bosses:null_router/queue_zero', keepUntil: 'skylore_bosses:null_router/no_misroute' },
 	matris_calyx: { name: 'Matris Calyx', cmd: 'skylorecalyx', x: 0, adv: 'skylore_bosses:matris_calyx/bloom_slain', proto: true }
 }
 
@@ -58,31 +59,83 @@ function relocArenaBusy(server, boss, except) {
 	return false
 }
 
+// The boss mod's own lists of its arenas, to ask whether a fight is won.
+var RELOC_ARENA_LISTS = { amanita: 'amanita.encounter.Hollows', overhead: 'overhead.encounter.OverheadYards', static_deacon: 'staticdeacon.encounter.Crypts', null_router: 'nullrouter.encounter.Vaults' }
+var RelocBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
+
+// Whether the fight here is over. The boss mod doesn't start it again by itself (rematch in skylore_bosses-server.toml), so
+// the next player gets a new one even if the winner is still inside.
+function relocArenaWon(server, boss) {
+	try {
+		var lists = Java.loadClass('net.teamaof.skylorebosses.bosses.' + RELOC_ARENA_LISTS[boss.id])
+		var arena = lists.get(server.getLevel(RelocResourceLocation.parse(RELOC_DIM))).nearest(new RelocBlockPos(boss.x, RELOC_Y, 0), 48)
+		return arena !== null && String(arena.phase().id()) === 'cleared'
+	} catch (e) {
+		console.warn('[Skylore] trans_relocator: cannot tell whether the fight against ' + boss.name + ' is won: ' + e)
+		return false
+	}
+}
+
+var RelocMatris = null
+try {
+	RelocMatris = Java.loadClass('net.teamaof.skylorebosses.bosses.matriscalyx.encounter.MatrisEncounter')
+} catch (e) {
+	console.warn('[Skylore] trans_relocator: Matris Calyx fight not available, a won fight will not restart: ' + e)
+}
+
+// After somebody's win the arena stays won, and the next team would find it empty. Only a won fight is set up again:
+// a fight somebody left halfway keeps its progress. With anyone inside it waits, because the heart would grow back around
+// them. Then it returns true, so the newcomer can be told.
+function relocRestartWonFight(player, boss) {
+	if (RelocMatris === null || relocHasAdvancement(player, boss.keepUntil || boss.adv)) return false
+	var arena = player.server.getLevel(RelocResourceLocation.parse(RELOC_PROTO_DIM))
+	var fight = arena ? RelocMatris.get(arena) : null
+	if (fight === null || String(fight.state()) !== 'VICTORY') return false
+	var players = player.server.players
+	for (var i = 0; i < players.size(); i++) if (relocDimOf(players.get(i).level) == RELOC_PROTO_DIM) return true
+	fight.reset(arena, 'rematch')
+	console.info('[Skylore] trans_relocator: Matris Calyx set up again for ' + player.username)
+	return false
+}
+
 function relocGo(player, boss, dim) {
 	var server = player.server
 	var who = player.username
 	var data = player.persistentData
+	// Every boss has its own note that a trip there never got its way back, or the next trip to another boss would wipe it.
+	// The first line is for older worlds, where only the last trip was written down.
+	var last = String(data.getString('skylore_reloc_boss'))
+	if (last.length > 0) data.putBoolean('skylore_reloc_out_' + last, true)
+	// Never came back from here, and the boss is beaten: they died before going home and come for their things. No new
+	// fight for that.
+	var fetching = data.getBoolean('skylore_reloc_out_' + boss.id) && relocHasAdvancement(player, boss.keepUntil || boss.adv)
+	data.putBoolean('skylore_reloc_out_' + boss.id, true)
 	data.putString('skylore_reloc_dim', dim)
 	data.putDouble('skylore_reloc_x', player.x)
 	data.putDouble('skylore_reloc_y', player.y)
 	data.putDouble('skylore_reloc_z', player.z)
 	data.putString('skylore_reloc_boss', boss.id)
-	data.putBoolean('skylore_reloc_told', false)
+	// A rematch starts with the boss already beaten once: do not announce it as finished on arrival.
+	data.putBoolean('skylore_reloc_told', relocHasAdvancement(player, boss.adv))
+	var mustWait = false
 	if (boss.proto) {
+		mustWait = relocRestartWonFight(player, boss)
 		// Only tp. The boss mod starts the Proto-World arena itself when a player arrives; its
 		// start command builds an arena where the command is run, which here would be the overworld.
 		server.runCommandSilent('execute as ' + who + ' at @s run ' + boss.cmd + ' tp')
 	} else {
 		var inDim = 'execute in ' + RELOC_DIM + ' '
 		var at = boss.x + ' ' + RELOC_Y + ' 0'
-		var busy = relocArenaBusy(server, boss, who)
+		var busy = relocArenaBusy(server, boss, who) && !relocArenaWon(server, boss)
 		server.runCommandSilent(inDim + 'run forceload add ' + (boss.x - 80) + ' -80 ' + (boss.x + 80) + ' 80')
-		if (!busy) server.runCommandSilent(inDim + 'run ' + boss.cmd + ' build ' + at)
+		if (!busy && !fetching) server.runCommandSilent(inDim + 'run ' + boss.cmd + ' build ' + at)
 		server.runCommandSilent(inDim + 'run tp ' + who + ' ' + boss.x + ' ' + (RELOC_Y + 40) + ' 0')
 		server.runCommandSilent('execute as ' + who + ' at @s run ' + boss.cmd + ' tp')
 		server.runCommandSilent('effect give ' + who + ' minecraft:slow_falling 10 0 true')
 	}
-	player.tell(Text.of('Trans-Relocator: arrived. ' + boss.name + ' is here. Use the device again to go back.').aqua())
+	player.tell(Text.of('Trans-Relocator: arrived. ' + (fetching ? 'You already beat ' + boss.name + '. Fetch your things.' :
+		mustWait ? 'This fight is won, and the winner is still in here. Come back once they have left.' : 'Waiting here: ' + boss.name + '.') +
+		' Use the device again to go back.').aqua())
 }
 
 function relocReturn(player, item, itemBoss) {
@@ -113,11 +166,16 @@ function relocReturn(player, item, itemBoss) {
 	}
 	data.putString('skylore_reloc_dim', '')
 	data.putString('skylore_reloc_boss', '')
-	// Only a win uses the device up. Leaving early keeps it, so a retreat is not a lost trial.
+	if (boss) data.putBoolean('skylore_reloc_out_' + bossId, false)
+	// Only a win uses the device up. Leaving early keeps it, so a retreat is not a lost trial. A boss with a harder
+	// second goal (keepUntil) keeps it until that is done too.
 	// Judged by the device in hand, not the remembered trip, so lost trip data cannot save a spent device.
-	if (relocHasAdvancement(player, itemBoss.adv)) {
+	var beaten = relocHasAdvancement(player, itemBoss.adv)
+	if (beaten && (!itemBoss.keepUntil || relocHasAdvancement(player, itemBoss.keepUntil))) {
 		item.count--
 		player.tell(Text.of('Trans-Relocator: home. The device is spent.').aqua())
+	} else if (beaten) {
+		player.tell(Text.of('Trans-Relocator: home. The device still works, if you want another try.').aqua())
 	} else {
 		player.tell(Text.of('Trans-Relocator: home. The fight is unfinished, so the device still works.').aqua())
 	}

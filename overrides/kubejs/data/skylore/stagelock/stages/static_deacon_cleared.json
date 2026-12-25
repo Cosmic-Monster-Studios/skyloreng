@@ -1,0 +1,9 @@
+{
+  "id": "static_deacon_cleared",
+  "display_name": "Church of Ender: The Static Deacon",
+  "description": "A record. The caretaker is at rest.",
+  "icon": "minecraft:book",
+  "requires": [
+    "church_of_ender"
+  ]
+}

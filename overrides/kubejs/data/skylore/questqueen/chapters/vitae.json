@@ -12,7 +12,7 @@
     {
       "id": "read_the_vitae_guide",
       "title": "The Single Spore",
-      "description": "The Tenebris are what happens when one spore fights for itself and wins. They reject the Enoki and everything collective, and their magic is paid for in blood.\n\nAmanita left this path open on purpose. Craft the {item:neovitae:guide_book} Scriptura Vitae from a book and redstone.",
+      "description": "**Spill Blood.** Craft the {item:neovitae:guide_book} Scriptura Vitae: a book ringed by four redstone.\n\n---\nOne spore. It fought the others for the light. It won.\n\nThat is the whole Tenebris creed. The Enoki share. The Tenebris pay.\n\nAmanita left this book where you would find it. She did not stay to watch you open it. She never does.\n\n**Next:** Ara Vitae.",
       "icon": {
         "item": "neovitae:guide_book"
       },
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -40,14 +40,15 @@
     {
       "id": "ara_vitae",
       "title": "Ara Vitae",
-      "description": "Craft an {item:neovitae:ara_vitae} Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not carrying an orb.",
+      "description": "**Spill Blood.** Set down an {item:neovitae:ara_vitae} Ara Vitae.\n\n---\nAn altar. Four deepslate, a furnace, three gold.\n\nDeepslate, not cobbled. Mined deepslate crumbles to cobble. Smelt it and it comes back.\n\nThe altar does not care whose blood. That is the point.\n\n{recipe:neovitae:ara_vitae}\n\n**Next:** Novicius Orb.",
       "icon": {
         "item": "neovitae:ara_vitae"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/ara_vitae"
+          "advancement": "skylore:logged/ara_vitae_placed",
+          "icon": "neovitae:ara_vitae"
         }
       ],
       "rewards": [
@@ -57,7 +58,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -68,7 +69,7 @@
     {
       "id": "novicius_orb",
       "title": "Novicius Orb",
-      "description": "Lay a diamond on the empty Ara Vitae and stay close. With no orb on you yet, the altar draws the 2,000 Essentia Vitae it needs straight out of your blood. What it hands back is the {item:neovitae:blood_orb_weak} Novicius Orb of Vitae, the key to your Anima. Right-click it to spill blood into the network.",
+      "description": "**Spill Blood.** Make the {item:neovitae:blood_orb_weak} Novicius Orb of Vitae.\n\n---\nLay a diamond on the empty altar. Stand close.\n\nWith no orb on you, the altar takes the 2,000 Essentia Vitae it needs from your veins. It hands back an orb: the key to your Anima. Right-click it to pour blood into the altar, then lay it there to fill the network.\n\nIt hurts. It is meant to.\n\n**Next:** Tabula Rasa.",
       "icon": {
         "item": "neovitae:blood_orb_weak"
       },
@@ -85,7 +86,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
@@ -96,7 +97,7 @@
     {
       "id": "tabula_rasa",
       "title": "Tabula Rasa",
-      "description": "Inscribe a {item:neovitae:tabula_rasa} Tabula Rasa on the Ara Vitae. It is the catalyst for every early sigil.",
+      "description": "**Spill Blood.** Make a {item:neovitae:tabula_rasa} Tabula Rasa on the Ara Vitae.\n\n---\nA blank slate, fed blood. Every early sigil starts on one.\n\nNothing given. Everything taken. Fair.\n\n**Next:** Imperfect Ritual.",
       "icon": {
         "item": "neovitae:tabula_rasa"
       },
@@ -113,7 +114,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -124,7 +125,7 @@
     {
       "id": "first_sigil",
       "title": "First Sigil",
-      "description": "Make a {item:neovitae:sigil_divination} Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima, or at the altar to read tier and fill.",
+      "description": "**Spill Blood.** Make a {item:neovitae:sigil_divination} Divination Sigil in an alchemy array: redstone and a Tabula Rasa.\n\n---\nAim it at the air: it reads your Anima. Aim it at the altar: tier and fill.\n\nKnow what you have before you spend it.\n\n## Drawing the array\n- An array is drawn with an {item:neovitae:arcane_scribe_tool} Arcane Scribe Tool. A {item:neovitae:tabula_vitae} Tabula Vitae makes one, but only with a Discipulus Orb in it.\n- The first click binds the tool to you. The second draws the array.\n- Then right-click the array with the redstone first and the Tabula Rasa second. The other way around, nothing happens.",
       "icon": {
         "item": "neovitae:sigil_divination"
       },
@@ -141,18 +142,18 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 7,
         "y": 2
       }
     },
     {
       "id": "imperfect_ritual",
       "title": "Imperfect Ritual",
-      "description": "Craft an {item:neovitae:imperfect_ritual_stone} imperfect ritual stone. Rituals are the rest of this book. The dungeon and sentient gear wait until you can draw a circle that holds.",
+      "description": "**Spill Blood.** Craft an {item:neovitae:imperfect_ritual_stone} imperfect ritual stone and activate an imperfect ritual.\n\n---\nObsidian, and an orb with blood in it. Rituals are the rest of this book.\n\nThe circle has to hold. Amanita's always do. She draws them without looking, the way other people sign their names.\n\n## Before you click\n- Your Anima must be completely full: every imperfect ritual costs 5,000, the most a Novicius Orb lets it hold. Leave the orb on a filled altar first.\n- The stone reads the block on top of it. {item:minecraft:water_bucket} Water calls a storm. A {item:minecraft:coal_block} block of coal calls something that hits back.\n\n**Next:** Discipulus Orb.",
       "icon": {
         "item": "neovitae:imperfect_ritual_stone"
       },
@@ -169,18 +170,18 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 5,
         "y": 2
       }
     },
     {
       "id": "apprentice_orb",
       "title": "Discipulus Orb",
-      "description": "Upgrade the altar and make a {item:neovitae:blood_orb_apprentice} Discipulus Orb of Vitae. Amanita would be proud, if she were capable of it.",
+      "description": "**Spill Blood.** Upgrade the altar and make a {item:neovitae:blood_orb_apprentice} Discipulus Orb of Vitae.\n\n---\nA redstone block on an upgraded altar. More blood held, more blood owed.\n\nSomewhere in the dark, a lantern Amanita did not light goes out. That is as close to approval as the Tenebris come.\n\n## The upgrade\n- A ring of eight {item:neovitae:rune_blank} blank runes, one block below the altar. See Blank Runes.\n- The orb takes 5,000 from the altar, so fill it first.\n\n**Next:** First Sigil.",
       "icon": {
         "item": "neovitae:blood_orb_weak"
       },
@@ -197,25 +198,26 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
-        "x": 7,
+        "x": 6,
         "y": 2
       }
     },
     {
       "id": "incense_altar",
       "title": "Incense Altar",
-      "description": "Craft an {item:neovitae:incense_altar} Incense Altar, set it on a 3x3 platform of solid blocks, and stay within five blocks. It leaves a blessing on you for thirty seconds: the next time you right-click your orb, you spill nearly all your blood in one offering, for far more than a heart's worth. Do not skip the platform.",
+      "description": "*Optional.* Set down an {item:neovitae:incense_altar} Incense Altar.\n\n---\nIt asks for no platform, whatever the guide says. Set it down and stay within five blocks for a few breaths. For thirty seconds, your next offering pours out nearly everything you have, for far more than a heart's worth.\n\nDo not skip the wait.",
       "icon": {
         "item": "neovitae:incense_altar"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "neovitae:neovitae/incense_altar"
+          "advancement": "skylore:logged/incense_altar_placed",
+          "icon": "neovitae:incense_altar"
         }
       ],
       "rewards": [
@@ -225,7 +227,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -236,14 +238,15 @@
     {
       "id": "blank_runes",
       "title": "Blank Runes",
-      "description": "Craft a {item:neovitae:rune_blank} blank rune and start a ring around the altar. Blank runes are scaffolding. Specialized runes come after the ring exists.",
+      "description": "*Optional.* Set down eight {item:neovitae:rune_blank} blank runes: a ring one block below the altar.\n\n---\nDeepslate and a Tabula Rasa. The ring around the altar starts blank.\n\nScaffolding first. Teeth later. The Discipulus Orb asks for this ring.",
       "icon": {
         "item": "neovitae:rune_blank"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/rune_blank_8"
+          "advancement": "skylore:logged/blank_runes_placed",
+          "icon": "neovitae:rune_blank"
         }
       ],
       "rewards": [
@@ -253,7 +256,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -279,12 +282,17 @@
       "gate": "and"
     },
     {
-      "from": "tabula_rasa",
-      "to": "first_sigil",
+      "from": "novicius_orb",
+      "to": "incense_altar",
       "gate": "and"
     },
     {
-      "from": "first_sigil",
+      "from": "novicius_orb",
+      "to": "blank_runes",
+      "gate": "and"
+    },
+    {
+      "from": "tabula_rasa",
       "to": "imperfect_ritual",
       "gate": "and"
     },
@@ -294,13 +302,8 @@
       "gate": "and"
     },
     {
-      "from": "novicius_orb",
-      "to": "incense_altar",
-      "gate": "and"
-    },
-    {
-      "from": "novicius_orb",
-      "to": "blank_runes",
+      "from": "apprentice_orb",
+      "to": "first_sigil",
       "gate": "and"
     }
   ],

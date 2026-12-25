@@ -6,13 +6,13 @@
     "item": "minecraft:nether_star"
   },
   "theme": "nether_scar",
-  "grid_width": 6,
-  "grid_height": 5,
+  "grid_width": 4,
+  "grid_height": 4,
   "tiles": [
     {
       "id": "readiness_review",
       "title": "Readiness Review",
-      "description": "The Academy's last protocol is a readiness review: three trials before anyone opens the door at the end of the world: the Wither, netherite, and a totem spent.\n\nThey are in any order, but the Wither is the one that opens The Gateway. The Earth Spirit is not one of them. What you do about the dragon is a choice, not a test.",
+      "description": "**Readiness Review.** Read the Academy's last protocol: tick this entry.\n\n---\n*Survival Log.*\n\nThe binder has one page left. Somebody at the Academy wrote it for a cadet standing at the edge of the map, and never expected anyone to reach it.\n\n{#C4A35A}Final Readiness Review.{/#} One trial is required: the Wither. The rest of this page is optional, kept for the cadet who wants to be sure.\n\nSomething has carried you back from every death on Atmos. It is not a trial. You will meet it underground, and what you do then is a choice.\n\n**Next:** The Wither.",
       "icon": {
         "glyph": "shield"
       },
@@ -24,7 +24,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -35,7 +35,7 @@
     {
       "id": "defeat_the_wither",
       "title": "The Wither",
-      "description": "Summon and defeat the Wither: four soul sand in a T, three wither skeleton skulls along the top, somewhere you can afford to lose. Take its star.\n\nKeep the star. The Path of the Earth Spirit asks for one at the Crossroads. If Anthon already has one, he will not give it back. Make another.\n\n![One skull short. The third skull wakes it.](skylore:textures/quest/wither_pattern.png)",
+      "description": "**Required trial.** Summon the Wither and kill it.\n\n---\n{size:14}The Wither{/size}\n\n*[...we made it from our own... it burned until there was nothing left to keep...]*\n\nYou read about it in the kiln-halls of Ignis. The Pyrrhim built it from their dead, the last weapon they had, and it burned their world clean so the Guest had nothing left to farm.\n\nNow you build one on purpose.\n\nKeep the {item:minecraft:nether_star} star it drops. It is the ember of the first farm's ending, and the Crossroads will ask for it.\n\n## What you are walking into\n- Build: four {item:minecraft:soul_sand} soul sand in a T, then three {item:minecraft:wither_skeleton_skull} wither skeleton skulls along the top. The third skull wakes it.\n- Skulls drop from wither skeletons in Ignis fortresses, about one kill in forty; Looting helps. The nearest fortress may sit far across open void: bridge or fly.\n- It wakes with an explosion and breaks blocks as it hunts. Summon it far from anything you love.\n- Past half health it shrugs off arrows. Close in with a blade.\n\n![One skull short. The third skull wakes it.](skylore:textures/quest/wither_pattern.png)\n\n**Now open:** The Gateway.",
       "icon": {
         "item": "minecraft:nether_star"
       },
@@ -56,7 +56,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         },
         {
           "type": "questqueen_skills:skill_xp",
@@ -71,7 +71,7 @@
     {
       "id": "netherite",
       "title": "Netherite",
-      "description": "Forge a {item:minecraft:netherite_ingot} netherite ingot from Ignis debris.\n\nThe heaviest thing you can carry that still helps you fly.",
+      "description": "*Optional.* Craft or carry a {item:minecraft:netherite_ingot} netherite ingot.\n\n---\nAncient debris is a Nether ore. If Ignis kept any, it lies deep and alone, where the Pyrrhim never dug.\n\nFour scrap and four gold make one ingot. The heaviest thing you can carry that still lets you fly.\n\n{recipe:minecraft:netherite_ingot}\n\n**Now open:** The Harbinger (Optional).",
       "icon": {
         "item": "minecraft:netherite_ingot"
       },
@@ -89,7 +89,7 @@
         },
         {
           "type": "xp",
-          "amount": 2000
+          "amount": 200
         }
       ],
       "pos": {
@@ -100,7 +100,7 @@
     {
       "id": "postmortal",
       "title": "Postmortal",
-      "description": "Die with a {item:minecraft:totem_of_undying} totem of undying in your hand and let it bring you back. Carrying one is not enough; it has to go off.\n\nThe Earth Spirit has been bringing you back for the whole log. A totem is the only other thing on Atmos that does it, and it only works once. Notice the difference.",
+      "description": "*Optional.* Let a {item:minecraft:totem_of_undying} totem of undying save you: hold it in either hand when a blow would kill you.\n\n---\nA totem brings you back once, and then it is dust.\n\nSomething else has brought you back every time, for the whole log, and never asked for anything.\n\nNotice the difference. One is a trinket. The other has been keeping you.",
       "icon": {
         "item": "minecraft:totem_of_undying"
       },
@@ -117,7 +117,7 @@
         },
         {
           "type": "xp",
-          "amount": 1500
+          "amount": 150
         }
       ],
       "pos": {
@@ -128,7 +128,7 @@
     {
       "id": "harbinger",
       "title": "The Harbinger (Optional)",
-      "description": "*Optional.* Slay the Harbinger if you find its factory. Not required for the Crossroads. Slaying it and claiming this entry opens tier-6 armor, which is forged with its witherite. It drops one block; this entry pays three more, enough for a full set.",
+      "description": "*Optional.* Find the Harbinger, wake it, and kill it.\n\n---\n{size:14}The Harbinger{/size}\n\nA war machine still running in a factory nobody staffs. It does not know the war is over. Perhaps it is not.\n\n## Where to look\n- An {item:cataclysm:mech_eye} Eye of Mech points to the nearest factory. Expect a long flight.\n\n{recipe:cataclysm:mech_eye}\n\n## Waking it\n- Asleep, it cannot be hurt. Right-click it with a {item:minecraft:nether_star} nether star. It keeps the star, and the Crossroads may ask you for one too, so plan on a second Wither.\n\n**Now craftable:** the sixth armor set. See Fitted Kit.",
       "icon": {
         "item": "minecraft:redstone_block"
       },
@@ -149,7 +149,7 @@
         },
         {
           "type": "xp",
-          "amount": 1800
+          "amount": 180
         },
         {
           "type": "questqueen_skills:skill_xp",
@@ -161,10 +161,9 @@
           "count": 3
         }
       ],
-      "locked_style": "outline",
       "pos": {
-        "x": 1,
-        "y": 4
+        "x": 2,
+        "y": 3
       }
     }
   ],

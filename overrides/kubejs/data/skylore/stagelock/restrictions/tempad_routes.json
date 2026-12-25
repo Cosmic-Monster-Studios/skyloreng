@@ -2,7 +2,13 @@
   "type": "stagelock:item",
   "requires": "tempad_routes",
   "items": [
-    "tempad:location_card"
+    "tempad:location_card",
+    "#waystones:waystones",
+    "#waystones:sharestones",
+    "#waystones:warp_stones",
+    "#waystones:scrolls",
+    "#waystones:warp_shards",
+    "waystones:warp_plate"
   ],
   "actions": {
     "pickup": false,

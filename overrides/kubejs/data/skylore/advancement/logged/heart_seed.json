@@ -1,0 +1,50 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore_hearts:heart_seed"
+    },
+    "title": "Have a Heartseed",
+    "description": "It comes from a visitor. Go outside and stand under open sky.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "skylore_hearts:heart_seed"
+          }
+        ]
+      }
+    },
+    "woken_before": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "advancements": {
+                  "skylore_hearts:heartbound/heart_woken": true
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "got",
+      "woken_before"
+    ]
+  ]
+}

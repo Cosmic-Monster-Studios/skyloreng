@@ -7,12 +7,12 @@
   },
   "theme": "paper_scroll",
   "grid_width": 7,
-  "grid_height": 4,
+  "grid_height": 3,
   "tiles": [
     {
       "id": "enoki_magic",
       "title": "Spore Sorcery",
-      "description": "The Enoki discovered salt and pepper before they discovered tools, and magic before either. Their spells are cooked, not cast: source gathered together, spent together.\n\nCraft a {item:ars_nouveau:novice_spell_book} Novice Spell Book and a Scribes Table.\n\n**Now craftable:** the starter glyphs.",
+      "description": "**Spore Sorcery.** Craft a {item:ars_nouveau:novice_spell_book} Novice Spell Book and set down a {item:ars_nouveau:scribes_table} Scribes Table.\n\n---\n*Field note, Enoki hand. Specimen: the spell. Habitat: kitchens. Grows best when shared.*\n\nThe Enoki discovered salt and pepper before they discovered tools, and magic before either. Their spells are cooked, not cast: glyphs measured like salt, mana left to simmer.\n\n*Observed:* the Scribes Table is cut from archwood, which grows on some islands and not others. A pilot fetches it. The table needs two blocks of floor.\n\n**Now craftable:** the Ignite, Light and Amplify glyphs. Harm and Bounce need essences, which come after First Glyph.\n\n**Next:** First Glyph.",
       "icon": {
         "item": "ars_nouveau:novice_spell_book"
       },
@@ -23,7 +23,8 @@
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/scribes_table"
+          "advancement": "skylore:logged/scribes_table_placed",
+          "icon": "ars_nouveau:scribes_table"
         }
       ],
       "rewards": [
@@ -41,7 +42,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -56,14 +57,15 @@
     {
       "id": "first_glyph",
       "title": "First Glyph",
-      "description": "Inscribe Harm or Ignite and cast it once.\n\nHarm is the honest glyph: point at a thing, subtract from the thing. Ignite is either a strategy or an apology.\n\n**Now craftable:** the Source Jar and tier-2 glyphs.",
+      "description": "**Glyph 1.** Make the {item:ars_nouveau:glyph_ignite} Ignite glyph at the Scribes Table, learn it, and cast it.\n\n---\n*Field note. Specimen: Ignite. Habitat: anywhere a cook stands. Temperament: eager.*\n\nIgnite is either a strategy or an apology. It costs a flint and steel and some coal. Your book already knows Harm, the honest glyph: point at a thing and subtract from the thing. The kitchen starts with fire.\n\n## How to make it\n- Right-click the Scribes Table with your spell book, pick Ignite and press Select.\n- Throw a flint and steel and three coal onto the table. It also takes 27 experience points, about three levels.\n\n## How to cast\n- Use the glyph once to learn it. It is spent.\n- Open the book with the \"quick craft\" key in its tooltip. Put Projectile or Touch first, Ignite after it, and save.\n- Then use the book on whatever deserves it.\n\n**Now craftable:** the Source Jar, the Agronomic and Volcanic Sourcelinks, the Harvest glyph, the Grow and Fortune glyphs (those need a Mage's Spell Book to cast), and the Enoki Sporecloak armor.\n\n**Next:** Imbuement Chamber.",
       "icon": {
         "item": "ars_nouveau:glyph_harm"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/first_glyph"
+          "advancement": "skylore:logged/cast_ignite",
+          "icon": "ars_nouveau:glyph_ignite"
         }
       ],
       "rewards": [
@@ -73,7 +75,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -86,16 +88,21 @@
       }
     },
     {
-      "id": "source_jar",
-      "title": "Source Jar",
-      "description": "Craft a {item:ars_nouveau:source_jar} Source Jar. It is where Ars Nouveau keeps the mana it spends. Glyphs cost source at cast time, so a spell you cannot afford is a spell that fizzles. Tier 2 glyphs are the first ones worth building a real spell around.\n\nFill a jar before you go looking for a fight. Empty source is the most common way an Enoki spell dies.",
+      "id": "imbuement",
+      "title": "Imbuement Chamber",
+      "description": "**Source 1.** Set down an {item:ars_nouveau:imbuement_chamber} Imbuement Chamber and carry a {item:ars_nouveau:source_gem} source gem.\n\n---\n*Field note. Specimen: source gem. Grows from lapis or amethyst left in the chamber. Feeding: none; the chamber gathers source on its own.*\n\nIt is slow. The Enoki say a watched pot still boils; it just resents you.\n\n**Next:** Source Jar.",
       "icon": {
-        "item": "ars_nouveau:source_jar"
+        "item": "ars_nouveau:imbuement_chamber"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/source_jar"
+          "advancement": "skylore:logged/imbuement_chamber_placed",
+          "icon": "ars_nouveau:imbuement_chamber"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/source_gem"
         }
       ],
       "rewards": [
@@ -105,7 +112,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 20
         }
       ],
       "pos": {
@@ -114,16 +121,17 @@
       }
     },
     {
-      "id": "agronomic_sourcelink",
-      "title": "Agronomic Sourcelink",
-      "description": "Craft an {item:ars_nouveau:agronomic_sourcelink} Agronomic Sourcelink and set it among your crops. Growing things make source.\n\nThis is the Enoki secret: the farm feeds the kitchen, the kitchen feeds the crew, and the crew feeds the spell.",
+      "id": "source_jar",
+      "title": "Source Jar",
+      "description": "**Source 2.** Set down a {item:ars_nouveau:source_jar} Source Jar.\n\n---\n*Field note. Specimen: source, stored. Keeps indefinitely in glass.*\n\nYour own spells run on mana, the bar on your screen, and that comes back by itself. The jar feeds everything else: the chamber, the apparatus, the machines to come. An empty jar is the most common way an Enoki kitchen goes cold.\n\n**Next:** Agronomic Sourcelink.",
       "icon": {
-        "item": "ars_nouveau:agronomic_sourcelink"
+        "item": "ars_nouveau:source_jar"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/agronomic_sourcelink"
+          "advancement": "skylore:logged/source_jar_placed",
+          "icon": "ars_nouveau:source_jar"
         }
       ],
       "rewards": [
@@ -133,7 +141,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 15
         }
       ],
       "pos": {
@@ -142,16 +150,17 @@
       }
     },
     {
-      "id": "imbuement",
-      "title": "Imbuement Chamber",
-      "description": "Build an {item:ars_nouveau:imbuement_chamber} Imbuement Chamber and make source gems.",
+      "id": "agronomic_sourcelink",
+      "title": "Agronomic Sourcelink",
+      "description": "**Source 3.** Set down an {item:ars_nouveau:agronomic_sourcelink} Agronomic Sourcelink.\n\n---\n*Field note. Specimen: the sourcelink. Set among crops, with your Source Jar within five blocks. Growing things make source.*\n\nThis is the Enoki secret: the farm feeds the kitchen, the kitchen feeds the crew, and the crew feeds the spell. It takes source gems, which is why the chamber came first.\n\n**Next:** Mage's Spell Book, after Ignis.",
       "icon": {
-        "item": "ars_nouveau:imbuement_chamber"
+        "item": "ars_nouveau:agronomic_sourcelink"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "ars_nouveau:imbuement_chamber"
+          "advancement": "skylore:logged/agronomic_sourcelink_placed",
+          "icon": "ars_nouveau:agronomic_sourcelink"
         }
       ],
       "rewards": [
@@ -161,7 +170,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -172,7 +181,7 @@
     {
       "id": "apprentice_book",
       "title": "Mage's Spell Book",
-      "description": "Upgrade to a {item:ars_nouveau:apprentice_spell_book} Mage's Spell Book. More glyphs per spell, more spells per book.",
+      "description": "*Optional.* Craft a {item:ars_nouveau:apprentice_spell_book} Mage's Spell Book.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\n*Field note. Specimen: the second book. Bound with quartz blocks and blaze rods, which come only from Ignis.*\n\nSecond-tier glyphs, and more mana to cast them. The Enoki hand the old book to whoever cooks next.",
       "icon": {
         "item": "ars_nouveau:apprentice_spell_book"
       },
@@ -189,18 +198,19 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
         "x": 6,
         "y": 1
-      }
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "familiar",
       "title": "A Familiar",
-      "description": "*Optional.* Bind a familiar. The Enoki believe nobody should cast alone, including you.",
+      "description": "*Optional.* Bind a familiar.\n\n---\n*Field note. Specimen: companion. Bound by ritual. Nothing in the rite comes from Ignis.*\n\nThe Enoki believe nobody should cast alone, including you.\n\n## The rite\n- A {item:ars_nouveau:ritual_brazier} ritual brazier, with a {item:ars_nouveau:ritual_binding} Ritual of Binding tablet in it.\n- The creature stands within five blocks: a starbuncle, whirlisprig, drygmy, wixie, bookwyrm or amethyst golem.\n- Right-click the brazier with an empty hand to start the rite.\n\n{recipe:ars_nouveau:ritual_brazier}\n\n{recipe:ars_nouveau:ritual_binding}",
       "icon": {
         "item": "ars_nouveau:starbuncle_charm"
       },
@@ -217,11 +227,11 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 4,
         "y": 2
       }
     }
@@ -234,6 +244,11 @@
     },
     {
       "from": "first_glyph",
+      "to": "imbuement",
+      "gate": "and"
+    },
+    {
+      "from": "imbuement",
       "to": "source_jar",
       "gate": "and"
     },
@@ -244,11 +259,6 @@
     },
     {
       "from": "agronomic_sourcelink",
-      "to": "imbuement",
-      "gate": "and"
-    },
-    {
-      "from": "imbuement",
       "to": "apprentice_book",
       "gate": "and"
     },

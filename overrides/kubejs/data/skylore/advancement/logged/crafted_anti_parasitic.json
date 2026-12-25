@@ -1,0 +1,21 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "immortuoscalyx:anti_parasitic"
+    },
+    "title": "Craft an anti-parasitic",
+    "description": "The doses from the kit do not count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "crafted": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "immortuoscalyx:anti_parasitic"
+      }
+    }
+  }
+}

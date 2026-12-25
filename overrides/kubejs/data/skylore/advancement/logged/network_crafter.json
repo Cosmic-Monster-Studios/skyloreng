@@ -1,0 +1,41 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ae2:molecular_assembler"
+    },
+    "title": "Have an autocrafting block",
+    "description": "A Molecular Assembler or a Refined Storage Autocrafter. One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "molecular_assembler": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "ae2:molecular_assembler"
+          }
+        ]
+      }
+    },
+    "rs_autocrafter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#refinedstorage:autocrafters"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "molecular_assembler",
+      "rs_autocrafter"
+    ]
+  ]
+}

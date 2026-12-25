@@ -1,0 +1,20 @@
+{
+  "type": "stagelock:item",
+  "requires": [
+    "spellbooks_ink",
+    "met_john"
+  ],
+  "items": [
+    "skylore_origins_screen:beryl_purpur_cassock_helmet",
+    "skylore_origins_screen:beryl_purpur_cassock_chestplate",
+    "skylore_origins_screen:beryl_purpur_cassock_leggings",
+    "skylore_origins_screen:beryl_purpur_cassock_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

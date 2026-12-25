@@ -1,0 +1,57 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "ae2:wireless_access_point"
+    },
+    "title": "Open an online Access Point",
+    "description": "It needs a cable with power on it.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "ae2:wireless_access_point",
+                "state": {
+                  "state": "on"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "opened_2": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "ae2:wireless_access_point",
+                "state": {
+                  "state": "has_channel"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "opened",
+      "opened_2"
+    ]
+  ]
+}

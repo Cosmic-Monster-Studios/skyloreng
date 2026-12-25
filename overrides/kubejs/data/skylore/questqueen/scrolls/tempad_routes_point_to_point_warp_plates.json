@@ -1,5 +1,5 @@
 {
   "id": "skylore:tempad_routes_point_to_point_warp_plates",
   "title": "Point-to-Point Warp Plates",
-  "text": "A Warp Plate goes only where its shard points. Place a plate, put a Dormant Shard in it and wait for it to attune, then carry the Attuned Shard to the second plate and insert it there. Stand on the second plate and you arrive at the first. A second shard, attuned the other way, makes the trip back.\n\nCraft two Warp Plates and attune a shard."
+  "text": "A Warp Plate goes only where its shard points. Each plate throws out its own Attuned Shard a moment after you place it. Pick it up, use it on the other plate, and stand there: you arrive at the first. Do the same with the second plate's shard and you have the trip back.\n\nSet down two Warp Plates, link them, and take one to the other."
 }

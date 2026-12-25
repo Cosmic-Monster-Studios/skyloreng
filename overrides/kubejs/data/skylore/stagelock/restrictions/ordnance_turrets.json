@@ -11,7 +11,9 @@
     "tacz_turrets:modern_turret",
     "tacz_turrets:tactical_turret",
     "tacz_turrets:steel_turret",
-    "tacz_turrets:brass_turret"
+    "tacz_turrets:brass_turret",
+    "securitycraft:sentry",
+    "securitycraft:ims"
   ],
   "actions": {
     "pickup": false,

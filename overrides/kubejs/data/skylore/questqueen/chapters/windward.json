@@ -1,18 +1,18 @@
 {
   "id": "skylore:windward",
   "title": "Windward",
-  "order": 12,
+  "order": 5,
   "icon": {
     "item": "skydock:scout_dock_controller"
   },
   "theme": "paper_scroll",
-  "grid_width": 12,
-  "grid_height": 5,
+  "grid_width": 10,
+  "grid_height": 3,
   "tiles": [
     {
       "id": "ships_papers",
       "title": "Ship's Papers",
-      "description": "Requisition a {item:minecraft:phantom_membrane} phantom membrane.\n\nPhantoms come for crew who skip the bedroll: stay awake three nights and they find you.\n\nLift cells begin by apologizing to a ghost. The Academy will not authorize a shipyard until you can prove you have one.\n\n**Now craftable:** the Scout Dock and its parts.",
+      "description": "**Yard Order 1 of 6.** Get a {item:minecraft:phantom_membrane} phantom membrane.\n\n---\nAn aircraft carries you. A ship carries a camp. The Academy will not authorize a shipyard until you can prove you have the one thing that keeps a ship up, and on Atmos that thing comes off a ghost.\n\nPhantoms come for crew who skip the bedroll: stay awake three nights and they find you. {#C4A35A}Fight them over solid ground.{/#} A membrane that drops over the void is gone.\n\nThis order checks one membrane; your first ship will want eight, so keep swinging.\n\n**Now craftable:** the Scout Dock and its parts: helm, lift cells, ballast, mooring clamps, crew seats, and the steam engine parts.\n\n**Next:** Scout Dock.",
       "icon": {
         "item": "minecraft:phantom_membrane"
       },
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         },
         {
           "type": "toast",
@@ -44,14 +44,14 @@
     {
       "id": "build_the_scout_dock",
       "title": "Scout Dock",
-      "description": "Craft a {item:skydock:scout_dock_controller} Scout Dock Controller. Wire, iron, and one compass you will never see again. That is an entire shipyard.\n\nA Dock Controller is where a hull becomes a ship. Set it down, build around it, and the dock decides whether what you made is a vessel or a pile.\n\nThe Academy is legally required to state that a flying machine without a dock is a projectile.",
+      "description": "**Yard Order 2 of 6.** Craft a {item:skydock:scout_dock_controller} Scout Dock Controller and place it.\n\n---\nRedstone, iron, and one compass you will never see again. That is an entire shipyard.\n\nA Dock Controller is where a hull becomes a ship. Set it down where there is open air beside it, build around it, and the dock decides whether what you made is a vessel or a pile.\n\nThe hull drawings already in the controller are not Academy issue. Somebody on Atmos builds ships this way.\n\nThe Academy is legally required to state that a flying machine without a dock is a projectile.\n\n{recipe:skydock:scout_dock_controller}\n\n**Next:** Helm.",
       "icon": {
         "item": "skydock:scout_dock_controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/scout_dock_controller"
+          "advancement": "skylore:logged/scout_dock_controller_placed"
         }
       ],
       "rewards": [
@@ -61,7 +61,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -72,7 +72,7 @@
     {
       "id": "cut_a_helm",
       "title": "Helm",
-      "description": "Two sticks, a plank, and a compass.\n\nWithout a {item:skydock:helm} helm your ship has opinions but no steering. With one, the opinions become yours.\n\nSteering is the difference between a voyage and a weather event.",
+      "description": "**Yard Order 3 of 6.** Craft a {item:skydock:helm} helm: a stick, three oak planks, and a compass.\n\n---\nWithout a helm your ship has opinions but no steering. With one, the opinions become yours.\n\nSteering is the difference between a voyage and a weather event.\n\n**Next:** Lift Cells.",
       "icon": {
         "item": "skydock:helm"
       },
@@ -89,7 +89,7 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
@@ -98,37 +98,9 @@
       }
     },
     {
-      "id": "weigh_it_down",
-      "title": "Ballast",
-      "description": "Craft four {item:skydock:ballast} ballast. Ballast is a heavy thing you put low so the ship stops showing you its belly.\n\nEvery hull wants to roll. Ballast is the argument against.\n\nThe Academy calls this 'stability'. Sailors call it 'not drowning'.",
-      "icon": {
-        "item": "skydock:ballast"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/ballast_4"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 2
-      }
-    },
-    {
       "id": "lift_cells",
       "title": "Lift Cells",
-      "description": "Craft four {item:skydock:lift_cell} lift cells. Wool, string, and a phantom membrane. The only recipe on Atmos that begins by apologizing to a ghost.\n\nOne cell will not lift a hull. Four will not lift a loaded one. Count before you commit, then add one more than you think you need.",
+      "description": "**Yard Order 4 of 6.** Craft four {item:skydock:lift_cell} lift cells.\n\n---\nEach cell is white wool, string and a phantom membrane: the only recipe on Atmos that begins by apologizing to a ghost.\n\nEach cell lifts about a ton. One will not lift a hull; four will not lift a loaded one. The smallest design in the Scout Dock, the Gull Courier, takes eight. Count before you commit, then add one more than you think you need.\n\n{recipe:skydock:lift_cell}\n\n**Next:** Small Steam Engine.",
       "icon": {
         "item": "skydock:lift_cell"
       },
@@ -145,25 +117,25 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },
     {
-      "id": "brass_engine",
-      "title": "Brass Engine",
-      "description": "Craft a {item:skydock:engine} Brass Engine. A furnace, some iron, some copper, some redstone. It is a steam engine with opinions about brass.\n\nThe engine is what makes the dock mean something. No engine, no ship, no story worth the ink.",
+      "id": "weigh_it_down",
+      "title": "Ballast",
+      "description": "*Optional.* Craft four {item:skydock:ballast} ballast. It takes polished deepslate, and deepslate starts below height 8: dig deep, on an island that reaches down that far.\n\n---\nBallast is a heavy thing you add on purpose: two hundred fifty kilos a block, wherever you put it. A ship with lift to spare climbs like it is late for something. Ballast is the argument against.\n\nThe Academy calls this 'stability'. Sailors call it 'not drowning'.",
       "icon": {
-        "item": "skydock:engine"
+        "item": "skydock:ballast"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/skydock_engine"
+          "advancement": "skylore:logged/ballast_4"
         }
       ],
       "rewards": [
@@ -173,24 +145,53 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 6,
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "steam_engine",
+      "title": "Small Steam Engine",
+      "description": "**Yard Order 5 of 6.** Craft {item:skydock:steam_engine_controls} Steam Engine Controls and place them by hand. This order checks the controls you set down yourself.\n\n---\nThe controls are the heart of a Small Steam Engine. The engine is what makes the dock mean something. No engine, no ship, no story worth the ink.\n\n{recipe:skydock:steam_engine_controls}\n\n## Building the engine\n- Build {item:skydock:boiler_plating} boiler plating, {item:skydock:steam_cylinder} steam cylinders and {item:skydock:steam_outlet} steam outlets around the controls.\n- Load it with furnace fuel; a {item:skydock:fuel_bunker} fuel bunker holds more.\n- Run {item:skydock:steam_pipe} steam pipes out to {item:skydock:steam_jet} steam jets that blow into open air. {#C4A35A}No jet, no push.{/#}\n\n**Next:** Take Her Up.",
+      "icon": {
+        "item": "skydock:steam_engine_controls"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/steam_engine_controls_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 5,
         "y": 2
       }
     },
     {
       "id": "first_flight",
       "title": "Take Her Up",
-      "description": "Open the Scout Dock Controller, pick a pattern and build it; it needs the engine and the lift cells. When assembly finishes, launch, then use the helm and leave the ground on purpose for the first time.\n\nPress **'** (apostrophe) to release the helm or leave a seat. If you forget it, you will learn it at altitude, which is the traditional method.\n\nThe crash was not your fault. This one would be.\n\n**Now craftable:** the Brig Dock.",
+      "description": "**Yard Order 6 of 6.** Launch your ship, cast off, and fly it clear of the dock: sixty-four blocks or more.\n\n---\n*Survival Log, Day ?.*\n\n{size:16}{#C4A35A}Take Her Up.{/#}{/size}\n\nThe dock let go. The deck lifted under your boots, slow as a held breath, and the island dropped away beneath the rail.\n\nNo basket. No inching along on hot air. Your hull, your cells, your fire in the boiler, and a horizon full of islands you can finally reach.\n\nThe crash was not your fault. This one would be.\n\n## Launching\n- Open the Scout Dock Controller and pick a design. The **Gull Courier**, on the second page, is a good first ship: eight lift cells. The three on the first page take about a hundred each.\n- Put the materials in a chest or barrel that touches the controller, and press **Build ship**. If a design asks for a signal flag, set **Decorations** to off: flags come later.\n- When it is finished, press **Launch ship** and step aboard. Put coal in the {item:skydock:fuel_bunker} fuel bunker, then right-click the helm. Taking the helm casts off.\n- Press **'** (apostrophe) to release the helm or leave a seat. If you forget it, you will learn it at altitude, which is the traditional method.\n- Rather draw your own? Build a hull in the berth and launch it from the **Manual** page.\n\n**Now craftable:** the Brig Dock.\n\n**Now open:** Names Worth Knowing. Fly your ship to the people the Academy has rumors of.",
       "icon": {
         "glyph": "rocket"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/skydock_launched"
         }
       ],
       "rewards": [
@@ -204,7 +205,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
@@ -212,21 +213,22 @@
         }
       ],
       "pos": {
-        "x": 7,
+        "x": 6,
         "y": 2
-      }
+      },
+      "required_stage": "skydock_scout"
     },
     {
       "id": "brig_dock",
       "title": "Brig Dock",
-      "description": "Iron blocks and copper blocks, and suddenly your little scout is a hauler.\n\nA Brig carries cargo, which means it carries consequence. Every kilo you load is a kilo the lift cells have to argue with.",
+      "description": "*Optional.* Craft a {item:skydock:brig_dock_controller} Brig Dock Controller and place it.\n\n---\nYour Scout controller, iron blocks and copper blocks, and suddenly your little scout is a hauler.\n\nA Brig carries cargo, which means it carries consequence. Every kilo you load is a kilo the lift cells have to argue with.\n\n**Next:** Crew and Clamps.",
       "icon": {
         "item": "skydock:brig_dock_controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/brig_dock_controller"
+          "advancement": "skylore:logged/brig_dock_controller_placed"
         }
       ],
       "rewards": [
@@ -236,56 +238,31 @@
         },
         {
           "type": "xp",
-          "amount": 250
-        }
-      ],
-      "pos": {
-        "x": 8,
-        "y": 2
-      }
-    },
-    {
-      "id": "compound_engine_and_clamps",
-      "title": "Compound Engine and Clamps",
-      "description": "Craft a {item:skydock:engine_reinforced} Compound Engine and two {item:skydock:mooring_clamp} mooring clamps. A stronger engine and a clamp that holds your ship where you left it, which is a courtesy to everyone including you.\n\nAn unmoored ship is just a rumor with a hull.",
-      "icon": {
-        "item": "skydock:engine_reinforced"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/engine_reinforced"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/mooring_clamp_2"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t2"
-        },
-        {
-          "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
         "x": 7,
-        "y": 3
+        "y": 2
       }
     },
     {
       "id": "cargo_run",
-      "title": "Cargo Run",
-      "description": "Fly the brig loaded, between two islands, and land it moored.\n\nA loaded hull lands heavier than it left. Plan the approach before you need the clamps.\n\n**Now craftable:** the Cruiser Dock.",
+      "title": "Crew and Clamps",
+      "description": "*Optional.* Fit two {item:skydock:mooring_clamp} mooring clamps and two {item:skydock:seat} crew seats.\n\n---\nA clamp holds your ship at its dock, on landing skids or beside a mooring post, which is a courtesy to everyone including you. A seat holds the crew where you left them. An unmoored ship is just a rumor with a hull.\n\n**Now craftable:** the Cruiser Dock, signal flags, and the turbine engine parts, all but the controls: those want blaze rods.",
       "icon": {
-        "item": "minecraft:chest"
+        "item": "skydock:mooring_clamp"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "advancement",
+          "advancement": "skylore:logged/mooring_clamps_fitted",
+          "icon": "skydock:mooring_clamp"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crew_seats_fitted",
+          "icon": "skydock:seat"
         }
       ],
       "rewards": [
@@ -295,11 +272,41 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
           "message": "CLEARANCE: Cruiser Dock"
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 2
+      },
+      "required_stage": "skydock_brig"
+    },
+    {
+      "id": "signal_flag",
+      "title": "Run Up a Flag",
+      "description": "*Optional.* Craft a {item:skydock:signal_flag} signal flag and put it up.\n\n---\nIt is how you tell another ship something without shouting across four hundred meters of nothing.\n\nOn Atmos, shouting across four hundred meters of nothing is how you attract things that fly.",
+      "icon": {
+        "item": "skydock:signal_flag"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/signal_flag_flown",
+          "icon": "skydock:signal_flag"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 20
         }
       ],
       "pos": {
@@ -310,14 +317,14 @@
     {
       "id": "cruiser_dock",
       "title": "Cruiser Dock",
-      "description": "Diamonds and gold blocks. The Academy's requisition office has stopped answering your letters.\n\nA Cruiser is the first hull that looks like it was built rather than assembled. It is also the first one that can carry a crew seat without complaint.",
+      "description": "*Optional.* Craft a {item:skydock:cruiser_dock_controller} Cruiser Dock Controller and place it: your Brig controller, diamonds and gold blocks.\n\n---\nThe Academy's requisition office has stopped answering your letters.\n\nA Cruiser is the first hull that looks like it was built rather than assembled. A hull you draw yourself can still fly on steam. Every design the dock lists wants a turbine.",
       "icon": {
         "item": "skydock:cruiser_dock_controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cruiser_dock_controller"
+          "advancement": "skylore:logged/cruiser_dock_controller_placed"
         }
       ],
       "rewards": [
@@ -327,53 +334,25 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
         "x": 9,
-        "y": 3
-      }
-    },
-    {
-      "id": "signal_flag",
-      "title": "Run Up a Flag",
-      "description": "A {item:skydock:signal_flag} signal flag is how you tell another ship something without shouting across four hundred meters of nothing.\n\nOn Atmos, shouting across four hundred meters of nothing is how you attract things that fly.",
-      "icon": {
-        "item": "skydock:signal_flag"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/signal_flag"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        }
-      ],
-      "pos": {
-        "x": 8,
-        "y": 4
+        "y": 2
       }
     },
     {
       "id": "turbine_engine",
       "title": "Turbine Engine",
-      "description": "Blaze rods and a diamond. Finally, an engine that sounds expensive, because it is.\n\nKeep the blaze rods away from the lift cells. Wool is flammable and the Academy has a form for that.\n\nBlaze rods mean Ignis.\n\n**Now craftable:** the Dreadnought Dock.",
+      "description": "*Optional.* Craft {item:skydock:turbine_engine_controls} Turbine Engine Controls and place them. Blaze rods, diamonds and a blast furnace.\n\n---\nFinally, an engine that sounds expensive, because it is.\n\nThe turbine casing takes blackstone, and it burns crude oil or diesel from an {item:skydock:oil_tank} oil tank: no coal, and no oil from a well. Blackstone lines your own crash crater. Blaze rods mostly mean Ignis: this entry opens with What Ignis Was, in Ignis Ashes.\n\nKeep the blaze rods away from the lift cells. Wool is flammable and the Academy has a form for that.\n\n**Now craftable:** the Dreadnought Dock and the aether engine parts.",
       "icon": {
-        "item": "skydock:engine_turbine"
+        "item": "skydock:turbine_engine_controls"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/engine_turbine"
+          "advancement": "skylore:logged/turbine_engine_controls_placed"
         }
       ],
       "rewards": [
@@ -387,7 +366,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "toast",
@@ -395,21 +374,22 @@
         }
       ],
       "pos": {
-        "x": 10,
+        "x": 9,
         "y": 3
-      }
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "dreadnought_dock",
       "title": "Dreadnought Dock",
-      "description": "A nether star. You killed a Wither for a shipyard permit.\n\nThe Dreadnought is what the Academy means when it says 'vessel'. Everything before this was a raft with ambition.\n\n**Skill Trial:** claiming this entry completes the Pilot Trial for Sky Lord.",
+      "description": "*Optional.* Craft a {item:skydock:dreadnought_dock_controller} Dreadnought Dock Controller and place it: your Cruiser controller, netherite ingots, diamond blocks and two nether stars.\n\n---\nYou killed the Wither twice for a shipyard permit.\n\nThe Dreadnought is what the Academy means when it says 'vessel'. Everything before this was a raft with ambition.\n\n**Skill Trial:** claiming this entry completes the Pilot Trial for Sky Lord.",
       "icon": {
         "item": "skydock:dreadnought_dock_controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/dreadnought_dock_controller"
+          "advancement": "skylore:logged/dreadnought_dock_controller_placed"
         }
       ],
       "rewards": [
@@ -419,7 +399,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         },
         {
           "type": "questqueen_skills:skill_flag",
@@ -428,7 +408,7 @@
         }
       ],
       "pos": {
-        "x": 11,
+        "x": 10,
         "y": 3
       }
     }
@@ -440,47 +420,27 @@
       "gate": "and"
     },
     {
-      "from": "ships_papers",
+      "from": "build_the_scout_dock",
       "to": "cut_a_helm",
       "gate": "and"
     },
     {
-      "from": "ships_papers",
-      "to": "weigh_it_down",
-      "gate": "and"
-    },
-    {
-      "from": "ships_papers",
+      "from": "cut_a_helm",
       "to": "lift_cells",
       "gate": "and"
     },
     {
-      "from": "ships_papers",
-      "to": "brass_engine",
-      "gate": "and"
-    },
-    {
-      "from": "build_the_scout_dock",
-      "to": "first_flight",
-      "gate": "and"
-    },
-    {
-      "from": "cut_a_helm",
-      "to": "first_flight",
-      "gate": "and"
-    },
-    {
-      "from": "weigh_it_down",
-      "to": "first_flight",
+      "from": "lift_cells",
+      "to": "weigh_it_down",
       "gate": "and"
     },
     {
       "from": "lift_cells",
-      "to": "first_flight",
+      "to": "steam_engine",
       "gate": "and"
     },
     {
-      "from": "brass_engine",
+      "from": "steam_engine",
       "to": "first_flight",
       "gate": "and"
     },
@@ -490,28 +450,18 @@
       "gate": "and"
     },
     {
-      "from": "first_flight",
-      "to": "compound_engine_and_clamps",
-      "gate": "and"
-    },
-    {
       "from": "brig_dock",
       "to": "cargo_run",
       "gate": "and"
     },
     {
-      "from": "compound_engine_and_clamps",
-      "to": "cargo_run",
+      "from": "cargo_run",
+      "to": "signal_flag",
       "gate": "and"
     },
     {
       "from": "cargo_run",
       "to": "cruiser_dock",
-      "gate": "and"
-    },
-    {
-      "from": "cargo_run",
-      "to": "signal_flag",
       "gate": "and"
     },
     {
@@ -531,7 +481,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "aircraft_parts"
+        "id": "aircraft_upgrades"
       }
     ]
   }

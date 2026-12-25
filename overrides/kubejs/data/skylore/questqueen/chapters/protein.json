@@ -1,31 +1,30 @@
 {
   "id": "skylore:protein",
-  "title": "Hang, Drain, Cut",
-  "order": 4,
+  "title": "Hook and Cleaver",
+  "order": 11,
   "icon": {
-    "item": "butchery:oak_butchers_table"
+    "item": "butchery:bone_cleaver"
   },
   "theme": "paper_scroll",
-  "grid_width": 6,
+  "grid_width": 7,
   "grid_height": 4,
   "tiles": [
     {
-      "id": "butchers_papers",
-      "title": "Butcher's Papers",
-      "description": "Craft or find the {item:butchery:butchers_papers} Butcher's Papers and read them. The Enoki do not call this cooking yet: hang, drain, cut, then cook.",
+      "id": "protein_orders",
+      "title": "Hook and Cleaver",
+      "description": "**Galley orders.** Read the cook's notes on fish and game: tick this card.\n\n---\nSoil takes a season to argue with. A fish does not care what your soil is, and neither does a pig. This chapter is food you take from the world instead of growing it: a hook in the water, a hook in the larder.\n\nThe galley pages of the binder are in the cook's hand, not the Academy's. They do not read like a manual. They read like someone standing behind you at the stove.\n\n*Fish first if you have a pond. Butcher first if you have a pig. Nobody ever starved politely waiting for a perfect kitchen.*\n\nThe pamphlet tucked behind these pages, *Salt Before Tools*, is yours. Get crumbs on it; crumbs are proof it was used.\n\n**Now open:** Fishing Rod, Butcher Table.",
       "icon": {
-        "item": "butchery:butchers_papers"
+        "item": "butchery:hook"
       },
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "skylore:logged/butchers_papers"
+          "type": "checkmark"
         }
       ],
       "rewards": [
         {
           "type": "xp",
-          "amount": 80
+          "amount": 5
         },
         {
           "type": "command",
@@ -38,16 +37,16 @@
       }
     },
     {
-      "id": "butcher_table",
-      "title": "Butcher Table",
-      "description": "Craft an {item:butchery:oak_butchers_table} oak butcher's table. The block the rest of the line sits on. Place it first.",
+      "id": "craft_a_fishing_rod",
+      "title": "Fishing Rod",
+      "description": "**Craft a {item:minecraft:fishing_rod} fishing rod.**\n\n---\nFish are the one food the clouds never take back. Three sticks, two string, and supper swims to you.\n\nMost crash islands have a pond somewhere. If yours is dry, dig a hole, fill it from the condenser or your bucket, and cast into that. Fish turn up in it anyway. Don't ask how. Atmos does not explain itself, and the fish certainly won't.\n\n## Recipe (crafting table)\n- 3 {item:minecraft:stick} sticks on a diagonal, 2 {item:minecraft:string} string hanging down the side\n\n**Now open:** Fishy Business.",
       "icon": {
-        "item": "butchery:oak_butchers_table"
+        "item": "minecraft:fishing_rod"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/oak_butchers_table"
+          "advancement": "skylore:logged/fishing_rod"
         }
       ],
       "rewards": [
@@ -57,7 +56,181 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "fishy_business",
+      "title": "Fishy Business",
+      "description": "**Catch a fish** with the rod. Any fish.\n\n---\nCod, salmon, something tropical that has no business this high up: it all counts, and it all goes in a pan.\n\nCook it before you eat it. Raw fish is a meal you regret on the second day.\n\nKeep the odd catches. The crab trap wants cod for bait, and the cook's best pot wants what salmon brings up.\n\n**Now open:** Crab, Mining Water.",
+      "icon": {
+        "item": "minecraft:cod"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "minecraft:husbandry/fishy_business"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    {
+      "id": "catch_a_crab",
+      "title": "Crab",
+      "description": "**Catch a {item:crabbersdelight:crab} crab.**\n\n---\nA crab is a fish that chose violence. You do not chase it. You sink a {item:crabbersdelight:crab_trap} crab trap, bait it, and go do something useful.\n\nSet the trap in a full three-by-three of water so it is wet on every side. Cod as bait brings crab. Now and then the trap comes up empty; call it the water keeping its share.\n\n## Crab trap (crafting table)\n- Top: {item:farmersdelight:safety_net} safety net, {item:minecraft:stick} stick, safety net\n- Middle: a stick at each side\n- Bottom: 3 wooden slabs\n- Safety net: 4 {item:farmersdelight:rope} rope. Rope: 2 {item:farmersdelight:straw} straw makes 4. Straw: cut tall grass or wheat with a knife.\n\n**Now open:** Shrimp and Clams.",
+      "icon": {
+        "item": "crabbersdelight:crab"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crab"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "shellfish",
+      "title": "Shrimp and Clams",
+      "description": "**Catch a {item:crabbersdelight:shrimp} shrimp and a {item:crabbersdelight:clam} clam.**\n\n---\nSame trap, different bait. Tropical fish brings shrimp. Pufferfish brings clams, which is the only kind thing a pufferfish has ever done.\n\nSmall, quick, and they keep turning up. Shrimp go in the gumbo. Clams keep a crew fed on the days the big pots stay cold.\n\n## Patience, or chum\n- Tropical fish is about two catches in a hundred, and a trap that has one still fills with other things first.\n- The sure way is chum: four tropical fish, four {item:minecraft:bone_meal} bone meal and a bucket.\n\n{recipe:crabbersdelight:bucket_of_shrimp_chum}\n\n{recipe:crabbersdelight:bucket_of_clam_chum}\n\n**Now open:** Crab Cakes.",
+      "icon": {
+        "item": "crabbersdelight:shrimp"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/shrimp"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/clam"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 1
+      }
+    },
+    {
+      "id": "cook_crab_cakes",
+      "title": "Crab Cakes",
+      "description": "**Make {item:crabbersdelight:crab_cakes} crab cakes** in a {item:farmersdelight:cooking_pot} cooking pot, and eat one.\n\n---\nCrab cakes are pot work, not board work. Everything goes in at once and the pot does the patience for you. The pot itself is built in the Mess Hall.\n\nMilk is the hard part. Not every island grazes cows. If yours doesn't, the milk comes from a neighbor or a trade. Worth the trip: a crab cake is the first meal out here that tastes like somebody meant it.\n\n## Recipe (cooking pot)\n- {item:crabbersdelight:crab} crab, {item:farmersdelight:wheat_dough} wheat dough, {item:minecraft:milk_bucket} milk, {item:minecraft:egg} egg, {item:farmersdelight:onion} onion\n\n**Now open:** Seafood Gumbo.",
+      "icon": {
+        "item": "crabbersdelight:crab_cakes"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ate_crab_cakes",
+          "icon": "crabbersdelight:crab_cakes"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "cook_seafood_gumbo",
+      "title": "Seafood Gumbo",
+      "description": "**Make {item:crabbersdelight:seafood_gumbo} seafood gumbo** in the cooking pot, and eat a bowl.\n\n---\nThis is the one the cook makes when the whole crew is home. One pot, a bowl each, nobody eats alone.\n\nThe {item:crabbersdelight:clawster} clawster comes up in the trap when salmon is the bait. Rice does not grow wild on the little crash islands, so it comes from a chest, a trade or, with luck, a swampy island. Gumbo is a meal you plan for days ahead. That is the point. A crew that plans dinner expects to be alive to eat it.\n\n*That's the water done. Keep the trap baited.*\n\n## Recipe (cooking pot)\n- Clawster, {item:crabbersdelight:shrimp} shrimp, {item:farmersdelight:onion} onion, {item:farmersdelight:rice} rice, {item:minecraft:porkchop} raw porkchop\n- Served in a {item:minecraft:bowl} bowl",
+      "icon": {
+        "item": "crabbersdelight:seafood_gumbo"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ate_seafood_gumbo",
+          "icon": "crabbersdelight:seafood_gumbo"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 1
+      }
+    },
+    {
+      "id": "mining_water",
+      "title": "Mining Water",
+      "description": "*Optional.* Fill a bucket with {item:fisharecool:mining_water_bucket} mining water.\n\n---\nSome pools glitter, and it is not the sun. The water is full of ore, and so is whatever lives in it.\n\nThey are rare, and plenty of islands have none at all. If you find one, fish it where it lies: a whole pool is about twenty-five to forty fish, and one bucket is about four. Then the water is only water.\n\n**Now open:** Iron Fish.",
+      "icon": {
+        "item": "fisharecool:mining_water_bucket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/mining_water_bucket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 10
         }
       ],
       "pos": {
@@ -66,16 +239,102 @@
       }
     },
     {
+      "id": "catch_an_iron_fish",
+      "title": "Iron Fish",
+      "description": "*Optional.* Catch an {item:fisharecool:iron_fish} iron fish.\n\n---\nIt is a fish. It is also iron. On an island where every vein counts, that matters.\n\nThe furnace won't take it. Cook it in a {item:minecraft:smoker} smoker, then craft one {item:fisharecool:cooked_iron_fish} cooked iron fish into two {item:minecraft:iron_ingot} iron ingots.\n\n**Now open:** Gold Fish.",
+      "icon": {
+        "item": "fisharecool:iron_fish"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/iron_fish"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "catch_a_gold_fish",
+      "title": "Gold Fish",
+      "description": "*Optional.* Catch a {item:fisharecool:gold_fish} gold fish.\n\n---\nGold, with fins. Same trick as the iron fish: the {item:minecraft:smoker} smoker cooks it, and one {item:fisharecool:cooked_gold_fish} cooked gold fish crafts into a {item:minecraft:gold_ingot} gold ingot. Not dinner. Savings that swim.",
+      "icon": {
+        "item": "fisharecool:gold_fish"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/gold_fish"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      }
+    },
+    {
+      "id": "butcher_table",
+      "title": "Butcher Table",
+      "description": "**Set down a butcher's table** of any wood ({item:butchery:oak_butchers_table} oak, spruce, birch, jungle, acacia, dark oak, mangrove) or the {item:butchery:metal_butchers_table} metal one.\n\n---\nFish clean up on the way to the pan. Land animals don't. Before anything is hung or cut, it needs a table that is not the one you eat at.\n\nThe cook's rule is old and Enoki: {#C4A35A}hang, drain, cut, then cook.{/#} Skip a step and you eat the mistake.\n\nOak grows on nearly every crash island, but some have only a handful of logs. Use whatever tree you have.\n\n## Recipe (crafting table, oak shown)\n- Top: 3 {item:minecraft:stripped_oak_wood} stripped oak wood\n- Middle: {item:minecraft:oak_planks} planks, {item:minecraft:oak_slab} slab, planks\n- Bottom: planks in both corners\n\n**Now open:** Hooks and Cleaver, Butcher's Guide.",
+      "icon": {
+        "item": "butchery:oak_butchers_table"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/butchers_table_placed",
+          "icon": "butchery:oak_butchers_table"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      }
+    },
+    {
       "id": "hooks_and_cleaver",
       "title": "Hooks and Cleaver",
-      "description": "Hang the carcass. A {item:butchery:hook} hook and a {item:butchery:bone_cleaver} bone cleaver. Kill with the cleaver if you want a body instead of a mess of drops.",
+      "description": "**Put up a {item:butchery:hook} hook and craft a {item:butchery:bone_cleaver} bone cleaver.**\n\n---\nThe cleaver is the whole trick of the trade. Kill a farm animal with it and you get a body instead of a scatter of drops: a carcass to hang on the hook, drain, and work properly.\n\nHang the hook from the underside or the side of a block, with two free blocks below it: one for the body and one for the grate that comes later.\n\nOne animal on the hook feeds more than the same animal on the grass. Out here, where every animal on the island is one of a handful, that is not thrift. That is the plan.\n\n## Recipes (crafting table)\n- Hook: 2 {item:minecraft:iron_ingot} iron ingots, 3 {item:minecraft:iron_nugget} iron nuggets\n- Bone cleaver: 3 {item:minecraft:stick} sticks across the top, 2 {item:minecraft:bone} bones below\n\n**Now open:** First Carcass.",
       "icon": {
         "item": "butchery:hook"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/hook"
+          "advancement": "skylore:logged/hook_hung",
+          "icon": "butchery:hook"
         },
         {
           "type": "advancement",
@@ -89,53 +348,26 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 2
+        "x": 2,
+        "y": 3
       }
     },
     {
-      "id": "cow_carcass",
-      "title": "Cow Carcass",
-      "description": "Drop a {item:butchery:cow_carcass} cow carcass with the cleaver. Hang it, drain it, then cut.",
-      "icon": {
-        "item": "butchery:cow_carcass"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/cow_carcass"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 4,
-        "y": 2
-      }
-    },
-    {
-      "id": "pig_carcass",
-      "title": "Pig Carcass",
-      "description": "A {item:butchery:pig_carcass} pig carcass works the same line. Enoki wants variety on the plate, not only beef.",
+      "id": "first_carcass",
+      "title": "First Carcass",
+      "description": "**Hang a farm-animal carcass on your hook:** {item:butchery:cow_carcass} cow, {item:butchery:pig_carcass} pig, {item:butchery:sheep_carcass} sheep, {item:butchery:chicken_carcass} chicken, {item:butchery:rabbit_carcass} rabbit or {item:butchery:goat_carcass} goat.\n\n---\nKill it with the bone cleaver, pick up what it leaves, and use it on the hook. Whatever your island grazes is the right animal. Cows are scarcest of all out here.\n\nFrom here it all happens on the hook, in order: drain it, take the head, skin it, cut it down. The cook would know if you rushed, and so will your stomach.\n\nLeave two of every kind alive. Nothing on this island comes in endless supply, least of all breakfast.\n\n**Now open:** Blood Grate.",
       "icon": {
         "item": "butchery:pig_carcass"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/pig_carcass"
+          "advancement": "skylore:logged/carcass_hung",
+          "icon": "butchery:pig_carcass"
         }
       ],
       "rewards": [
@@ -145,25 +377,31 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 2
+        "x": 3,
+        "y": 3
       }
     },
     {
       "id": "blood_grate",
       "title": "Blood Grate",
-      "description": "Place a {item:butchery:blood_grate} blood grate under the hanging line. Blood has to go somewhere that is not island dirt.",
+      "description": "**Set a {item:butchery:blood_grate} blood grate under the hook and bleed the carcass into it.**\n\n---\nA draining carcass is honest about how much is in it. Use the cleaver on it once and it starts, and give it a full 45 seconds. Blood has to go somewhere that is not the dirt you grow food in.\n\nIt costs about eleven iron, and iron does not grow back. The cook calls it cheap next to scrubbing.\n\n## Recipe (crafting table)\n- 7 {item:minecraft:iron_ingot} iron ingots around the edge, an {item:minecraft:iron_trapdoor} iron trapdoor at top middle, a {item:minecraft:barrel} barrel in the center\n\n**Now open:** Skinning Knife, Spit Roast.",
       "icon": {
         "item": "butchery:blood_grate"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/blood_grate"
+          "advancement": "skylore:logged/blood_grate_placed",
+          "icon": "butchery:blood_grate"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/carcass_bled",
+          "icon": "butchery:bone_cleaver"
         }
       ],
       "rewards": [
@@ -173,29 +411,26 @@
         },
         {
           "type": "xp",
-          "amount": 90
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 1
+        "x": 4,
+        "y": 3
       }
     },
     {
       "id": "skin_rack",
       "title": "Skin Rack and Salt",
-      "description": "Hang the hide on a rack and {item:butchery:salt} salt it. Skip the salt and the hide smells like dinner.",
+      "description": "**Cure a hide on a {item:butchery:skin_rack} skin rack and take the leather.**\n\n---\nThe hide is half the animal and the half most crews throw away. Get it on the rack, or by morning it smells like dinner to everything with teeth.\n\n## In this order\n- Use a pig, sheep or cow hide on the rack, then {item:butchery:salt} salt. Any salt.\n- Use a {item:butchery:rag} rag on water to wet it, then on the rack.\n- Wait a minute and a half. Take the leather with an empty hand.\n\n## Salt\nFill a {item:butchery:basin} basin with a water bucket in the morning, under open sky, on a clear day. The sky takes the water and leaves the salt, but it needs five minutes of sun in one go. If night or rain catches it, break the basin and start over.\n\n## Recipes (crafting table)\n- Skin rack: 5 {item:minecraft:stick} sticks, 3 {item:minecraft:string} string. Rag: 6 string\n- Basin: 3 {item:minecraft:iron_ingot} iron ingots along the bottom, an {item:minecraft:iron_nugget} iron nugget in each top corner\n\n**Now open:** Butcher's Apron.",
       "icon": {
         "item": "butchery:skin_rack"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/skin_rack"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/butchery_salt"
+          "advancement": "skylore:logged/leather_off_the_rack",
+          "icon": "butchery:skin_rack"
         }
       ],
       "rewards": [
@@ -205,26 +440,26 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 1
+        "x": 5,
+        "y": 4
       }
     },
     {
       "id": "skinning_knife",
       "title": "Skinning Knife",
-      "description": "Take the hide without ruining the meat. {item:butchery:iron_skinning_knife} Iron skinning knife. Read the Butcher's Papers first.",
+      "description": "**Skin a drained carcass with an {item:butchery:iron_skinning_knife} iron skinning knife.**\n\n---\nThe cleaver takes the animal apart. The knife takes the hide off without ruining the meat underneath. Keep it sharp and keep it away from the vegetables.\n\nOne more cut with the cleaver takes the head. Then use this knife. A kitchen knife only cuts, it never takes a hide.\n\nA chicken has no hide: use the knife on it four times to pluck it, and two cuts with the cleaver finish the bird.\n\nOnce the head is off, never break a carcass off the hook by hand. You would get one piece of meat and lose the rest.\n\nGo slow on the first hide. A torn skin wastes an animal, and on this island animals are not quick to replace.\n\n## Recipe (crafting table)\n- In one row: a {item:minecraft:stick} stick, then 2 {item:minecraft:iron_ingot} iron ingots\n\n**Now open:** Iron Cleaver, Skin Rack and Salt.",
       "icon": {
         "item": "butchery:iron_skinning_knife"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "butchery:iron_skinning_knife",
-          "count": 1
+          "type": "advancement",
+          "advancement": "skylore:logged/carcass_skinned",
+          "icon": "butchery:iron_skinning_knife"
         }
       ],
       "rewards": [
@@ -234,83 +469,26 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 1
+        "x": 5,
+        "y": 3
       }
     },
     {
       "id": "apron",
       "title": "Butcher's Apron",
-      "description": "Wear the {item:butchery:butchers_apron_chestplate} butcher's apron. Protein stains do not wash out of Academy coats.",
+      "description": "*Optional.* Craft a {item:butchery:butchers_apron_chestplate} butcher's apron and put it on.\n\n---\nEight {item:butchery:goat_skin} goat skins. Goats do not live on the little crash islands, so this one waits until you fly and find some.\n\nAcademy coats do not survive butchery. The stains are permanent and the smell becomes your personality.",
       "icon": {
         "item": "butchery:butchers_apron_chestplate"
       },
       "tasks": [
         {
-          "type": "obtain",
-          "item": "butchery:butchers_apron_chestplate",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 90
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 1
-      }
-    },
-    {
-      "id": "iron_cleaver",
-      "title": "Iron Cleaver",
-      "description": "Upgrade to an {item:butchery:iron_cleaver} iron cleaver. Bone was for the first animal. Iron is for the shop.",
-      "icon": {
-        "item": "butchery:iron_cleaver"
-      },
-      "tasks": [
-        {
-          "type": "obtain",
-          "item": "butchery:iron_cleaver",
-          "count": 1
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 120
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 3
-      }
-    },
-    {
-      "id": "meat_grinder",
-      "title": "Meat Grinder",
-      "description": "Craft a {item:butchery:meat_grinder} meat grinder. Protein that is not a steak still counts.",
-      "icon": {
-        "item": "butchery:meat_grinder"
-      },
-      "tasks": [
-        {
           "type": "advancement",
-          "advancement": "skylore:logged/meat_grinder"
+          "advancement": "skylore:logged/wore_the_apron",
+          "icon": "butchery:butchers_apron_chestplate"
         }
       ],
       "rewards": [
@@ -320,53 +498,26 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 3
-      }
-    },
-    {
-      "id": "sausage",
-      "title": "Sausage",
-      "description": "Fit the sausage attachment and stuff a {item:butchery:raw_sausage} raw sausage. Stuffing is a station, not a joke, and the Enoki will still check the color.",
-      "icon": {
-        "item": "butchery:raw_sausage"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/raw_sausage"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 3
+        "x": 6,
+        "y": 4
       }
     },
     {
       "id": "spit_roast",
-      "title": "Spit Rotisserie",
-      "description": "If the stove is busy, the {item:butchery:wooden_spit_rotisserie} wooden spit still turns. Campfire under, carcass on.",
+      "title": "Spit Roast",
+      "description": "**Roast a whole pig on a {item:butchery:wooden_spit_rotisserie} wooden spit rotisserie and carve it.**\n\n---\nFor the days the stove is busy, or there is no stove yet. Four planks and a stick: the oldest kitchen there is.\n\nNobody turns a spit alone for long. Somebody always wanders over to watch, and then to help, and then to eat.\n\n## How it goes\n- Set the spit over a lit {item:minecraft:campfire} campfire.\n- Drain a pig on the hook and cut it no further. Break it off by hand and it drops whole.\n- Use it on the spit. It is done in a minute and a half and burnt in three.\n- Carve it with a knife or a cleaver.\n- Break the spit and set it up fresh for every pig. On a used spit the next one never browns.\n\n## Recipe (crafting table)\n- Top: {item:minecraft:oak_planks} planks, {item:minecraft:stick} stick, planks\n- Middle: planks at each side (any wood)",
       "icon": {
         "item": "butchery:wooden_spit_rotisserie"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/wooden_spit_rotisserie"
+          "advancement": "skylore:logged/carved_a_spit_roast",
+          "icon": "butchery:wooden_spit_rotisserie"
         }
       ],
       "rewards": [
@@ -376,18 +527,183 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 4,
+        "y": 4
+      }
+    },
+    {
+      "id": "iron_cleaver",
+      "title": "Iron Cleaver",
+      "description": "**Craft an {item:butchery:iron_cleaver} iron cleaver and cut a carcass all the way down.**\n\n---\nBone was for the first animal. Iron is for a kitchen that means to keep going. It is the cleaver of a cook who plans to do this more than once.\n\nOnce the hide is off, three more cuts empty the hook. Either cleaver does it; keep the bone one as a spare.\n\n## Recipe (crafting table)\n- 3 {item:minecraft:stick} sticks across the top, 2 {item:minecraft:iron_ingot} iron ingots below\n\n**Now open:** Meat Grinder.",
+      "icon": {
+        "item": "butchery:iron_cleaver"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/iron_cleaver"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/carcass_cut_down",
+          "icon": "butchery:iron_cleaver"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 6,
         "y": 3
+      }
+    },
+    {
+      "id": "meat_grinder",
+      "title": "Meat Grinder",
+      "description": "**Set down a {item:butchery:meat_grinder} meat grinder.**\n\n---\nNot every cut is a steak. The trimmings, the tough bits, the parts nobody wants on a plate: the grinder makes them into mince, and mince makes them into food. A crew that wastes meat goes hungry with a full larder.\n\nAbout ten iron with the cauldron. Spend it once the camp has iron to spare.\n\n## Recipe (crafting table)\n- {item:minecraft:cauldron} cauldron at top middle, 3 {item:minecraft:iron_ingot} iron ingots and a {item:minecraft:stick} stick below\n\n**Now open:** Sausage.",
+      "icon": {
+        "item": "butchery:meat_grinder"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/meat_grinder_placed",
+          "icon": "butchery:meat_grinder"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 3
+      }
+    },
+    {
+      "id": "sausage",
+      "title": "Sausage",
+      "description": "**Make a {item:butchery:cooked_sausage} sausage, cook it, and eat it.**\n\n---\nFit the {item:butchery:sausage_attachment} sausage attachment to the grinder and feed it raw pork and intestines. Stuffing is a station, not a joke, and the cook will still check the color.\n\nA sausage keeps a carcass's worth of scraps in a shape you can carry. Cook it in a furnace, a smoker or over a campfire. The intestines come from the last cut of a carcass.\n\n*That's the land done. Hang, drain, cut, then cook. You'll do it without thinking now.*\n\n## Recipe (crafting table)\n- Sausage attachment: 3 {item:minecraft:iron_ingot} iron ingots down the left, 2 {item:minecraft:iron_nugget} iron nuggets, {item:minecraft:iron_bars} iron bars on the right",
+      "icon": {
+        "item": "butchery:raw_sausage"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ate_a_sausage",
+          "icon": "butchery:cooked_sausage"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 4
+      }
+    },
+    {
+      "id": "butchers_papers",
+      "title": "Butcher's Guide",
+      "description": "*Optional.* Craft the Butcher's Guide and open it: a {item:minecraft:book} book and any raw meat.\n\n---\nEvery animal, every cut, and which tool takes it. The cook wrote most of it down so you would stop asking.\n\nOne page is wrong. The printer has the hide wet before it is salted. *In the cook's hand, across the margin:* salt first, **then** the rag.",
+      "icon": {
+        "item": "minecraft:book"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/opened_the_butchers_guide",
+          "icon": "minecraft:book"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 10
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 4
       }
     }
   ],
   "links": [
     {
-      "from": "butchers_papers",
+      "from": "protein_orders",
+      "to": "craft_a_fishing_rod",
+      "gate": "and"
+    },
+    {
+      "from": "craft_a_fishing_rod",
+      "to": "fishy_business",
+      "gate": "and"
+    },
+    {
+      "from": "fishy_business",
+      "to": "catch_a_crab",
+      "gate": "and"
+    },
+    {
+      "from": "catch_a_crab",
+      "to": "shellfish",
+      "gate": "and"
+    },
+    {
+      "from": "shellfish",
+      "to": "cook_crab_cakes",
+      "gate": "and"
+    },
+    {
+      "from": "cook_crab_cakes",
+      "to": "cook_seafood_gumbo",
+      "gate": "and"
+    },
+    {
+      "from": "fishy_business",
+      "to": "mining_water",
+      "gate": "and"
+    },
+    {
+      "from": "mining_water",
+      "to": "catch_an_iron_fish",
+      "gate": "and"
+    },
+    {
+      "from": "catch_an_iron_fish",
+      "to": "catch_a_gold_fish",
+      "gate": "and"
+    },
+    {
+      "from": "protein_orders",
       "to": "butcher_table",
       "gate": "and"
     },
@@ -398,36 +714,36 @@
     },
     {
       "from": "hooks_and_cleaver",
-      "to": "cow_carcass",
+      "to": "first_carcass",
       "gate": "and"
     },
     {
-      "from": "cow_carcass",
-      "to": "pig_carcass",
-      "gate": "and"
-    },
-    {
-      "from": "butcher_table",
+      "from": "first_carcass",
       "to": "blood_grate",
       "gate": "and"
     },
     {
       "from": "blood_grate",
-      "to": "skin_rack",
-      "gate": "and"
-    },
-    {
-      "from": "skin_rack",
       "to": "skinning_knife",
       "gate": "and"
     },
     {
       "from": "skinning_knife",
+      "to": "skin_rack",
+      "gate": "and"
+    },
+    {
+      "from": "skin_rack",
       "to": "apron",
       "gate": "and"
     },
     {
-      "from": "hooks_and_cleaver",
+      "from": "blood_grate",
+      "to": "spit_roast",
+      "gate": "and"
+    },
+    {
+      "from": "skinning_knife",
       "to": "iron_cleaver",
       "gate": "and"
     },
@@ -443,7 +759,7 @@
     },
     {
       "from": "butcher_table",
-      "to": "spit_roast",
+      "to": "butchers_papers",
       "gate": "and"
     }
   ],
@@ -453,7 +769,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "galley_crops_and_feasts"
+        "id": "water_secured"
       }
     ]
   }

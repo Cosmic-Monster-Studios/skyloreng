@@ -1,0 +1,50 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "refinedstorage:pattern_grid"
+    },
+    "title": "Open an online Pattern Grid",
+    "description": "It needs a cable to a controller with power.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "refinedstorage:pattern_grid",
+                  "refinedstorage:white_pattern_grid",
+                  "refinedstorage:orange_pattern_grid",
+                  "refinedstorage:magenta_pattern_grid",
+                  "refinedstorage:yellow_pattern_grid",
+                  "refinedstorage:lime_pattern_grid",
+                  "refinedstorage:pink_pattern_grid",
+                  "refinedstorage:gray_pattern_grid",
+                  "refinedstorage:light_gray_pattern_grid",
+                  "refinedstorage:cyan_pattern_grid",
+                  "refinedstorage:purple_pattern_grid",
+                  "refinedstorage:blue_pattern_grid",
+                  "refinedstorage:brown_pattern_grid",
+                  "refinedstorage:green_pattern_grid",
+                  "refinedstorage:red_pattern_grid",
+                  "refinedstorage:black_pattern_grid"
+                ],
+                "state": {
+                  "active": "true"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

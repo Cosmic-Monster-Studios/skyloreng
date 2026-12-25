@@ -1,0 +1,29 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:atomic_disassembler"
+    },
+    "title": "Kill with a Disassembler",
+    "description": "The Atomic Disassembler. The last hit has to be with it in your main hand.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "items": "mekanism:atomic_disassembler"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "crabbersdelight:seafood_gumbo"
+    },
+    "title": "Eat a bowl of seafood gumbo",
+    "description": "One is enough.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "crabbersdelight:seafood_gumbo"
+        }
+      }
+    }
+  }
+}

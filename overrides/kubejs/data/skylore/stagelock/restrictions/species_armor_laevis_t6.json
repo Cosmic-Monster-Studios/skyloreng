@@ -2,7 +2,8 @@
   "type": "stagelock:item",
   "requires": [
     "met_viridis",
-    "harbinger_slain"
+    "harbinger_slain",
+    "ignis_history"
   ],
   "items": [
     "skylore_origins_screen:laevis_solstice_regalia_helmet",

@@ -60,7 +60,7 @@
 	#The Y level threshold in the Overworld where void fall rescue triggers.
 	# Default: -40
 	# Range: -64 ~ 0
-	voidFallRescueY = -40
+	voidFallRescueY = -64
 
 [treasure]
 	#One in this many islets and satellites hides a buried Sky Cache. 0 disables them. Applies to newly generated chunks.

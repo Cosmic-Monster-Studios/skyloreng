@@ -1,0 +1,9 @@
+{
+  "id": "galaxy_charted",
+  "display_name": "Survey: Galaxy Charted",
+  "description": "You know where Atmos is now. Ignis is the nearest world.",
+  "icon": "minecraft:compass",
+  "requires": [
+    "skydock_scout"
+  ]
+}

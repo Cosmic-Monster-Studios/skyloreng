@@ -6,13 +6,13 @@
     "item": "minecraft:end_portal_frame"
   },
   "theme": "end_chorus",
-  "grid_width": 6,
-  "grid_height": 4,
+  "grid_width": 4,
+  "grid_height": 3,
   "tiles": [
     {
       "id": "twelve_eyes",
       "title": "Twelve Eyes",
-      "description": "Twelve eyes of ender.\n\nThe Beryl call them prayers. The eyes just point.\n\n**Now open:** the way to the End.",
+      "description": "**The Gateway.** Craft or carry twelve {item:minecraft:ender_eye} eyes of ender at once.\n\n---\nThe Beryl call them prayers. The eyes only point.\n\nEach one is a pearl and a pinch of {item:minecraft:blaze_powder} blaze powder. Ignis ash, again. Atmos keeps asking you to carry pieces of the first farm.\n\nWhat they point to is far. The nearest one ever charted lay some 7,800 blocks from a crash site. Fly the Skydock ship, not a balloon.\n\nA thrown eye sometimes shatters. Bring more than twelve.\n\n{recipe:minecraft:ender_eye}\n\n**Next:** Find the Stronghold.\n\n**Also open:** Ultimate Clearance (Smoke and Steel) waits on this entry.",
       "icon": {
         "item": "minecraft:ender_eye"
       },
@@ -29,7 +29,7 @@
         },
         {
           "type": "xp",
-          "amount": 500
+          "amount": 50
         },
         {
           "type": "toast",
@@ -47,7 +47,7 @@
     {
       "id": "find_the_stronghold",
       "title": "Find the Stronghold",
-      "description": "Throw an eye and follow it to the stronghold.\n\nSomebody built a door to the Earth Spirit's home and then hid it under an island. On Atmos, somebody built everything.\n\n![The frame. Twelve sockets, twelve eyes.](skylore:textures/quest/end_portal_frame.png)",
+      "description": "**The Gateway.** Find a stronghold and stand inside it.\n\n---\nThrow an eye. Follow it. Throw another.\n\nSomebody built a room for a door and then buried it under an island. On Atmos, somebody built everything.\n\nThe strongholds here lie under the largest islands, deep. One portal room sat more than a hundred blocks below the grass. Where the eyes dive into the ground, dig.\n\nYou do not need to light the ring. You need to stand at it, and listen.\n\n![The frame. Twelve sockets, twelve eyes.](skylore:textures/quest/end_portal_frame.png)\n\n**Now open:** The Crossroads.",
       "icon": {
         "item": "minecraft:end_portal_frame"
       },
@@ -59,45 +59,16 @@
       ],
       "rewards": [
         {
+          "type": "stage",
+          "stage": "cosmic_crossroads"
+        },
+        {
           "type": "loot",
           "table": "skylore:rewards/t5"
         },
         {
           "type": "xp",
-          "amount": 500
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 1
-      }
-    },
-    {
-      "id": "through_the_door",
-      "title": "Through the Door",
-      "description": "Enter the End.\n\nThe Earth Spirit is behind that door, and it has been waiting for you specifically. If you die in there, you wake in your own bed. That is the anomaly paying off. The Crossroads is open.\n\nDo not fight the dragon yet. Read The Crossroads first: what you do about the dragon is the choice, and it cannot be taken back.",
-      "icon": {
-        "item": "minecraft:end_stone"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "minecraft:story/enter_the_end"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "cosmic_crossroads"
-        },
-        {
-          "type": "item",
-          "item": "minecraft:totem_of_undying",
-          "count": 1
-        },
-        {
-          "type": "xp",
-          "amount": 1000
+          "amount": 50
         },
         {
           "type": "toast",
@@ -105,7 +76,7 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 1
       }
     }
@@ -114,11 +85,6 @@
     {
       "from": "twelve_eyes",
       "to": "find_the_stronghold",
-      "gate": "and"
-    },
-    {
-      "from": "find_the_stronghold",
-      "to": "through_the_door",
       "gate": "and"
     }
   ],
@@ -135,6 +101,5 @@
         "id": "readiness_trials"
       }
     ]
-  },
-  "locked_style": "outline"
+  }
 }

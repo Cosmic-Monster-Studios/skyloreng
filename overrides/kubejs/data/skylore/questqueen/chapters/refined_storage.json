@@ -6,52 +6,93 @@
     "item": "refinedstorage:controller"
   },
   "theme": "copper_circuit",
-  "grid_width": 7,
+  "grid_width": 8,
   "grid_height": 4,
   "tiles": [
     {
-      "id": "rs_casing",
-      "title": "Machine Casing",
-      "description": "Refined Storage is the simpler cousin of the Automaton network: cable, casing and a controller. Either network opens Act V; build whichever your base wants.\n\nStart with a casing.",
+      "id": "the_other_network",
+      "title": "The Other Network",
+      "description": "**Brief.** Read the log and tick this entry.\n\n---\n> SECONDARY NETWORK: REFINED STORAGE\n> AUTHOR: ANTHON (UNVERIFIED)\n> RATING: SIMPLER\n\n{#7FB3D5}\"The Automaton network is beautiful. It is also a cathedral. Mine is a shed with very good shelves.\"{/#}\n\nThis is Anthon's way of doing what the Automaton do: a casing, baked processors, a controller, disks. Fewer channels to plan. Fewer things to go wrong at three in the morning.\n\nBuild this network or the Automaton one. Either opens the Null Router case file, and either gets you to Queue Zero.\n\n**Next:** Casing and Processors.",
       "icon": {
         "item": "refinedstorage:machine_casing"
       },
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "skylore:logged/machine_casing"
+          "type": "checkmark"
         }
       ],
       "rewards": [
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "rs_processors",
+      "title": "Casing and Processors",
+      "description": "**Clearance: Storage Network.** Craft a {item:refinedstorage:machine_casing} machine casing, 4 {item:refinedstorage:improved_processor} improved processors and 4 {item:refinedstorage:advanced_processor} advanced processors.\n\n---\n> CASING: 1. IMPROVED: 4. ADVANCED: 4\n> CLEARANCE GRANTED: STORAGE NETWORK\n\nAnthon's processors are baked, not printed. Bind them, mix them, then smelt them like bread.\n\nThis clearance opens the Null Router case file too. Anthon says he will explain. Anthon says that about most things.\n\n## Recipe\n- {item:refinedstorage:quartz_enriched_iron} Quartz-enriched iron: 3 iron and 1 nether quartz make 4. The casing is 8 of it around stone.\n- {item:refinedstorage:processor_binding} Processor binding: string, slime ball, string (makes 8). No slimes nearby? A Mekanism Metallurgic Infuser turns clay into slime balls with bio fuel.\n- Raw processor: a binding, {item:refinedstorage:silicon} silicon (smelted nether quartz) and redstone, plus gold for improved or a diamond for advanced. Smelt it.\n\n**Now craftable:** the controller, grid, disk drive and the rest of the network.\n**Now open:** Null Router.",
+      "icon": {
+        "item": "refinedstorage:advanced_processor"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/machine_casing"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/improved_processor_4"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/advanced_processor_4"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "refined_storage_network"
+        },
         {
           "type": "loot",
           "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 30
+        },
+        {
+          "type": "toast",
+          "message": "CLEARANCE: Storage Network"
         }
       ],
       "pos": {
-        "x": 1,
-        "y": 1
+        "x": 2,
+        "y": 2
       }
     },
     {
       "id": "rs_controller",
       "title": "Controller and Cable",
-      "description": "Craft a {item:refinedstorage:controller} controller and {item:refinedstorage:cable} cable. The controller feeds the network; the cable carries it.\n\n![Controller, disk drive, grid: the smallest network that stores anything.](skylore:textures/quest/rs_network.png)",
+      "description": "**Power it.** Open a {item:refinedstorage:controller} controller that has power, and lay a {item:refinedstorage:cable} cable.\n\n---\n> CONTROLLER ONLINE\n> CABLE: CONNECTED\n> ENERGY: PLEASE\n\nThe controller feeds the network; the cable carries it. Anthon painted his blue and talks to it when he thinks nobody is listening.\n\nHe asks to see a controller before he hands over the way into the Null Router's vault. For him, having carried one is enough.\n\n![Controller, disk drive, grid: the smallest network that stores anything.](skylore:textures/quest/rs_network.png)\n\n**Next:** Disk Drive.",
       "icon": {
         "item": "refinedstorage:controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/refinedstorage_controller"
+          "advancement": "skylore:logged/rs_controller_powered",
+          "icon": "refinedstorage:controller"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cable"
+          "advancement": "skylore:logged/rs_cable_laid",
+          "icon": "refinedstorage:cable"
         }
       ],
       "rewards": [
@@ -61,25 +102,26 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 2,
-        "y": 1
+        "x": 3,
+        "y": 2
       }
     },
     {
       "id": "rs_disk_drive",
       "title": "Disk Drive",
-      "description": "Craft a {item:refinedstorage:disk_drive} Disk Drive and a {item:refinedstorage:1k_storage_disk} 1k Storage Disk. Put the drive on the cable and the disk in the drive. The drive is only a shelf; the disk is where your items actually go.",
+      "description": "**Give it somewhere to put things.** Set down a {item:refinedstorage:disk_drive} Disk Drive and craft a {item:refinedstorage:1k_storage_disk} 1k Storage Disk for it.\n\n---\n> DISK 1K: MOUNTED\n> FREE SPACE: ALL OF IT, FOR NOW\n\nThe drive is only a shelf. The disk is where your items actually go.\n\n**Next:** Grid.",
       "icon": {
         "item": "refinedstorage:disk_drive"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/disk_drive"
+          "advancement": "skylore:logged/rs_disk_drive_placed",
+          "icon": "refinedstorage:disk_drive"
         },
         {
           "type": "advancement",
@@ -93,61 +135,60 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 3,
-        "y": 1
+        "x": 4,
+        "y": 2
       }
     },
     {
       "id": "rs_grid",
       "title": "Grid",
-      "description": "Put a {item:refinedstorage:grid} grid on the wall. A grid makes the network real.\n\n**Now craftable:** Importer, Exporter, Interface, Autocrafter, Pattern Grid, Wireless Transmitter.",
+      "description": "**Look inside.** Put a {item:refinedstorage:grid} Grid on the network and open it.\n\n---\n> GRID SESSION OPEN\n> ITEMS VISIBLE: EVERYTHING\n\nOne screen, every item you own, sorted and searchable. The construction core inside it wants glowstone, so Ignis again.\n\nThe Automaton have a speech for this moment. Anthon just says {#7FB3D5}\"Ooh.\"{/#}\n\n**Next:** Importer and Exporter.",
       "icon": {
         "item": "refinedstorage:grid"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/grid"
+          "advancement": "skylore:logged/rs_grid_online",
+          "icon": "refinedstorage:grid"
         }
       ],
       "rewards": [
         {
-          "type": "stage",
-          "stage": "refined_storage_network"
+          "type": "loot",
+          "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
-          "message": "CLEARANCE: Storage Network"
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 1
+        "x": 5,
+        "y": 2
       }
     },
     {
       "id": "rs_io",
       "title": "Importer and Exporter",
-      "description": "Craft an {item:refinedstorage:importer} Importer and an {item:refinedstorage:exporter} Exporter. An Importer on a chest or machine pulls items into the network; an Exporter pushes out whatever you set in its filter.",
+      "description": "**Let it reach.** Set down an {item:refinedstorage:importer} Importer and an {item:refinedstorage:exporter} Exporter.\n\n---\n> IMPORTER: PULLING. EXPORTER: PUSHING\n\nAn Importer on a chest or machine pulls items into the network. An Exporter pushes out whatever you set in its filter. Between them, your furnaces stop needing you.\n\n**Next:** Autocrafter.",
       "icon": {
         "item": "refinedstorage:importer"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/importer"
+          "advancement": "skylore:logged/rs_importer_fitted",
+          "icon": "refinedstorage:importer"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/exporter"
+          "advancement": "skylore:logged/rs_exporter_fitted",
+          "icon": "refinedstorage:exporter"
         }
       ],
       "rewards": [
@@ -157,47 +198,41 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 5,
-        "y": 1
+        "x": 6,
+        "y": 2
       }
     },
     {
       "id": "rs_autocrafter",
       "title": "Autocrafter",
-      "description": "Craft an {item:refinedstorage:autocrafter} Autocrafter and a {item:refinedstorage:pattern_grid} Pattern Grid, and teach the network a recipe: put a blank {item:refinedstorage:pattern} pattern in the Pattern Grid, lay out the recipe and encode it, then put the pattern in the Autocrafter. The item now shows in your Grid as craftable. Ask for it and the network makes it.\n\nA network that crafts for you is, in Automaton terms, alive. Act V is open.",
+      "description": "**Teach it to make things.** Put an {item:refinedstorage:autocrafter} Autocrafter and a {item:refinedstorage:pattern_grid} Pattern Grid on the network, and open both.\n\n---\n> AUTOCRAFTER: READY\n> PATTERNS: AWAITING INPUT\n\nPut a blank {item:refinedstorage:pattern} pattern in the Pattern Grid, lay out a recipe and encode it, then slot the pattern into the Autocrafter. Ask the Grid for the item and the network makes it.\n\nIn Automaton terms the network is now *awake*. The Null Router case file counts this Autocrafter as proof.\n\n**Counts toward:** Queue Zero, in Null Router.",
       "icon": {
         "item": "refinedstorage:autocrafter"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/autocrafter"
+          "advancement": "skylore:logged/rs_autocrafter_online",
+          "icon": "refinedstorage:autocrafter"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/pattern_grid"
+          "advancement": "skylore:logged/rs_pattern_grid_online",
+          "icon": "refinedstorage:pattern_grid"
         }
       ],
       "rewards": [
-        {
-          "type": "stage",
-          "stage": "automaton_network"
-        },
         {
           "type": "loot",
           "table": "skylore:rewards/t4"
         },
         {
           "type": "xp",
-          "amount": 800
-        },
-        {
-          "type": "toast",
-          "message": "Automaton Network: Online"
+          "amount": 80
         },
         {
           "type": "questqueen_skills:skill_xp",
@@ -205,25 +240,27 @@
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 1
+        "x": 7,
+        "y": 2
       }
     },
     {
       "id": "rs_kitchen",
       "title": "Kitchen Station",
-      "description": "Refined Cooking puts your whole pantry on the network. Craft a {item:refinedcooking:kitchen_station} Kitchen Station and an access point, and cook from anywhere the network reaches.\n\nThe Enoki consider this the single greatest achievement of the Automaton.",
+      "description": "*Optional.* Use a {item:refinedcooking:kitchen_network_card} Kitchen Network Card on a {item:refinedcooking:kitchen_station} Kitchen Station, put the card in a {item:refinedcooking:kitchen_access_point} Kitchen Access Point on your network, and open it once more.\n\n---\n> PANTRY: NETWORKED\n\nThe whole pantry on the network: cook from anywhere it reaches. The Enoki consider this the single greatest achievement of the Automaton. The Automaton did not build it. Nobody has told the Enoki.",
       "icon": {
         "item": "refinedcooking:kitchen_station"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/kitchen_station"
+          "advancement": "skylore:logged/kitchen_card_bound",
+          "icon": "refinedcooking:kitchen_network_card"
         },
         {
           "type": "advancement",
-          "advancement": "skylore:logged/kitchen_access_point"
+          "advancement": "skylore:logged/kitchen_access_point_linked",
+          "icon": "refinedcooking:kitchen_access_point"
         }
       ],
       "rewards": [
@@ -233,18 +270,23 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
-        "x": 4,
-        "y": 2
+        "x": 5,
+        "y": 3
       }
     }
   ],
   "links": [
     {
-      "from": "rs_casing",
+      "from": "the_other_network",
+      "to": "rs_processors",
+      "gate": "and"
+    },
+    {
+      "from": "rs_processors",
       "to": "rs_controller",
       "gate": "and"
     },

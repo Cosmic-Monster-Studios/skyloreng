@@ -1,0 +1,30 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "mekanism:ultimate_energy_cube"
+    },
+    "title": "Open an Ultimate Energy Cube",
+    "description": "Placed as one, or upgraded where it stands with an installer.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "opened": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "mekanism:ultimate_energy_cube"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

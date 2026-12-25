@@ -365,7 +365,7 @@ vanilla_button {
 
 element {
   interactable = false
-  source = ^^^%n%Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"game_time"}/24000)+1","decimal":"false"}} · {"placeholder":"current_biome","values":{"as_key":"false"}} · {"placeholder":"player_x_coordinate"}, {"placeholder":"player_y_coordinate"}, {"placeholder":"player_z_coordinate"}%n%^^^
+  source = ^^^%n%Day {"placeholder":"calc","values":{"expression":"floor({"placeholder":"world_daytime"}/24000)+1","decimal":"false"}} · {"placeholder":"current_biome","values":{"as_key":"false"}} · {"placeholder":"player_x_coordinate"}, {"placeholder":"player_y_coordinate"}, {"placeholder":"player_z_coordinate"}%n%^^^
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

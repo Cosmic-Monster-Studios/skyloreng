@@ -7,11 +7,14 @@
 // - Noven's Block of Massive Mass: while it is anywhere in a player's inventory, a 30-second
 //   slowness pulse every 5 minutes. The lore says the show is carrying it.
 //
-// Triggers go through the QuestQueen command with the PLAYER's command source, same route as
-// 15_calyx_itch.js, and each fires once per player (persistentData guard).
+// The two story beats grant hidden advancements (skylore:logged/first_respawn, void_rescue) through
+// global.grantAdvancement; the tiles are revealed by and check those advancements. Once per player.
 
-// Matches voidFallRescueY in config/skylore_islands-server.toml, with a little margin.
-var VOID_LINE_Y = -35
+// Below every island (Atmos islands sit at Y 60-260). Skylore Islands rescues at voidFallRescueY
+// (-64); a player at terminal speed crosses a few blocks per tick, so the line sits well above the
+// rescue point or a 10-tick sample misses the fall. Back above RESCUED_Y alive = rescued.
+var VOID_LINE_Y = 20
+var RESCUED_Y = 40
 var MASSIVE_MASS = 'skylore:block_of_massive_mass'
 var MASS_PULSE_TICKS = 6000
 var MASS_SLOW_SECONDS = 30
@@ -28,11 +31,14 @@ function runAsPlayer(player, command) {
 	}
 }
 
-function fireOnce(player, flag, triggerId) {
+// Grants the hidden tracking advancement the tile checks. The flag is set only once the grant
+// landed, so a failed grant retries next time. New flag keys: old saves may hold the burned ones.
+function fireOnce(player, flag, advancementId) {
 	if (player.persistentData.getBoolean(flag)) return
-	player.persistentData.putBoolean(flag, true)
-	if (runAsPlayer(player, 'questqueen trigger ' + triggerId)) {
-		console.info('[Skylore] protocol: ' + triggerId + ' fired for ' + player.username)
+	if (typeof global.grantAdvancement !== 'function') return
+	if (global.grantAdvancement(player, advancementId)) {
+		player.persistentData.putBoolean(flag, true)
+		console.info('[Skylore] protocol: ' + advancementId + ' granted to ' + player.username)
 	}
 }
 
@@ -57,20 +63,20 @@ PlayerEvents.respawned(event => {
 	player.persistentData.putBoolean('skylore_void_falling', false)
 	// Leaving the End through the exit portal is a respawn too; only a real death counts.
 	if (event.endConquered) return
-	fireOnce(player, 'skylore_first_respawn_fired', 'first_respawn')
+	fireOnce(player, 'skylore_first_respawn_granted', 'skylore:logged/first_respawn')
 })
 
 PlayerEvents.tick(event => {
 	const player = event.player
 	if (!player || player.tickCount % 10 !== 0) return
 
-	if (!player.persistentData.getBoolean('skylore_void_rescue_fired')) {
+	if (!player.persistentData.getBoolean('skylore_void_rescue_granted')) {
 		if (String(player.level.dimension) === 'minecraft:overworld') {
 			if (player.y < VOID_LINE_Y) {
 				player.persistentData.putBoolean('skylore_void_falling', true)
-			} else if (player.persistentData.getBoolean('skylore_void_falling') && player.y > 0 && player.alive) {
+			} else if (player.persistentData.getBoolean('skylore_void_falling') && player.y > RESCUED_Y && player.alive) {
 				player.persistentData.putBoolean('skylore_void_falling', false)
-				fireOnce(player, 'skylore_void_rescue_fired', 'void_rescue')
+				fireOnce(player, 'skylore_void_rescue_granted', 'skylore:logged/void_rescue')
 			}
 		}
 	}

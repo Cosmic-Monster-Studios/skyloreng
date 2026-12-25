@@ -1,0 +1,144 @@
+{
+  "id": "skylore:the_swarm",
+  "title": "The Swarm",
+  "order": 406,
+  "icon": {
+    "item": "ad_astra:mercury_globe"
+  },
+  "theme": "ember_forge",
+  "grid_width": 5,
+  "grid_height": 3,
+  "tiles": [
+    {
+      "id": "sunward_orders",
+      "title": "Sunward Orders",
+      "description": "**Sunward.** Read the orders: tick this entry.\n\n---\n*Survival Log.*\n\nThe chart has one more line on it, closer to the star than anything should live. Mercury.\n\nThe ultimate tier is in your hands. Whatever you build next, you build with the sun.\n\n**Next:** Tier 3 Rocket.",
+      "icon": {
+        "glyph": "rocket"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "tier_3_rocket",
+      "title": "Tier 3 Rocket",
+      "description": "**Sunward.** Build a {item:ad_astra:tier_3_rocket} tier 3 rocket and stand it on a launch pad.\n\n---\nA bigger hull for a longer fall toward the light.\n\n**Next:** Land on Mercury.",
+      "icon": {
+        "item": "ad_astra:tier_3_rocket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/tier_3_rocket_on_its_pad",
+          "icon": "ad_astra:tier_3_rocket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t5"
+        },
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "land_on_mercury",
+      "title": "Land on Mercury",
+      "description": "**Sunward.** Land on Mercury.\n\n---\nThe nearest rock to the star.\n\nOne side of it burns and the other never warms. You stand on the line between them, in a full {item:ad_astra:netherite_space_suit} netherite space suit (the plain one burns here), beside a ship you built.\n\nYou came down on one small island with no way off it. This is how far off it goes now.",
+      "icon": {
+        "item": "ad_astra:mercury_globe"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ad_astra:mercury"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 100
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 2
+      }
+    },
+    {
+      "id": "first_light",
+      "title": "First Light",
+      "description": "**Waiting.** This entry cannot be finished yet.\n\n---\n*Waiting: this part of the voyage is not built yet.*",
+      "icon": {
+        "glyph": "star"
+      },
+      "tasks": [
+        {
+          "type": "trigger",
+          "trigger": "skylore:waiting/first_light"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 2
+      },
+      "hidden_until": {
+        "type": "trigger",
+        "id": "skylore:waiting/first_light"
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "sunward_orders",
+      "to": "tier_3_rocket",
+      "gate": "and"
+    },
+    {
+      "from": "tier_3_rocket",
+      "to": "land_on_mercury",
+      "gate": "and"
+    },
+    {
+      "from": "land_on_mercury",
+      "to": "first_light",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_v",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "stage",
+        "id": "mekanism_ultimate_tier"
+      }
+    ]
+  }
+}

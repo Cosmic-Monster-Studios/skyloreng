@@ -1,20 +1,20 @@
 {
   "id": "skylore:by_air",
   "title": "Canvas and Heat",
-  "order": 11,
+  "order": 4,
   "icon": {
-    "item": "average_hot_air_balloons:white_hot_air_balloon"
+    "item": "immersive_aircraft:biplane"
   },
   "theme": "paper_scroll",
-  "grid_width": 6,
-  "grid_height": 4,
+  "grid_width": 5,
+  "grid_height": 3,
   "tiles": [
     {
-      "id": "start_flight_training",
-      "title": "Module 7: Rudimentary Airframes",
-      "description": "Academy Module 7, the one everyone slept through: if stranded, build something that flies from timber and canvas.\n\nStart with canvas and heat. Engines wait.",
+      "id": "module_8",
+      "title": "Module 8: Powered Flight",
+      "description": "*Optional.* **Module 8: Powered Flight.** Open the module: tick this entry.\n\n---\nModule 8 picks up where the balloon left off: put an engine on it.\n\nThe Academy wrote this module for a hangar with a parts catalog. You have a crash site, a furnace and whatever the last island had lying around. The order of work is the same either way.\n\n## The Module 8 sequence\n- **First:** boiler, engine and propeller.\n- **Then:** a hull.\n- **Last:** a real aircraft.\n\n## Fuel\n- Engines burn furnace fuel: coal, charcoal, logs.\n- Carry more than you think you need. The islands are farther apart than they look.\n\n**Start with:** Powerplant, already open beside this entry.",
       "icon": {
-        "glyph": "rocket"
+        "item": "minecraft:book"
       },
       "tasks": [
         {
@@ -24,15 +24,11 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 50
-        },
-        {
-          "type": "command",
-          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_academy_module_7\"] 1"
+          "amount": 5
         }
       ],
       "scrolls": [
-        "skylore:by_air_start_flight_training"
+        "skylore:by_air_module_8"
       ],
       "pos": {
         "x": 1,
@@ -40,73 +36,9 @@
       }
     },
     {
-      "id": "hot_air_balloon",
-      "title": "Hot Air Balloon",
-      "description": "Craft a {item:average_hot_air_balloons:white_hot_air_balloon} hot air balloon in any color. Shears and wool for the envelope, a basket, and fuel.\n\nThe earliest flight the binder allows, and the first time you leave an island without jumping off it.\n\n**Now craftable:** boiler, engine, propeller and sail.\n\n**Now open:** Windward.",
-      "icon": {
-        "item": "average_hot_air_balloons:white_hot_air_balloon"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/hot_air_balloon"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "stage",
-          "stage": "aircraft_parts"
-        },
-        {
-          "type": "xp",
-          "amount": 200
-        },
-        {
-          "type": "toast",
-          "message": "CLEARANCE: Academy Airframe"
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 1
-      }
-    },
-    {
-      "id": "ballast_and_fuel",
-      "title": "Sandbags and Fuel",
-      "description": "Craft a {item:average_hot_air_balloons:sandbag} sandbag and {item:average_hot_air_balloons:balloon_fuel} balloon fuel. Fuel climbs (left-click in the basket); sandbags descend.\n\nLoad a sandbag when you need to come down. Do not drop it on the Enoki.",
-      "icon": {
-        "item": "average_hot_air_balloons:sandbag"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/sandbag"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/balloon_fuel"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 100
-        }
-      ],
-      "pos": {
-        "x": 3,
-        "y": 1
-      }
-    },
-    {
       "id": "powerplant",
       "title": "Powerplant",
-      "description": "Craft a {item:immersive_aircraft:boiler} boiler, an {item:immersive_aircraft:engine} engine, and a {item:immersive_aircraft:propeller} propeller.\n\nHull, boiler, engine, propeller. Miss one and you have built a shed. Boiler first: an engine with nothing to boil is a very expensive paperweight.\n\n**Now craftable:** hulls.",
+      "description": "**Exercise 8.1.** Craft a {item:immersive_aircraft:boiler} boiler, an {item:immersive_aircraft:engine} engine, and a {item:immersive_aircraft:propeller} propeller.\n\n---\nAn aircraft, says Module 8, is four things: hull, boiler, engine, propeller. Miss one and you have built a shed.\n\nBoiler first. An engine with nothing to boil is a very expensive paperweight.\n\nThe balloon went where you looked, slowly. This goes where you point it, fast, which means the mistakes arrive sooner and are entirely yours.\n\n**Now craftable:** hulls and hull reinforcement, plus the better parts: enhanced propeller, steel boiler and eco engine. The nether engine wants blaze rods and netherite, so plan on Ignis first.\n\n**Next:** Hull.",
       "icon": {
         "item": "immersive_aircraft:engine"
       },
@@ -131,7 +63,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -139,14 +71,17 @@
         }
       ],
       "pos": {
-        "x": 2,
+        "x": 1,
         "y": 2
-      }
+      },
+      "scrolls": [
+        "skylore:by_air_gate_hulls"
+      ]
     },
     {
       "id": "hull",
       "title": "Hull",
-      "description": "Craft a {item:immersive_aircraft:hull} hull. It is the body of the aircraft; reinforcement can wait until you have flown one.\n\n**Now craftable:** the airship, biplane, gyrodyne and quadrocopter, and the Man of Many Planes frames.",
+      "description": "**Exercise 8.2.** Craft a {item:immersive_aircraft:hull} hull.\n\n---\nThe hull is the body of the aircraft, the part everything else bolts onto and the part you sit in when it all goes wrong.\n\nReinforcement can wait until you have flown one. The Academy's word for an aircraft with every upgrade and no flight hours is \"museum\".\n\n**Now craftable:** the airship, biplane, gyrodyne and quadrocopter, and the scarlet biplane. The economy plane waits for industrial gears, one tile on.\n\n**Next:** An Actual Aircraft.",
       "icon": {
         "item": "immersive_aircraft:hull"
       },
@@ -163,7 +98,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -171,21 +106,22 @@
         }
       ],
       "pos": {
-        "x": 3,
+        "x": 2,
         "y": 2
       }
     },
     {
       "id": "aircraft",
       "title": "An Actual Aircraft",
-      "description": "Craft an {item:immersive_aircraft:airship} airship, {item:immersive_aircraft:biplane} biplane, {item:immersive_aircraft:gyrodyne} gyrodyne, {item:immersive_aircraft:quadrocopter} quadrocopter, or a Man of Many Planes {item:man_of_many_planes:economy_plane} economy plane or {item:man_of_many_planes:scarlet_biplane} scarlet biplane. Place it, get in, and learn the controls over open air.\n\nAirship for moving a base. Biplane for fun. Gyrodyne lands on things that are not runways, which is most of Atmos.\n\n**Now craftable:** upgrades and heavy frames.",
+      "description": "**Exercise 8.3.** Build one and climb in: an {item:immersive_aircraft:airship} airship, {item:immersive_aircraft:biplane} biplane, {item:immersive_aircraft:gyrodyne} gyrodyne, {item:immersive_aircraft:quadrocopter} quadrocopter, or a {item:man_of_many_planes:scarlet_biplane} scarlet biplane. The economy plane comes after: its industrial gears open with this tile.\n\n---\nScavenged boiler, hand-cut propeller, a hull hammered together on an island that was not on any chart. Module 8 has a certificate for this. Nobody has ever signed one this far from the Academy.\n\n## Which frame\n- **Airship** for moving a base.\n- **Biplane** for fun.\n- **Gyrodyne** lands on things that are not runways, which is most of Atmos.\n\n*Advice:* place it, get in, and learn the controls over open air, not over your camp. **Right Alt** gets you out.\n\n**Now craftable:** upgrades and heavy frames.\n\n**Now open:** Windward: real ships, built around a dock.",
       "icon": {
         "item": "immersive_aircraft:biplane"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/aircraft"
+          "advancement": "skylore:logged/flew_aircraft",
+          "icon": "immersive_aircraft:biplane"
         }
       ],
       "rewards": [
@@ -199,7 +135,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         },
         {
           "type": "toast",
@@ -207,14 +143,14 @@
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 2
       }
     },
     {
       "id": "upgrades",
       "title": "Upgrades",
-      "description": "Fit an upgrade: {item:immersive_aircraft:industrial_gears} industrial gears, {item:immersive_aircraft:sturdy_pipes} sturdy pipes, or {item:immersive_aircraft:improved_landing_gear} improved landing gear.\n\nImproved Landing Gear is for people who intend to stop, rather than arrive.",
+      "description": "*Optional.* Craft an upgrade: {item:immersive_aircraft:industrial_gears} industrial gears, {item:immersive_aircraft:sturdy_pipes} sturdy pipes, or {item:immersive_aircraft:improved_landing_gear} improved landing gear.\n\n---\nFit it to the aircraft once you have it. Improved Landing Gear gets you off the ground sooner. Stopping is your own problem, and now it takes more room.",
       "icon": {
         "item": "immersive_aircraft:industrial_gears"
       },
@@ -231,25 +167,26 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
-        "x": 5,
+        "x": 4,
         "y": 2
       }
     },
     {
       "id": "heavy_frame",
       "title": "Heavy Frame",
-      "description": "Craft a {item:immersive_aircraft:cargo_airship} cargo airship, {item:immersive_aircraft:bamboo_hopper} bamboo hopper, or {item:immersive_aircraft:warship} warship. These are the long-haul frames for island-to-island runs.\n\nThe cargo airship is a warehouse that has learned to be somewhere else.",
+      "description": "*Optional.* Build a {item:immersive_aircraft:cargo_airship} cargo airship, {item:immersive_aircraft:bamboo_hopper} bamboo hopper or {item:immersive_aircraft:warship} warship, and climb aboard.\n\n---\nThese are the long-haul frames for island-to-island runs.\n\nThe cargo airship is a warehouse that has learned to be somewhere else.",
       "icon": {
         "item": "immersive_aircraft:cargo_airship"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/heavy_frame"
+          "advancement": "skylore:logged/boarded_a_heavy_frame",
+          "icon": "immersive_aircraft:cargo_airship"
         }
       ],
       "rewards": [
@@ -259,31 +196,16 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
-        "x": 4,
+        "x": 3,
         "y": 3
       }
     }
   ],
   "links": [
-    {
-      "from": "start_flight_training",
-      "to": "hot_air_balloon",
-      "gate": "and"
-    },
-    {
-      "from": "hot_air_balloon",
-      "to": "ballast_and_fuel",
-      "gate": "and"
-    },
-    {
-      "from": "hot_air_balloon",
-      "to": "powerplant",
-      "gate": "and"
-    },
     {
       "from": "powerplant",
       "to": "hull",
@@ -311,7 +233,7 @@
     "conditions": [
       {
         "type": "stage",
-        "id": "camp_established"
+        "id": "aircraft_parts"
       }
     ]
   }

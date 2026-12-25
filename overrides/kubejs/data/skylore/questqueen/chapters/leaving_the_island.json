@@ -1,0 +1,434 @@
+{
+  "id": "skylore:leaving_the_island",
+  "title": "Leaving the Island",
+  "order": 3,
+  "icon": {
+    "item": "average_hot_air_balloons:white_hot_air_balloon"
+  },
+  "theme": "paper_scroll",
+  "grid_width": 6,
+  "grid_height": 5,
+  "tiles": [
+    {
+      "id": "read_the_map",
+      "title": "Read the Map",
+      "description": "*Optional.* Press **F4** to open the map, then tick this entry. It fills in as you walk and fly.\n\n---\nBefore you leave, set a waypoint on your camp. From the air every island looks like the last one, and the Academy's charts are no help here: you are drawing the first one.",
+      "icon": {
+        "item": "minecraft:map"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 5
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 1
+      }
+    },
+    {
+      "id": "paraglider",
+      "title": "Paraglider",
+      "description": "*Optional.* Craft a {item:paraglider:paraglider} paraglider and glide with it.\n\n---\nA glider gets you down a cliff in one piece and across a short gap. It will not get you off the island; for that, build the balloon.\n\nKeep it in your hand: it opens once you are falling and folds when you land. Campfire smoke lifts you, so a fire at the edge is an updraft.\n\n{recipe:paraglider:paraglider}\n\n- Leather comes from rotten flesh cured on a campfire (30 seconds a piece).\n\n**Next:** Rope Bridge.",
+      "icon": {
+        "item": "paraglider:paraglider"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/glided",
+          "icon": "paraglider:paraglider"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "item",
+          "item": "paraglider:stamina_vessel",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "paraglider:heart_container",
+          "count": 1
+        },
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ],
+      "pos": {
+        "x": 1,
+        "y": 2
+      }
+    },
+    {
+      "id": "rope_bridge",
+      "title": "Rope Bridge",
+      "description": "*Optional.* Craft a {item:ropebridge:bridge_builder} Bridge Building Gun and build a rope bridge with it.\n\n---\nA bad jump over open air ends with the currents carrying you back where you started. A rope gets you across. Mostly.\n\n## How it works\n- Stand on solid ground, aim straight across the gap, hold use for a second and let go. Every block of bridge takes one wooden slab and two {item:ropebridge:rope} rope. Use oak, birch, spruce, jungle, acacia, dark oak, cherry, mangrove or bamboo: the gun eats most other slabs and builds nothing.\n- Rope: 3 string and 3 vines make 8. The far end can be at most one block higher or lower for every five blocks of length.\n- It reaches up to 400 blocks, but only north, south, east or west, and only onto ground you can aim at. Most neighboring islands are farther than that or off the line.\n- For short gaps, you can place blocks out ahead of you while you walk, and climbable ropes get you down a cliff face to the ore underneath.",
+      "icon": {
+        "item": "ropebridge:bridge_builder"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "ropebridge:main/build_bridge",
+          "icon": "ropebridge:bridge_builder"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 2
+      }
+    },
+    {
+      "id": "module_7",
+      "title": "Module 7: Rudimentary Airframes",
+      "description": "**Module 7: Rudimentary Airframes.** Open the module: tick this entry. The Academy handbook for Module 7 goes into your pack.\n\n---\nThe stars matched no chart. Nobody is coming to a place nobody can find, so the protocol turns the page: **if they cannot reach you, you go to them.**\n\nThe binder's last page is blank. Module 7 is not. It is the one every cadet slept through, a single afternoon on building something that flies from timber and canvas. The instructor called it \"a formality\". The instructor was standing on a planet.\n\nThe {#C4A35A}Module 7 sequence{/#} is short and in order: an envelope to hold the heat, a basket to hold you, a balloon, fuel to climb and ballast to come down. Then you cross the gap and land on someone else's island.\n\nCanvas and heat first. Engines wait.\n\n**Next:** Envelope.",
+      "icon": {
+        "glyph": "rocket"
+      },
+      "tasks": [
+        {
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "xp",
+          "amount": 5
+        },
+        {
+          "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_academy_module_7\"] 1"
+        }
+      ],
+      "scrolls": [
+        "skylore:by_air_start_flight_training"
+      ],
+      "pos": {
+        "x": 1,
+        "y": 3
+      }
+    },
+    {
+      "id": "envelope",
+      "title": "Envelope",
+      "description": "**Exercise 7.1.** Craft a {item:average_hot_air_balloons:white_balloon} balloon envelope in any color: 8 wool of one color around a {item:minecraft:furnace} furnace.\n\n---\nThe envelope is the lift. Hot air goes in at the bottom, the wool holds it, and the whole thing wants to go up more than you want to stay down.\n\nThe furnace in the middle is the burner. The Academy's diagram shows a gas jet. You have a furnace. The physics, so far, does not seem to mind.\n\n## Recipe\n{recipe:average_hot_air_balloons:white_balloon}\n\n- No sheep? 4 {item:minecraft:string} string make 1 wool, and spiders come every night. That is 32 string for one envelope.\n\n**Next:** Basket.",
+      "icon": {
+        "item": "average_hot_air_balloons:white_balloon"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/balloon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 2,
+        "y": 3
+      }
+    },
+    {
+      "id": "basket",
+      "title": "Basket",
+      "description": "**Exercise 7.2.** Craft a {item:average_hot_air_balloons:balloon_basket} balloon basket: 2 iron ingots and 4 leather.\n\n---\nThe basket is the part you stand in, so it is the part to get right.\n\nThe Academy assumes a supply officer with a crate of hides. You have zombies. Zombies, it turns out, are a supply officer: they bring {item:minecraft:rotten_flesh} rotten flesh to your door every night, free of charge.\n\n## Recipe\n{recipe:average_hot_air_balloons:balloon_basket}\n\n## Leather without cows\n- Cure {item:minecraft:rotten_flesh} rotten flesh on a {item:minecraft:campfire} campfire: 30 seconds turns one piece into {item:minecraft:leather} leather.\n- The whole balloon takes about 8 leather. Start a pile now.\n\n**Next:** Hot Air Balloon.",
+      "icon": {
+        "item": "average_hot_air_balloons:balloon_basket"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/balloon_basket"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "hot_air_balloon",
+      "title": "Hot Air Balloon",
+      "description": "**Exercise 7.3.** Craft a {item:average_hot_air_balloons:white_hot_air_balloon} hot air balloon in any color: the envelope on top, the basket below, 1 iron ingot and 6 string.\n\n---\nThe earliest flight the binder allows, and the first time you will leave an island without jumping off it.\n\nPut it together and it stops being parts. It sits at the edge of the camp, tugging at nothing, and for the first time since the crash the sky looks like a road instead of a wall.\n\n{#C4A35A}One hit brings it down.{/#} Canvas does not argue with arrows or teeth. Fly in daylight.\n\n## Recipe\n{recipe:average_hot_air_balloons:white_hot_air_balloon}\n\n**Next:** Fuel and Sandbags.",
+      "icon": {
+        "item": "average_hot_air_balloons:white_hot_air_balloon"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/hot_air_balloon"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "fuel_and_sandbags",
+      "title": "Fuel and Sandbags",
+      "description": "**Exercise 7.4.** Craft {item:average_hot_air_balloons:balloon_fuel} balloon fuel and a {item:average_hot_air_balloons:sandbag} sandbag.\n\n---\nFuel lifts a balloon, a sandbag sinks it, and the forward key inches it the way you look. The wind has no say in it.\n\n## Recipes\n- **Fuel:** 2 leather and 2 coal or charcoal make 3. Fuel climbs (left-click in the basket).\n- **Sandbags:** 2 leather and 2 sand make 3. No sand on your island? 2 leather and 2 {item:minecraft:gravel} gravel make 3 as well. A sandbag brings you down for a few seconds.\n- **Leather:** rotten flesh cured on a campfire, 30 seconds a piece.\n\nTake more fuel than you think you need. The next island is often higher than it looks.\n\nDo not drop a sandbag on the Enoki.\n\n**Next:** Landfall.",
+      "icon": {
+        "item": "average_hot_air_balloons:sandbag"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/balloon_fuel"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/sandbag"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "landfall",
+      "title": "Landfall",
+      "description": "**Exercise 7.5.** Stand on the ground of another island. Your own island and a platform built out over the void do not count; real ground on a different island does.\n\n---\n*Survival Log, Day ?.*\n\n{size:16}{#C4A35A}Landfall.{/#}{/size}\n\nThe camp shrank behind you until it was a smudge of smoke, then nothing. Below the basket, cloud. Ahead, a shape that slowly became trees.\n\nThe basket scraped, tipped, held. You stepped out onto grass that was not yours.\n\nDifferent soil. Different trees. Somebody else's island, and it was here all along, just out of reach.\n\nYou crashed on the first one. You chose this one. That is the difference between a survivor and a pilot.\n\n**Now craftable:** boiler, engine, propeller and sail, and the Wooden Jetpack.\n\n**Now open:** Canvas and Heat, Neighbors, and the wrecks in Pieces of Atmos.",
+      "icon": {
+        "item": "minecraft:grass_block"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/landfall"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "stage",
+          "stage": "aircraft_parts"
+        },
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t2_field"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        },
+        {
+          "type": "toast",
+          "message": "Landfall. Canvas and Heat is open."
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 3
+      }
+    },
+    {
+      "id": "the_way_back",
+      "title": "The Way Back",
+      "description": "*Optional.* After Landfall, stand on your crash island again.\n\n---\nGetting there is half a trip. Islands drift out of sight behind the clouds, and nothing on Atmos stays where you think it was, except your bed.\n\nThe Academy calls this \"return to base\". You will call it home before you notice. Mark it on the map next time you set out.",
+      "icon": {
+        "item": "minecraft:red_bed"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/way_back"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 2
+      }
+    },
+    {
+      "id": "pathfinder",
+      "title": "Nature's Compass",
+      "description": "*Optional.* Craft a {item:naturescompass:naturescompass} Nature's Compass (saplings, logs and a compass) and let it find you a biome.\n\n---\nAtmos was assembled, not grown: biomes sit next to each other with no reason you can see. Right-click the compass, pick a biome, and the needle points the way. Pick a heading before you take off.\n\n{recipe:naturescompass:naturescompass}\n\n**Next:** Explorer's Compass.",
+      "icon": {
+        "item": "naturescompass:naturescompass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/found_a_biome",
+          "icon": "naturescompass:naturescompass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 4
+      }
+    },
+    {
+      "id": "explorers_compass",
+      "title": "Explorer's Compass",
+      "description": "*Optional.* Craft an {item:explorerscompass:explorerscompass} Explorer's Compass and let it find you a structure. It takes cobwebs and cracked stone bricks, so it usually waits until you find a ruin.\n\n---\nWhere the Nature's Compass finds biomes, this one points at structures: ruins, towers, wrecks. Right-click it and pick one.\n\nIt will not find the people you are looking for. That takes asking around.",
+      "icon": {
+        "item": "explorerscompass:explorerscompass"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/found_a_structure",
+          "icon": "explorerscompass:explorerscompass"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 6,
+        "y": 5
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "module_7",
+      "to": "paraglider",
+      "gate": "and"
+    },
+    {
+      "from": "paraglider",
+      "to": "rope_bridge",
+      "gate": "and"
+    },
+    {
+      "from": "module_7",
+      "to": "envelope",
+      "gate": "and"
+    },
+    {
+      "from": "envelope",
+      "to": "basket",
+      "gate": "and"
+    },
+    {
+      "from": "basket",
+      "to": "hot_air_balloon",
+      "gate": "and"
+    },
+    {
+      "from": "hot_air_balloon",
+      "to": "fuel_and_sandbags",
+      "gate": "and"
+    },
+    {
+      "from": "fuel_and_sandbags",
+      "to": "landfall",
+      "gate": "and"
+    },
+    {
+      "from": "landfall",
+      "to": "the_way_back",
+      "gate": "and"
+    },
+    {
+      "from": "landfall",
+      "to": "pathfinder",
+      "gate": "and"
+    },
+    {
+      "from": "pathfinder",
+      "to": "explorers_compass",
+      "gate": "and"
+    }
+  ],
+  "parent": "skylore:act_i",
+  "unlock": {
+    "op": "and",
+    "conditions": [
+      {
+        "type": "quest_complete",
+        "id": "skylore:pieces_of_atmos/above_the_clouds"
+      },
+      {
+        "type": "stage",
+        "id": "camp_established"
+      }
+    ]
+  }
+}

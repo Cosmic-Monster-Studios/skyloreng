@@ -1,7 +1,7 @@
 // Skylore UI bridge, client side.
 //
-// 1. Receives {act, fresh} from server_scripts/30_ui_act_bridge.js and writes FancyMenu variables:
-//    skylore_act, and skylore_act_card_pending = 1 when an act opened while playing.
+// 1. Receives {act, fresh, goal} from server_scripts/30_ui_act_bridge.js and writes FancyMenu variables:
+//    skylore_act, skylore_goal, and skylore_act_card_pending = 1 when an act opened while playing.
 // 2. At login: skylore_session_start (Unix ms) and, on a new world or server, empties
 //    skylore_seen_biomes so discovery toasts start over.
 // 3. Switches FancyMenu customization on for each screen the first time it opens, once, and
@@ -25,9 +25,11 @@ NetworkEvents.dataReceived('skylore_ui', function (event) {
 	try {
 		var act = event.data.getInt('act')
 		var fresh = event.data.getInt('fresh')
+		var goal = event.data.getInt('goal')
 		SkyloreUi.vars.setVariable('skylore_act', String(act))
+		SkyloreUi.vars.setVariable('skylore_goal', String(goal))
 		if (fresh === 1) SkyloreUi.vars.setVariable('skylore_act_card_pending', '1')
-		console.info('[skylore_ui] act=' + act + ' fresh=' + fresh)
+		console.info('[skylore_ui] act=' + act + ' fresh=' + fresh + ' goal=' + goal)
 	} catch (e) {
 		console.warn('[skylore_ui] data: ' + e)
 	}

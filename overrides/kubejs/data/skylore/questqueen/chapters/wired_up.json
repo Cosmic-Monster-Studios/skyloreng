@@ -1,7 +1,7 @@
 {
   "id": "skylore:wired_up",
   "title": "Wired Up",
-  "order": 106,
+  "order": 107,
   "icon": {
     "item": "mekanismgenerators:wind_generator"
   },
@@ -12,14 +12,15 @@
     {
       "id": "first_generator",
       "title": "First Generator",
-      "description": "Every steel machine on Noven's floor wants power, and none of them say please. This is where it comes from.\n\nCraft a {item:mekanismgenerators:heat_generator} Heat Generator or a {item:mekanismgenerators:solar_generator} Solar Generator.\n\nThe heat generator burns fuel and does not care what time it is. The solar generator is free power with strict office hours.\n\nMeta cable feeds Teknari machines at 1 EU = 10 FE. It does not work the other way: Teknari cable cannot power a Meta machine.\n\n![Generator, energy cube, machine. Power flows through touching faces.](skylore:textures/quest/generator_cube_machine.png)",
+      "description": "**MEMO W-1: Re: Where Power Comes From.** Set down a {item:mekanismgenerators:heat_generator} Heat Generator or a {item:mekanismgenerators:solar_generator} Solar Generator.\n\n---\nEvery steel machine on the floor wants power, and none of them say please.\n\nThe heat generator burns fuel and does not care what time it is. The solar generator is free power with strict office hours. Floor Management respects both and pays neither.\n\n## Floor notes\n- Meta cable feeds Teknari machines at 1 EU = 10 FE. Not the other way: Teknari cable cannot power a Meta machine.\n\n![Generator, energy cube, machine. Power leaves a Heat Generator or a cube through its front, a Solar Generator through its underside. That side has to touch.](skylore:textures/quest/generator_cube_machine.png)\n\n**Next memo:** Universal Cable.",
       "icon": {
         "item": "mekanismgenerators:heat_generator"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/first_generator"
+          "advancement": "skylore:logged/first_generator_placed",
+          "icon": "mekanismgenerators:heat_generator"
         }
       ],
       "rewards": [
@@ -30,7 +31,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
@@ -41,14 +42,15 @@
     {
       "id": "universal_cable",
       "title": "Universal Cable",
-      "description": "Craft sixteen {item:mekanism:basic_universal_cable} Basic Universal Cable and run it from the generator to the machine. Use a Configurator to set input and output sides.",
+      "description": "**MEMO W-2: Re: Cabling.** Lay eight {item:mekanism:basic_universal_cable} Basic Universal Cable.\n\n---\nRun it from the generator to the machine. A Configurator sets which sides take power in and which push it out.\n\nThe memo calls this \"infrastructure\". It is a very long wire, and you are holding both ends.\n\n**Next memo:** Grid Clearance.",
       "icon": {
         "item": "mekanism:basic_universal_cable"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/basic_universal_cable_16"
+          "advancement": "skylore:logged/universal_cable_laid",
+          "icon": "mekanism:basic_universal_cable"
         }
       ],
       "rewards": [
@@ -58,7 +60,7 @@
         },
         {
           "type": "xp",
-          "amount": 80
+          "amount": 10
         }
       ],
       "pos": {
@@ -69,7 +71,7 @@
     {
       "id": "grid_clearance",
       "title": "Grid Clearance",
-      "description": "With factories running, craft an {item:mekanism:energy_tablet} energy tablet and charge it.\n\n**Now craftable:** Wind Generator, Advanced Solar Generator, Basic Energy Cube, Chargepad.\n\nBuild the wind generator first. A grid with no generation is just expensive cabling.",
+      "description": "**MEMO W-3: Re: Power Grid.** Craft an {item:mekanism:energy_tablet} Energy Tablet.\n\n---\nA grid with no generation is just expensive cabling. Build the wind generator first. The memo says so in bold, then underlines it, then circles it.\n\n## Floor notes\n- Needs CLEARANCE: Factories (Smoke and Steel).\n\n**Now craftable:** Wind Generator, Advanced Solar Generator, Basic Energy Cube, Chargepad.\n\n**Next memo:** Wind Generator.",
       "icon": {
         "item": "mekanism:energy_tablet"
       },
@@ -86,7 +88,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -105,14 +107,15 @@
     {
       "id": "wind_generator",
       "title": "Wind Generator",
-      "description": "Place a {item:mekanismgenerators:wind_generator} Wind Generator as high as the island allows. Output scales with height, and it runs at night.",
+      "description": "**MEMO W-4: Re: Weather.** Put up a {item:mekanismgenerators:wind_generator} Wind Generator, and open it while it turns.\n\n---\nOutput scales with height, and it runs at night. On an island in the sky, height is the one thing you have plenty of.\n\nAdvice: place it as high as the island allows. The memo suggests \"the roof\". The memo has never stood on your roof in a gale.\n\n**Next memo:** Energy Cube.",
       "icon": {
         "item": "mekanismgenerators:wind_generator"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/wind_generator"
+          "advancement": "skylore:logged/wind_generator_turning",
+          "icon": "mekanismgenerators:wind_generator"
         }
       ],
       "rewards": [
@@ -123,7 +126,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -134,25 +137,26 @@
     {
       "id": "energy_cube",
       "title": "Energy Cube",
-      "description": "Place a {item:mekanism:basic_energy_cube} Basic Energy Cube with cable in and cable out. It stores power when the weather drops.",
+      "description": "**MEMO W-5: Re: Reserves.** Set down a {item:mekanism:basic_energy_cube} Basic Energy Cube.\n\n---\nIt stores power for when the sun clocks out. Advice: cable out of the front, the side that faced you when you placed it, and cable in on any other side.\n\nFloor Management calls it \"a rainy-day fund\". Above the clouds it is mostly a night-shift fund.",
       "icon": {
         "item": "mekanism:basic_energy_cube"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/basic_energy_cube"
+          "advancement": "skylore:logged/energy_cube_placed",
+          "icon": "mekanism:basic_energy_cube"
         }
       ],
       "rewards": [
         {
           "type": "item",
           "item": "mekanism:advanced_universal_cable",
-          "count": 16
+          "count": 8
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -163,14 +167,15 @@
     {
       "id": "ultimate_energy_cube",
       "title": "Ultimate Energy Cube",
-      "description": "Craft an {item:mekanism:ultimate_energy_cube} Ultimate Energy Cube when brownouts start during long miner runs. It is optional until then, and needs Ultimate Clearance from Smoke and Steel.",
+      "description": "*Later (Act V).* **MEMO W-6: Re: Brownouts.** Set down an {item:mekanism:ultimate_energy_cube} Ultimate Energy Cube, or upgrade a smaller one with a tier installer, and open it.\n\n---\nNeeds CLEARANCE: Mekanism Ultimate Tier (Smoke and Steel). Build it when the brownouts start during long miner runs. Until then, the memo is happy to blame you.",
       "icon": {
         "item": "mekanism:ultimate_energy_cube"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/ultimate_energy_cube"
+          "advancement": "skylore:logged/ultimate_energy_cube_open",
+          "icon": "mekanism:ultimate_energy_cube"
         }
       ],
       "rewards": [
@@ -180,7 +185,7 @@
         },
         {
           "type": "xp",
-          "amount": 600
+          "amount": 60
         }
       ],
       "pos": {
@@ -192,14 +197,15 @@
     {
       "id": "advanced_solar",
       "title": "Advanced Solar Generator",
-      "description": "Craft an {item:mekanismgenerators:advanced_solar_generator} Advanced Solar Generator from four Solar Generators, two infused alloy and three iron ingots. Clouds cut the output, so build more than one.",
+      "description": "*Optional.* **MEMO W-7: Re: Better Sun.** Put up an {item:mekanismgenerators:advanced_solar_generator} Advanced Solar Generator, and open it while it makes power.\n\n---\nFour Solar Generators, two infused alloy and three iron ingots. Rain cuts the output to under a fifth, and you live where it is made, so build more than one.",
       "icon": {
         "item": "mekanismgenerators:advanced_solar_generator"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/advanced_solar_generator"
+          "advancement": "skylore:logged/advanced_solar_shining",
+          "icon": "mekanismgenerators:advanced_solar_generator"
         }
       ],
       "rewards": [
@@ -210,7 +216,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         }
       ],
       "pos": {
@@ -221,14 +227,15 @@
     {
       "id": "chargepad",
       "title": "Chargepad",
-      "description": "Stand on a {item:mekanism:chargepad} Chargepad to charge your suit, tools, and batteries.",
+      "description": "*Optional, after What Ignis Was.* **MEMO W-8: Re: Charging.** Place a {item:mekanism:chargepad} Chargepad and stand on it.\n\n---\nIt charges your suit, tools and batteries while you stand there and think about what you have done.\n\nIt takes three polished blackstone pressure plates, and blackstone lines your own crash crater. The memo files that under \"supply chain\".",
       "icon": {
         "item": "mekanism:chargepad"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/chargepad"
+          "advancement": "skylore:logged/on_the_chargepad",
+          "icon": "mekanism:chargepad"
         }
       ],
       "rewards": [
@@ -238,25 +245,27 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
         "x": 4,
         "y": 3
-      }
+      },
+      "required_stage": "ignis_history"
     },
     {
       "id": "advanced_cable",
       "title": "Advanced Universal Cable",
-      "description": "Craft {item:mekanism:advanced_universal_cable} Advanced Universal Cable with Infused Alloy. It carries more Joules before it bottlenecks.",
+      "description": "*Optional.* **MEMO W-9: Re: Bottlenecks.** Lay eight {item:mekanism:advanced_universal_cable} Advanced Universal Cable, or upgrade the basic cable you have.\n\n---\nMade with infused alloy, it carries more power before it bottlenecks. {item:mekanism:alloy_infused} Infused alloy used on basic cable upgrades it, up to eight pieces at a time. The memo blames every brownout so far on basic cable, and on you.",
       "icon": {
         "item": "mekanism:advanced_universal_cable"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/advanced_universal_cable_16"
+          "advancement": "skylore:logged/advanced_cable_laid",
+          "icon": "mekanism:advanced_universal_cable"
         }
       ],
       "rewards": [
@@ -266,7 +275,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -277,14 +286,15 @@
     {
       "id": "chemical_generators",
       "title": "Gas and Bio Power",
-      "description": "Build a {item:mekanismgenerators:gas_burning_generator} Gas-Burning Generator or a {item:mekanismgenerators:bio_generator} Bio-Generator. Both need the Basic Factory clearance from Smoke and Steel.\n\nHydrogen from the separator, or Bio-Fuel from the Enoki's crops: the power source the Enoki asked the Teknari for, a long time ago.",
+      "description": "*Optional.* **MEMO W-10: Re: Gas and Bio.** Fuel a {item:mekanismgenerators:gas_burning_generator} Gas-Burning Generator or a {item:mekanismgenerators:bio_generator} Bio-Generator, and watch it burn.\n\n---\nNeeds CLEARANCE: Gases, from the Basic Factory memo (Smoke and Steel). Hydrogen from the separator, or bio fuel from crops: the power source the Enoki asked the Teknari for, a long time ago. The memo does not say whether the Teknari delivered.",
       "icon": {
         "item": "mekanismgenerators:bio_generator"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/chemical_generator"
+          "advancement": "skylore:logged/chemical_generator_burning",
+          "icon": "mekanismgenerators:gas_burning_generator"
         }
       ],
       "rewards": [
@@ -294,7 +304,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -306,18 +316,15 @@
     {
       "id": "industrial_turbine",
       "title": "Industrial Turbine",
-      "description": "Build {item:mekanismgenerators:turbine_casing} turbine casings, rotors and blades for an Industrial Turbine. Steam in, an absurd amount of power out. Needs Elite Clearance from Smoke and Steel.",
+      "description": "*Later (Act IV).* **MEMO W-11: Re: Absurd Power.** Finish an {item:mekanismgenerators:turbine_rotor} Industrial Turbine and open it.\n\n---\nNeeds CLEARANCE: Mekanism Elite Tier (Smoke and Steel). Steam in, an absurd amount of power out.\n\n## The smallest one: 5 x 5 x 5\n- Shell: {item:mekanismgenerators:turbine_casing} casing, about 100.\n- Up the middle: a {item:mekanismgenerators:turbine_rotor} rotor with {item:mekanismgenerators:turbine_blade} blades on it, a {item:mekanismgenerators:rotational_complex} Rotational Complex, an {item:mekanismgenerators:electromagnetic_coil} coil on top.\n- Around the complex: eight {item:mekanism:pressure_disperser} Pressure Dispersers.\n- At least one {item:mekanismgenerators:turbine_vent} vent, no lower than the complex.\n- Two {item:mekanismgenerators:turbine_valve} Turbine Valves in the shell: steam in through one, power out through the other.\n\nUse a {item:mekanism:configurator} Configurator on an unfinished one and it says in chat what is missing.",
       "icon": {
         "item": "mekanismgenerators:turbine_rotor"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/turbine_rotor"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/turbine_casing"
+          "advancement": "skylore:logged/turbine_finished",
+          "icon": "mekanismgenerators:turbine_casing"
         }
       ],
       "rewards": [
@@ -327,7 +334,7 @@
         },
         {
           "type": "xp",
-          "amount": 800
+          "amount": 80
         }
       ],
       "pos": {
@@ -339,18 +346,15 @@
     {
       "id": "fission",
       "title": "Fission",
-      "description": "Build a {item:mekanismgenerators:fission_reactor_port} fission reactor port and fuel assemblies. Needs Elite Clearance from Smoke and Steel.\n\nFission waste is the only source of polonium, and fusion frames and the MekaSuit need polonium.\n\nThe Academy has a form for this one. It is several forms. Read all of them.",
+      "description": "*Later (Act IV).* **MEMO W-12: Re: Fission.** Finish a {item:mekanismgenerators:fission_fuel_assembly} Fission Reactor and open it.\n\n---\nNeeds CLEARANCE: Mekanism Elite Tier. Fission waste is the only source of polonium, and fusion frames and the MekaSuit need polonium.\n\n## The smallest one: 3 x 4 x 3\n- Shell: {item:mekanismgenerators:fission_reactor_casing} casing, about 30.\n- In the middle: a {item:mekanismgenerators:fission_fuel_assembly} Fuel Assembly, a {item:mekanismgenerators:control_rod_assembly} Control Rod Assembly on top of it.\n- Four {item:mekanismgenerators:fission_reactor_port} ports in the walls: water in, fuel in, steam out, waste out. Every port starts as {#C4A35A}input only{/#}. Sneak and use a {item:mekanism:configurator} Configurator on the steam port until it says {#C4A35A}output coolant{/#}, and on the waste port until it says {#C4A35A}output waste{/#}.\n\nIt starts switched off. **Leave it off until water is running through it and the waste has somewhere to go.** A reactor that runs dry blows a hole in the island and poisons what is left. Build it on a rock you do not live on.\n\nThe Academy has a form for this one. It is several forms. Floor Management has never read any of them.",
       "icon": {
         "item": "mekanismgenerators:fission_fuel_assembly"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/fission_reactor_port"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/fission_fuel_assembly"
+          "advancement": "skylore:logged/fission_reactor_finished",
+          "icon": "mekanismgenerators:fission_reactor_casing"
         }
       ],
       "rewards": [
@@ -360,7 +364,7 @@
         },
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 100
         }
       ],
       "pos": {
@@ -372,14 +376,15 @@
     {
       "id": "fusion",
       "title": "Fusion",
-      "description": "Build a {item:mekanismgenerators:fusion_reactor_controller} fusion reactor controller. Needs Ultimate Clearance from Smoke and Steel.\n\nA star in a box, on an island in the sky. The Academy has stopped writing forms.",
+      "description": "*Later (Act V).* **MEMO W-13: Re: A Star in a Box.** Finish a {item:mekanismgenerators:fusion_reactor_controller} Fusion Reactor and open it.\n\n---\nNeeds CLEARANCE: Mekanism Ultimate Tier (Smoke and Steel). A star in a box, on an island in the sky. The Academy has stopped writing forms. Floor Management has started writing poetry.\n\n## The shape: a rounded ball, 5 x 5 x 5\n- Every side looks the same. Row by row, centered: one {item:mekanismgenerators:fusion_reactor_frame} frame / frame, {item:mekanismgenerators:reactor_glass} glass, frame / frame, three glass, frame / frame, glass, frame / one frame. The rest of the side stays empty.\n- Sides that meet share the frames on their edge: 36 frames in all.\n- The {item:mekanismgenerators:fusion_reactor_controller} controller is the middle block of the top. A {item:mekanismgenerators:fusion_reactor_port} port can stand in for any glass.\n\nEvery frame has polonium in it, so your fission reactor has to run first.",
       "icon": {
         "item": "mekanismgenerators:fusion_reactor_controller"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/fusion_reactor_controller"
+          "advancement": "skylore:logged/fusion_reactor_finished",
+          "icon": "mekanismgenerators:fusion_reactor_controller"
         }
       ],
       "rewards": [
@@ -389,7 +394,7 @@
         },
         {
           "type": "xp",
-          "amount": 2000
+          "amount": 200
         }
       ],
       "pos": {

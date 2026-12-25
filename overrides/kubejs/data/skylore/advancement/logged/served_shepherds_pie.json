@@ -1,0 +1,41 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:shepherds_pie_block"
+    },
+    "title": "Serve a shepherd's pie",
+    "description": "Set the feast down and take a serving with a bowl. You can eat it later.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "used_on": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "farmersdelight:shepherds_pie_block",
+                "state": {
+                  "servings": {
+                    "max": "3"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:bowl"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

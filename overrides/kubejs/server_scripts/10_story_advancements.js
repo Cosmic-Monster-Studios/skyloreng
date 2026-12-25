@@ -13,6 +13,7 @@ const STORY_STAGE_MIRROR = {
 	hydroponics_automation: 'skylore:story/act_iii_magic',
 	spellbooks_ink: 'skylore:story/act_iii_magic',
 	ae2_network_core: 'skylore:story/act_iv_network',
+	refined_storage_network: 'skylore:story/act_iv_network',
 	atmos_truth: 'skylore:story/atmos_truth',
 	path_spirit: 'skylore:path/spirit',
 	path_calyx: 'skylore:path/calyx',

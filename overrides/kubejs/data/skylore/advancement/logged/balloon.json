@@ -1,0 +1,25 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "average_hot_air_balloons:white_balloon"
+    },
+    "title": "Have a balloon",
+    "description": "Any color.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "got": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#average_hot_air_balloons:balloons"
+          }
+        ]
+      }
+    }
+  }
+}

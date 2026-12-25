@@ -1,7 +1,7 @@
 {
   "id": "skylore:sustenance",
   "title": "Mess Hall",
-  "order": 2,
+  "order": 9,
   "icon": {
     "item": "farmersdelight:cooking_pot"
   },
@@ -12,7 +12,7 @@
     {
       "id": "open_the_galley",
       "title": "Open the Galley",
-      "description": "Rations come next. The camp cook is Enoki, and to an Enoki a shared meal is the whole point of staying alive.\n\nBuild the stations in any order. Then cook whatever the islands give you.",
+      "description": "**Open the galley.** Tick this when you are ready to cook for real.\n\n---\n*Galley notes, Academy Fleet issue. Margins by Chef Aurelio, Enoki.*\n\nListen to me, cadet. The binder kept you alive. It did not feed you. Berries off a bush are not dinner, and a raw potato is a cry for help.\n\nTo an Enoki, a shared meal is the whole point of staying alive. You are one person on one rock, so you cook for one, and you set a second bowl anyway. Somebody else came down out of that sky. When they find your smoke, there should be soup.\n\n## The stations\n- {item:farmersdelight:stove} Stove first: the pot and the skillet sit on it.\n- {item:farmersdelight:flint_knife} Knife, then the {item:farmersdelight:cutting_board} board.\n- {item:farmersdelight:cooking_pot} Pot on the stove, then the {item:farmersdelight:skillet} skillet.\n- Then eat a meal, and the galley is open.\n\nThe rest of my notes come bound with this page. Read them with food in your mouth.",
       "icon": {
         "item": "farmersdelight:cooking_pot"
       },
@@ -28,7 +28,7 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
         },
         {
           "type": "command",
@@ -43,7 +43,7 @@
     {
       "id": "flint_knife",
       "title": "Flint Knife",
-      "description": "Craft a {item:farmersdelight:flint_knife} flint knife. Keep it in the kitchen; it is a prep tool, not a weapon.",
+      "description": "**Station.** Craft a {item:farmersdelight:flint_knife} flint knife, or carry any kitchen knife.\n\n---\nFlint over a stick. Gravel gives up flint if you dig enough of it, and every island has gravel.\n\nThis is a prep tool. It cuts cabbage and splits a ham. It does not go on your belt for the next spider. A cook who fights with the kitchen knife is a cook with a blunt knife.\n\n**Now open:** Cutting Board.",
       "icon": {
         "item": "farmersdelight:flint_knife"
       },
@@ -60,7 +60,64 @@
         },
         {
           "type": "xp",
-          "amount": 50
+          "amount": 5
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 1
+      }
+    },
+    {
+      "id": "cutting_board",
+      "title": "Cutting Board",
+      "description": "**Station.** Set down a {item:farmersdelight:cutting_board} cutting board and cut something on it.\n\n---\nFour planks and two sticks. Any wood.\n\nSet it on a counter, put the food on it, and use the knife on it. Half the recipes in this book start here: minced beef, sliced cabbage, a ham off the bone.\n\nA trick the binder never learned: cut a log on the board with an axe and you get tree bark back. Three bark makes a sheet of paper. Out here, that matters.",
+      "icon": {
+        "item": "farmersdelight:cutting_board"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "farmersdelight:main/use_cutting_board",
+          "icon": "farmersdelight:cutting_board"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 5
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
+    },
+    {
+      "id": "stove",
+      "title": "Stove",
+      "description": "**Station.** Place a {item:farmersdelight:stove} stove.\n\n---\nA campfire will heat a pot, but it smokes in your eyes. A stove holds the pot and the skillet, and it does not care which way the wind blows.\n\nBricks are the hard part. If your island has no clay, make some: gravel, dirt and your water bucket on the crafting grid give four clay balls, and you keep the bucket. Smelt the clay into bricks, and four bricks make a brick block. The stove wants four blocks, so sixteen bricks. Start the furnace now.\n\n{recipe:farmersdelight:stove}\n\n**Now open:** Cooking Pot.",
+      "icon": {
+        "item": "farmersdelight:stove"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/stove_placed"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t1"
+        },
+        {
+          "type": "xp",
+          "amount": 5
         }
       ],
       "pos": {
@@ -69,72 +126,17 @@
       }
     },
     {
-      "id": "cutting_board",
-      "title": "Cutting Board",
-      "description": "Place a {item:farmersdelight:cutting_board} cutting board on a counter and use the knife on it. Vegetables and meat need to be prepped before they go in a pot.",
-      "icon": {
-        "item": "farmersdelight:cutting_board"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/cutting_board"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ],
-      "pos": {
-        "x": 6,
-        "y": 4
-      }
-    },
-    {
-      "id": "stove",
-      "title": "Stove",
-      "description": "Craft a {item:farmersdelight:stove} stove, place it, and fuel it. Pots and skillets sit on top; this is how you stop eating raw forage.",
-      "icon": {
-        "item": "farmersdelight:stove"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/stove"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t1"
-        },
-        {
-          "type": "xp",
-          "amount": 50
-        }
-      ],
-      "pos": {
-        "x": 2,
-        "y": 4
-      }
-    },
-    {
       "id": "cooking_pot",
       "title": "Cooking Pot",
-      "description": "Put a {item:farmersdelight:cooking_pot} cooking pot on the stove with water and ingredients. Right-click with a bowl when it is done.\n\n![The cooking pot. Ingredients on the left, a bowl below if the dish needs one.](skylore:textures/quest/cooking_pot.png)",
+      "description": "**Station.** Set down a {item:farmersdelight:cooking_pot} cooking pot.\n\n---\nTwo bricks, five iron, a wooden shovel to stir with and a water bucket to fill it. You get the empty bucket back.\n\nSet it on the stove, drop the ingredients in, and wait. If the dish needs a bowl, the bowl goes in the slot below, or you right-click the pot with one when it is done.\n\n![The cooking pot. Ingredients on the left, a bowl below if the dish needs one.](skylore:textures/quest/cooking_pot.png)\n\nIron does not grow back on your island. Spend five of it here anyway. One pot feeds a crew; I have never said that about a sword.\n\n**Now open:** Skillet, Rice and Beef Stew.",
       "icon": {
         "item": "farmersdelight:cooking_pot"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/cooking_pot"
+          "advancement": "skylore:logged/cooking_pot_placed",
+          "icon": "farmersdelight:cooking_pot"
         }
       ],
       "rewards": [
@@ -144,7 +146,7 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
@@ -155,14 +157,15 @@
     {
       "id": "skillet",
       "title": "Skillet",
-      "description": "Put a {item:farmersdelight:skillet} skillet on the stove and hold right-click to cook. Stay with it or the food burns.",
+      "description": "**Station.** Set down a {item:farmersdelight:skillet} skillet.\n\n---\nFour iron and a brick.\n\nSneak to set it down over a fire, a second stove or a campfire, then put the food in. A skillet fries what a pot would boil: eggs, cuts of meat, anything that wants an edge on it. You can also carry it into a fight. Please do not. The dents never come out.\n\n**Now open:** Fried Egg.",
       "icon": {
         "item": "farmersdelight:skillet"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/skillet"
+          "advancement": "skylore:logged/skillet_placed",
+          "icon": "farmersdelight:skillet"
         }
       ],
       "rewards": [
@@ -172,18 +175,18 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 1,
+        "x": 6,
         "y": 4
       }
     },
     {
       "id": "galley_established",
       "title": "Galley Established",
-      "description": "With the stations in, eat something. Anything counts, bush included.\n\n**Now unlocked:** eating, cooking with and crafting with {item:farmersdelight:tomato} tomatoes, {item:farmersdelight:cabbage} cabbages and {item:corn_delight:corn} maize, and the {item:farmersdelight:hamburger} hamburger, {item:rusticdelight:coffee_braised_beef} coffee-braised beef and {item:brewinandchewin:pizza} pizza that need them. The Galley Crops tile opens, and the shepherd's pie, honey glazed ham and roast chicken feast blocks.\n\nThis tile also hands you 4 cabbage seeds, so cabbage never depends on finding a chest.\n\nThe Enoki will pretend they did most of it.",
+      "description": "**Clearance.** Eat something once the stations are in. Anything counts, a berry included.\n\n---\nThere. You have a kitchen. Sit down while you eat; standing up is how cadets forget they ate at all.\n\nTucked into this page: 4 {item:farmersdelight:cabbage_seeds} cabbage, 4 {item:farmersdelight:tomato_seeds} tomato and 4 {item:corn_delight:corn_seeds} corn kernels. Wild tomatoes are rare and wild maize is patchy, and I am not having you search the sky for a salad.\n\n{#C4A35A}Now unlocked:{/#} eating, cooking and crafting with {item:farmersdelight:tomato} tomatoes, {item:farmersdelight:cabbage} cabbages and {item:corn_delight:corn} maize, and these dishes: {item:farmersdelight:hamburger} hamburger, {item:rusticdelight:coffee_braised_beef} coffee-braised beef, {item:brewinandchewin:pizza} pizza and the three feasts.\n\n**Now open:** Galley Crops, Mixed Salad and the three feasts (Shepherd's Pie after Beef Stew, Honey Glazed Ham after Rice, Roast Chicken after Fried Egg), and the chapters Larder & Keg and Windowsill Farm.",
       "icon": {
         "glyph": "bread"
       },
@@ -204,12 +207,22 @@
           "count": 4
         },
         {
+          "type": "item",
+          "item": "farmersdelight:tomato_seeds",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "corn_delight:corn_seeds",
+          "count": 4
+        },
+        {
           "type": "loot",
           "table": "skylore:rewards/t1"
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -224,7 +237,7 @@
     {
       "id": "cook_rice",
       "title": "Rice",
-      "description": "Cook and eat {item:farmersdelight:cooked_rice} cooked rice. Pot, water, rice. The most reliable food on Atmos, and the only one nobody gets excited about.\n\nRice has no marketing budget. Rice simply works.",
+      "description": "**Recipe.** Cook and eat {item:farmersdelight:cooked_rice} cooked rice.\n\n---\nRice in the pot, a bowl to serve it. Nothing else. It is the plainest thing in this book and the one I would take to a desert.\n\nThe catch: no rice grows wild on the islands you crashed near. It comes out of a chest, or off another island. When you find some, plant half before you cook any. Rice does not ask for much, which is more than I can say for most of my crew.\n\n**Next:** Honey Glazed Ham, once the galley is established.",
       "icon": {
         "item": "farmersdelight:cooked_rice"
       },
@@ -241,7 +254,7 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
@@ -252,7 +265,7 @@
     {
       "id": "fried_egg",
       "title": "Fried Egg",
-      "description": "Cook and eat a {item:farmersdelight:fried_egg} fried egg. Skillet, egg, and the discipline to not walk away. Eggs are the cheapest lesson in attention you will ever pay for.",
+      "description": "**Recipe.** Cook and eat a {item:farmersdelight:fried_egg} fried egg.\n\n---\nSkillet, egg, and your full attention. Eggs are the cheapest lesson in attention you will ever pay for.\n\nNot every island keeps chickens. If yours has none, look for them when you fly. Keep two together and they will keep you in eggs.\n\n**Next:** Roast Chicken, once the galley is established.",
       "icon": {
         "item": "farmersdelight:fried_egg"
       },
@@ -269,18 +282,18 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 1,
-        "y": 5
+        "x": 6,
+        "y": 3
       }
     },
     {
       "id": "vegetable_soup",
       "title": "Vegetable Soup",
-      "description": "Cook and eat {item:farmersdelight:vegetable_soup} vegetable soup. A pot meal, which on Atmos means it feeds more than the person who cooked it.\n\nThe Enoki will tell you soup is a social contract. They are right, and they will also eat most of it.",
+      "description": "**Recipe.** Cook and eat {item:farmersdelight:vegetable_soup} vegetable soup.\n\n---\nA carrot, a potato, a beetroot and a cabbage in the pot, served in a bowl.\n\nWild carrots turn up here and there. Potatoes are scarcer; beetroot seeds come out of the cargo pods. Cabbage you now grow yourself.\n\nSoup is a contract. You put roots and time in the pot, and whoever walks in gets a bowl. Nobody walks in yet. Make enough anyway.",
       "icon": {
         "item": "farmersdelight:vegetable_soup"
       },
@@ -297,18 +310,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 6,
-        "y": 6
+        "x": 8,
+        "y": 3
       }
     },
     {
       "id": "mixed_salad",
       "title": "Mixed Salad",
-      "description": "Make and eat a {item:farmersdelight:mixed_salad} mixed salad. Cold food still counts as food, whatever the cooks mutter about it.",
+      "description": "**Recipe.** Make and eat a {item:farmersdelight:mixed_salad} mixed salad.\n\n---\nCabbage, tomato and beetroot in a bowl, on the crafting grid. No fire needed.\n\nCold food is still food, whatever the cooks mutter about it. On a hot day after a long climb, it is the better food. Do not tell the others I said so.\n\n**Now open:** Hamburger and Vegetable Soup.",
       "icon": {
         "item": "farmersdelight:mixed_salad"
       },
@@ -325,18 +338,18 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 7,
-        "y": 6
+        "x": 8,
+        "y": 4
       }
     },
     {
       "id": "beef_stew",
       "title": "Beef Stew",
-      "description": "Cook and eat {item:farmersdelight:beef_stew} beef stew. Meat, roots, and time. Stew is the only recipe in this chapter that rewards you for walking away.\n\nIt also stacks, which is the real reason it survives every expedition.",
+      "description": "**Recipe.** Cook and eat {item:farmersdelight:beef_stew} beef stew.\n\n---\nRaw beef, a carrot and a potato in the pot, served in a bowl.\n\nCows are rare on islands like yours. If you have none, this waits until you can fly, and that is fine. Stew is the only dish in this book that gets better while you are not looking. Put it on, go fence an edge, come back.\n\n**Next:** Shepherd's Pie, once the galley is established.",
       "icon": {
         "item": "farmersdelight:beef_stew"
       },
@@ -353,18 +366,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
         "x": 5,
-        "y": 6
+        "y": 5
       }
     },
     {
       "id": "chicken_sandwich",
       "title": "Chicken Sandwich",
-      "description": "Make and eat a {item:farmersdelight:chicken_sandwich} chicken sandwich. Cooked chicken on bread. Portable, filling, and the mess hall will absolutely take it off your hands.",
+      "description": "**Recipe.** Make and eat a {item:farmersdelight:chicken_sandwich} chicken sandwich.\n\n---\nBread, cooked chicken, a cabbage leaf and a carrot, on the crafting grid.\n\nNo chickens on your island means no sandwich yet. A sandwich travels in a pocket and survives a fall, which is more than you can say for a bowl of soup. Pack two when you leave the island.",
       "icon": {
         "item": "farmersdelight:chicken_sandwich"
       },
@@ -381,18 +394,18 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 7,
-        "y": 7
+        "x": 9,
+        "y": 5
       }
     },
     {
       "id": "galley_crops",
       "title": "Galley Crops",
-      "description": "Get {item:farmersdelight:tomato} a tomato, {item:farmersdelight:cabbage} a cabbage and {item:corn_delight:corn} a maize cob, one of each. You can already carry them, but you cannot eat, cook with or craft with them until the Galley clearance.\n\nPlant the cabbage seeds from Galley Established on tilled soil. Harvesting a ripe cabbage returns seeds, so keep a few plants going.\n\nThree crops, one rule: plant more than you eat.",
+      "description": "**Grow.** Carry a {item:farmersdelight:tomato} tomato, a {item:farmersdelight:cabbage} cabbage and a {item:corn_delight:corn} maize cob, one of each.\n\n---\nPlant the seeds from Galley Established on tilled soil, close to water; a corn kernel grows into maize. Ripe cabbages and tomatoes drop seeds of their own, and a maize cob crafts back into kernels, so one handful of seed is enough for a lifetime.\n\nThe rule of the garden is the same as the rule of the forest: plant more than you eat. This island will not grow you another field.\n\n**Now open:** Coffee, Pizza and Orchard.",
       "icon": {
         "item": "farmersdelight:tomato"
       },
@@ -409,7 +422,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -420,14 +433,15 @@
     {
       "id": "pizza",
       "title": "Pizza",
-      "description": "Craft {item:brewinandchewin:pizza} a pizza: a cheese wedge on top, toppings and tomato sauce in the middle row, wheat along the bottom. The wedge is the catch. Only a flaxen or scarlet cheese wedge fits, and you cut it from a cheese wheel that a keg makes. The keg is locked until Larder & Keg grants the brewing clearance, so open that chapter's drink tile first.\n\nThe Galley clearance already opened the recipe, which is the closest thing to a compliment the Academy issues.",
+      "description": "**Recipe.** Make a {item:brewinandchewin:pizza} pizza, set it down, and eat a slice.\n\n---\nA cheese wedge on top, toppings either side of the tomato sauce in the middle row, wheat along the bottom.\n\nThe cheese is the catch. Only a flaxen or scarlet cheese wedge fits, cut from a wheel that ripens out of a keg. The keg waits for the brewing clearance in Larder & Keg, and its recipe takes a honeycomb. Bees are rare on islands like yours. Flaxen cheese needs milk and sugar too, and those are scarce out here as well.\n\nSo this one is a promise, not a supper. Keep the sauce ready for the day the cheese comes home.",
       "icon": {
         "item": "brewinandchewin:pizza"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/pizza"
+          "advancement": "skylore:logged/ate_pizza",
+          "icon": "brewinandchewin:pizza"
         }
       ],
       "rewards": [
@@ -437,25 +451,26 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 8,
-        "y": 5
+        "x": 7,
+        "y": 6
       }
     },
     {
       "id": "hamburger",
       "title": "Hamburger",
-      "description": "Craft {item:farmersdelight:hamburger} a hamburger from bread, a beef patty, a cabbage, a tomato and an onion, in any order on the crafting grid. Smelt minced beef into the patty. Cabbage is the leafy green here and lettuce does not exist, so keep a few cabbages back.\n\nThe Teknari claim to have invented it. The Enoki claim to have improved it. Both are lying.",
+      "description": "**Recipe.** Make and eat a {item:farmersdelight:hamburger} hamburger.\n\n---\nBread, a beef patty, a cabbage, a tomato and an onion, in any order on the grid. Cut raw beef on the board into minced beef, then cook it into the patty. Cabbage is the green leaf here; there is no lettuce, so keep a few back.\n\nBeef means a cow, and cows are rare on islands like yours. Wild onions turn up more often.\n\nThe Teknari claim they invented it. The Enoki claim we improved it. We are both lying.\n\n**Now open:** Chicken Sandwich.",
       "icon": {
         "item": "farmersdelight:hamburger"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/hamburger"
+          "advancement": "skylore:logged/ate_hamburger",
+          "icon": "farmersdelight:hamburger"
         }
       ],
       "rewards": [
@@ -465,25 +480,26 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
         "x": 9,
-        "y": 6
+        "y": 4
       }
     },
     {
       "id": "braised_beef",
       "title": "Coffee-Braised Beef",
-      "description": "Cook {item:rusticdelight:coffee_braised_beef} coffee-braised beef in the cooking pot with a bowl, raw beef, a carrot, a potato and a Coffee (the drink, from the Coffee tile beside this one). It takes 20 seconds.\n\nSlow, rich and worth it exactly when the crew is still around to eat it. A pot for one is a very elaborate way to be lonely.",
+      "description": "**Recipe.** Cook and eat {item:rusticdelight:coffee_braised_beef} coffee-braised beef.\n\n---\nIn the pot with a bowl: raw beef, a carrot, a potato and a coffee, the drink from the tile above this one. It takes 20 seconds.\n\nSlow, dark and rich. I make it when the crew is still at the table and nobody wants to be the first to leave. A pot of this for one is a very elaborate way to be lonely. Make it anyway. Someone may smell it.",
       "icon": {
         "item": "rusticdelight:coffee_braised_beef"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/braised_beef"
+          "advancement": "skylore:logged/ate_braised_beef",
+          "icon": "rusticdelight:coffee_braised_beef"
         }
       ],
       "rewards": [
@@ -493,25 +509,26 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 10,
-        "y": 5
+        "x": 8,
+        "y": 6
       }
     },
     {
       "id": "coffee",
       "title": "Coffee",
-      "description": "Cook {item:rusticdelight:coffee} coffee in the cooking pot: three roasted coffee beans and a glass bottle. Roast raw beans in a smoker first, because raw beans are not accepted.\n\nNight watch fuel. The Academy brews it strong enough to taste like a decision. It does not make you better at the watch. It makes you present for it.",
+      "description": "**Recipe.** Cook and drink {item:rusticdelight:coffee} coffee. Brew two: Coffee-Braised Beef takes one.\n\n---\nThree roasted coffee beans in the pot, with a glass bottle. Raw beans will not go in: roast them in a smoker, a furnace or on a campfire first.\n\nFew islands like yours grow coffee. Look for wild coffee bushes and village gardens once you can fly, and in chests. Glass needs sand; most islands have some.\n\nNight watch fuel. It does not make you better at the watch. It makes you present for it.\n\n**Now open:** Coffee-Braised Beef.",
       "icon": {
         "item": "rusticdelight:coffee"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/coffee"
+          "advancement": "skylore:logged/drank_coffee",
+          "icon": "rusticdelight:coffee"
         }
       ],
       "rewards": [
@@ -521,25 +538,26 @@
         },
         {
           "type": "xp",
-          "amount": 75
+          "amount": 10
         }
       ],
       "pos": {
-        "x": 9,
+        "x": 8,
         "y": 5
       }
     },
     {
       "id": "shepherds_pie",
       "title": "Shepherd's Pie",
-      "description": "The first feast block. Craft a {item:farmersdelight:shepherds_pie_block} shepherd's pie, place it, slice it, share it. It comes in servings for a reason.",
+      "description": "**Feast.** Make a {item:farmersdelight:shepherds_pie_block} shepherd's pie, set it down, and take a serving with a {item:minecraft:bowl} bowl.\n\n**Opens after claiming:** Galley Established, on this page.\n\n---\nThree cooked mutton, two baked potatoes, two onions, milk and a bowl.\n\nMutton means sheep, milk means a cow, and your island may have neither. Gather as you fly.\n\nPlace it on a table and serve it into bowls. A feast block comes in servings for a reason: it is meant to be passed down a table. Do not eat it standing over the counter. I will know.\n\n**Now open:** Balanced Diet.",
       "icon": {
         "item": "farmersdelight:shepherds_pie_block"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/shepherds_pie_block"
+          "advancement": "skylore:logged/served_shepherds_pie",
+          "icon": "farmersdelight:shepherds_pie_block"
         }
       ],
       "rewards": [
@@ -549,25 +567,27 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 8,
-        "y": 4
-      }
+        "x": 5,
+        "y": 6
+      },
+      "required_stage": "galley_crops_and_feasts"
     },
     {
       "id": "honey_glazed_ham",
       "title": "Honey Glazed Ham",
-      "description": "Feast block. Slice it; do not eat the whole ham as a stack.",
+      "description": "**Feast.** Make a {item:farmersdelight:honey_glazed_ham_block} honey glazed ham, set it down, and take a serving with a {item:minecraft:bowl} bowl.\n\n**Opens after claiming:** Galley Established, on this page.\n\n---\nA smoked ham, a honey bottle, four sweet berries, two cooked rice and a bowl.\n\nThis is a festival dish and it asks festival prices. Few bees and no wild rice on islands like yours, so the honey and the rice mostly come from somewhere else. A pig taken with the kitchen knife sometimes gives up a ham; smoke it in a smoker.\n\nWhen it is done, place it and serve it with a bowl. Pass, name the missing, pass again.",
       "icon": {
         "item": "farmersdelight:honey_glazed_ham_block"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/honey_glazed_ham_block"
+          "advancement": "skylore:logged/served_honey_glazed_ham",
+          "icon": "farmersdelight:honey_glazed_ham_block"
         }
       ],
       "rewards": [
@@ -577,25 +597,27 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 9,
-        "y": 4
-      }
+        "x": 5,
+        "y": 2
+      },
+      "required_stage": "galley_crops_and_feasts"
     },
     {
       "id": "roast_chicken",
       "title": "Roast Chicken",
-      "description": "Craft a {item:farmersdelight:roast_chicken_block} roast chicken block, place it, and serve it. The Enoki do not eat alone if they can help it.",
+      "description": "**Feast.** Make a {item:farmersdelight:roast_chicken_block} roast chicken, set it down, and take a serving with a {item:minecraft:bowl} bowl.\n\n**Opens after claiming:** Galley Established, on this page.\n\n---\nCooked chicken, an egg, an onion, bread, two carrots, two baked potatoes and a bowl.\n\nPlace it and serve it with a bowl. The Enoki do not eat alone if we can help it. If you cannot help it, cook the chicken anyway and leave a chair out. Tables remember.",
       "icon": {
         "item": "farmersdelight:roast_chicken_block"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/roast_chicken_block"
+          "advancement": "skylore:logged/served_roast_chicken",
+          "icon": "farmersdelight:roast_chicken_block"
         }
       ],
       "rewards": [
@@ -605,18 +627,19 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
-        "x": 11,
-        "y": 4
-      }
+        "x": 6,
+        "y": 2
+      },
+      "required_stage": "galley_crops_and_feasts"
     },
     {
       "id": "balanced_diet",
       "title": "Balanced Diet",
-      "description": "*Optional.* A long one. Eat one of everything edible on Atmos.\n\nThe Enoki consider this a reasonable weekend. Everyone else considers it a career.\n\n**Skill Trial:** claiming this entry completes the Chef Trial for Banquet.",
+      "description": "*Optional.* Earn Balanced Diet: eat every food on its list, from rotten flesh to an enchanted golden apple. The dishes in this book do not count.\n\n---\nA long one. The Enoki consider this a reasonable weekend. Everyone else considers it a career.\n\nKeep a list. Some of it grows here, some of it is in a chest on an island you have not seen, and some of it you will hate.\n\n## Good to know\n- The list is 57 foods: the usual forty, and seventeen that only grow on Atmos. The Advancements screen (**Esc**, then Advancements) lists what you have already eaten.\n- The list wants chorus fruit. It grows in the End, but a few big ruins keep some in their chests.\n\n**Skill Trial:** claiming this entry completes the Chef Trial for Banquet.",
       "icon": {
         "item": "minecraft:golden_carrot"
       },
@@ -633,7 +656,7 @@
         },
         {
           "type": "xp",
-          "amount": 1000
+          "amount": 100
         },
         {
           "type": "questqueen_skills:skill_flag",
@@ -642,21 +665,22 @@
         }
       ],
       "pos": {
-        "x": 10,
-        "y": 4
+        "x": 5,
+        "y": 7
       }
     },
     {
       "id": "orchard",
       "title": "Orchard",
-      "description": "*Optional.* Get {item:fruitsdelight:apple_sapling} a fruit sapling from Fruits Delight: apple, bayberry, durian (its sapling is named Durian Seed), fig, hawberry, kiwi, lychee, mango, mangosteen, orange, peach, pear or persimmon. Break the leaves of one of those trees and a sapling drops now and then. Pineapple counts too, but it comes from its plant, not from leaves.\n\nPlant it and leave it be. A tree is the slowest crop on the island and the only one that outlives the crew.",
+      "description": "*Optional.* Plant {item:fruitsdelight:apple_sapling} a fruit sapling: apple, bayberry, durian (its sapling is named Durian Seed), fig, hawberry, kiwi, lychee, mango, mangosteen, orange, peach, pear or persimmon.\n\n---\nBreak the leaves of one of those trees and a sapling drops now and then; a Durian Seed is cut out of the fruit on the board, with an axe. Pineapple counts too; its sapling comes out the same way, with a knife.\n\nPlant it and leave it be. A tree is the slowest crop on the island and the only one that outlives the cook.",
       "icon": {
         "item": "fruitsdelight:apple_sapling"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/fruit_sapling"
+          "advancement": "skylore:logged/fruit_sapling_planted",
+          "icon": "fruitsdelight:apple_sapling"
         }
       ],
       "rewards": [
@@ -666,7 +690,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 10
         }
       ],
       "pos": {
@@ -682,7 +706,7 @@
       "gate": "and"
     },
     {
-      "from": "open_the_galley",
+      "from": "flint_knife",
       "to": "cutting_board",
       "gate": "and"
     },
@@ -697,22 +721,12 @@
       "gate": "and"
     },
     {
-      "from": "stove",
+      "from": "cooking_pot",
       "to": "skillet",
       "gate": "and"
     },
     {
-      "from": "flint_knife",
-      "to": "galley_established",
-      "gate": "and"
-    },
-    {
       "from": "cutting_board",
-      "to": "galley_established",
-      "gate": "and"
-    },
-    {
-      "from": "cooking_pot",
       "to": "galley_established",
       "gate": "and"
     },
@@ -728,17 +742,27 @@
     },
     {
       "from": "galley_established",
-      "to": "shepherds_pie",
+      "to": "mixed_salad",
       "gate": "and"
     },
     {
-      "from": "galley_established",
+      "from": "cooking_pot",
+      "to": "cook_rice",
+      "gate": "and"
+    },
+    {
+      "from": "cooking_pot",
+      "to": "beef_stew",
+      "gate": "and"
+    },
+    {
+      "from": "cook_rice",
       "to": "honey_glazed_ham",
       "gate": "and"
     },
     {
-      "from": "galley_established",
-      "to": "roast_chicken",
+      "from": "beef_stew",
+      "to": "shepherds_pie",
       "gate": "and"
     },
     {
@@ -747,13 +771,13 @@
       "gate": "and"
     },
     {
-      "from": "honey_glazed_ham",
-      "to": "balanced_diet",
+      "from": "skillet",
+      "to": "fried_egg",
       "gate": "and"
     },
     {
-      "from": "roast_chicken",
-      "to": "balanced_diet",
+      "from": "fried_egg",
+      "to": "roast_chicken",
       "gate": "and"
     },
     {
@@ -767,13 +791,13 @@
       "gate": "and"
     },
     {
-      "from": "coffee",
-      "to": "braised_beef",
+      "from": "galley_crops",
+      "to": "pizza",
       "gate": "and"
     },
     {
-      "from": "galley_crops",
-      "to": "mixed_salad",
+      "from": "coffee",
+      "to": "braised_beef",
       "gate": "and"
     },
     {
@@ -782,33 +806,13 @@
       "gate": "and"
     },
     {
-      "from": "cooking_pot",
-      "to": "cook_rice",
-      "gate": "and"
-    },
-    {
-      "from": "skillet",
-      "to": "fried_egg",
-      "gate": "and"
-    },
-    {
-      "from": "cooking_pot",
-      "to": "beef_stew",
-      "gate": "and"
-    },
-    {
       "from": "mixed_salad",
       "to": "vegetable_soup",
       "gate": "and"
     },
     {
-      "from": "mixed_salad",
+      "from": "hamburger",
       "to": "chicken_sandwich",
-      "gate": "and"
-    },
-    {
-      "from": "galley_crops",
-      "to": "pizza",
       "gate": "and"
     }
   ],

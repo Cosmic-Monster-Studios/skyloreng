@@ -29,7 +29,7 @@ const ORIGIN_SYNC = {
 	'skylore:tenebris': {
 		stage: 'tenebris',
 		advancement: 'skylore:origins/tenebris',
-		greeting: Text.darkPurple('You were the spore that won by refusing to share. Primary ability: unbecoming. Light will try to argue. You do not have to listen.')
+		greeting: Text.darkPurple('You were the spore that won by refusing to share. Primary ability: a cloud of your own spores. Light will try to argue. You do not have to listen.')
 	},
 	'skylore:laevis': {
 		stage: 'laevis',
@@ -71,7 +71,7 @@ function originFromApi(player) {
 			const OriginLayers = Java.loadClass('io.github.apace100.origins.origin.OriginLayers')
 			const ModComponents = Java.loadClass('io.github.apace100.origins.registry.ModComponents')
 			const layer = OriginLayers.getLayer(parseId('origins', 'origin'))
-			const component = ModComponents.ORIGIN.get(player)
+			const component = ModComponents.get(player)
 			const origin = component.getOrigin(layer)
 			return origin ? String(origin.getIdentifier()) : null
 		}

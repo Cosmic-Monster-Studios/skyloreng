@@ -1,0 +1,36 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "butchery:butchers_apron_chestplate"
+    },
+    "title": "Put on the butcher's apron",
+    "description": "Clean or bloody, both count.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "worn": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "items": [
+                    "butchery:butchers_apron_chestplate",
+                    "butchery:bloody_butchers_apron_chestplate"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

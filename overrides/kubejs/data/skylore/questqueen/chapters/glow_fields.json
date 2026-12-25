@@ -6,26 +6,34 @@
     "item": "minecraft:glow_berries"
   },
   "theme": "paper_scroll",
-  "grid_width": 6,
-  "grid_height": 4,
+  "grid_width": 5,
+  "grid_height": 3,
   "tiles": [
     {
       "id": "infinite_light",
       "title": "Infinite Light, Infinite Leash",
-      "description": "Find the Calyx notes, a field book that turns up in chests in ruined portals, Nether fortresses and bastions, and ancient cities.\n\nThe Laevis are Teknari who refused Noven's implants and left home centuries ago. They found Atmos instead, and the glow berry with it. Strength in sunlight, light under the skin, and something they stopped naming.",
+      "description": "*Survival Log, addendum.* Open John's parcel: tick this entry.\n\n---\nHe sent you home with a bundle: field notes on the Calyx, a taxonomy written in very steady hands, and four {item:minecraft:glow_berries} glow berries wrapped in cloth.\n\nThe note is one line. {#9B7FD4}\"Grow these. Then tell me you understand the Laevis.\"{/#}\n\nThe Laevis are Teknari who left home centuries ago, long before Noven's implants. They found Atmos instead, and the glow berry with it: strength in sunlight, light under the skin. They keep a ledger of the crop. Now so do you.\n\n## Growing\nSet a glow berry under any solid block. It grows down as a vine with a berry here and there. A berry you pick comes back with {item:minecraft:bone_meal} bone meal, not with waiting.\n\n**Next:** The Ledger of the Crop.",
       "icon": {
         "item": "minecraft:glow_berries"
       },
       "tasks": [
         {
-          "type": "advancement",
-          "advancement": "skylore:logged/calyx_notes"
+          "type": "checkmark"
         }
       ],
       "rewards": [
         {
           "type": "command",
+          "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:calyx_notes\"] 1"
+        },
+        {
+          "type": "command",
           "command": "give @s patchouli:guide_book[patchouli:book=\"patchouli:lore_calyx_taxonomy\"] 1"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:glow_berries",
+          "count": 4
         },
         {
           "type": "loot",
@@ -33,7 +41,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -44,13 +52,15 @@
     {
       "id": "ledger_of_the_crop",
       "title": "The Ledger of the Crop",
-      "description": "Read the Ledger of the Crop.\n\nThe Laevis know. Atmos is a farm, the islands are its fields, and something called the Calyx (Immortuos Calyx, the Parasite) has been tending it for longer than stars have had names. They know, and they chose the berries anyway.\n\nThe Calyx does not improve cognition. It edits the story you tell yourself.",
+      "description": "**Ledger, entry 1.** Grow the four berries into sixteen: have 16 {item:minecraft:glow_berries} glow berries on you.\n\n---\n*Ledger of the Crop. Seed stock: 4. Target: 16. Light: steady. Losses: none recorded.*\n\nThe ledger is real, and so is the farm. The islands are its fields. The keeper is the one John named: Immortuos Calyx, the Parasite. It has tended Atmos for a long time.\n\nThe Laevis know all of it. They chose the berries anyway: strength in sunlight, a light that never goes out. That is the Parasite's offer, and they took it with their eyes open.\n\n*Survival Log.* Sixteen berries. They glow in the bottom of the pack like something pleased with you.\n\nThe Calyx does not make anyone cleverer. It edits the story you tell yourself.",
       "icon": {
-        "item": "minecraft:writable_book"
+        "item": "minecraft:glow_berries"
       },
       "tasks": [
         {
-          "type": "checkmark"
+          "type": "obtain",
+          "item": "minecraft:glow_berries",
+          "count": 16
         }
       ],
       "rewards": [
@@ -60,7 +70,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         },
         {
           "type": "questqueen_skills:skill_xp",
@@ -75,7 +85,7 @@
     {
       "id": "the_accident_named",
       "title": "The Accident, Named",
-      "description": "Survival Log, addendum. Write the rule down so you can say it out loud:\n\nInfection is an accident: the wound, the scratch, the spore you walked through. It is not a path, and nobody is chosen by it. The cure is cheap and common. Carry anti-parasitics before you need them, and calyxanide when you can make it.\n\nCraft an anti-parasitic to prove you have learned it.",
+      "description": "*Optional.* Craft an {item:immortuoscalyx:anti_parasitic} anti-parasitic.\n\n---\n*Ledger, losses column. Infection: accidental. Cause: a wound, a scratch, a spore walked through. Treatment: available.*\n\nWrite the rule down so you can say it out loud: infection is an accident. Nobody is chosen by it, and the cure works. Carry anti-parasitics before you need them.\n\n{recipe:immortuoscalyx:anti_parasitic}",
       "icon": {
         "item": "immortuoscalyx:anti_parasitic"
       },
@@ -93,7 +103,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -104,14 +114,15 @@
     {
       "id": "the_cure_ladder",
       "title": "The Cure Ladder",
-      "description": "Anti-parasitics are the first rung. The second is {item:immortuoscalyx:calyxanide} calyxanide: make it. It is the clean cure, the one that leaves no debt behind.\n\nDoctors make it better. Anyone can make it work. Nobody on Atmos is ever without a cure, whatever path they walk.",
+      "description": "*Optional.* Craft or carry a {item:skylore_bosses:purgative_syringe} Purgative Syringe.\n\n---\n*Ledger, treatment column. Rung one: anti-parasitic. Rung two: calyxanide. Relapse: none recorded.*\n\nThere is a third rung, added in the margin in a different hand. Honey, glass, a nail, and one glow berry. It does nothing for an ordinary itch. It is for a place where the air itself is trying to get in.\n\nThe ledger does not say where that is. It says to bring several.\n\n{recipe:skylore_bosses:purgative_syringe}",
       "icon": {
-        "item": "immortuoscalyx:calyxanide"
+        "item": "skylore_bosses:purgative_syringe"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/calyxanide"
+          "advancement": "skylore:logged/purgative_syringe",
+          "icon": "skylore_bosses:purgative_syringe"
         }
       ],
       "rewards": [
@@ -121,7 +132,7 @@
         },
         {
           "type": "xp",
-          "amount": 400
+          "amount": 40
         }
       ],
       "pos": {
@@ -132,7 +143,7 @@
     {
       "id": "glow_harvest",
       "title": "Glow Harvest",
-      "description": "Grow and stockpile sixty-four {item:minecraft:glow_berries} glow berries.\n\nThe Laevis eat nothing else. The berries burn with a light that never runs out, and somebody is already doing the math on that.",
+      "description": "*Optional.* Carry 64 {item:minecraft:glow_berries} glow berries.\n\n---\n*Ledger, entry 2. Seed stock: 16. Target: 64. Note: the vines seem to grow faster when you watch them.*\n\nThe Laevis eat almost nothing else. The berries give a light that never runs out, and somebody is already doing the math on that.",
       "icon": {
         "item": "minecraft:glow_berries"
       },
@@ -149,7 +160,7 @@
         },
         {
           "type": "xp",
-          "amount": 300
+          "amount": 30
         }
       ],
       "pos": {
@@ -160,7 +171,7 @@
     {
       "id": "berry_futures",
       "title": "Berry Futures",
-      "description": "Survival Log, addendum. A light source that never runs out is an energy source that never runs out.\n\nEvery engineer in the galaxy would kill for that. The thought arrived in your head fully formed and rather pleased with itself. File it, and notice who filed it.",
+      "description": "*Survival Log, addendum.* Tick this entry once you have noticed the thought.\n\n---\nA light that never runs out is an energy source that never runs out.\n\nEvery engineer in the galaxy would kill for that. The thought arrived fully formed and rather pleased with itself. File it, and notice who filed it.",
       "icon": {
         "glyph": "flask"
       },
@@ -172,7 +183,7 @@
       "rewards": [
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -210,15 +221,11 @@
   ],
   "parent": "skylore:act_iii",
   "unlock": {
-    "op": "or",
+    "op": "and",
     "conditions": [
       {
         "type": "stage",
-        "id": "met_john"
-      },
-      {
-        "type": "stage",
-        "id": "met_viridis"
+        "id": "church_of_ender"
       }
     ]
   }

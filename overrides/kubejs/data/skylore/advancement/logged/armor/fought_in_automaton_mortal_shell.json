@@ -1,0 +1,42 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "skylore_origins_screen:automaton_mortal_shell_chestplate"
+    },
+    "title": "Fight in the Mortal Shell",
+    "description": "All four pieces at once. Any kill you make in them counts.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": "skylore_origins_screen:automaton_mortal_shell_helmet"
+                },
+                "chest": {
+                  "items": "skylore_origins_screen:automaton_mortal_shell_chestplate"
+                },
+                "legs": {
+                  "items": "skylore_origins_screen:automaton_mortal_shell_leggings"
+                },
+                "feet": {
+                  "items": "skylore_origins_screen:automaton_mortal_shell_boots"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

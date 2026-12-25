@@ -1,4 +1,15 @@
 {
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:tomato"
+    },
+    "title": "Tomato, cabbage and maize",
+    "description": "Have each of them once. Not all at the same time.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
   "criteria": {
     "got_0": {
       "trigger": "minecraft:inventory_changed",

@@ -1,0 +1,17 @@
+{
+  "type": "stagelock:item",
+  "requires": "ars_source_magic",
+  "items": [
+    "skylore_origins_screen:enoki_sporecloak_helmet",
+    "skylore_origins_screen:enoki_sporecloak_chestplate",
+    "skylore_origins_screen:enoki_sporecloak_leggings",
+    "skylore_origins_screen:enoki_sporecloak_boots"
+  ],
+  "actions": {
+    "pickup": false,
+    "hold": "allow",
+    "viewer": "show"
+  },
+  "hide_name": false,
+  "tooltip": "append"
+}

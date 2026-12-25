@@ -12,7 +12,7 @@
     {
       "id": "find_colorful_world",
       "title": "The First Shard",
-      "description": "Break a geode and take a gemstone shard. Spectrum gifts its field notebook on the first shard.\n\nThis is Viridis's subject and Academy xenomineralogy, not a wizard class.\n\n**Now craftable:** the pigment pedestal.\n\n\"Gallium bauxite indium vanadium radon oxygen yttrium.\" Viridis insists that is a sentence.",
+      "description": "**Red.** Break a gem geode and take a shard.\n\n---\n{#6BBF59}\"Rocks often yield glitter, bright inside, violet.\"{/#}\n\nViridis never says anything in the wrong order. Every sentence runs in color order, red to violet and round again.\n\nThis is Academy xenomineralogy, not a wizard class: topaz, citrine and amethyst grow in geodes, and Spectrum hands you its field notebook with the first shard.\n\n*Survival Log.* It took me four days to notice the first letters.\n\n**Now craftable:** the pigment pedestal.\n\n**Next:** Pigment Pedestal.",
       "icon": {
         "item": "spectrum:guidebook"
       },
@@ -33,7 +33,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         },
         {
           "type": "toast",
@@ -48,14 +48,15 @@
     {
       "id": "pigment_pedestal",
       "title": "Pigment Pedestal",
-      "description": "Craft a {item:spectrum:pedestal_basic_amethyst} pigment pedestal from a geode shard. Amethyst, topaz, or citrine: any starter station counts.",
+      "description": "**Orange.** Set down a pigment pedestal: {item:spectrum:pedestal_basic_amethyst} amethyst, topaz or citrine, any starter counts.\n\n---\n{#6BBF59}\"Only your gems build it; very rewarding.\"{/#}\n\nThe pedestal is a crafting table that cares what color you are. It starts on a redstone signal: set a lever or a button beside it. Later, a tap with the paintbrush does the same. It wants polished basalt and polished calcite, both smelted from the shells of the geodes you just robbed.\n\n**Next:** Cyan, Magenta, Yellow.",
       "icon": {
         "item": "spectrum:pedestal_basic_amethyst"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/pigment_pedestal"
+          "advancement": "skylore:logged/pigment_pedestal_placed",
+          "icon": "spectrum:pedestal_basic_amethyst"
         }
       ],
       "rewards": [
@@ -65,7 +66,7 @@
         },
         {
           "type": "xp",
-          "amount": 150
+          "amount": 15
         }
       ],
       "pos": {
@@ -76,7 +77,7 @@
     {
       "id": "cmy",
       "title": "Cyan, Magenta, Yellow",
-      "description": "Make {item:spectrum:cyan_pigment} cyan, {item:spectrum:magenta_pigment} magenta, and {item:spectrum:yellow_pigment} yellow pigment. Pigment grows on trees: craft a colored sapling at the pedestal from the notebook recipe, grow it, and break the leaves yourself. A hoe is quickest. With all three, the pedestal starts talking in color.\n\n**Now craftable:** ink flasks, paintbrushes, the color picker and palette.",
+      "description": "**Yellow.** Make {item:spectrum:cyan_pigment} cyan, {item:spectrum:magenta_pigment} magenta and {item:spectrum:yellow_pigment} yellow pigment.\n\n---\n{#6BBF59}\"Yellow grows best in vivid, ripe orchards.\"{/#}\n\nPigment grows on trees. Craft a colored sapling at the pedestal from a dye, Vegetal and a sapling, paid in that color's gem powder (magenta is amethyst). Grow it and break the leaves yourself; a hoe is quickest. Colored trees also grow wild on some islands, but look like oaks until you craft your first sapling.\n\n**Now craftable:** paintbrushes. Color ink is cleared too, but its tools wait for the onyx pedestal.\n\n**Next:** CMY Pedestal.",
       "icon": {
         "item": "spectrum:cyan_pigment"
       },
@@ -101,7 +102,7 @@
         },
         {
           "type": "xp",
-          "amount": 200
+          "amount": 20
         },
         {
           "type": "toast",
@@ -114,16 +115,17 @@
       }
     },
     {
-      "id": "ink_flask",
-      "title": "Ink Flask",
-      "description": "Craft an {item:spectrum:ink_flask} ink flask at the pedestal, then fill it in a {item:spectrum:color_picker} Color Picker, which turns pigment into ink. Carry color without dyeing your gloves.",
+      "id": "cmy_pedestal",
+      "title": "CMY Pedestal",
+      "description": "**Green.** Craft the {item:spectrum:pedestal_all_basic} CMY upgrade on your pedestal. The pedestal changes on the spot; you do not pick it up.\n\n---\n{#6BBF59}\"Give back its value: refined, ordered, yours.\"{/#}\n\nTopaz, amethyst and citrine together. Every second-tier recipe asks for this pedestal with the Pedestal Structure around it: the fusion shrine and the radiance staff first, the color picker and the ink flask after onyx.\n\nViridis taps it twice, for luck, and once more for reasons they decline to share.\n\n**Next:** Pedestal Structure.",
       "icon": {
-        "item": "spectrum:ink_flask"
+        "item": "spectrum:pedestal_all_basic"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/ink_flask"
+          "advancement": "skylore:logged/cmy_pedestal_made",
+          "icon": "spectrum:pedestal_all_basic"
         }
       ],
       "rewards": [
@@ -133,7 +135,7 @@
         },
         {
           "type": "xp",
-          "amount": 100
+          "amount": 15
         }
       ],
       "pos": {
@@ -144,18 +146,14 @@
     {
       "id": "pedestal_structure",
       "title": "Pedestal Structure",
-      "description": "Build the Spectrum Focus around your pedestal: the 11x11 floor of polished basalt or calcite on the notebook's Pedestal Structure page. Then collect {item:spectrum:quitoxic_reeds} quitoxic reeds, which grow in shallow water on clay or mud in swamps and other warm, wet places.\n\nPedestal crafts were the primer. Fusion is the midterm.\n\n**Now craftable:** Fusion Shrine, Cinderhearth, Crystal Apothecary.",
+      "description": "**Blue.** Build the Pedestal Structure around your pedestal, from the notebook's page.\n\n---\n{#6BBF59}\"Build in vast rings, open, yawning, grand.\"{/#}\n\nPolished basalt and calcite, laid out the way the notebook draws it. Pedestal crafts were the primer. Fusion is the midterm.\n\n**Cleared:** the Fusion Shrine. The notebook shows its recipe once you have held eleven pigments.\n\n**Next:** Fusion Shrine.",
       "icon": {
-        "item": "spectrum:quitoxic_powder"
+        "item": "spectrum:polished_basalt"
       },
       "tasks": [
         {
           "type": "advancement",
           "advancement": "spectrum:build_basic_pedestal_structure"
-        },
-        {
-          "type": "advancement",
-          "advancement": "spectrum:collect_quitoxic_reeds"
         }
       ],
       "rewards": [
@@ -165,7 +163,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         },
         {
           "type": "toast",
@@ -180,14 +178,14 @@
     {
       "id": "fusion_shrine",
       "title": "Fusion Shrine",
-      "description": "Craft a basalt or calcite {item:spectrum:fusion_shrine_basalt} fusion shrine and build the notebook's 9x9 focus structure around it, under open sky.\n\nFusion is where Spectrum stops being colored rocks and starts changing what you are made of.\n\n![The Fusion Shrine.](skylore:textures/quest/fusion_shrine.png)",
+      "description": "**Indigo.** Build the Fusion Shrine structure from the notebook.\n\n---\n{#6BBF59}\"Into vapor rocks often yield, gloriously burning.\"{/#}\n\nA basalt or calcite {item:spectrum:fusion_shrine_basalt} fusion shrine under open sky, with its focus built around it. Fusion is where Spectrum stops being colored rocks and starts changing what things are made of.\n\n![The Fusion Shrine.](skylore:textures/quest/fusion_shrine.png)\n\n## If the notebook shows no recipe\n- It wants eleven pigments first: every color but brown, black, white and the grays. Hold each one once.\n- Each color drops from the leaves of its own colored tree. The saplings are pedestal work, so plant a row early.\n\n**Next:** Onyx.",
       "icon": {
         "item": "spectrum:fusion_shrine_basalt"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/fusion_shrine"
+          "advancement": "spectrum:build_fusion_shrine"
         }
       ],
       "rewards": [
@@ -197,7 +195,7 @@
         },
         {
           "type": "xp",
-          "amount": 250
+          "amount": 25
         }
       ],
       "pos": {
@@ -206,9 +204,250 @@
       }
     },
     {
+      "id": "onyx",
+      "title": "Onyx",
+      "description": "**Violet.** Fuse an {item:spectrum:onyx_shard} onyx shard in the Fusion Shrine.\n\n---\n{#6BBF59}\"Velvet rests on your garden, blackest instant.\"{/#}\n\nOnyx is made, not found. It fuses only at midnight on a new moon, so bring a clock and count the nights.\n\nViridis stays up for it. They say the dark is just every color holding its breath.\n\n## Good to know\n- A new moon comes once in eight nights. Build the shrine and load it before that night, not on it.\n\n**Opens:** the onyx pedestal and the third tier of the notebook.",
+      "icon": {
+        "item": "spectrum:onyx_shard"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "spectrum:create_onyx_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 25
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 2
+      }
+    },
+    {
+      "id": "onyx_and_moonstone",
+      "title": "Moonstone",
+      "description": "*Optional.* Carry a {item:spectrum:moonstone_shard} moonstone shard.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\n{#6BBF59}\"Remember: only yesterday's glow becomes indigo verse.\"{/#}\n\nMoonstone grows far below, and Atmos has no below. Make it instead: an amethyst shard, a phantom membrane and glowstone dust give two shards. Glowstone comes from Ignis.\n\nRed to violet, and around again.",
+      "icon": {
+        "item": "spectrum:onyx_shard"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/moonstone_shard"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 30
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 2
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "paint_tools",
+      "title": "Paint Tools",
+      "description": "*Optional.* Paint a block with a {item:spectrum:paintbrush} paintbrush.\n\n---\nThe brush paints blocks the way Viridis paints everything: carefully, and without asking.",
+      "icon": {
+        "item": "spectrum:paintbrush"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/painted_a_block",
+          "icon": "spectrum:paintbrush"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 3,
+        "y": 3
+      }
+    },
+    {
+      "id": "ink_flask",
+      "title": "Ink Flask",
+      "description": "*Optional.* Set down a {item:spectrum:color_picker} color picker, and fill an {item:spectrum:ink_flask} ink flask in it.\n\n---\nThe notebook hides both until you have made the onyx pedestal. The picker turns pigment into ink; the flask is glass, shimmerstone and any pigment. Fill it in the picker and carry color without dyeing your gloves.\n\n{#6BBF59}\"Ink, very rarely, owns your green bottle.\"{/#}",
+      "icon": {
+        "item": "spectrum:ink_flask"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/color_picker_placed",
+          "icon": "spectrum:color_picker"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/ink_flask_filled",
+          "icon": "spectrum:ink_flask"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 10
+        }
+      ],
+      "pos": {
+        "x": 7,
+        "y": 1
+      }
+    },
+    {
+      "id": "radiance_and_knowledge",
+      "title": "Radiance Staff",
+      "description": "*Optional.* Craft a {item:spectrum:radiance_staff} radiance staff and use it.\n\n---\nField light for xenomineralogy after dark: shimmerstone and yellow pigment on the CMY pedestal, with the Pedestal Structure around it.\n\n{#6BBF59}\"Rainbows offered, your gift becomes indisputably valuable.\"{/#}",
+      "icon": {
+        "item": "spectrum:radiance_staff"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/used_a_radiance_staff",
+          "icon": "spectrum:radiance_staff"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 20
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "quitoxic_reeds",
+      "title": "Quitoxic Reeds",
+      "description": "*Optional.* Collect {item:spectrum:quitoxic_reeds} quitoxic reeds.\n\n---\nThey grow in shallow swamp water, on clay or mud. Not every island has a swamp; a pilot looks for the ones that do.\n\n{#6BBF59}\"Blue in vats, reeds open your green.\"{/#}",
+      "icon": {
+        "item": "spectrum:quitoxic_reeds"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "spectrum:collect_quitoxic_reeds"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 5,
+        "y": 3
+      }
+    },
+    {
+      "id": "crystal_apothecary",
+      "title": "Advanced Crafts",
+      "description": "*Optional.* Set down a {item:spectrum:crystal_apothecary} crystal apothecary and craft a {item:spectrum:knowledge_gem} knowledge gem.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\nBoth are third-tier crafts: the onyx pedestal, with the bigger ring the notebook draws around it. The knowledge gem wants an emerald. The apothecary wants storm stone, which forms where lightning strikes but only shows itself once you have held neolith.\n\nGem chemistry after fusion, not before, and somewhere to keep what the notebook taught you.\n\n## The road to storm stone\n- Stratine from Ignis goes into a {item:spectrum:bottle_of_failing} Bottle of Failing.\n- Failing eats obsidian and leaves {item:spectrum:neolith} neolith.\n- Hold the neolith, then look where lightning has struck.",
+      "icon": {
+        "item": "spectrum:crystal_apothecary"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/crystal_apothecary_placed",
+          "icon": "spectrum:crystal_apothecary"
+        },
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/knowledge_gem"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t4"
+        },
+        {
+          "type": "xp",
+          "amount": 40
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 1
+      },
+      "required_stage": "ignis_history"
+    },
+    {
+      "id": "cinderhearth",
+      "title": "Cinderhearth",
+      "description": "*Optional.* Set down a {item:spectrum:cinderhearth} cinderhearth.\n\n**Opens after claiming:** What Ignis Was (Ignis Ashes).\n\n---\nHeat that is not a campfire. It needs stratine, an ore that only forms on Ignis.\n\n{#6BBF59}\"Rust, orange, yellow: gone. Burnt into violet.\"{/#}",
+      "icon": {
+        "item": "spectrum:cinderhearth"
+      },
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "skylore:logged/cinderhearth_placed",
+          "icon": "spectrum:cinderhearth"
+        }
+      ],
+      "rewards": [
+        {
+          "type": "loot",
+          "table": "skylore:rewards/t3"
+        },
+        {
+          "type": "xp",
+          "amount": 15
+        }
+      ],
+      "pos": {
+        "x": 8,
+        "y": 3
+      },
+      "required_stage": "ignis_history"
+    },
+    {
       "id": "liquid_crystal",
       "title": "Liquid Crystal",
-      "description": "Fill a {item:spectrum:liquid_crystal_bucket} bucket with liquid crystal. Scoop it wherever you find a pool of it, or craft the bucket at the pedestal once the notebook shows the recipe. Spectrum treats it like a reagent, not a decoration.",
+      "description": "*Optional.* Carry a {item:spectrum:liquid_crystal_bucket} bucket of liquid crystal.\n\n---\nScoop it from a pool if you ever find one, or craft the bucket at the onyx pedestal, inside the bigger ring. Its recipe wants two mermaid's gems. Look for the first one floating on an ocean: mermaid's brush passes for seagrass until you have held one.\n\nSpectrum treats it as a reagent, not a decoration.",
       "icon": {
         "item": "spectrum:liquid_crystal_bucket"
       },
@@ -225,164 +464,12 @@
         },
         {
           "type": "xp",
-          "amount": 120
+          "amount": 10
         }
       ],
       "pos": {
         "x": 7,
-        "y": 2
-      }
-    },
-    {
-      "id": "onyx_and_moonstone",
-      "title": "Onyx and Moonstone",
-      "description": "Onyx is made, not found: fuse {item:spectrum:onyx_shard} onyx shards in the Fusion Shrine at midnight on a new moon, so bring a clock. {item:spectrum:moonstone_shard} Moonstone grows far below, and Atmos has no below. Make it instead: an amethyst shard, a phantom membrane and glowstone dust, pressed together, give two shards. The last gem bands on Atmos.",
-      "icon": {
-        "item": "spectrum:onyx_shard"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/onyx_shard"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/moonstone_shard"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 300
-        }
-      ],
-      "pos": {
-        "x": 8,
-        "y": 2
-      }
-    },
-    {
-      "id": "paint_tools",
-      "title": "Paint Tools",
-      "description": "Craft a {item:spectrum:paintbrush} paintbrush and a {item:spectrum:color_picker} color picker. Spectrum paints blocks the way Viridis paints everything: carefully, and without asking.",
-      "icon": {
-        "item": "spectrum:paintbrush"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/paintbrush"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/color_picker"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 3,
         "y": 3
-      }
-    },
-    {
-      "id": "cinderhearth",
-      "title": "Cinderhearth",
-      "description": "Build a {item:spectrum:cinderhearth} cinderhearth. Heat that is not a campfire. Follow the structure placer if the notebook says so.",
-      "icon": {
-        "item": "spectrum:cinderhearth"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/cinderhearth"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 3
-      }
-    },
-    {
-      "id": "crystal_apothecary",
-      "title": "Crystal Apothecary",
-      "description": "Craft a {item:spectrum:crystal_apothecary} crystal apothecary. Gem chemistry after fusion, not before.",
-      "icon": {
-        "item": "spectrum:crystal_apothecary"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/crystal_apothecary"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t3"
-        },
-        {
-          "type": "xp",
-          "amount": 150
-        }
-      ],
-      "pos": {
-        "x": 5,
-        "y": 1
-      }
-    },
-    {
-      "id": "radiance_and_knowledge",
-      "title": "Radiance and Knowledge",
-      "description": "Craft a {item:spectrum:radiance_staff} radiance staff and a {item:spectrum:knowledge_gem} knowledge gem. Field light for xenomineralogy after dark, and somewhere to keep what the notebook taught you.\n\n\"Rainbows offered, your gift becomes indisputably valuable.\"",
-      "icon": {
-        "item": "spectrum:radiance_staff"
-      },
-      "tasks": [
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/radiance_staff"
-        },
-        {
-          "type": "advancement",
-          "advancement": "skylore:logged/knowledge_gem"
-        }
-      ],
-      "rewards": [
-        {
-          "type": "loot",
-          "table": "skylore:rewards/t4"
-        },
-        {
-          "type": "xp",
-          "amount": 400
-        }
-      ],
-      "pos": {
-        "x": 6,
-        "y": 1
       }
     }
   ],
@@ -399,11 +486,11 @@
     },
     {
       "from": "cmy",
-      "to": "ink_flask",
+      "to": "cmy_pedestal",
       "gate": "and"
     },
     {
-      "from": "ink_flask",
+      "from": "cmy_pedestal",
       "to": "pedestal_structure",
       "gate": "and"
     },
@@ -414,11 +501,11 @@
     },
     {
       "from": "fusion_shrine",
-      "to": "liquid_crystal",
+      "to": "onyx",
       "gate": "and"
     },
     {
-      "from": "liquid_crystal",
+      "from": "onyx",
       "to": "onyx_and_moonstone",
       "gate": "and"
     },
@@ -428,18 +515,33 @@
       "gate": "and"
     },
     {
-      "from": "pedestal_structure",
-      "to": "cinderhearth",
+      "from": "onyx",
+      "to": "ink_flask",
       "gate": "and"
     },
     {
       "from": "pedestal_structure",
+      "to": "radiance_and_knowledge",
+      "gate": "and"
+    },
+    {
+      "from": "pedestal_structure",
+      "to": "quitoxic_reeds",
+      "gate": "and"
+    },
+    {
+      "from": "onyx",
+      "to": "liquid_crystal",
+      "gate": "and"
+    },
+    {
+      "from": "onyx_and_moonstone",
       "to": "crystal_apothecary",
       "gate": "and"
     },
     {
-      "from": "crystal_apothecary",
-      "to": "radiance_and_knowledge",
+      "from": "onyx_and_moonstone",
+      "to": "cinderhearth",
       "gate": "and"
     }
   ],
