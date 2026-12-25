@@ -2,6 +2,7 @@
   "name": "Coin Culture Clause",
   "icon": "minecraft:gold_nugget",
   "category": "patchouli:lore_mim_terms",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Continuity is our favourite word because it sounds kinder than overtime. Tobiah Fenn's generation knows the difference in their wrists. Your generation can learn it in a forge before the next night scales meaner. Do not request conversion of childhood coins into EU. The treasury desk will laugh in three languages and then send you to the assembly floor with a leaflet."
+      "text": "Continuity is our favorite word because it sounds kinder than overtime. Tobiah Fenn's generation knows the difference in their wrists. Your generation can learn it in a forge before the next night scales meaner. Do not request conversion of childhood coins into EU. The treasury desk will laugh in three languages and then send you to the assembly floor with a leaflet."
     }
   ]
 }

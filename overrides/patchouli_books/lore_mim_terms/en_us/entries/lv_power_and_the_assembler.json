@@ -1,7 +1,8 @@
 {
-  "name": "LV Power and the Assembler",
+  "name": "LV and the Assembler",
   "icon": "minecraft:redstone",
   "category": "patchouli:lore_mim_terms",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,6 +2,7 @@
   "name": "The Gravity Well",
   "icon": "minecraft:ender_pearl",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Rumors remain: treasure, black hole, celestial being, time travel. Rumors are what you get when a farm refuses to be on a map. Inside, void-fall below about Y -40 is not death. Retrieval pulls you back onto stone. The Academy files it. Locals shrug. Shrugging is taxonomy for \"we adapted.\" Edges still kill for a while. The void keeps what you drop. Fence your camp."
+      "text": "Rumors remain: treasure, black hole, celestial being, time travel. Rumors are what you get when a farm refuses to be on a map. Inside, void-fall below about Y -64 is not death. Retrieval pulls you back onto stone. The Academy files it. Locals shrug. Shrugging is taxonomy for \"we adapted.\" Edges still swallow you for a while. The void keeps what you drop. Fence your camp."
     },
     {
       "type": "patchouli:text",

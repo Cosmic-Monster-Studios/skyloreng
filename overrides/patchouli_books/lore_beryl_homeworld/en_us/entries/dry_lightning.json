@@ -2,6 +2,7 @@
   "name": "Dry Lightning",
   "icon": "minecraft:lightning_rod",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Near End stone, even now, far from home, our hands remember. Power gathers. Spells sit up. Pilgrims who thought holiness was only metaphor discover their pockets humming. If you stand a Beryl on End stone and they go quiet, they are not posing. They are receiving mail from a dead climate."
+      "text": "Near End stone, even now, far from home, our hands remember. Power gathers. Crystal hardens. Pilgrims who thought holiness was only metaphor discover their pockets humming. If you stand a Beryl on End stone and they go quiet, they are not posing. They are receiving mail from a dead climate."
     }
   ]
 }

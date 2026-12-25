@@ -2,6 +2,7 @@
   "name": "Cannon",
   "icon": "minecraft:dispenser",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

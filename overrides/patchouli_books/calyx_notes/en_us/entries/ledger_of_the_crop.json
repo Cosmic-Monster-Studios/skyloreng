@@ -1,7 +1,8 @@
 {
-  "name": "The Ledger of the Crop",
+  "name": "Ledger of the Crop",
   "icon": "minecraft:writable_book",
   "category": "patchouli:hunger",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

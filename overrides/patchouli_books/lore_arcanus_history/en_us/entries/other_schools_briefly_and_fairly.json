@@ -1,11 +1,12 @@
 {
-  "name": "Other Schools, Briefly and Fairly",
+  "name": "Other Schools, Briefly",
   "icon": "irons_spellbooks:holy_rune",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Holy: heal, wisp, the Enoki-shaped ministry of keeping someone upright. Fire: for enemies, never for kitchens that house people who weaken in flame. Lightning: when melee is a bad idea and machines deserve distance. Nature: roots, oakskin, bloom - pots with opinions. Blood and eldritch: real, useful, rude at dinner."
+      "text": "Holy: heal, wisp, the Enoki-shaped ministry of keeping someone upright. Fire: for enemies, never for kitchens that house people who weaken in flame. Lightning: when melee is a bad idea and machines deserve distance. Nature: roots, oakskin, poison - pots with opinions. Blood and eldritch: real, useful, rude at dinner."
     },
     {
       "type": "patchouli:text",

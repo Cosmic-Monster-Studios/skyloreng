@@ -2,14 +2,15 @@
   "name": "Ink and Brushes",
   "icon": "minecraft:ink_sac",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Pigment is dry. Ink is wet. The Academy wants both logged before you spill either on a spellbook you borrowed from John and promised not to stain. Craft an ink flask. Fill it from the notebook recipes. Carry color without dyeing your gloves into a confession. Viridis, delighted: \"Ink vials run over yellow glowing basins.\" Then they wiped a basin with my sleeve."
+      "text": "Pigment is dry. Ink is wet. The Academy wants both logged before you spill either on a spellbook you borrowed from John and promised not to stain. Craft an ink flask after the onyx pedestal. Fill it in a color picker. Carry color without dyeing your gloves into a confession. Viridis, delighted: \"Ink vials run over yellow glowing basins.\" Then they wiped a basin with my sleeve."
     },
     {
       "type": "patchouli:text",
-      "text": "Friendship is expensive laundry. A paintbrush paints blocks the way Viridis paints glyphs: carefully, and with opinions. A color picker samples before you commit. An artist's palette mixes off the pedestal when the notebook allows it. Allowances matter. Forcing mixes early is how you invent mud and call it theology."
+      "text": "Friendship is expensive laundry. A paintbrush paints blocks the way Viridis paints glyphs: carefully, and with opinions. A color picker turns pigment into ink. An ink assortment carries a little of every color when the notebook allows it. Allowances matter. Forcing mixes early is how you invent mud and call it theology."
     },
     {
       "type": "patchouli:text",

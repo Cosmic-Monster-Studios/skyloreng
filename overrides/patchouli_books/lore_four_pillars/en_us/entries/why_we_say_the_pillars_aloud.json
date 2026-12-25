@@ -1,11 +1,12 @@
 {
-  "name": "Why We Say the Pillars Aloud",
+  "name": "Why We Say the Pillars",
   "icon": "minecraft:book",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "We were gene-forged for strength and disease resilience, about two metres tall and heavy enough that chairs file complaints. Hair over most of the body. Clumsy hands with delicate tools. That last gift is why we practice patience out loud. The Four Pillars are not decoration. They are how a people who could have become a weapon chose to become a table instead."
+      "text": "We were gene-forged for strength and disease resilience, about two meters tall and heavy enough that chairs file complaints. Hair over most of the body. Clumsy hands with delicate tools. That last gift is why we practice patience out loud. The Four Pillars are not decoration. They are how a people who could have become a weapon chose to become a table instead."
     },
     {
       "type": "patchouli:text",

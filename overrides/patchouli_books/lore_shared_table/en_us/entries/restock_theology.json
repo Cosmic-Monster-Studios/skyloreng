@@ -2,14 +2,15 @@
   "name": "Restock Theology",
   "icon": "minecraft:beef",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "We do not confuse restocking with grace. Grace is a person choosing to chop while another person fences. Restocking is the farm correcting a ledger overnight. Both can put beef on a plate. Only one can make the plate mean we. Cadets ask if endless cows make slaughter cheap. We answer with aprons and careful skinning and the refusal to handle carcasses bare-handed."
+      "text": "We do not confuse restocking with grace. Grace is a person choosing to chop while another person fences. Restocking is the farm correcting a ledger overnight. Both can put beef on a plate. Only one can make the plate mean we. Cadets ask if endless cows make slaughter cheap. We answer with aprons and careful skinning and the refusal to waste a carcass."
     },
     {
       "type": "patchouli:text",
-      "text": "Infection is an accident of the world. Cheapness is an accident of the heart. Cook the meat. Name the animal if you must. Then feed the watch and the quarrel and the fox who speaks in seven-word colours if they steal a seat. Empty chairs remain. Umbra's chair remains. Amanita is not invited; if she arrives, light the room and keep it lit. The table can hold anger."
+      "text": "Infection is an accident of the world. Cheapness is an accident of the heart. Cook the meat. Name the animal if you must. Then feed the watch and the quarrel and the fox who speaks in seven-word colors if they steal a seat. Empty chairs remain. Umbra's chair remains. Amanita is not invited; if she arrives, light the room and keep it lit. The table can hold anger."
     },
     {
       "type": "patchouli:text",

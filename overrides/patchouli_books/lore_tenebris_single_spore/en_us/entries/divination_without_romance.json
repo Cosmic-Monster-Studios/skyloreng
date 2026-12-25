@@ -1,11 +1,12 @@
 {
-  "name": "Divination Without Romance",
+  "name": "Divination, No Romance",
   "icon": "minecraft:redstone",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Make a Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima. Aim it at the altar to read tier and fill. Numbers are kinder than vibes. Incense altars and imperfect ritual stones wait further down this book of stains. Blessed Sacrifice wants a three-by-three pad within five blocks. Do not skip the pad."
+      "text": "Make a Divination Sigil in an alchemy array from redstone and a Tabula Rasa. Aim it at air to read Anima. Aim it at the altar to read tier and fill. Numbers are kinder than vibes. Incense altars and imperfect ritual stones wait further down this book of stains. Blessed Sacrifice wants you within five blocks of the incense. Do not wander."
     },
     {
       "type": "patchouli:text",

@@ -2,22 +2,19 @@
   "name": "Extended Field Notes",
   "icon": "minecraft:ender_pearl",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Field discipline before stance: twelve eyes of ender for the old door; Wither down for a nether star; netherite prestige after fortress work; optional Harbinger for greed; heart of the sea from a monument; dragon egg from the Earth Spirit to open the Crossroads. Machines ready. Way off the island ready. Waystones on islands you use."
+      "text": "Field discipline before stance: twelve eyes of ender, and spares, because eyes break. A long flight to the nearest stronghold and a long dig down to its portal room. The Wither, for a nether star. Netherite and the Harbinger only for crews who want them. Machines ready. Waystones on islands you use."
     },
     {
       "type": "patchouli:text",
-      "text": "Tempad cards on trusted blocks, rooms named, Ignis still needing a rocket. With the Spirit: follow the Dragon into the first draft and end the mother. Bring syringes for infection clocks. Matris Calyx has arms and a heart and a best order I will not print like a recipe card for children."
+      "text": "With the Spirit: offer the star, take the way in from the one who hates the mother most, follow the Dragon into the first draft and end her. Bring syringes for infection clocks. Matris Calyx has arms and a heart and a best order I will not print like a recipe card for children."
     },
     {
       "type": "patchouli:text",
-      "text": "With the crop: berries look like endless light; your story gets edited; sixteen then sixty-four; aura drain slowed by eating, not erased. Laevis ledgers know the crop better than my pencil. I will not state the twist. Cadets who demand twists early invent worse ones and then infect themselves on a carcass because they were busy being clever. Cook meat. Wear the apron."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Carry cures. Choose a stance when the doors are open, not when the brochure is pretty."
+      "text": "With the crop: berries look like endless light, and your story gets edited. Sixteen for the ledger, sixty-four for the road. Laevis ledgers know the crop better than my pencil. I will not state the twist. Cook meat. Wear armor. Carry cures. Choose a stance when the doors are open, not when the brochure is pretty."
     }
   ]
 }

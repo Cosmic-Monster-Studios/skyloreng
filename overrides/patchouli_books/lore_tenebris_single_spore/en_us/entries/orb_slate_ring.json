@@ -2,14 +2,15 @@
   "name": "Orb, Slate, Ring",
   "icon": "minecraft:diamond",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Lay a diamond on the Ara Vitae with enough Essentia Vitae and take the weak orb - a Novicius, your Anima. Right-click it to spill blood into the network. Inscribe a Tabula Rasa on the altar; blank slates catalyse early sigils. Craft a blank rune and start a ring around the altar. Blank runes are scaffolding. Specialised runes come after the ring exists."
+      "text": "Lay a diamond on the Ara Vitae with enough Essentia Vitae and take the weak orb - a Novicius, your Anima. Right-click it to spill blood into the altar, then lay it there to feed the network. Inscribe a Tabula Rasa on the altar; blank slates catalyze early sigils. Craft a blank rune and start a ring of eight, one block below the altar. Blank runes are scaffolding."
     },
     {
       "type": "patchouli:text",
-      "text": "People who skip scaffolding invent collapse and call it fate."
+      "text": "Specialized runes come after the ring exists. People who skip scaffolding invent collapse and call it fate."
     }
   ]
 }

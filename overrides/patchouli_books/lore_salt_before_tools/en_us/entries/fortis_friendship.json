@@ -2,6 +2,7 @@
   "name": "Fortis Friendship",
   "icon": "minecraft:oak_sign",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

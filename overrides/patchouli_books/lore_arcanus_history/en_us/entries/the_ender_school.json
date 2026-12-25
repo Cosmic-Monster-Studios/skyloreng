@@ -2,6 +2,7 @@
   "name": "The Ender School",
   "icon": "irons_spellbooks:ender_rune",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,7 +1,8 @@
 {
-  "name": "Biomass - Fuel You Can Grow",
+  "name": "Biomass: Fuel You Grow",
   "icon": "minecraft:wheat",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Wind helps more at altitude and does not punch out when the sun clocks off. Biomass keeps the grid polite when clouds argue with the panels and executives argue with the weather. Do not confuse biomass with nostalgia for coal. Coal still has industrial uses off-world, in foundries that smell like deadlines."
+      "text": "Wind helps more at altitude and does not punch out when the sun clocks off. Biomass keeps the grid polite when rain argues with the panels and executives argue with the weather. Do not confuse biomass with nostalgia for coal. Coal still has industrial uses off-world, in foundries that smell like deadlines."
     },
     {
       "type": "patchouli:text",

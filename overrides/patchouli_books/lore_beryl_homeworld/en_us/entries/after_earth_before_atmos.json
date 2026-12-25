@@ -1,7 +1,8 @@
 {
-  "name": "After Earth, Before Atmos",
+  "name": "From Earth to Atmos",
   "icon": "minecraft:compass",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

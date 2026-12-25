@@ -2,22 +2,23 @@
   "name": "Rope, Glider, Gap",
   "icon": "minecraft:string",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Craft a rope-bridge builder and span gaps that would otherwise become VF-3 incidents. Bridging will not cross the cloud sea. A glider will. Paragliders count as devices under Module 7 even when Flight Office pretends they are sports equipment. Recipe: eight feathers, eight string. Sprint off a ledge. Glide until your ears ring and your fear learns a new shape."
+      "text": "Craft a rope-bridge builder and span gaps that would otherwise become VF-3 incidents. Bridging will not cross the cloud sea. A glider will not either. The balloon will. Paragliders count as devices under Module 7 even when Flight Office pretends they are sports equipment. Recipe: five sticks, three leather. Sprint off a ledge."
     },
     {
       "type": "patchouli:text",
-      "text": "Cadet Solace: $(italic)Glide one hundred metres before you call yourself trained. The forms agree. For once I did not argue. Stamina vessels and heart containers showed up in chests marked RESTOCKED in handwriting that is not ours. I filed both under luck and lunch.$()"
+      "text": "Glide until your ears ring and your fear learns a new shape. Cadet Solace: $(italic)Glide one hundred meters before you call yourself trained. The forms agree. For once I did not argue. Spirit orbs showed up in chests marked RESTOCKED in handwriting that is not ours. I filed them under luck and lunch.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "Waystones come later in the travel annex: anchor one per island you actually use, warp scrolls for emergencies, warp plates when you want a door with a door on the other end. Module 7 does not replace those tools. It gets you to the island where you place them without becoming a rumour in the cloud. Fence edges on every island you sleep on."
+      "text": "Waystones come later in the travel annex: anchor one per island you actually use, warp scrolls for emergencies, warp plates when you want a door with a door on the other end. Module 7 does not replace those tools. It gets you to the island where you place them without becoming a rumor in the cloud. Fence edges on every island you sleep on."
     },
     {
       "type": "patchouli:text",
-      "text": "Wind and a short sprint erase nights of work. Clipboard notes stay in inventory when you fall; axes do not. Learn which objects are sentimental and which are physics."
+      "text": "Wind and a short sprint erase nights of work. What is in your pack stays with you when you fall; what you dropped does not. Learn which objects are sentimental and which are physics."
     }
   ]
 }

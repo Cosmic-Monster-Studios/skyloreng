@@ -1,15 +1,16 @@
 {
-  "name": "Camp Holds, Then the Table",
+  "name": "Armory Clearance",
   "icon": "minecraft:bow",
   "category": "patchouli:lore_camp_defense_manual",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Clear ten hostiles. When the night stops owning you, camp holds. Only then does the gun smith table become legal. Arriving with an Academy sidearm and thirty-two rounds does not authorise a private armoury. Paperwork exists. Paperwork is disliked. Paperwork still gates the table. Ammunition sits behind the armorer's license. Do not invent a workaround involving hope."
+      "text": "The Annex will not sign off a firearm for anyone still fighting in a shirt. Put on a piece of iron armor and the Armory Clearance is yours. You sign it yourself. Nobody else is here."
     },
     {
       "type": "patchouli:text",
-      "text": "Hope is not a calibre. Optional fence lines of thirty-two posts are recorded as best practice. Best practice is how crews stop writing the same incident twice."
+      "text": "The clearance makes the gun smith table legal, and with it the beeping kind of spite: mines, bouncing betties, claymores, the taser and cage traps. Paperwork is disliked. Paperwork still gates the table. Do not invent a workaround involving hope. Hope is not a caliber."
     }
   ]
 }

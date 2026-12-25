@@ -2,6 +2,7 @@
   "name": "Guest FAQ - Briefly",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

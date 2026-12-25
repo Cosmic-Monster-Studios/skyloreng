@@ -2,6 +2,7 @@
   "name": "The Failure Called Bii",
   "icon": "minecraft:barrier",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

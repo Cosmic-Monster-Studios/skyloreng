@@ -2,22 +2,19 @@
   "name": "Tablet Catalog, Partial",
   "icon": "minecraft:book",
   "category": "patchouli:lore_pyrrhim_tablets",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Tablet one through eleven are inventories and cooling-ring tallies. I will not reproduce every ash measure. Students who want complete catalogs may apply for a fellowship and a better pair of boots. What matters in the early tablets is tone: confidence without swagger. The Pyrrhim expected the next ring. Expectation is a kind of wealth."
+      "text": "Tablets one to eleven are inventories and ring tallies. What matters is tone: confidence without swagger. Tablet twelve is the Guest letter everyone quotes. Tablet fourteen adds wider vents \"because the air has grown friendly.\" Tablet nineteen is a warden's rota whose names stop two rings later."
     },
     {
       "type": "patchouli:text",
-      "text": "Tablet twelve is the Guest letter everyone quotes and nobody wants to live inside. Tablet fourteen describes a kiln-hall renovation that added wider vents \"because the air has grown friendly.\" Friendly air is a horror story if your lungs were built for sharpness. Tablet nineteen is a warden's rota with names that stop appearing two rings later."
+      "text": "Tablets twenty to twenty-nine are the war. Halls sealed. Cures tried and struck through.$(br2)Tablet thirty: [...we gave our dead a last duty. they will burn what we cannot keep...]$(br2)Tablet thirty-one is a single ring, scored deep, never finished."
     },
     {
       "type": "patchouli:text",
-      "text": "I do not invent fates for the missing names. Absence is already loud. Tablet twenty-two tries to standardize a greeting for the Guest. The greeting is blank. The blank is scored deep enough to catch grit. I have stood in the vault and felt my own mouth fail to invent words for a comfort that did not ask permission. That failure is research."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "If your edition numbers tablets differently, check the soot density on the left margin. My numbering follows density and vault order, not Academy accession stickers. Stickers melt. Density remains."
+      "text": "There is no tablet thirty-two. My numbering follows soot density and vault order, not Academy accession stickers. Stickers melt. Density remains."
     }
   ]
 }

@@ -2,6 +2,7 @@
   "name": "Wireless and the Edge",
   "icon": "minecraft:ender_pearl",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Waystones still matter for bodies. Tempad cards still matter for rooms you trust. The network stores counts; it does not store your bones. Soft crews that treat wireless craft as flight training invent new Academy forms. We prefer fewer forms and more labels. When you fall, the clipboard stays. The ego does not. Pack accordingly."
+      "text": "Waystones still matter for bodies. Tempads still matter for rooms you trust. The network stores counts; it does not store your bones. Soft crews that treat wireless craft as flight training invent new Academy forms. We prefer fewer forms and more labels. When you fall, the notes stay. The ego does not. Pack accordingly."
     },
     {
       "type": "patchouli:text",

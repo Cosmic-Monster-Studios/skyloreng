@@ -1,23 +1,24 @@
 {
-  "name": "Immersive Order of Build",
+  "name": "Aircraft Build Order",
   "icon": "minecraft:furnace",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Authorised sequence for powered frames: boiler, then engine, then propeller, then sail. Hull after the hot half exists. Then airship, biplane, gyrodyne, or quadrocopter. Miss a step and you have expensive scrap with opinions and a smell the Academy insists is normal. The boiler is water in, steam out."
+      "text": "Authorized sequence for powered frames: boiler, then engine, then propeller, then sail. Hull after the hot half exists. Then airship, biplane, gyrodyne, or quadrocopter. Miss a step and you have expensive scrap with opinions and a smell the Academy insists is normal. The boiler is fuel in, steam out."
     },
     {
       "type": "patchouli:text",
-      "text": "The engine turns steam into forward motion, which is the entire point of an aircraft and half the point of an ego. Propellers point away from camp. Sails are canvas that is not a balloon envelope. Hull reinforcement can wait until you have flown once and lived; cadets who reinforce first waste afternoons and oak. Cadet Solace: *I reinforced first. Waste of an afternoon."
+      "text": "The engine turns steam into forward motion, which is the entire point of an aircraft and half the point of an ego. Propellers point away from camp. Sails are canvas that is not a balloon envelope. Hull reinforcement can wait until you have flown once and lived; cadets who reinforce first waste afternoons and oak. Cadet Solace: $(italic)I reinforced first. Waste of an afternoon.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "Also I pointed a propeller at the mess tent. Enoki arrived with opinions and a ladle. Submit.* Upgrades later: industrial gears, sturdy pipes, improved landing gear, cargo airship, bamboo hopper, warship. Cargo trades speed for capacity. Bamboo hoppers rattle. Warships stop pretending the sky is peaceful. Do not skip the first flight to build a warship. Ambition is not lift."
+      "text": "$(italic)Also I pointed a propeller at the mess tent. Enoki arrived with opinions and a ladle. Submit.$() Upgrades later: industrial gears, sturdy pipes, improved landing gear, cargo airship, bamboo hopper, warship. Cargo trades speed for capacity. Bamboo hoppers rattle. Warships stop pretending the sky is peaceful. Do not skip the first flight to build a warship. Ambition is not lift."
     },
     {
       "type": "patchouli:text",
-      "text": "Lift is heat, ballast honesty, and not storing blaze rods beside wool because you were being clever. Fixed-wing economy frames arrive in annexes you have not unlocked by surviving Module 7 alone. Survive first. Annex later. Noven will sell you the annex with a tan and a complaint about tangerine juice."
+      "text": "Lift is heat, ballast honesty, and not storing blaze rods beside wool because you were being clever. Fixed-wing economy frames arrive in annexes you have not unlocked by surviving Module 7 alone. Survive first. Annex later. Noven has no annex to sell you, only a tan and a complaint about tangerine juice."
     }
   ]
 }

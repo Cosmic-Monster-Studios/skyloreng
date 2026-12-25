@@ -1,11 +1,12 @@
 {
-  "name": "Vigil Notes for Temple Keepers",
+  "name": "For Temple Keepers",
   "icon": "minecraft:candle",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Keep the cauldron water changed. Keep cobwebs farmed before ink panic. Keep a spare iron spellbook behind a panel for students who arrive with copper pride and open air under their boots. Keep End stone swept of gravel nonsense. Keep the scroll forge fueled and the inscription table uncluttered by sales pamphlets - especially Bii reprints, which belong in the shame drawer."
+      "text": "Keep the cauldron clear of water. Keep a few bottles of common ink back before ink panic. Keep a spare iron spellbook behind a panel for students who arrive with copper pride and open air under their boots. Keep End stone swept of gravel nonsense. Keep the scroll forge stocked and the inscription table uncluttered by sales pamphlets - especially Bii reprints, which belong in the shame drawer."
     },
     {
       "type": "patchouli:text",

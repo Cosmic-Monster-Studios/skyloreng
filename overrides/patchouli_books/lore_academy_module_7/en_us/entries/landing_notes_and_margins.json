@@ -1,19 +1,20 @@
 {
-  "name": "Landing Notes and Margins",
+  "name": "Landing Notes",
   "icon": "minecraft:feather",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Improved landing gear is for crews who intend to stop rather than arrive. Arrive is what happens when you run out of sky and invent geology. Stop is what happens when you planned the pad, fenced the rim, lit the torches, and told someone you would be back for soup. Cadet Solace, final margin: *Module 7 saved my life and ruined my handwriting."
+      "text": "Improved landing gear gets you off the pad faster; it will not help you stop rather than arrive. Arrive is what happens when you run out of sky and invent geology. Stop is what happens when you planned the pad, fenced the rim, lit the torches, and told someone you would be back for soup. Cadet Solace, final margin: $(italic)Module 7 saved my life and ruined my handwriting.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "If you find this copy in a wreck, the margins are mine. Sleep before you fly. Fence before you sleep. Press O at level five when the lattice finally admits you work here. One waystone per island you use. Do not decide what the glow berries are asking until you have heard the other voice in the room. There is always another voice. Fly anyway.*"
+      "text": "$(italic)If you find this copy in a wreck, the margins are mine. Sleep before you fly. Fence before you sleep. Press O at level five when the lattice finally admits you work here. One waystone per island you use, once the travel annex opens. Do not decide what the glow berries are asking until you have heard the other voice in the room. There is always another voice. Fly anyway.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "File completed forms with Flight Office. Unauthorised poetry in the margins will be retained for colour and may be cited in future primers without royalties. British spelling retained throughout because the Academy is consistent about ink if not about sky. Colour. Armour. Honour the checklist. Then leave the ground on purpose."
+      "text": "File completed forms with Flight Office. Unauthorized poetry in the margins will be retained for color and may be cited in future primers without royalties. Blue ink is required throughout because the Academy is consistent about ink if not about sky. Sign. Date. Honor the checklist. Then leave the ground on purpose."
     }
   ]
 }

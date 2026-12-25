@@ -1,7 +1,8 @@
 {
-  "name": "The Block of Massive Mass",
+  "name": "Block of Massive Mass",
   "icon": "minecraft:obsidian",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

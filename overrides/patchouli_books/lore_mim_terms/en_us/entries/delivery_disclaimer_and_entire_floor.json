@@ -1,7 +1,8 @@
 {
-  "name": "Delivery Disclaimer and Entire Floor",
+  "name": "Delivery Disclaimer",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_mim_terms",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The floor still wants, in order of fewer excuses: a forge hammer, bronze plates, a coke oven, a bronze boiler and steam through hatches, a bronze macerator or compressor, copper cable rather than the other cables, an LV steam turbine or diesel generator, an electric macerator, and an assembler. Sign below if you like ceremonies. Or do not."
+      "text": "The floor still wants, in order of fewer excuses: a forge hammer, bronze plates, a bronze boiler and steam out of the right face, a bronze macerator or compressor, a coke oven fed on that steam, copper cable rather than the other cables, an LV steam turbine or diesel generator, an electric macerator, and an assembler. Sign below if you like ceremonies. Or do not."
     },
     {
       "type": "patchouli:text",

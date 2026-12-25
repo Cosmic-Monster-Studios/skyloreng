@@ -2704,7 +2704,7 @@ element {
 
 element {
   interactable = false
-  source = Colours, backdrop
+  source = Colors, backdrop
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -9573,7 +9573,7 @@ element {
 
 element {
   interactable = false
-  source = Origin ability
+  source = Armor ability
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true
@@ -10115,7 +10115,7 @@ element {
 
 element {
   interactable = false
-  source = Origin ability
+  source = Armor ability
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

@@ -2,14 +2,11 @@
   "name": "Calyx as Accident",
   "icon": "minecraft:suspicious_stew",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Infection spreads through spores, scratches, and bare-handed carcass work. Anti-parasitics early. Calyxanide when you can. Syringes faster than swallows. Quarantine sick at the door. Cook meat. Wear the apron when butchering. Hospitals exist. Doctors are faster, not different. Do not let a taxonomy become a personality. The farm will restock cows."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "It will not restock your caution."
+      "text": "Infection spreads through spores, scratches, and eggs nobody should eat. Anti-parasitics early. Calyxanide when you can. Syringes faster than drinks. Quarantine sick at the door. Cook meat. Wear armor near the infected. Hospitals exist. Doctors are faster, not different. Do not let a taxonomy become a personality. The farm will restock cows. It will not restock your caution."
     }
   ]
 }

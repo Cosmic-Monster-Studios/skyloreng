@@ -2,6 +2,7 @@
   "name": "Tower Rules",
   "icon": "minecraft:oak_sign",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Rule six: if the speaker says something cruel, check the intent, then check the stew supply, then decide whether to forgive. Rule seven: leave. Come back. Loneliness is not a cage if the door works. The door works. Catalogue ends. Inventory continues."
+      "text": "Rule six: if the speaker says something cruel, check the intent, then check the stew supply, then decide whether to forgive. Rule seven: leave. Come back. Loneliness is not a cage if the door works. The door works. Catalog ends. Inventory continues."
     },
     {
       "type": "patchouli:text",

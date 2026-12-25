@@ -2,6 +2,7 @@
   "name": "Only AI May Make AI",
   "icon": "minecraft:comparator",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",

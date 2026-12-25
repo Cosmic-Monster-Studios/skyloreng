@@ -1,7 +1,8 @@
 {
-  "name": "Lecture Interrupted, Continued",
+  "name": "Lecture Interrupted",
   "icon": "minecraft:lectern",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",

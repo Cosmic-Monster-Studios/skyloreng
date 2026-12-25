@@ -1,7 +1,8 @@
 {
-  "name": "The Scroll Forge and the Iron Book",
+  "name": "Scroll Forge and Book",
   "icon": "irons_spellbooks:scroll_forge",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,11 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Iron holds more than copper and does not fall apart mid-incantation, which is a quality one learns to value the first time a cast fails over open air. Gold, diamond, and netherite wait behind better ink and an arcane anvil. Do not rush the ladder to impress a fox or a salesman. Rushing is how Ender becomes comedy. Carry the iron spellbook to John. Build the table."
+      "text": "Iron holds more than copper and does not fall apart mid-incantation, which is a quality one learns to value the first time a cast fails over open air. Gold, diamond, and netherite wait behind the iron book, and the first two want hogskin from Ignis. Do not rush the ladder to impress a fox or a salesman. Rushing is how Ender becomes comedy. Carry the copper spellbook to John."
     },
     {
       "type": "patchouli:text",
-      "text": "Cast once without shouting. Walking in the light includes not startling the priest."
+      "text": "Build the table. Cast once without shouting. Walking in the light includes not startling the priest."
     }
   ]
 }

@@ -1,11 +1,12 @@
 {
-  "name": "Heat, Solar, and Wind - Power with Manners",
+  "name": "Heat, Solar, Wind Power",
   "icon": "mekanismgenerators:wind_generator",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Heat generators burn fuel and do not care what the clock thinks. Ideal for nights, storms, and executives who demand uptime during speeches. Solar generators are free power with office hours. Clouds cut the output. Build more than one if your sky has opinions. Advanced arrays exist for people who have stopped pretending one panel is a lifestyle."
+      "text": "Heat generators burn fuel and do not care what the clock thinks. Ideal for nights, storms, and executives who demand uptime during speeches. Solar generators are free power with office hours. Rain cuts the output. Build more than one if your sky has opinions. Advanced arrays exist for people who have stopped pretending one panel is a lifestyle."
     },
     {
       "type": "patchouli:text",

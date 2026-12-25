@@ -65,7 +65,7 @@
                 "I am writing this after the crate left because the calendar won and my stamp did not. Defects observed before the crate learned to fly: 1. Universal cable runs had no side discipline.",
                 "Operators will reverse input and output and then blame the generator. Use a configurator. Set the cable sides. Label them. If you cannot label, you cannot complain to me. 2.",
                 "Electrolytic separator demonstration unit was piped as if gases were a social construct. Hydrogen and oxygen leave opposite sides. Opposite.",
-                "If your tanks are \"creative,\" your eyebrows will also be creative when the room invents weather. 3. No energy cube in the brownout kit. Heat and solar argue with clouds. Wind helps at height.",
+                "If your tanks are \"creative,\" your eyebrows will also be creative when the room invents weather. 3. No energy cube in the brownout kit. Heat argues with an empty coal bin. Solar argues with rain. Wind helps at height.",
                 "None of that matters if a miner hiccups and the whole line blinks. An energy cube buffers brownouts. That is not luxury. That is manners. Noven's floor ships to hit deadlines. I respect deadlines.",
                 "I do not respect pretending QA signed this. We did not. I stamped REJECTED in cyan because red was empty and irony is free. If you find this slip in the crate, you found the truth. Configure the sides. Separate the gases.",
                 "Buffer the power. Then write to me when it works, so I can enjoy being right without standing in the blast radius.",
@@ -92,13 +92,14 @@
               "pages": [
                 "MAINTENANCE LOG - PERSONAL - HALDEN CROWE, RETIRED LINE TECHNICIAN Week of the damp socks: left knee actuator clicked on stairs that are actually cliffs. Logged it. Did not ignore it.",
                 "Ignoring is how retirees invent new careers as cautionary tales. Implants are how Teknari buy more years to enjoy the things they already bought. That sentence used to sound like a joke at the mixer.",
-                "It sounds like a packing list now. Chrome up for longevity. Pale or tan, the connectors still want cleaning. Rule I write at the top of every page because pain is an excellent tutor: craft Neuropozyne first or the implants hurt.",
-                "Hurt is not character-building. Hurt is a paperwork event you inflict on yourself for free. Install station: Robo-Surgeon sits directly above the Surgery Chamber. Directly. Above.",
-                "If you lie on the workbench you are doing art, not medicine. Right-click the chamber when the surgeon is seated properly. I watched a cousin reverse the stack and invent a new scream. Cyber legs cut fall damage and improve jumps.",
-                "On Atmos that matters more than beach photographs. I fitted the left, then the right, because walking in a slow circle is only funny once. Medical manners from a man who still bleeds: bandages first. Pills after.",
-                "Needles when you mean it. Medkits when you failed the earlier manners. Carry wraps before you carry pride. Cyan leather optional. Recognition optional. Function not optional. Log closed. Knee quieter.",
-                "Juice not tangerine - I am not Noven. Final line for whoever finds this under a surgery chamber: stock bandages in the same drawer as Neuropozyne. Longevity is not the same as invulnerability. The void still keeps what you drop.",
-                "Chrome legs only soften the fall you survive."
+                "It sounds like a packing list now. Chrome up for longevity. Pale or tan, the connectors still want cleaning.",
+                "Rule I write at the top of every page because pain is an excellent tutor: craft Neuropozyne first; too many implants hurt. Hurt is not character-building. Hurt is a paperwork event you inflict on yourself for free.",
+                "Install station: Robo-Surgeon sits directly above the Surgery Chamber. Directly. Above. If you lie on the workbench you are doing art, not medicine. Right-click the chamber when the surgeon is seated properly.",
+                "I watched a cousin reverse the stack and invent a new scream. Cyber legs carry the bracers that soften falls and the actuators that improve jumps. On Atmos that matters more than beach photographs.",
+                "I fitted the left, then the right, because walking in a slow circle is only funny once. Medical manners from a man who still bleeds: band-aids first. Pills after. Needles when you mean it.",
+                "Medkits when you failed the earlier manners. Carry wraps before you carry pride. Cyan leather optional. Recognition optional. Function not optional. Log closed. Knee quieter. Juice not tangerine - I am not Noven.",
+                "Final line for whoever finds this under a surgery chamber: stock bandages in the same drawer as Neuropozyne. Longevity is not the same as invulnerability. The void still keeps what you drop.",
+                "Fall bracers only soften the fall you survive."
               ],
               "mode": "replace_all"
             }
@@ -123,10 +124,11 @@
                 "Dirt, stone, the lie of a thin shelf you thought was a path. Chest module - storage signatures. Village chests are per soul; still worth the ping before you leave an island empty-handed. Common ores - iron, copper, coal.",
                 "Mark, dig, move. Do not narrate. Rare ores - osmium, diamonds, the veins you will argue about later in a guild chat that no longer exists. Fluid - water and lava.",
                 "Farms and later machines both start with knowing which puddle is which. Automaton: keep water away from controllers after you find it. Friendly - villagers, animals, the soft signatures you do not want to miss between hostiles.",
-                "Full suite, one sweep: the scanner stops being a toy and becomes a field tool. Spyglass for gaps the pulse cannot taste. Structure needles live on other licenses; do not invent them here.",
-                "Observation that is not in the manual: veins I emptied last season are ore again. The island restocks. That does not mean you skip the energy bill when you automate the digging. It means the map lies on a schedule.",
-                "Calibrate before you step. Step before you boast. Closing calibration: hostile, range, block, chest, common ores, rare ores, fluid, friendly - install the suite, run one full sweep, then dig what the beep marked.",
-                "The farm will refill the hole on its schedule. Your job is not to be surprised. Your job is to be charged, dry, and less wrong than yesterday."
+                "Three modules a sweep: pick them well and the scanner stops being a toy and becomes a field tool. Spyglass for gaps the pulse cannot taste. Structure needles live on other licenses; do not invent them here.",
+                "Observation that is not in the manual: veins I emptied last season are still empty. The island restocks cows, not ore. Know that before you pay the energy bill for automating the digging. It also means last season's map lies.",
+                "Calibrate before you step. Step before you boast.",
+                "Closing calibration: hostile, range, block, chest, common ores, rare ores, fluid, friendly - only three work at once, so pick three, run one full sweep, then dig what the beep marked. The farm will not refill the hole.",
+                "Your job is not to be surprised. Your job is to be charged, dry, and less wrong than yesterday."
               ],
               "mode": "replace_all"
             }
@@ -230,9 +232,9 @@
                 "PINNED - read before you clock the lift. If you cannot read, find someone who can and stop pretending the ore will wait politely. Night gets meaner the longer you stay. That is not superstition and it is not my mood.",
                 "That is the farm turning the dial while you dig, and Local 88 has the incident stack to prove it. Moons have events.",
                 "Do not schedule overtime under a bad face unless you enjoy writing next-of-kin forms for people who will wake up in the same bed angry at you for letting them die tired.",
-                "Minimum kit on my board, no debate: torches enough to keep the dark out of the camp ring, a bed so the void does not invent your spawn point somewhere stupid, and a shield you actually hold when the second night arrives.",
+                "Minimum kit on my board, no debate: torches enough to keep the dark out of the camp ring, a bed so a bad night does not invent your spawn point somewhere stupid, and a shield you actually hold when the second night arrives.",
                 "Iron chestplate if you have the metal. Bow and a handful of arrows if you have the patience. I will not argue theology with anyone who skips the shield and then asks for hazard pay with a straight face. Fence the edge.",
-                "Wind and a short sprint erase a night's ore faster than a bad blast. The void keeps what you drop. Retrieval brings you back. It does not bring the pick, the lunch, or the dignity.",
+                "Wind and a short sprint erase a night's ore faster than a bad blast. The void keeps what you drop. Retrieval brings you back. It does not bring the pick you dropped, the lunch, or the dignity.",
                 "If you see a mine without a mark, do not invent bravery for the stair. Mark it for the next shift or pull it. I am tired of funerals that turn into orientation tours by lunch. Carry water. Carry a second torch bundle.",
                 "Tell someone which shelf you are on. The veins restock. Bodies should not have to. - Foreman Rusk Adeyemi, Local 88 steward, still clocked in Last pin: if the lift is quiet and the rim is loud, you chose the wrong argument.",
                 "Come back to the board. Read it again. Then dig with light."
@@ -259,8 +261,8 @@
                 "Parcel ID: MIM-ATMOS-00000000 Recipient: implant match confirmed to the millimeter Destination: Atmos (coord string returned: NOT FOUND / NO TRAJECTORY) Status: UNDELIVERABLE - HOLDING INDEFINITELY",
                 "Attempt 1: drone departed Main Asset dock with bronze starter kit and a congratulatory coin for childhood high score. Lost lock after cloud sea. Returned empty. Coin non-refundable.",
                 "Attempt 2: drone departed with redundant beacons and a handwritten apology from Marketing. Beacons reported the recipient's heartbeat and no sky that matched any gazetteer. Apology crumpled.",
-                "Attempt 3: cancelled by weather that was not weather. Supervisor initialled the cancellation with a face. Note to recipient: your MIM implant continues to report location.",
-                "Galactic law permits Meta Industries to share that data only with the delivery drones authorised for your account. The drones cannot find Atmos. Atmos cannot be found. This is not a software defect and it is not a refundable gap.",
+                "Attempt 3: canceled by weather that was not weather. Supervisor initialed the cancellation with a face. Note to recipient: your MIM implant continues to report location.",
+                "Galactic law permits Meta Industries to share that data only with the delivery drones authorized for your account. The drones cannot find Atmos. Atmos cannot be found. This is not a software defect and it is not a refundable gap.",
                 "It is a missing room wearing your name. Held goods remain in warehouse limbo: coke oven brick sample, forge-hammer leaflet, one sticker sheet shaped like asteroids. Hunger is not our department.",
                 "Continuity of Employment still applies wherever you woke. If you are reading paper on an island, you already understand. Keep the forge hammer. The parcel was never the point. The tracking was always the product.",
                 "- Dispatch, stamp blurred, date printed ahead of itself"
@@ -288,7 +290,7 @@
                 "Either way, dig like the island will refill, and still budget energy like it will not. The island restocks. You still need the power. Scanner modules matter more than pride.",
                 "Common ores module for iron, copper, coal - the honest work that builds camps. Rare ores module for osmium, diamonds, the shy stuff that makes loud machines possible later.",
                 "Hostile module before you walk the rim looking for a glitter that turns out to be teeth. Sweep before you tunnel blind. Spyglasses help for gaps the pulse cannot flattery into clarity. Enrichment doubles ore.",
-                "Raw in, two piles out, if you have powered the chamber and stopped treating joules as a rumour whispered by Noven's ads. Pair it with crushing when recipes want dust.",
+                "Ore block in, two piles out, if you have powered the chamber and stopped treating joules as a rumor whispered by Noven's ads. Pair it with crushing when recipes want dust.",
                 "Digital miners are patient thieves with filter lists; they do not invent energy, and height still matters for wind if that is how you feed them. I watched copper return where my stake stood. The stake was still there.",
                 "The copper had forgotten embarrassment. Write that down. Then dig again, and tell Local 88 which shelf, so the next shift does not invent a ghost story instead of a map.",
                 "Fourth cycle addendum: rare module first on unfamiliar shelves. Common module after. Pride is a bad survey tool."
@@ -311,14 +313,14 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "QA REJECT - Marketing ate the stronger word and shipped \"warning\" instead. I am documenting the scream they declined to print. WATER INTO A BRONZE BOILER. STEAM OUT THROUGH HATCHES. Read it twice. Read it with both eyes.",
-                "Mistimed pipes are how islands learn about pressure and how I learn about incident tickets written by people who \"eyeballed the schedule\" while the hatch faced a wall. Burn solid fuel in the mouth that wants solid fuel.",
+                "QA REJECT - Marketing ate the stronger word and shipped \"warning\" instead. I am documenting the scream they declined to print. WATER INTO A BRONZE BOILER. STEAM OUT BY THE OUTPUT FACE. Read it twice. Read it with both eyes.",
+                "Mistimed pipes are how islands learn about pressure and how I learn about incident tickets written by people who \"eyeballed the schedule\" while the output face stared at a wall. Burn solid fuel in the mouth that wants solid fuel.",
                 "Do not invent a fluid story for a solid appetite because a flyer looked confident. Pipe water like you mean the calendar. Steam is pressure with a timetable.",
-                "If the hatch faces the wrong way, you have built a sculpture that screams and a ticket that lands on my desk before the bruise fades.",
-                "The LV steam turbine turns that steam into power - EU on copper cable, Meta Industries cable, not the other brands' gossip wires and not stress shafts wearing a costume.",
+                "If the output face points the wrong way, you have built a sculpture that screams and a ticket that lands on my desk before the bruise fades.",
+                "The LV steam turbine turns that steam into power - EU on copper cable, Meta Industries cable, not the other brands' gossip wires and not fluix cable wearing a costume.",
                 "Cable the turbine to the machines you actually want alive overnight. An LV diesel generator burns liquid fuel for days when the boiler is busy arguing with the water pump. Either completes the electric-age beat.",
                 "Neither forgives a dry boiler or a cable run you swore you would label later. Deadlines shipped this floor without full QA.",
-                "You get my anger, a working sequence, and zero sympathy for \"it looked sealed.\" I asked for tangerine juice. Someone handed me orange. I am still labelling the boiler.",
+                "You get my anger, a working sequence, and zero sympathy for \"it looked sealed.\" I asked for tangerine juice. Someone handed me orange. I am still labeling the boiler.",
                 "- Gretchen Voss, QA, unpaid for the scream test, still clocked in Postscript: if the turbine spins and the macerator stays dark, you cabled a sculpture. Fix the cable. Then fix your face."
               ],
               "mode": "replace_all"
@@ -342,8 +344,8 @@
                 "LOCAL 88 - GRIEVANCE FORM 88 (copy posted on the safety board and the kettle) Nature of complaint: Unpaid overtime via respawn. Statement of facts: A miner dies on the shelf. A miner wakes in the bed they set as camp.",
                 "The shift continues as if the scream were a coffee break. Management language - when management can be found - calls this \"continuity of employment under Earth Spirit protocols.\" Meta Industries paperwork smiles about Section C.",
                 "We call it unpaid overtime with a funeral that does not stick and a timesheet that pretends the hours between the fall and the sheet never happened. We are not against waking. Waking is how crews stay crews.",
-                "We are against hazard that scales through the nights, moon events that do not pay extra, and a void that keeps what you drop while returning only the body. Retrieval is not compensation.",
-                "Torches in the camp ring, a shield on every belt, and a bed that counts as a worksite are minimum remedies, not favours. Darkly, we laugh, because otherwise we invent worse jokes.",
+                "We are against hazard that scales through the nights, moon events that do not pay extra, and a void that keeps what you drop and returns the rest of you without an apology. Retrieval is not compensation.",
+                "Torches in the camp ring, a shield on every belt, and a bed that counts as a worksite are minimum remedies, not favors. Darkly, we laugh, because otherwise we invent worse jokes.",
                 "Kindly, we leave water by the bed and a spare torch bundle for the person who will wake angry. The farm restocks ore. It does not restock dignity unless we write it down and pin it where the next shift can see.",
                 "Signed, Foreman Rusk Adeyemi, steward, Local 88 - still clocked in, still waking up, still counting heads before the lift. Attachment A: night scaling is a recognized hazard. Attachment B: moon events are a recognized hazard.",
                 "Attachment C: dignity is not optional equipment. We will refile this weekly until the kettle boils dry."

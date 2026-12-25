@@ -2,6 +2,7 @@
   "name": "The Arcane Anvil",
   "icon": "irons_spellbooks:arcane_anvil",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

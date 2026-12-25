@@ -2,10 +2,11 @@
   "name": "Long Watch Menu",
   "icon": "minecraft:clock",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "First hour: rice, sweet berries, water from bucket or melted ice or rain-cauldron. Second hour: skillet egg if you can watch it. Third hour: stew that forgives absence. Fourth hour: feast slices if the crew earned ceremony. Dawn: coffee if the long counter has entered your life, and a vow not to fly afterward."
+      "text": "First hour: rice, sweet berries, water from bucket or melted ice or rain-cauldron. Second hour: skillet egg if you can watch it. Third hour: stew that forgives absence. Fourth hour: a plate of the feast if the crew earned ceremony. Dawn: coffee if the long counter has entered your life, and a vow not to fly afterward."
     },
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When airframes and lift cells enter your life, remember wool is food for fire. Module 7 and this pantry share a wall and a quarrel. Share soup across the quarrel. That is Academy tradition whether Flight Office admits it in British ink or not. Efficiency that stores rods beside wool is how islands learn holes and Enoki learn your name angrily."
+      "text": "When airframes and lift cells enter your life, remember wool is food for fire. Module 7 and this pantry share a wall and a quarrel. Share soup across the quarrel. That is Academy tradition whether Flight Office admits it in blue ink or not. Efficiency that stores rods beside wool is how islands learn holes and Enoki learn your name angrily."
     }
   ]
 }

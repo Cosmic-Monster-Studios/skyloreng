@@ -1,27 +1,20 @@
 {
-  "name": "Before the Comfort",
+  "name": "Before the Guest",
   "icon": "minecraft:basalt",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Academy draft: Ignis was a hostile heat-world colonized by a formal people later labeled Pyrrhim. They built vaulted halls and wrote on quartz. The module recommended three diagrams and a cheerful map. Darwin: Say less like a brochure. They counted cooling-rings. They read heat. They were not waiting for us to invent a label."
+      "text": "Academy draft: Ignis was a hostile heat-world settled by a formal people later labeled Pyrrhim. They built vaulted halls and wrote on quartz.$(br2)Darwin: Say less like a brochure. They counted cooling-rings. They read heat the way you read weather. They were not waiting for us to invent a label."
     },
     {
       "type": "patchouli:text",
-      "text": "Their own name is lost because comfort erased the speakers faster than the bricks. Delete the cheerful map. Cheerful maps are how cadets die of confidence. Before the Guest, Ignis was difficult in a way a people can love. Basalt and glass. Kiln-halls that earned their warmth. A culture that treated temperature as grammar. The Academy wants a founding myth with flags."
+      "text": "Before the Guest, Ignis was difficult in a way a people can love. Basalt and glass. Kiln-halls that earned their warmth. A culture that treated temperature as grammar.$(br2)Their own name for themselves is lost. The tablets keep the rings and the ash measures. Prefer the tablets to any cheerful map. Cheerful maps are how cadets die of confidence."
     },
     {
       "type": "patchouli:text",
-      "text": "The tablets offer rings and ash measures. Prefer the tablets. Prefer the soot density on the left margin to any accession sticker. Stickers melt. Density remains. If you are filing this under recreational reading, stop. This is a warning labeled as history. Worlds that become comfortable on someone else's schedule are not vacation destinations."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "They are crime scenes that still have lava. Bring respect. Bring water for your throat. Bring a willingness to be corrected by brick. The kiln-halls were not waiting to become fortresses in someone else's game of restock. They were waiting for the next ring. Waiting is not the same as hoping. Waiting is a skill with soot under its nails."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Students who ask for a pronunciation key may hold a cooling-ring metaphor until they understand that some years refuse to finish. Humor is allowed. Mockery is not. Mockery is a tourist emotion. This room does not need tourists. It needs honest inventories and crews who can leave."
+      "text": "If you are filing this under recreational reading, stop. This is a warning labeled as history.$(br2)Bring respect. Bring water for your throat. Bring a willingness to be corrected by brick."
     }
   ]
 }

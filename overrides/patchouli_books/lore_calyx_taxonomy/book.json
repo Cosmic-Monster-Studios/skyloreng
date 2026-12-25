@@ -1,7 +1,8 @@
 {
-  "name": "A Taxonomy of Immortuos Calyx",
+  "name": "Taxonomy of the Calyx",
+  "subtitle": "Immortuos Calyx",
   "landing_text": "Billions of years. Islands as inventory. The gravity well. Drifters, mites, thralls, blooms. Berries as bait with good public relations. The Earth Spirit is why you wake.",
-  "version": 1,
+  "version": 0,
   "creative_tab": "minecraft:tools_and_utilities",
   "book_texture": "patchouli:textures/gui/book_red.png",
   "model": "patchouli:book_red",

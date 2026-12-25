@@ -2,6 +2,7 @@
   "name": "Faucet",
   "icon": "minecraft:bucket",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Intentional drips are engineering. Accidental drips are how Automaton guests invent new religions about rust and write timestamped grief. Water hurts them. Healing costs them charge. Do not be the reason an Automaton files a sad note about your hospitality. I have enough sad notes in my own chest without authoring extras."
+      "text": "Intentional drips are engineering. Accidental drips are how Automaton guests invent new religions about rust and write timestamped grief. Water hurts them. Healing takes them twice as long. Do not be the reason an Automaton files a sad note about your hospitality. I have enough sad notes in my own chest without authoring extras."
     },
     {
       "type": "patchouli:text",

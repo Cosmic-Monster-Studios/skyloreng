@@ -1,7 +1,8 @@
 {
-  "name": "Universal Cable and the Chargepad",
+  "name": "Cable and Chargepad",
   "icon": "mekanism:basic_universal_cable",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",

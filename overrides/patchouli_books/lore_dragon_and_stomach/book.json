@@ -1,7 +1,8 @@
 {
-  "name": "Dragon and Stomach - Field Notes",
+  "name": "Dragon and Stomach",
+  "subtitle": "Field Notes",
   "landing_text": "Xenobiology notes on the Earth Spirit and the farm's appetite. Two roads from the Crossroads. Neither is spelled out here. Bring eyes, stars, and the patience not to invent a third theology before breakfast.",
-  "version": 1,
+  "version": 0,
   "creative_tab": "minecraft:tools_and_utilities",
   "book_texture": "patchouli:textures/gui/book_purple.png",
   "model": "patchouli:book_purple",

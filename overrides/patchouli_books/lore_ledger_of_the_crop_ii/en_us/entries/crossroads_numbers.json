@@ -2,6 +2,7 @@
   "name": "Crossroads Numbers",
   "icon": "minecraft:gold_nugget",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

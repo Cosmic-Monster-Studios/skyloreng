@@ -2,6 +2,7 @@
   "name": "Deep Places, Dry Ink",
   "icon": "minecraft:cobbled_deepslate",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",

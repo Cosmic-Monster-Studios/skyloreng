@@ -2,6 +2,7 @@
   "name": "The Controller",
   "icon": "minecraft:redstone_block",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Each face carries a disciplined number of channels; treat channels like favors at a Church of Ender bake sale - finite, tracked, and ruined by chanting \"buy now\" for ten minutes instead of writing a price. Power the network before you blame the craft. An energy acceptor on a cable turns foreign power into the Guild's own hunger. If the network shows red, it is not angry."
+      "text": "Each face carries a disciplined number of channels; treat channels like favors at a Church of Ender bake sale - finite, tracked, and ruined by chanting \"buy now\" for ten minutes instead of writing a price. Power the network before you blame the craft. An energy acceptor on a cable turns foreign power into the Guild's own hunger. If the network goes dark, it is not angry."
     },
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Bring a water bucket to the inscriber room when silicon and growth demand it. Bring a lid. Bring a mop. Bring an apology already written if you are the sort of person who \"just wanted to see.\""
+      "text": "Bring a water bucket to the inscriber room when crystal growth demands it. Bring a lid. Bring a mop. Bring an apology already written if you are the sort of person who \"just wanted to see.\""
     }
   ]
 }

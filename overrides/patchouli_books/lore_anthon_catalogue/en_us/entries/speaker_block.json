@@ -2,6 +2,7 @@
   "name": "Speaker Block",
   "icon": "minecraft:note_block",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

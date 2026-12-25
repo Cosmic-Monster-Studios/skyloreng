@@ -1,11 +1,16 @@
 {
-  "name": "Radar and Rumour",
+  "name": "Radar and Rumor",
   "icon": "minecraft:compass",
   "category": "patchouli:lore_camp_defense_manual",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Carry a portable radar. See them before they see the camp. A radar left in a chest is a rumour. Rumours do not ping. Cage traps catch without killing. Live specimens are worth more than corpses to everyone except Amanita. Inventory scanners see what approaches are carrying before they reach the chest. Projectors pretend to be blocks until someone walks into a lie."
+      "text": "Set a portable radar down and it tells you when another person comes within twenty-five blocks of it. A radar left in a chest is a rumor. Rumors do not ping.$(br2)Cage traps catch people without killing, once your clearance is signed. A universal block modifier adds hostiles. Inventory scanners see what an approach is carrying before it reaches the chest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Projectors pretend to be blocks until someone walks into a lie."
     }
   ]
 }

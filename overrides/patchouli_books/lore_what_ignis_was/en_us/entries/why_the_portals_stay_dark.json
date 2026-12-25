@@ -1,19 +1,20 @@
 {
-  "name": "Why the Portals Stay Dark",
+  "name": "Why Portals Stay Dark",
   "icon": "minecraft:obsidian",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ruined portals on Atmos are furniture. Pretty furniture. Dead furniture. Ignis does not answer glass. The farm closed that door on purpose or by habit; the effect is identical to a crew with flint and wishful thinking. Wishful thinking is not a fuel. Every year a cadet tries anyway. Every year a safety officer writes a form. I enjoy fewer funerals than forms. Rocket. Workbench."
+      "text": "Ruined portals on Atmos are furniture. Pretty, dead furniture. Obsidian frames will not light, and no amount of flint makes Ignis answer glass.$(br2)Every year a cadet tries anyway. Every year a safety officer writes a form. I prefer forms to funerals."
     },
     {
       "type": "patchouli:text",
-      "text": "Sixteen steel. Engine, tank, fin, nose cone. Tier 1. Fuel. Land. Mine. Leave. A Tempad cannot skip the rocket. If a vendor offers a Tempad card labeled Ignis, smile like a Beryl actor in a bad commercial and walk away. The card is a story. Stories are allowed. Engines are required."
+      "text": "Ignis is a rocket problem. Build a Tier 1 rocket at the NASA Workbench: nose cone, fins, steel tanks, a steel engine and steel blocks. Set it on a launch pad, fuel it, launch.$(br2)A launch empties the tank. Carry a second launch pad and fuel for the way home, or plan to stay."
     },
     {
       "type": "patchouli:text",
-      "text": "Struck from the Academy draft and struck again here for emphasis: \"Ignis portal construction is covered in Module Four.\" There is no Module Four that opens Ignis. If your binder still contains that page, remove it before confidence becomes a casualty report."
+      "text": "Struck from the Academy draft: \"Ignis portal construction is covered in Module Four.\" There is no Module Four that opens Ignis. Remove that page before confidence becomes a casualty report."
     }
   ]
 }

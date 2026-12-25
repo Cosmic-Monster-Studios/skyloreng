@@ -2,10 +2,11 @@
   "name": "Why Magic",
   "icon": "minecraft:amethyst_shard",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Spectrum colour in stone is xenomineralogy with a hammer. Church ink and inscription tables are Beryl work. Colour spells are a fox's homework. Blood altar rules are their own wet chapter. Enoki walk through all of it the way they walk through a kitchen: tasting for poison, inviting for dinner. Why trust magic?"
+      "text": "Spectrum color in stone is xenomineralogy with a hammer. Church ink and inscription tables are Beryl work. Color spells are a fox's homework. Blood altar rules are their own wet chapter. Enoki walk through all of it the way they walk through a kitchen: tasting for poison, inviting for dinner. Why trust magic?"
     },
     {
       "type": "patchouli:text",

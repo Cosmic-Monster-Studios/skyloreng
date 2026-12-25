@@ -2,22 +2,19 @@
   "name": "Rocket, Not Portal",
   "icon": "minecraft:firework_rocket",
   "category": "patchouli:lore_pyrrhim_tablets",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Practical entry. Circled in red in my own copy. If you skip every other page, do not skip this one. Vanilla portals stay dark. Ruined portals stay dead. Ignis is not a glass problem. It is a rocket problem. Craft a NASA Workbench from steel plates and a steel block. Smelt sixteen steel. Build a steel engine, a tank, a fin, a nose cone."
+      "text": "Practical entry. Circled in red in my own copy. Vanilla portals stay dark. Ruined portals stay dead. Ignis is not a glass problem. It is a rocket problem."
     },
     {
       "type": "patchouli:text",
-      "text": "Hold the parts before you call the machine a rocket. Assemble a Tier 1 rocket at the workbench. Fuel it. Oil through a refinery is the cheap road. Camp slurry from coal blocks, lava buckets, and iron is the expensive apology for crews who refuse to find a well. Go bare-headed. Mine ostrum from netherrack and smelt it."
+      "text": "Build a Tier 1 rocket at the NASA Workbench: nose cone, fins, steel tanks, a steel engine and steel blocks. Place it on a launch pad, fill the tank, launch.$(br2)A launch empties the tank. Carry a second launch pad and fuel for the return. Ignis has no coal and no oil to make more."
     },
     {
       "type": "patchouli:text",
-      "text": "Fortress and bastion chests sometimes hold raw ostrum like a ghost still doing quartermaster work. A Tempad cannot skip the rocket. Anyone who sells you a skip is selling you a story with good posture. I include this in a tablet book because the Pyrrhim would have understood a door that refuses to open. They lived by refusals that became rings. Your refusal is steel and fuel."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Honor it. Do not honor superstition that smells like purple glass and hope."
+      "text": "Go bare-headed; you need no suit. Mine ostrum from the netherrack and smelt it.$(br2)The Pyrrhim would have understood a door that refuses to open. Their last act was closing one. Your refusal is steel and fuel. Honor it."
     }
   ]
 }

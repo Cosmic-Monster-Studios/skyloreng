@@ -2,6 +2,7 @@
   "name": "Volume II Opens",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

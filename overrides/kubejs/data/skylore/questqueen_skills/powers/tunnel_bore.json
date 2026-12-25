@@ -1,6 +1,6 @@
 {
   "name": "Tunnel Bore",
-  "description": "A beam 5 blocks long for 1 second that breaks a 3x3 face where it hits. It leaves anything harder than deepslate ore, such as obsidian, and wears your tool as if you mined each block.",
+  "description": "A beam 5 blocks long for 1 second that breaks a 3x3 face where it hits. It leaves anything harder than a block of iron, such as obsidian, and wears your tool as if you mined each block.",
   "icon": "skylore:questqueen_skills/power/tunnel_bore",
   "archetype": "beam",
   "params": {

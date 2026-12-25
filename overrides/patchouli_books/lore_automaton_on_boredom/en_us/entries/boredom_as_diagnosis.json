@@ -2,6 +2,7 @@
   "name": "Boredom as Diagnosis",
   "icon": "minecraft:clock",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

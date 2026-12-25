@@ -1,79 +1,12 @@
 {
-  "name": "Crossroads Breathing Exercise",
+  "name": "Breathing Exercise",
   "icon": "minecraft:dragon_breath",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Field notes end where stance begins. Survive until then. ### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Crossroads Breathing Exercise | minecraft:dragon_breath Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
+      "text": "Breathe. Count doors. Count cures. Count berries without worshipping them. Count stars without confusing them for answers. Follow the Spirit soft or the crop soft. Do not demand the pencil print the twist. Field notes end where stance begins. Survive until then."
     }
   ]
 }

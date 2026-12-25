@@ -2,14 +2,15 @@
   "name": "Annex Drill Card",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_camp_defense_manual",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Drill card for the bored: shield, iron chestplate, bow, sixteen arrows, fence line, bed, torches. Ten hostiles. Camp holds. Gun smith table legal. Ammo behind armorer. SecurityCraft manual open. Reinforcer to one hundred. Motion lights. Cameras. Lasers paired. Keypad code written twice. Sentry taught. Radar carried, never chested as rumour."
+      "text": "Drill card for the bored: shield, iron, bow, a blocked arrow. Fence line, bed, torches. Clearance signed. Gun smith table legal. SecurityCraft manual open. Reinforcer in hand. Lasers paired. Keypad code written twice. Camera bound. Radar set down, never chested."
     },
     {
       "type": "patchouli:text",
-      "text": "Mines marked for the next person, including the bandit who thinks unmarked stairs are personality. Repeat the drill when the quiet night flatters you. Quiet is not graduation. Scaling is the curriculum. The Annex grades on survival, not style."
+      "text": "Mines marked for the next person. Repeat the drill when the quiet night flatters you. Quiet is not graduation. The Annex grades on survival, not style."
     }
   ]
 }

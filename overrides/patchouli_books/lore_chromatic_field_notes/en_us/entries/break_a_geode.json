@@ -2,6 +2,7 @@
   "name": "Break a Geode",
   "icon": "minecraft:amethyst_shard",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Patience is a pigment too. It just does not look like one until you run out. Amethyst powder from milling has its own patience; Spectrum prefers dust when it wants fine color, and fine color is how pedestals stop sulking. Sulking pedestals are still more useful than untouched geodes. Untouched geodes are how certainty stays pale."
+      "text": "Patience is a pigment too. It just does not look like one until you run out. Amethyst powder from under a falling anvil has its own patience; Spectrum prefers dust when it wants fine color, and fine color is how pedestals stop sulking. Sulking pedestals are still more useful than untouched geodes. Untouched geodes are how certainty stays pale."
     }
   ]
 }

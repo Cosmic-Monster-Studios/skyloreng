@@ -1,31 +1,20 @@
 {
-  "name": "Corrections for Librarians",
+  "name": "Errata for Librarians",
   "icon": "minecraft:bookshelf",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "This volume began as Academy Xenology Module Ignis-3. It contained working portals, a recommended helmet, and a cheerful map. Darwin burned the cheerful map in a basin that used to hold ash measures. The portals were never true. The helmet was never needed. Cheer is optional. Honesty is not. Shelve this beside Pyrrhim Tablets, not beside vacation pamphlets."
+      "text": "This volume began as Academy Xenology Module Ignis-3. It contained working portals, a recommended helmet and a cheerful map. The portals were never true. The helmet was never needed. Darwin burned the map. Shelve this beside the Pyrrhim Tablets, not beside travel pamphlets."
     },
     {
       "type": "patchouli:text",
-      "text": "If a reader asks for a happy ending, hand them a sweet berry and a bed on Atmos. Ignis does not owe them happiness. It owes them honesty and a chance to leave with metal. What remains is a before-and-after that refuses to flatter the farm. Ignis was a people. Ignis is a room."
+      "text": "Ignis was a people. Then it was a farm. Then its people made sure it was neither.$(br2)Between those sentences live a Guest, a war and a weapon, and a set of tablets that still smell like soot. Annotate with rings, not slogans."
     },
     {
       "type": "patchouli:text",
-      "text": "Between those sentences lives a Guest and a Terraform and a set of tablets that still smell like soot when you should be smelling lunch. Annotate with rings, not slogans. Visit with steel. Translate without faces for the Guest. The Pyrrhim already told you what mattered: the world became comfortable, but not for them."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Librarians: overdue notices from a century ago are still more reliable than a glowing frame. Keep the notices. Keep this book. Keep a torch near the reading chair so Laevis children do not shrink while learning about heat. If Darwin requests the volume for corrections, let him. He returns books. He does not return cheerful maps. Cheerful maps were the problem."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Darwin's postscript, filed under the same entry because new chapters would push the binding: if you must teach this module aloud, teach the rocket before the poetry. Poetry without a pad is how libraries inherit crash reports. Crash reports are also literature. Prefer the literature that leaves survivors able to read the next page."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Remember the distinction when you close the cover: comfort for the farm is not comfort for the counted. Ostrum in your pack does not repay a people. It only proves you listened long enough to dig where the netherrack still tells the truth. Dig carefully. Leave carefully. Count nothing as owed. Always. Truly. Remember always."
+      "text": "Darwin's postscript: if you must teach this aloud, teach the rocket before the poetry. Then teach the question the Pyrrhim left on their last tablet, the one any crew stranded on a too-tidy world should ask.$(br2)Who is the comfort for?"
     }
   ]
 }

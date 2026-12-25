@@ -1,11 +1,12 @@
 {
-  "name": "Power Near End Stone - Field Note",
+  "name": "Power Near End Stone",
   "icon": "minecraft:end_stone",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Practical paragraph for stranded readers who think this binder is only nostalgia: collect End stone. Stand near it when you cast. Build chapels that admit the pale block. Eyes of ender remain the Church's compass toward the Earth Spirit. Inscription tables still bind better than hope. The Static is gone as a home and present as a frequency."
+      "text": "Practical paragraph for stranded readers who think this binder is only nostalgia: collect End stone. Stand near it when trouble comes. Build chapels that admit the pale block. Eyes of ender remain the Church's compass toward the Earth Spirit. Inscription tables still bind better than hope. The Static is gone as a home and present as a frequency."
     },
     {
       "type": "patchouli:text",

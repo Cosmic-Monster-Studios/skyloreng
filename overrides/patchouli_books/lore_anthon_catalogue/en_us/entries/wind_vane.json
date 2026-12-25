@@ -2,22 +2,23 @@
   "name": "Wind Vane",
   "icon": "minecraft:feather",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Craft a wind vane and put it on the tower. It reads wind direction for the rest of the gadget kit and for anyone who thinks weather is optional. Weather is not optional on a rock in a cloud sea. Weather is the landlord. Landlords do not care about your feelings. Neither does wind. That is why both are useful teachers. I watch the vane when I cannot watch people. People leave."
+      "text": "Craft a wind vane and put it on the tower. It turns rain and thunder into redstone for the rest of the gadget kit and for anyone who thinks weather is optional. Weather is not optional on a rock in a cloud sea. Weather is the landlord. Landlords do not care about your feelings. Neither does wind. That is why both are useful teachers. I watch the vane when I cannot watch people."
     },
     {
       "type": "patchouli:text",
-      "text": "Wind stays. Wind is a terrible friend and an honest instrument. If the vane spins like it is laughing, cheers to life anyway. Laughter from metal is still company. Company is the point of a catalogue that pretends to be about gadgets and is actually about not disappearing. Place it high. High is the point of a tower. Low vanes are jokes. I have enough jokes. I need bearings."
+      "text": "People leave. Wind stays. Wind is a terrible friend and an honest instrument. If the vane spins like it is laughing, cheers to life anyway. Laughter from metal is still company. Company is the point of a catalog that pretends to be about gadgets and is actually about not disappearing. Place it high. High is the point of a tower. Low vanes are jokes. I have enough jokes."
     },
     {
       "type": "patchouli:text",
-      "text": "I need a reason to climb the stairs that is not only loneliness wearing a toolkit and a grin that fools nobody. The climb is the ritual. The vane is the punchline that is not funny and somehow still helps. If the vane breaks, fix it before the cannon. Direction before destruction. That order has kept the camp intact. Intact camps send visitors. Visitors sometimes bring stars."
+      "text": "I need bearings. I need a reason to climb the ladder that is not only loneliness wearing a toolkit and a grin that fools nobody. The climb is the ritual. The vane is the punchline that is not funny and somehow still helps. If the vane breaks, fix it before the cannon. Direction before destruction. That order has kept the camp intact. Intact camps send visitors."
     },
     {
       "type": "patchouli:text",
-      "text": "Stars unlock trades. Trades look like friendship if you squint. Squinting is allowed in towers."
+      "text": "Visitors sometimes bring controllers. Controllers unlock a way in. Ways in look like friendship if you squint. Squinting is allowed in towers."
     }
   ]
 }

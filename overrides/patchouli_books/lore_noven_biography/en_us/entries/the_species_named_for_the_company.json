@@ -1,7 +1,8 @@
 {
-  "name": "The Species Named for the Company",
+  "name": "The Company's Species",
   "icon": "minecraft:name_tag",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

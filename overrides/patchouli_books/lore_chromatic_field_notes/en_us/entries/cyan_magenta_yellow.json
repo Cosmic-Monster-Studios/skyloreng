@@ -2,6 +2,7 @@
   "name": "Cyan Magenta Yellow",
   "icon": "minecraft:cyan_dye",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Field notes that flatten fox metaphors into pure chemistry lose the reason crews keep reading at night. Mill shards to powder when the work wants dust. Dust is humility. Chunks are pride. Both have uses. Log both. Carry a color picker before you commit a whole wall to a mistake you will have to live with every morning. Walls remember. Foxes remember harder."
+      "text": "Field notes that flatten fox metaphors into pure chemistry lose the reason crews keep reading at night. Drop an anvil on shards when the work wants dust. Dust is humility. Chunks are pride. Both have uses. Log both. Paint one block before you commit a whole wall to a mistake you will have to live with every morning. Walls remember. Foxes remember harder."
     },
     {
       "type": "patchouli:text",

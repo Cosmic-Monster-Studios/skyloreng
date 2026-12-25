@@ -2,6 +2,7 @@
   "name": "Protein Line",
   "icon": "butchery:butchers_apron_chestplate",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,11 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "We will taste again tomorrow. Skin carefully. Infection from carcasses is an accident waiting for bare hands. We are not interested in that signature on anyone's tongue. Saturation is the quiet half of hunger. Build meals that leave you ready to fence an edge, not just full enough to nap into night spawns. Night gets meaner over time. Moons invent events. Feed the watch."
+      "text": "We will taste again tomorrow. Skin carefully. Infection comes from what still walks, not from what hangs on the hook. We are not interested in that signature on anyone's tongue. Saturation is the quiet half of hunger. Build meals that leave you ready to fence an edge, not just full enough to nap into night spawns. Night gets meaner over time. Moons invent events."
     },
     {
       "type": "patchouli:text",
-      "text": "Hand them a torch with the bowl. That is not mixed messaging. That is Atmos. Hopper chests are employees that do not ask for tangerine juice. Promote them."
+      "text": "Feed the watch. Hand them a torch with the bowl. That is not mixed messaging. That is Atmos. Hopper chests are employees that do not ask for tangerine juice. Promote them."
     }
   ]
 }

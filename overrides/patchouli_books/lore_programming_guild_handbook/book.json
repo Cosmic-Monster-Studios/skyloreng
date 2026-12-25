@@ -1,7 +1,8 @@
 {
-  "name": "Automaton Programming Guild Handbook",
+  "name": "Programming Guild",
+  "subtitle": "Automaton Handbook",
   "landing_text": "Dry guild instruction for building a thinking storeroom: controller, drives, channels, terminal, patterns, and the craft that requests itself.",
-  "version": 1,
+  "version": 0,
   "creative_tab": "minecraft:tools_and_utilities",
   "book_texture": "patchouli:textures/gui/book_gray.png",
   "model": "patchouli:book_gray",

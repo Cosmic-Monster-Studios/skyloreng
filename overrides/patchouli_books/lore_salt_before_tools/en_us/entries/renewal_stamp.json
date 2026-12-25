@@ -2,6 +2,7 @@
   "name": "Renewal Stamp",
   "icon": "minecraft:name_tag",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Tell the next reader that tools come second on purpose, that gold buttons are small fences, that Tenebris weather belongs at the threshold, that Fortis lists wash better after dinner, that magic stays plural when machines stay guests. If Flight Office cites Module 7 in British colour beside this green shelf, let the inks quarrel politely. Hunger will translate."
+      "text": "Tell the next reader that tools come second on purpose, that gold buttons are small fences, that Tenebris weather belongs at the threshold, that Fortis lists wash better after dinner, that magic stays plural when machines stay guests. If Flight Office cites Module 7 in blue ink beside this green shelf, let the inks quarrel politely. Hunger will mediate."
     },
     {
       "type": "patchouli:text",

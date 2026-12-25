@@ -1,11 +1,12 @@
 {
-  "name": "Teaching Circle Afterword",
+  "name": "Circle Afterword",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "If you forget every hymn and keep one drill, keep this: at experience level 5, press O and open the skill lattice. Spend what crash and labour earned. Tall bodies still need cleverness. Clumsy hands still need friends with smaller fingers. Diversity is not a poster; it is who sits on the bench when the night scales and the moon arrives with an event."
+      "text": "If you forget every hymn and keep one drill, keep this: at experience level 5, press O and open the skill lattice. Spend what crash and labor earned. Tall bodies still need cleverness. Clumsy hands still need friends with smaller fingers. Diversity is not a poster; it is who sits on the bench when the night scales and the moon arrives with an event."
     },
     {
       "type": "patchouli:text",

@@ -1,11 +1,12 @@
 {
-  "name": "Students Who Arrive From Wrecks",
+  "name": "Students From Wrecks",
   "icon": "minecraft:oak_boat",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Atmos collects wrecks the way beaches collect glass. Inside wrecks: Academy modules, Teknari manuals, Beryl registers, and occasionally a fox. Arcanus does not require you to convert. Arcanus requires you to stop casting like a person who thinks the crafting grid is a priest. If you are Fortis, bring earnestness and expect to break a delicate tool; we have spares."
+      "text": "Atmos collects wrecks the way beaches collect glass. Inside wrecks: Academy modules, captains' logs, Beryl expedition notes, and occasionally a fox. Arcanus does not require you to convert. Arcanus requires you to stop casting like a person who thinks the crafting grid is a priest. If you are Fortis, bring earnestness and expect to break a delicate tool; we have spares."
     },
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Addendum woven for students who skim: Arcanus outlived Bii because craft outlives chant. Every time you promote ink in a cauldron you are performing an apology to the commercial. Every iron spellbook carried to a startled priest is a treaty between potential and nerves. Every ender rune held quietly is a refusal to turn Eden into a checkout lane. Copper is a beginning."
+      "text": "Addendum woven for students who skim: Arcanus outlived Bii because craft outlives chant. Every time you promote ink in a cauldron you are performing an apology to the commercial. Every copper spellbook carried to a startled priest is a treaty between potential and nerves. Every ender rune held quietly is a refusal to turn Eden into a checkout lane. Copper is a beginning."
     },
     {
       "type": "patchouli:text",
@@ -49,7 +50,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Print the scroll. Climb the metals without swagger. Hold the ender rune like a quiet ticket. Stand on End stone until your hands agree you are home enough to cast. That is the working history. The rest is scar tissue we keep labeled so nobody films a sequel. Colophon duplicate for damaged copies: Arcanist Lumen-of-the-Day, Violet shelves, Atmos years unnumbered."
+      "text": "Print the scroll. Climb the metals without swagger. Hold the ender rune like a quiet ticket. Stand on End stone until your hands agree you are home. That is the working history. The rest is scar tissue we keep labeled so nobody films a sequel. Colophon duplicate for damaged copies: Arcanist Lumen-of-the-Day, Violet shelves, Atmos years unnumbered."
     },
     {
       "type": "patchouli:text",

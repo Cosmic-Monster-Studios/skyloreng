@@ -1,7 +1,8 @@
 {
-  "name": "A Word From the Showroom Floor",
+  "name": "The Showroom Floor",
   "icon": "minecraft:glow_item_frame",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,10 +2,11 @@
   "name": "Camp Heat First",
   "icon": "minecraft:campfire",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Before knives and pots, make charcoal and a campfire. Cooked food outlasts raw kelp and optimism. Sweet berries grow on shaded faces of islands; they keep without theatre. Till wheat near water. A stone hoe is not glamorous. It is how you stop negotiating with kelp while night invents teeth behind your shoulder. The first week after a crash is a negotiation with pride."
+      "text": "Before knives and pots, make charcoal and a campfire. Cooked food outlasts raw kelp and optimism. Sweet berries grow wild in cold pine woods; they keep without theater. Till wheat near water. A stone hoe is not glamorous. It is how you stop negotiating with kelp while night invents teeth behind your shoulder. The first week after a crash is a negotiation with pride."
     },
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Readouts that show the quiet half of hunger are authorised once pride finishes its shift. Full is not ready. Ready is whether you can fence an edge after dinner without napping into a moon event. Chef Aurelio, margin: We do not eat alone if we can help it. Your campfire is a door. Leave it open. We will arrive with bowls and opinions about open flame. Water belongs beside heat."
+      "text": "Readouts that show the quiet half of hunger are authorized once pride finishes its shift. Full is not ready. Ready is whether you can fence an edge after dinner without napping into a moon event. Chef Aurelio, margin: We do not eat alone if we can help it. Your campfire is a door. Leave it open. We will arrive with bowls and opinions about open flame. Water belongs beside heat."
     },
     {
       "type": "patchouli:text",

@@ -2,6 +2,7 @@
   "name": "Charter",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,15 +10,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Keep that boundary brighter than any cable glow, brighter even than a Laevis berry vine in a dark hallway, because metaphors get people killed when they are treated as recipes. Atmos is a bad place for sloppy networks. Islands restock ore and cows on a schedule that makes soft philosophers invent gods. They do not restock your dignity if you short a controller in the rain."
+      "text": "Keep that boundary brighter than any cable glow, brighter even than a Laevis berry vine in a dark hallway, because metaphors get people killed when they are treated as recipes. Atmos is a bad place for sloppy networks. Islands restock cows on a schedule that makes soft philosophers invent gods."
     },
     {
       "type": "patchouli:text",
-      "text": "Build under roof. Label runs. File tickets when something orphaned starts answering in a vault that should have been quiet centuries ago. The handheld scanner finds items in the world. The network stores the count. Do not confuse discovery with inventory. Discovery is a pulse across stone and fog. Inventory is a promise you make to your future hands."
+      "text": "They do not restock ore, and they do not restock your dignity if you short a controller in the rain. Build under roof. Label runs. File tickets when something orphaned starts answering in a vault that should have been quiet centuries ago. The handheld scanner finds ore, chests, and creatures in the world. The network stores the count. Do not confuse discovery with inventory."
     },
     {
       "type": "patchouli:text",
-      "text": "Soft crews that mix the two end up shouting at drives for failing to invent diamonds that were never inserted. Read this book dry. If the pages are wet, dry them before you dry your cables. Priority matters."
+      "text": "Discovery is a pulse across stone and fog. Inventory is a promise you make to your future hands. Soft crews that mix the two end up shouting at drives for failing to invent diamonds that were never inserted. Read this book dry. If the pages are wet, dry them before you dry your cables. Priority matters."
     }
   ]
 }

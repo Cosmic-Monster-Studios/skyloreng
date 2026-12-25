@@ -1,15 +1,16 @@
 {
-  "name": "Survival by Usefulness",
+  "name": "Survival of the Useful",
   "icon": "minecraft:brown_mushroom",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "On Atmos, useless pretty things still exist, but the fungi that last are the ones that feed, light, heal, or bind a crowd. I catalogue usefulness the way a farmer catalogues weather: with respect and suspicion. Usefulness is a harsh curator. Pretty fungi that poison guests do not get choir hymns. Caps that feed, light, bind, or heal get specimen cards and dinner invitations."
+      "text": "On Atmos, useless pretty things still exist, but the fungi that last are the ones that feed, light, heal, or bind a crowd. I catalog usefulness the way a farmer catalogs weather: with respect and suspicion. Usefulness is a harsh curator. Pretty fungi that poison guests do not get choir hymns. Caps that feed, light, bind, or heal get specimen cards and dinner invitations."
     },
     {
       "type": "patchouli:text",
-      "text": "Enoki themselves are the long experiment: mycelium that chose cooperation and then chose magic because magic could stay plural while machines kept asking for a single operator and a deadline. Temple shelves and mine shelves both restock specimens. Do not assume rarity equals safety. Assume gloves."
+      "text": "Enoki themselves are the long experiment: mycelium that chose cooperation and then chose magic because magic could stay plural while machines kept asking for a single operator and a deadline. Temple shelves and mine shelves both hold specimens. Do not assume rarity equals safety. Assume gloves."
     },
     {
       "type": "patchouli:text",

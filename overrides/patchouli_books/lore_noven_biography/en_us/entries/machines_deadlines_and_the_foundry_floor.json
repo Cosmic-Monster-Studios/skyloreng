@@ -1,7 +1,8 @@
 {
-  "name": "Machines, Deadlines, and the Foundry Floor",
+  "name": "The Machine Floor",
   "icon": "mekanism:metallurgic_infuser",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,15 +10,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Noven's floor teaches by exhaustion. Metallurgic infuser first: coal or charcoal with iron for steel's beginning, redstone when you need infused alloy. Steel casing next, because every loud machine wants a chassis. Enrichment chamber for ore that learns to be two piles. Crusher for dust and sand. Energized smelter for speed. Osmium compressor when the recipes get ambitious."
+      "text": "Noven's floor teaches by exhaustion. Metallurgic infuser first: coal or charcoal with iron for steel dust, redstone with copper when you need infused alloy. Steel casing next, because every loud machine wants a chassis. Enrichment chamber for ore that learns to be two piles. Crusher for dust and sand. Energized smelter for speed."
     },
     {
       "type": "patchouli:text",
-      "text": "Factories when single machines feel like a queue. Digital miner when you accept that the island restocks and you still need the energy budget. Power is heat, solar, wind. Wind prefers height and works at night. Universal cable connects what pride will not. A chargepad under your boots is hospitality. An energy cube is how you stop brownouts from becoming personality."
+      "text": "Osmium compressor when the recipes get ambitious. Factories when single machines feel like a queue. Digital miner when you accept that the island does not restock and you still need the energy budget. Power is heat, solar, wind. Wind prefers height and works at night. Universal cable connects what pride will not. A chargepad under your boots is hospitality."
     },
     {
       "type": "patchouli:text",
-      "text": "Public Relations is not a manual. Public Relations is a smile in cyan. The manual lives in the appliance binder. Read both. Noven will know if you read neither."
+      "text": "An energy cube is how you stop brownouts from becoming personality. Public Relations is not a manual. Public Relations is a smile in cyan. The manual lives in the appliance binder. Read both. Noven will know if you read neither."
     }
   ]
 }

@@ -1,7 +1,8 @@
 {
-  "name": "Glow Berries, Public Relations",
+  "name": "Glow Berries, Good PR",
   "icon": "minecraft:glow_berries",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "It edits the story you tell yourself about why you reach for another handful. It must never be described in this book as a promise that the reader will be infected. Infection remains an accident path. The berry road is a different temptation - hinted, not assigned. Sixteen berries appear when paths fork. More later, if you insist on counting toward a louder hunger."
+      "text": "It edits the story you tell yourself about why you reach for another handful. It must never be described in this book as a promise that the reader will be infected. Infection remains an accident path. The berry road is a different temptation - hinted, not assigned. Sixteen berries fill a ledger. Sixty-four when paths fork, if you insist on counting toward a louder hunger."
     },
     {
       "type": "patchouli:text",

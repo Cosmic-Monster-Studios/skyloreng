@@ -2,6 +2,7 @@
   "name": "Terminal",
   "icon": "minecraft:item_frame",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "A clipboard that stays in your inventory when you fall is a kinder tool than memory. The Guild does not ban kindness. Kindness is a type of labeling."
+      "text": "A book and quill that stays in your inventory when you fall is a kinder tool than memory. The Guild does not ban kindness. Kindness is a type of labeling."
     }
   ]
 }

@@ -2,6 +2,7 @@
   "name": "We Set Places",
   "icon": "minecraft:bowl",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,11 +10,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "A capsule crash that yields one survivor is a tragedy that can still become a table of two if someone walks from the next island with a bowl. Bridging will not cross the cloud sea; a paraglider will; soup will cross almost anything if the hands are willing. Seat the stranger facing away from the rim until they learn the void's hobbies. Ask about their bed. Beds are sacred here."
+      "text": "A capsule crash that yields one survivor is a tragedy that can still become a table of two if someone walks from the next island with a bowl. Bridging will not cross the cloud sea; a balloon will; soup will cross almost anything if the hands are willing. Seat the stranger facing away from the rim until they learn the void's hobbies. Ask about their bed. Beds are sacred here."
     },
     {
       "type": "patchouli:text",
-      "text": "Edges kill for a while. Retrieval is not hospitality. Hospitality is what you do after retrieval, with salt. Rice first when the day is sharp. Then whatever the island grew. Sweet berries from shade. Glow berries from dark corners if the Laevis have not claimed the ledger yet. We share anyway. Sharing is how ledgers soften. A meal is not a stack."
+      "text": "Edges swallow you for a while. Retrieval is not hospitality. Hospitality is what you do after retrieval, with salt. Rice first when the day is sharp. Then whatever the island grew. Sweet berries from the cold pines. Glow berries from dark corners if the Laevis have not claimed the ledger yet. We share anyway. Sharing is how ledgers soften. A meal is not a stack."
     },
     {
       "type": "patchouli:text",

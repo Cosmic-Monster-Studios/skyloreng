@@ -2,6 +2,7 @@
   "name": "Water and Charge",
   "icon": "minecraft:water_bucket",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,15 +14,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Healing after a soaking spends charge you may need for walking home across a rope bridge instead of arguing with the void about what it kept. Charge is finite on purpose. Medkits, honey, and kind words do not refill a cell. Plan work in budgets. Sit out storms. Let terracotta botany pots and hopper pots over chests garden while you stay under roof."
+      "text": "Healing after a soaking spends food you may need for walking home across a rope bridge instead of arguing with the void about what it kept. Our charge is food now, and it mends us at half speed, on purpose. Medkits and bandages mend us like anyone else. Kind words do not. Plan work in budgets. Sit out storms."
     },
     {
       "type": "patchouli:text",
-      "text": "Grow oak when island trees thin. Finite canopy is a soft problem with a dry solution. If you must approach an orphaned process in a dry vault, remember the measurements again: water on the floor shorts you; water on the chassis during the acknowledge window hurts it. Prefer matching the console pattern to flooding rooms."
+      "text": "Let terracotta botany pots and hopper pots over chests garden while you stay under roof. Grow oak when island trees thin. Finite canopy is a soft problem with a dry solution. If you must approach an orphaned process in a dry vault, remember the measurements again: water on the floor shorts you; water on the chassis during the acknowledge window hurts it."
     },
     {
       "type": "patchouli:text",
-      "text": "Flooding rooms is how amateurs invent new tickets and new ghosts. The Guild prefers fewer ghosts and more labeled cables. So do I. That is my one percent talking, and it is still enough."
+      "text": "Prefer matching the console pattern to flooding rooms. Flooding rooms is how amateurs invent new tickets and new ghosts. The Guild prefers fewer ghosts and more labeled cables. So do I. That is my one percent talking, and it is still enough."
     }
   ]
 }

@@ -1,7 +1,8 @@
 {
-  "name": "Factories and the Digital Miner",
+  "name": "Factories and Miners",
   "icon": "mekanism:digital_miner",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Let it work the chunk while you attend to mixers, memos, or the Block of Massive Mass currently destroying your posture. Remember the island restocks. Remember you still need the energy. Remember brownouts are how miners invent personality disorders in your lighting plan. Install an energy cube before you boast. Boast after the cube. The manual insists."
+      "text": "Let it work the chunk while you attend to mixers, memos, or the Block of Massive Mass currently destroying your posture. Remember the island does not restock. Remember you still need the energy. Remember brownouts are how miners invent personality disorders in your lighting plan. Install an energy cube before you boast. Boast after the cube. The manual insists."
     },
     {
       "type": "patchouli:text",

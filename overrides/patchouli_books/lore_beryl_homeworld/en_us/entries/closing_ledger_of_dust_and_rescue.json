@@ -1,7 +1,8 @@
 {
-  "name": "Closing Ledger of Dust and Rescue",
+  "name": "Closing Ledger of Dust",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Line nine: Arcanus craft. Line ten: Atmos accident named Eden. Line eleven: End stone as forwarding address. Line twelve: a fox on a rope coil. Line thirteen: pilgrims who still ask if power near pale blocks is \"real.\" It is real. Write it on your field card. Stand on the stone. Cast. Feel the Static answer without weather."
+      "text": "Line nine: Arcanus craft. Line ten: Atmos accident named Eden. Line eleven: End stone as forwarding address. Line twelve: a fox on a rope coil. Line thirteen: pilgrims who still ask if power near pale blocks is \"real.\" It is real. Write it on your field card. Stand on the stone. Brace. Feel the Static answer without weather."
     },
     {
       "type": "patchouli:text",
@@ -33,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "One more field line for the pale block: when your spells sit up near End stone, do not thank a brand. Thank a collapsed cathedral of crystal that ground itself into charged dust until dry lightning learned to cradle children. Thank Fortis lists and warm clumsiness. Thank missionaries who found Atmos with a hull instead of a map. Thank priests who flinch and still open books."
+      "text": "One more field line for the pale block: when your crystal hardens near End stone, do not thank a brand. Thank a collapsed cathedral of crystal that ground itself into charged dust until dry lightning learned to cradle children. Thank Fortis lists and warm clumsiness. Thank missionaries who found Atmos with a hull instead of a map. Thank priests who flinch and still open books."
     },
     {
       "type": "patchouli:text",
@@ -41,7 +42,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Catalog stamp: Static / collapse / dust / dry lightning / Beryl / Fortis rescue / Earth rain / Bii scar / Arcanus craft / Atmos Eden / End stone hum / Earth Spirit Dragon. Historians who want softer verbs may apply elsewhere. Glass keeps the hard ones. Readers who need a hint more than a hymn already have it: power near End stone is inheritance you can pocket. Pocket it."
+      "text": "Catalog stamp: Static / collapse / dust / dry lightning / Beryl / Fortis rescue / Earth rain / Bii scar / Arcanus craft / Atmos Eden / End stone hum / Earth Spirit Dragon. Historians who want softer verbs may apply elsewhere. Glass keeps the hard ones. Readers who need a hint more than a hymn already have it: power near End stone is inheritance you can set down. Place it."
     },
     {
       "type": "patchouli:text",

@@ -19,8 +19,8 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "Day 41. Eight feathers. Eight string. The paraglider looks like a bad idea stitched into a good one. I sprinted off the ledge because walking off felt too honest. The cloud sea held me the way a rumor holds a crowd.",
-                "Bridging will not cross that. Gliding will. Day 58. Found a stamina vessel in a chest that should not have been restocked and a heart container after a long glide that left my ears ringing.",
+                "Day 41. Five sticks. Three leather. The paraglider looks like a bad idea stitched into a good one. I sprinted off the ledge because walking off felt too honest. The cloud sea held me the way a rumor holds a crowd.",
+                "Bridging will not cross that. Gliding only pretends to. A balloon will. Day 58. Found a spirit orb in a chest that should not have been restocked and a heart container after a long glide that left my ears ringing.",
                 "The body on Atmos keeps score differently. I am not complaining. Day 90. First waystone on a neighbor island. One per island I actually use, or the map in my head starts lying. Warp scroll in the pocket for emergencies.",
                 "I named the stone §ohome-adjacent§r because I am a poet when I am scared. Day 112. Hit level five the hard way. Pressed O. The skill lattice opened like a filing cabinet that finally admits you work here. Spent a point.",
                 "Felt less like a passenger. Day 180. Met Enoki on a moss shelf between ice and jungle. They said §owe§r for everything, including the soup they handed me. Exhausted cheer. White vest over a coat that had opinions about gold buttons.",
@@ -63,7 +63,7 @@
                 "Ship: §oWanderlight§r. Fortis hull, mixed-species crew, one job: find Atmos and prove the rumors wrong or right. We came looking. Treasure charts, black-hole sermons, a Beryl pamphlet that called it Eden and meant it.",
                 "Instruments found nothing. We found cloud and stone by accident, the way missionaries do when the map is a prayer. Roster, abbreviated. Marr, Ysolde - Fortis - captain - alive (for values of alive that include the same bed)",
                 "Teel, Brannoch - Academy attaché - void-fall forms - alive, annoying Lichen, Aurelio - Enoki - cook - alive, feeds everyone whether they ask",
-                "Keel, Sera - Teknari - engineer - death tally: 4 (retrieval each time; left a cyan scarf in the void once; void kept it) Moss-Who-Speaks - Enoki - deck - death tally: 1 (crowd regen failed when alone on a spar)",
+                "Keel, Sera - Teknari - engineer - death tally: 4 (retrieval each time; left a cyan scarf in the void once; void kept it) Moss-Who-Speaks - Enoki - deck - death tally: 1 (crowd regen too slow when alone on a spar)",
                 "Venn, Pilar - cadet - signals - alive; writes home into static Ninety-Nine Percent - Automaton - archive - offline by choice, three percent still filing",
                 "Umbra (no surname given) - Tenebris - night watch - alive; refused daylight drills Death tallies reset in the margins because Atmos does not keep death the way other skies do. I still write the numbers.",
                 "Leadership is bookkeeping with grief attached. We were not treasure hunters. We were a crew that wanted a place the instruments could not bully. Atmos moves. No clean trajectory. Beacons do not answer.",
@@ -87,12 +87,12 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "FORM VF-3 / CONTINUATION LOG Incident 3-01. Cadet walked off rim while counting saplings. Y approximately -40 crossed. Subject reported \"a pull like a hand that does not ask\". Returned to stone. Gear not returned.",
-                "Annotation: the void keeps what you drop. Issue fencing memo again. Incident 3-08. Glide training, Aviary shelf. Subject sprinted with paraglider (eight feathers, eight string - verify recipe on requisition).",
-                "Completed one hundred metres. Stamina vessel recovered from chest marked RESTOCKED in handwriting that is not ours. No injuries. Recommend heart-container briefing remain optional to avoid theology. Incident 3-14.",
-                "Below Y -40 during cargo transfer. Ballast argument. Subject retrieved. Sandbag left-click procedure followed after balloon ascent. Sandbag left-click descends. Balloon fuel left-click rises.",
-                "Subjects who invent other gestures invent other problems. Incident 3-22. Rope bridge failure mid-gap. Fall arrested by retrieval. Bridge builder reissued. Note: bridging will not cross cloud sea. Glider will.",
-                "Do not file poetry in this field. Incident 3-31. Enoki trainee refused solo glide. Completed training in pair. Crowd regeneration noted as out-of-scope for VF forms. Cross-ref kitchen fire incidents separately.",
+                "FORM VF-3 / CONTINUATION LOG Incident 3-01. Cadet walked off rim while counting saplings. Y approximately -64 crossed. Subject reported \"a pull like a hand that does not ask\". Returned to stone. Dropped gear not returned.",
+                "Annotation: the void keeps what you drop. Issue fencing memo again. Incident 3-08. Glide training, Aviary shelf. Subject sprinted with paraglider (five sticks, three leather - verify recipe on requisition).",
+                "Completed one hundred meters. Spirit orb recovered from chest marked RESTOCKED in handwriting that is not ours. No injuries. Recommend heart-container briefing remain optional to avoid theology. Incident 3-14.",
+                "Below Y -64 during cargo transfer. Ballast argument. Subject retrieved. Sandbag left-click procedure followed after balloon ascent. Sandbag left-click descends. Balloon fuel left-click rises.",
+                "Subjects who invent other gestures invent other problems. Incident 3-22. Rope bridge failure mid-gap. Fall arrested by retrieval. Bridge builder reissued. Note: bridging will not cross cloud sea. Neither will a glider.",
+                "Balloon will. Do not file poetry in this field. Incident 3-31. Enoki trainee refused solo glide. Completed training in pair. Crowd regeneration noted as out-of-scope for VF forms. Cross-ref kitchen fire incidents separately.",
                 "Fire is their weakness. Do not combine chapters. SUMMARY. Falling far below the islands is not death. Something pulls you back onto stone. Academy calls it retrieval. Cadets call it embarrassing. Both correct. Fence edges.",
                 "Light camps. Sleep before night scaling difficulty invents new forms."
               ],

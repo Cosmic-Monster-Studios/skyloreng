@@ -1,15 +1,16 @@
 {
-  "name": "Pencil Down Before the Fork",
+  "name": "Before the Fork",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Pencil down. Doors first: eyes of ender, nether star, dragon egg, Crossroads open. Stance second: Spirit road veiled as following the Dragon into the first draft to end the mother; crop road veiled as berries that look like endless light while your story is edited. Neither twist printed. Syringes packed. Apron worn. Meat cooked. Waystones anchored."
+      "text": "Pencil down. Doors first: twelve eyes, the stronghold, the room with the frame. Stance second: the Spirit road veiled as a star offered and the first draft entered to end the mother; the crop road veiled as berries that look like endless light while your story is edited. Neither twist printed. Syringes packed. Armor worn. Meat cooked."
     },
     {
       "type": "patchouli:text",
-      "text": "Tempad rooms named on trusted blocks. Ignis still a rocket problem. If you are reading this in an ancient city with Cadet Solace's last page nearby, breathe. Taxonomy is not destiny. Infection is accident. Choice is later. Survive the doors before you rehearse the ending."
+      "text": "If you are reading this in an ancient city with Cadet Solace's last page nearby, breathe. Taxonomy is not destiny. Infection is accident. Choice is later. Survive the doors before you rehearse the ending."
     }
   ]
 }

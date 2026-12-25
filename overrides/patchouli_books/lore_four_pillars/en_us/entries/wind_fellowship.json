@@ -2,6 +2,7 @@
   "name": "Wind - Fellowship",
   "icon": "minecraft:white_banner",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "It means writing the keypad code down so the next person does not invent a siege. We are about two metres and heavy. We still make room on the bench. That is Wind."
+      "text": "It means writing the keypad code down so the next person does not invent a siege. We are about two meters and heavy. We still make room on the bench. That is Wind."
     }
   ]
 }

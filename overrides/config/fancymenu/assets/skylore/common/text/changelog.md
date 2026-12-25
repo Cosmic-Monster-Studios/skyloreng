@@ -15,7 +15,7 @@ Existing worlds will not carry over this update. Start a new world.
 
 - Guns: TaCZ moves from the unofficial NeoForge port (1.1.8 hotfix-r7) to the official Timeless and Classics Zero 1.2.0 hotfix2, the version the pack's turrets, Space Gats and KubeJS add-ons already run on.
 - Menus follow your act: the title, menus and Customize show a scene for each act (an industrial island, a chapel under an eclipse, a data network, a ringed planet). A new mod-loading screen (Drippy Loading Screen) shows the crash site, the logo and the real progress, and an act chip in the top-left of the game (Spiffy HUD) shows your act, goal, day and time for the first 30 seconds after you join a world; switch it off in Customize. Bug reports from the Hub and the pause menu go to the Skylore issues page.
-- New look for the menus (FancyMenu): a graphite title screen with your character on the crash island, styled loading, pause and death screens, a Customize screen (colours, backdrop, ambience, layout, music and click sounds), a Skylore Hub (what's new, your keybinds, credits, Discord), an act card when a new act opens, biome and dimension toasts, and a short intro. FancyMenu, Konkrete and Melody are added (client only).
+- New look for the menus (FancyMenu): a graphite title screen with your character on the crash island, styled loading, pause and death screens, a Customize screen (colors, backdrop, ambience, layout, music and click sounds), a Skylore Hub (what's new, your keybinds, credits, Discord), an act card when a new act opens, biome and dimension toasts, and a short intro. FancyMenu, Konkrete and Melody are added (client only).
 - Black box: the crash-site black box now also holds a Photon Peacemaker (loaded) and 24–30 Hi-Energy Cells, on top of the existing survival supplies.
 - Starting inventory is now empty. Removed the Yas Queen + energy-cell login kit, and turned off Block Pack's first-join Guide Book and Workbench.
 - Default keybinds now follow the dev instance. Added bindings for Curios (`;`), FTB map (`F4`), Iron's spell wheel (`Right Shift`), Cyberware menu (`Page Up`), plane dismount (`Right Alt`) and plane mouse control (`Page Down`, off the AR menu key).
@@ -34,7 +34,7 @@ Existing worlds will not carry over this update. Start a new world.
 - Quest cards show what they unlock.
 - Advancement tasks are explained on hover; pinned quest moved and detailed; inventory button added.
 - Command rewards get their own icon, name and description.
-- Chapter intro text scrolls; advancement tasks are labelled ADVANCEMENT.
+- Chapter intro text scrolls; advancement tasks are labeled ADVANCEMENT.
 - Mouse wheel zooms toward the cursor; claimable tiles stand out; obtain verb renamed OBTAIN; 32 px zoom rung.
 - Rich, scrollable, expandable quest descriptions.
 - Follows StageLock (was Progression).

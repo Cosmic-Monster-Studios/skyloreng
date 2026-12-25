@@ -2,22 +2,19 @@
   "name": "Kiln-Halls",
   "icon": "minecraft:nether_bricks",
   "category": "patchouli:lore_pyrrhim_tablets",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Dark-brick fortresses on Ignis are Pyrrhim kiln-halls wearing a later inventory. The Calyx restocked the rooms. The architecture remembers older hands. Long vaults. Angular soot on quartz plaques set into walls that still hold warmth like a grudge. I mapped three halls before my boots admitted they were melting in spirit if not in leather."
+      "text": "Dark-brick fortresses on Ignis are Pyrrhim kiln-halls. Long vaults. Angular soot on quartz plaques set into walls that still hold warmth like a grudge. I mapped three halls before my boots admitted they were melting."
     },
     {
       "type": "patchouli:text",
-      "text": "A fourth hall I only sketched from a ledge because the floor had opinions about visitors. A kiln-hall is not a castle. It is a throat for heat. Air moved through it on purpose. Ash settled in basins that were not decorative. The Pyrrhim wrote on quartz because quartz survives bragging. Soot script is angular, patient, and slightly cruel to translators who want soft verbs."
+      "text": "A kiln-hall is not a castle. It is a throat for heat. Air moved through it on purpose. Ash settled in basins that were not decorative.$(br2)Their verbs are edges. Their nouns are temperatures wearing names. In one hall I found a bracket where a warden's shoulder-piece might hang."
     },
     {
       "type": "patchouli:text",
-      "text": "Their verbs are edges. Their nouns are temperatures wearing names. In one hall I found a bracket where a shoulder-piece might hang. Beryl scholars mutter that blazes wear the shape of a Pyrrhim warden the way a coat wears a shoulder. I write that down because it is weird and grounded and true enough to bruise. Livestock in Calyx shapes still cast shadows that look like duty."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Piglins restock like cattle with opinions. None of that makes the vaults less Pyrrhim. It makes them haunted by logistics. Do not light a portal frame and call it archaeology. The frames stay dark. The halls stay honest. Bring a rocket if you mean to visit. Bring notes if you mean to leave anything but footprints and a story you will exaggerate at the dock."
+      "text": "The halls are also tombs. The Pyrrhim dead are still in them, some standing, charred black, keeping a watch nobody relieved.$(br2)Do not light a portal frame and call it archaeology. The frames stay dark. Bring a rocket if you mean to visit."
     }
   ]
 }

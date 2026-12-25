@@ -2,6 +2,7 @@
   "name": "Jar for Leftovers",
   "icon": "minecraft:glass_bottle",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Museums are fine if you like dust and captions. I like drains. Put the jar where you can see it from the stair so you remember you are a person who keeps things instead of a person who only invents noise to scare the quiet away. Quiet is not the enemy. Quiet is the raw material. Jars give quiet a shape. Dock boy lesson: label the jar. Unlabeled jars become horror stories."
+      "text": "Museums are fine if you like dust and captions. I like drains. Put the jar where you can see it from the ladder so you remember you are a person who keeps things instead of a person who only invents noise to scare the quiet away. Quiet is not the enemy. Quiet is the raw material. Jars give quiet a shape. Dock boy lesson: label the jar. Unlabeled jars become horror stories."
     },
     {
       "type": "patchouli:text",

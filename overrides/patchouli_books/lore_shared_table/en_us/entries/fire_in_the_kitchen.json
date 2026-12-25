@@ -2,6 +2,7 @@
   "name": "Fire in the Kitchen",
   "icon": "farmersdelight:stove",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

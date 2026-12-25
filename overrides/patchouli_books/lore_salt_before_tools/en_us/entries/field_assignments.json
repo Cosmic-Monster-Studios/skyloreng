@@ -2,6 +2,7 @@
   "name": "Field Assignments",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,11 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When a cadet asks for the ending twist of Atmos, hand them more soup and change the subject. Endings are not library property. File this pamphlet under beginnings and arguments. Both true. Salt first. Then tools. Then the Fortis list. Then the family quarrel with the dark. Then dinner. If Module 7 cites colour and armour in British ink, allow it."
+      "text": "When a cadet asks for the ending twist of Atmos, hand them more soup and change the subject. Endings are not library property. File this pamphlet under beginnings and arguments. Both true. Salt first. Then tools. Then the Fortis list. Then the family quarrel with the dark. Then dinner. If Module 7 insists on blue ink, allow it."
     },
     {
       "type": "patchouli:text",
-      "text": "Academy consistency is rare enough to archive. Hunger remains untranslated. Salt remains first. Tools remain second. Arguments remain seated. That is the filing order. Break it and the shelf collapses into efficiency. British ink may keep colour. Universal hunger keeps the queue at the stove."
+      "text": "Academy consistency is rare enough to archive. Hunger remains unfiled. Salt remains first. Tools remain second. Arguments remain seated. That is the filing order. Break it and the shelf collapses into efficiency. Blue ink may keep the forms. Universal hunger keeps the queue at the stove."
     }
   ]
 }

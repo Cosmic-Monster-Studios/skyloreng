@@ -1,7 +1,8 @@
 {
-  "name": "The Enoki Temperate Colony",
+  "name": "The Enoki Colony",
   "icon": "minecraft:brown_mushroom",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

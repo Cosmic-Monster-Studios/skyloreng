@@ -2,14 +2,11 @@
   "name": "Mines - Mark Them",
   "icon": "minecraft:stone_pressure_plate",
   "category": "patchouli:lore_camp_defense_manual",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "A mine is one step, then a lesson. Mark it so the next person does not find it the hard way. The Academy calls this area denial. The crew calls it the bit of the island that bit back. Unmarked mines are how bandit payrolls and village funerals become the same paperwork. If you inherit a tower with no map of the buried spite, walk soft. Paymasters are not cartographers."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Softness is a skill."
+      "text": "A mine is one step, then a lesson. They come with the Armory Clearance. Mark every one so the next person does not find it the hard way.$(br2)The Academy calls this area denial. The crew calls it the bit of the island that bit back. If you inherit a tower with no map of the buried spite, walk soft."
     }
   ]
 }

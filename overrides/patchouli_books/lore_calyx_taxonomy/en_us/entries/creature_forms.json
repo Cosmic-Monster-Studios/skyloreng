@@ -2,14 +2,15 @@
   "name": "Creature Forms",
   "icon": "minecraft:rotten_flesh",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Infected drifters walk wrong and want company. Spore mites are small problems that become large ones when ignored. Spore thralls are what labor looks like after the edit completes. Calyx blooms are the architecture of a bad garden. Infected humans and divers show up in deep places where soft curiosity outruns soft medicine."
+      "text": "Infected drifters walk wrong and want company. Spore mites are small problems that become large ones when ignored. Spore thralls are what labor looks like after the edit completes. Calyx blooms are the architecture of a bad garden. Infected humans show up wherever it is dark, and divers in cold water, where soft curiosity outruns soft medicine."
     },
     {
       "type": "patchouli:text",
-      "text": "These are not bosses until someone writes a boss poster. They are hazards. Hazards answer to distance, light discipline where relevant, cooked food, aprons, and the cure ladder: anti-parasitic first, calyxanide clean. Syringes faster than pills. Quarantine at the door. Doctors faster, not different. Do not handle carcasses bare-handed and then act surprised about the itch."
+      "text": "These are not bosses until someone writes a boss poster. They are hazards. Hazards answer to distance, light discipline where relevant, cooked food, armor, and the cure ladder: anti-parasitic first, calyxanide clean. Syringes faster than pills. Quarantine at the door. Doctors faster, not different. Do not fight the infected in a shirt and then act surprised about the itch."
     },
     {
       "type": "patchouli:text",

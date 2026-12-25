@@ -1,15 +1,16 @@
 {
-  "name": "Closing Statement for the Archive",
+  "name": "Closing Statement",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "This abridged biography exists so that stranded readers stop asking whether the pale engineer with the tan and the tangerine problem is \"important.\" He is. He was important at ten. He was finished at twenty. He is unfinished again on Atmos, which may be the only kindness the universe offered him. Do not solve him. Meet him. Carry the mass. Wire the grid."
+      "text": "This abridged biography exists so that stranded readers stop asking whether the pale engineer with the tan and the tangerine problem is \"important.\" He is. He was important at ten. He was finished at twenty. He is unfinished again on Atmos, which may be the only kindness the universe offered him. Do not solve him. Meet him. Carry the mass. Wire the grid. Light the infuser."
     },
     {
       "type": "patchouli:text",
-      "text": "Start steel in the infuser. Drink what he asked for. One day, if the itinerary ever includes Main Asset again, you will understand the beach photographs in this file: a child inventing a company beside a sea that never learned winter, already impatient for a harder sky. For the Good of all Teknari. Approved by Public Relations. Challenged by QA. Shipped anyway."
+      "text": "Drink what he asked for. One day, if the itinerary ever includes Main Asset again, you will understand the beach photographs in this file: a child inventing a company beside a sea that never learned winter, already impatient for a harder sky. For the Good of all Teknari. Approved by Public Relations. Challenged by QA. Shipped anyway."
     }
   ]
 }

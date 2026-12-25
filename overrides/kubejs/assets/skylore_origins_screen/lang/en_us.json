@@ -1,3 +1,5 @@
 {
-  "skylore_origins_screen.armor.power.automaton.weatherproofing": "Rain no longer slows you.\nStanding in water still hurts."
+  "skylore_origins_screen.armor.power.automaton.weatherproofing": "Rain no longer slows you.\nStanding in water still hurts.",
+  "skylore_origins_screen.armor.power.fortis.unified_plate": "A lesser form of all five sets before it.\nAbility, Pillar Stand: 6 seconds unmovable, 50% less damage, hostile mobs within 5 blocks thrown outward. 90 second cooldown.",
+  "skylore_origins_screen.armor.power.laevis.berry_dyed_linens": "Short trips into the dark slow you for less time."
 }

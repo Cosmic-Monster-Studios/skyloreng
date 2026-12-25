@@ -1,7 +1,8 @@
 {
-  "name": "Restock Entries, Continued",
+  "name": "Restock, Continued",
   "icon": "minecraft:wheat",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Give them sixteen glow berries when the Crossroads questions begin. Do not give them the whole road. Roads are walked, not mailed."
+      "text": "Give them sixteen glow berries when they start their own ledger. Do not give them the whole road. Roads are walked, not mailed."
     }
   ]
 }

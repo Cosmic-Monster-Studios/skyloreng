@@ -25,8 +25,8 @@
                 "Do you hear how the farm wrote us as a pair of knives in one drawer? I am angry that you left the table without taking a bowl. I love that you still refuse our magic instead of counterfeiting it.",
                 "Contempt is a dialect I can translate if you leave the dictionary open. Amanita plays destruction like a sport. You are not her. Do not let the dungeon teach you her laugh. Light is not always an attack. Sometimes it is a kitchen.",
                 "Sometimes I will bring the kitchen to the threshold of your dark and set the plate down without crossing. Tenebris are few. Enoki are many. Family arguments do not need an audience to be real. Come eat. Or do not.",
-                "I will keep a place. The spores miss you in a language that is not surrender. - Aurelio Postscript, because I am Enoki and postscripts are how we refuse endings: The dungeon shelves restock potions and bad ideas.",
-                "Steal the potions. Leave the ideas. If you meet Amanita, remember light beats the hollow game she plays - and that you are not required to play it with her laugh. I cooked shepherd's pie and sliced it for a crowd that was not you.",
+                "I will keep a place. The spores miss you in a language that is not surrender. - Aurelio Postscript, because I am Enoki and postscripts are how we refuse endings: The dungeon shelves hold potions and bad ideas. Steal the potions.",
+                "Leave the ideas. If you meet Amanita, remember light beats the hollow game she plays - and that you are not required to play it with her laugh. I cooked shepherd's pie and served it to a crowd that was not you.",
                 "The empty chair still counts as a place. Torches still count as manners. Strong in the dark does not mean allergic to a threshold. We found salt before tools. You found power before company.",
                 "Both of us are still arguing with Hearthmoss in our sleep. Meet me at the door. I will not cross it unless you ask. I will leave the bowl. That is love with a lid."
               ],
@@ -119,12 +119,12 @@
                 "Specimen: Cow 12, ear tag restamped by a child who insisted the original cow \"came back wrong\" and then cried when corrected. Location: village butcher pad, Island of the Bent Pine.",
                 "Examiner: Oren Halvard, Academy xenobiology (stranded, still pedantic, apron on before the first sentence). External: no obvious spore mats. Hide intact.",
                 "The child's claim is chronological, not morphological - Cow 12 died Tuesday, grazed Thursday with the same mild contempt cows reserve for paperwork. Atmos restocks.",
-                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut.",
-                "Skin carefully with the skinning knife; careless handling of carcasses is how scratches become case notes and quarantine notices. Cleaver for joints.",
+                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut. Skin carefully with the skinning knife; careless cuts are how fingers become case notes. Cleaver for joints.",
                 "Cook the meat thoroughly - hunger is not a sterilization method and raw beef is not a sacrament because the drawer refilled. Sponge and rag on the table between animals.",
                 "Blood grate under the line so the pad does not become a second specimen. Soft guests who \"just want to help\" get gloves or get the door. Findings: ordinary bovine architecture. No thrall structures. No bloom.",
-                "Infection risk here is occupational stupidity, not destiny. Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can brew the clean cure, syringes faster than swallowed pride.",
-                "Disposition: meat to the cooking pot. Hide to the rack with salt. Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
+                "Infection risk at this table: none. On dark paths: occupational stupidity, not destiny.",
+                "Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can craft the clean cure, syringes faster than swallowed pride. Disposition: meat to the cooking pot. Hide to the rack with salt.",
+                "Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
               ],
               "mode": "replace_all"
             }
@@ -151,8 +151,8 @@
                 "Laevis crews fight her differently from Tenebris-blooded ones. I will not write that difference as a recipe. I will write this: destruction is her game, and light is the only board she respects.",
                 "Watch Captain Derr Spare torch count is not optional paperwork. Sighting four: dungeon again.",
                 "Crew lit early, kept spare torches in pockets, lost the wall lights at the halfway mark anyway, and still won the room by treating darkness like a mechanic instead of a mood. She withdrew.",
-                "Log closed with: \"interest noted.\" Interest is not friendship. Interest is how Tenebris say your numbers got high enough to hear. Watch policy update: spare torches are mandatory kit for dungeon sorties near her sign.",
-                "Block light under seven means your blades are theatre. Keep the room lit. Relight when she snuffs. Withdraw if you must. She will. Log interest without romance."
+                "Log closed with: \"interest noted.\" Interest is not friendship. Interest is how Tenebris say the fox has mentioned you. Watch policy update: spare torches are mandatory kit for dungeon sorties near her sign.",
+                "Block light under seven means your blades are theater. Keep the room lit. Relight when she snuffs. Withdraw if you must. She will. Log interest without romance."
               ],
               "mode": "replace_all"
             }
@@ -172,13 +172,13 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "Enoki choir: soft. Spores and songs. I do not sing with soft things. I count what falls. Twenty-five hostiles. Then you are a rumor I might hear. Forty, and I stop running long enough to look.",
+                "Enoki choir: soft. Spores and songs. I do not sing with soft things. I count what falls. Speak to the fox ten times. Then you are a rumor I might hear. Use what they hand you, and I stop running long enough to look.",
                 "Bring an iron sword if you want the looking to mean anything. Talk is mold. Destruction is my game. Your board. Your pieces. Your torches, if you understand rooms. I snuff light when I am bored of being polite. Keep spare flame.",
-                "Or do not. I withdraw. I do not lose. The choir can keep their salt and their pepper and their tired cheer. I keep the dark. If you want my notice, earn the numbers. If you want my friendship, you have misread the list.",
-                "A room that stays bright is a room I cannot treat as mine. That is the whole trick, and I am writing it down because I am bored of people who swing first and light second. Spare torches. Then the sword. Then the count.",
-                "Amanita (edges charred; readable anyway) Addendum, scratched harder: Choir songs do not count as combat. Healing spores do not count as courage. Twenty-five. Forty. Iron in hand. Light in room. Spare flame when I eat the lamps.",
+                "Or do not. I withdraw. I do not lose. The choir can keep their salt and their pepper and their tired cheer. I keep the dark. If you want my notice, earn the fox. If you want my friendship, you have misread the list.",
+                "A room that stays bright is a room I cannot treat as mine. That is the whole trick, and I am writing it down because I am bored of people who swing first and light second. Spare torches. Then the sword. Then me.",
+                "Amanita (edges charred; readable anyway) Addendum, scratched harder: Choir songs do not count as combat. Healing spores do not count as courage. The fox. The door. Iron in hand. Light in room. Spare flame when I eat the lamps.",
                 "Withdrawal is my victory condition. Yours is still standing when the dark comes back polite. Destruction is my game. Play or leave. Do not write me soft.",
-                "Names I will not write: soft choir leads, daylight preachers, anyone who thinks forty is a metaphor. Forty is a count. Twenty-five is a knock. Iron sword is manners. Dark is mine. Light is your rent. Pay it. Char left on purpose.",
+                "Names I will not write: soft choir leads, daylight preachers, anyone who thinks the fox is a metaphor. The fox is a door. Ten times is a knock. Iron sword is manners. Dark is mine. Light is your rent. Pay it. Char left on purpose.",
                 "Readable anyway. Come earn the notice."
               ],
               "mode": "replace_all"

@@ -20,7 +20,7 @@ Rule order matters; the last rule is the catch-all.
 | 6 | overworld | passive, mincount 30 per player | deny | Keeps island animal farms from becoming a lag source. |
 | 7 | the_nether | hostile + air below | deny | Ignis **is** `minecraft:the_nether` (Ad Astra T1 rocket target). Islands only generate nether sky-islands there, so air-below-feet applies identically. |
 | 8 | the_nether | hostile, mincount 40 per player | deny | Per-player cap on Ignis. |
-| 9 | — | (no match) | default | Vanilla behaviour. |
+| 9 | — | (no match) | default | Vanilla behavior. |
 
 ### Not yet covered
 Mobs spawning *inside* island interiors (caves under a generated island) are still governed by

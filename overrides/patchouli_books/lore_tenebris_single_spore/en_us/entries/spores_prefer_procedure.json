@@ -1,11 +1,12 @@
 {
-  "name": "Spores Prefer Procedure",
+  "name": "I Prefer Procedure",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Procedure again, without choir softness: craft the Vitae guide from a book and redstone before you bleed for fashion. Ara Vitae. Diamond caution. Weak orb. Tabula Rasa. Blank rune ring. Divination sigil aimed with intent. Pad under incense. Ritual stone when the circle holds. Light as weapon against us. Darkness as meal. Untouchable as held breath. Aurelio may send soup."
+      "text": "Procedure again, without choir softness: craft the Vitae guide from a book and redstone before you bleed for fashion. Ara Vitae. Diamond caution. Weak orb. Tabula Rasa. Blank rune ring. Divination sigil aimed with intent. Stand by the incense. Ritual stone when the circle holds. Light as weapon against us. Darkness as meal. Untouchable as held breath. Aurelio may send soup."
     },
     {
       "type": "patchouli:text",

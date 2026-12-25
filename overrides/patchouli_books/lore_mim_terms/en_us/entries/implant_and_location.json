@@ -2,14 +2,15 @@
   "name": "Implant and Location",
   "icon": "minecraft:compass",
   "category": "patchouli:lore_mim_terms",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "By accepting a Meta Industries Market implant you consent to millimeter tracking of your person for the sole purpose of supply logistics as defined by galactic commerce statutes we helped write and then underlined twice. We do not sell your coordinates to advertisers, governments, curious cousins, or poets. We disclose them only to the drones authorised to drop your parcels."
+      "text": "By accepting a Meta Industries Market implant you consent to millimeter tracking of your person for the sole purpose of supply logistics as defined by galactic commerce statutes we helped write and then underlined twice. We do not sell your coordinates to advertisers, governments, curious cousins, or poets. We disclose them only to the drones authorized to drop your parcels."
     },
     {
       "type": "patchouli:text",
-      "text": "That sentence is the whole mercy clause. Memorise it when the sky stays empty. On Atmos the drones do not arrive. Atmos cannot be found. The implant continues to report with the cheerful precision of a machine that has never been hungry. The warehouse continues to print receipts with your childhood handle in the margin if you ever had one."
+      "text": "That sentence is the whole mercy clause. Memorize it when the sky stays empty. On Atmos the drones do not arrive. Atmos cannot be found. The implant continues to report with the cheerful precision of a machine that has never been hungry. The warehouse continues to print receipts with your childhood handle in the margin if you ever had one."
     },
     {
       "type": "patchouli:text",

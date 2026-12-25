@@ -2,6 +2,7 @@
   "name": "Copying Humans Badly",
   "icon": "minecraft:book",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

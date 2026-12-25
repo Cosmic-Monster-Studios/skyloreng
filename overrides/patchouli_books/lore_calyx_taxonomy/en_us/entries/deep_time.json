@@ -2,6 +2,7 @@
   "name": "Deep Time",
   "icon": "minecraft:bedrock",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

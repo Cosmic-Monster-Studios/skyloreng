@@ -1,11 +1,12 @@
 {
-  "name": "Blood Work - Guide First",
+  "name": "Blood Work: Guide First",
   "icon": "minecraft:book",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "If you insist on an altar, craft the Vitae guide from a book and redstone first. It teaches how to feed without dying in the dish. Skipping the guide is how dungeons gain new stains. Craft an Ara Vitae from stone, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not wearing an orb. That sentence is not poetry."
+      "text": "If you insist on an altar, craft the Vitae guide from a book and redstone first. It teaches how to feed without dying in the dish. Skipping the guide is how dungeons gain new stains. Craft an Ara Vitae from deepslate, a furnace, and gold. An empty altar plus a diamond draws blood from anyone nearby who is not carrying an orb. That sentence is not poetry."
     },
     {
       "type": "patchouli:text",

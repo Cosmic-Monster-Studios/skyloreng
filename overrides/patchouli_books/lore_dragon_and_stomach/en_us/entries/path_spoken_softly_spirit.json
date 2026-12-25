@@ -1,15 +1,16 @@
 {
-  "name": "Path Spoken Softly - Spirit",
+  "name": "The Spirit Path, Softly",
   "icon": "minecraft:ender_eye",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "With the Spirit: follow the Dragon into the first draft and end the mother. That is as clear as I will be. Bring a nether star when the stance asks for purge equipment. Infection clocks are real; syringes are not optional flavour. Matris Calyx has arms and a heart and a best order I will not print like a recipe. Light and denial matter in other crypts."
+      "text": "With the Spirit: offer a nether star and follow the Dragon into the first draft to end the mother. That is as clear as I will be. The door in the frame stays shut on this road; you never need it. Someone who hates the mother more than you do holds the way in."
     },
     {
       "type": "patchouli:text",
-      "text": "Here the lesson is triage and refusing to treat the parasite as native simply because it is loud. I will not state the twist. Cadets who demand twists before homework invent worse ones."
+      "text": "Infection clocks are real; syringes are not optional flavor. Matris Calyx has arms and a heart and a best order I will not print. Here the lesson is triage, and refusing to treat the parasite as native simply because it is loud."
     }
   ]
 }

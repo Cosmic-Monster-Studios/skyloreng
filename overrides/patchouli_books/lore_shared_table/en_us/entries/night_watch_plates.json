@@ -2,10 +2,11 @@
   "name": "Night Watch Plates",
   "icon": "minecraft:lantern",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "We plate for the watch the way we plate for noon: with enough saturation to climb a fence line after. Night gets meaner. Torches first. Then bowls. Spores heal allies who stand close enough to share breath and gossip. Gossip is also mycelium. Waystones and gliders can wait until after dessert unless the island is on fire. If the island is on fire, see Pell and our flinch."
+      "text": "We plate for the watch the way we plate for noon: with enough saturation to climb a fence line after. Night gets meaner. Torches first. Then bowls. Spores heal whatever stands close enough to share breath and gossip. Gossip is also mycelium. Waystones and gliders can wait until after dessert unless the island is on fire. If the island is on fire, see Pell and our flinch."
     },
     {
       "type": "patchouli:text",

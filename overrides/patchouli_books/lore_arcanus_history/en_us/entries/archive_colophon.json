@@ -2,6 +2,7 @@
   "name": "Archive Colophon",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "If this history reaches a stranded astronaut before a priest does: craft the inscription table, promote ink in the cauldron, print at the scroll forge, carry iron, stand near End stone, and say the litany without irony. Irony is how Bii happened. We are done with Bii."
+      "text": "If this history reaches a stranded astronaut before a priest does: craft the inscription table, carry copper to John, promote ink in the cauldron he gives you, print at the scroll forge, stand near End stone, and say the litany without irony. Irony is how Bii happened. We are done with Bii."
     }
   ]
 }

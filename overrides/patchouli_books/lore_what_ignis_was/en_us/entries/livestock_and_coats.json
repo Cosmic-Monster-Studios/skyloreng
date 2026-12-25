@@ -2,22 +2,19 @@
   "name": "Livestock and Coats",
   "icon": "minecraft:porkchop",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Piglins as restocked livestock. Write it without flinching. The farm needs bodies that walk and trade and threaten in familiar silhouettes. Familiarity is a tool. It keeps stranded crews from inventing kinder stories that get them killed in alleys that used to be vents. Blazes are the harder sentence. They look like punishment wearing a glow. They may be punishment."
+      "text": "Piglins trade and patrol the ruins like a household that lost its owners and kept the schedule. Write it without flinching. Familiar silhouettes keep stranded crews from inventing kinder stories that get them killed in alleys that used to be vents."
     },
     {
       "type": "patchouli:text",
-      "text": "They may be a coat on a missing warden. Either way, fire resistance is not cowardice. It is literacy. Edges of floating bowls are liars. Carry blocks. Do not trust a path that looks like a ledge drawn by someone who hated ankles. Do not trust a photograph of the void under a bowl. The void keeps what you drop. Retrieval has fine print."
+      "text": "Blazes are the harder sentence. Beryl scholars say they wear the shape of a Pyrrhim warden the way a coat wears a shoulder. I write that down because it is strange and grounded and true enough to bruise.$(br2)Fire resistance is not cowardice. It is literacy."
     },
     {
       "type": "patchouli:text",
-      "text": "The fine print does not mention your favorite pickaxe. Darwin: if your report calls them demons, rewrite. Demons are theology. These are inventory. Theology can come later, preferably after you stop burning your notes and after you have smelted at least one ostrum ingot so your sermon has weight. Bastion and fortress chests sometimes hold raw ostrum."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Treat it as a quartermaster ghost, not a prophecy. Probability keeps you humble. Prophecy makes you late for the rocket."
+      "text": "Darwin: if your report calls them demons, rewrite. Demons are theology. These are leftovers. Bastion and fortress chests sometimes hold raw ostrum. Treat it as a quartermaster ghost, not a prophecy."
     }
   ]
 }

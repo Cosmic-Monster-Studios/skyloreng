@@ -1,7 +1,8 @@
 {
-  "name": "Maintenance Evenings and Brownout Manners",
+  "name": "Maintenance Evenings",
   "icon": "mekanism:basic_energy_cube",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -17,15 +18,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "For the Good of all Teknari includes the Good of sleeping through the night without the lights inventing Morse code. Higher wind. Labeled sides. Opposite gases kept opposite. Steel begun in the infuser. Progress humming like a mid-century promise that finally learned connectors."
+      "text": "For the Good of all Teknari includes the Good of sleeping through the night without the lights inventing Morse code. Higher wind. Labeled sides. Opposite gases kept opposite. Steel dust from the infuser. Progress humming like a mid-century promise that finally learned connectors."
     },
     {
       "type": "patchouli:text",
-      "text": "Showroom encore, printed small: steel begins in the metallurgic infuser with coal or charcoal courted to iron, then again as the recipe demands, then into casings that hold enrichment chambers doubling ore, crushers making dust and sand and crop-crush bio-fuel, energized smelters finishing faster than furnaces gossip, osmium compressors smiling with extra ingots, factories"
+      "text": "Showroom encore, printed small: steel comes through the metallurgic infuser with coal or charcoal courted to iron, then again as the recipe demands, then into casings that hold enrichment chambers doubling ore, crushers making dust and sand and crop-crush bio-fuel, energized smelters finishing faster than furnaces gossip, osmium compressors smiling over refined ingots,"
     },
     {
       "type": "patchouli:text",
-      "text": "multiplying slots, digital miners eating joules while islands quietly restock, heat that ignores clocks, solar that respects office hours, wind that loves height and works after dark, universal cable that needs a configurator's honesty, chargepads that greet your boots, energy cubes that forgive clouds. Recite it while you build."
+      "text": "factories multiplying slots, digital miners eating joules while islands quietly run out, heat that ignores clocks, solar that respects office hours, wind that loves height and works after dark, universal cable that needs a configurator's honesty, chargepads that greet your boots, energy cubes that forgive rain. Recite it while you build."
     },
     {
       "type": "patchouli:text",

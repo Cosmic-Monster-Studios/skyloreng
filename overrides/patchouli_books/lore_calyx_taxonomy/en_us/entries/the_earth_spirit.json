@@ -2,6 +2,7 @@
   "name": "The Earth Spirit",
   "icon": "minecraft:dragon_egg",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",

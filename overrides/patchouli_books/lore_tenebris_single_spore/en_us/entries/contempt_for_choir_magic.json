@@ -1,7 +1,8 @@
 {
-  "name": "Contempt for Choir Magic",
+  "name": "Contempt for the Choir",
   "icon": "minecraft:red_mushroom",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

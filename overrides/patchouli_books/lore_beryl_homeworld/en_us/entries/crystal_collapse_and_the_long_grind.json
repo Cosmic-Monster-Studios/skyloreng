@@ -1,7 +1,8 @@
 {
-  "name": "Crystal Collapse and the Long Grind",
+  "name": "Crystal Collapse",
   "icon": "minecraft:amethyst_shard",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,23 +1,24 @@
 {
-  "name": "Coke Oven and the Steam Gate",
+  "name": "Coke Oven and Steam",
   "icon": "minecraft:coal",
   "category": "patchouli:lore_mim_terms",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Craft a coke oven and fire clay bricks like you mean the smell. Coal in, coke out. Steam steel and blast recipes expect that odour. It is not optional atmosphere for dramatic foundries. It is a policy decision with heat. Islands that skip coke invent creative failures and then invent creative blame. The Steam Age gate opens when you craft a bronze boiler."
+      "text": "Craft fire clay bricks for the boiler, and a coke oven of plain bricks like you mean the smell. Coal in, coke out. Steam steel and blast recipes expect that odor. It is not optional atmosphere for dramatic foundries. It is a policy decision with heat. Islands that skip coke invent creative failures and then invent creative blame."
     },
     {
       "type": "patchouli:text",
-      "text": "From that moment the floor admits bronze macerators, compressors, cutting machines, furnaces, mixers, and water pumps. Steam is pressure with a schedule. Pipe water into the boiler, burn solid fuel, and let steam leave through hatches that face where you intended. Mistimed piping is how islands learn about pressure and how incident reports learn your name."
+      "text": "The Steam Age gate opens when you hammer out sixteen bronze plates. From that moment the floor admits bronze boilers, macerators, compressors, cutting machines, furnaces, mixers, and water pumps. Steam is pressure with a schedule. Pipe water into the boiler, burn solid fuel, switch on fluid auto-eject in its screen, and let steam leave by the face you intended."
     },
     {
       "type": "patchouli:text",
-      "text": "Craft a bronze macerator or a bronze compressor and feed it steam. One machine proves the floor works. Either completes the beat. Dust is how Meta Industries multiplies every vein on a floating rock that restocks when you sleep. Compression is how plates stop being a lifelong hammering career."
+      "text": "Mistimed piping is how islands learn about pressure and how incident reports learn your name. Craft a bronze macerator or a bronze compressor and feed it steam. One machine proves the floor works. Either completes the beat. Dust is how Meta Industries multiplies every vein on a floating rock that does not restock when you sleep."
     },
     {
       "type": "patchouli:text",
-      "text": "Water pumps - bronze first - exist because thirst is engineering, not a village argument forever. Label pipes. Label hatches. Future-you will sue past-you otherwise, which Legal considers a form of gratitude."
+      "text": "Compression is how plates stop being a lifelong hammering career. Water pumps - bronze first - exist because thirst is engineering, not a village argument forever. Label pipes. Label hatches. Future-you will sue past-you otherwise, which Legal considers a form of gratitude."
     }
   ]
 }

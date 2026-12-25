@@ -2,10 +2,11 @@
   "name": "Closing Slide",
   "icon": "minecraft:book",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "If you take one sentence: Enoki trust magic because magic remembered how to be plural. Salt before tools. Stove before open flame. Glow berries in the dark and in pots. Stand close when night invents new teeth. Press O when the lattice opens. Glide when the ledge requires it. One waystone per island you use."
+      "text": "If you take one sentence: Enoki trust magic because magic remembered how to be plural. Salt before tools. Stove before open flame. Glow berries in the dark and in pots. Stand close when night invents new teeth. Press O when the lattice opens. Glide when the ledge requires it. One waystone per island you use, once Anthon's routes open."
     },
     {
       "type": "patchouli:text",

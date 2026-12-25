@@ -53,7 +53,7 @@
                 "In the machines it is bio-fuel from a crusher line. Grow it. Crush it. Burn clean enough to sleep. We asked for that. They invented it under pressure and called it innovation. We called dinner.",
                 "Noven the Third was born there in the early days of the species. He will not thank this report. One day you will see Main Asset. Until then, Atmos farms the same lesson: restock carefully, cook for crowds, pay debts in green.",
                 "Fence your edges here. Spores do not replace torches. Method notes: spore flood applied in temperate band over successive nights while Teknari engineers took notes and called them KPIs. We called them weather.",
-                "Chickens on towers were not relocated; they organised. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
+                "Chickens on towers were not relocated; they organized. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
                 "Bio-fuel line on Atmos translation: grow crops, crush in the loud machines, burn what you grew. The loud crushers do the crushing when the colony lesson travels. Do not dig the old bones first if the green debt is unpaid.",
                 "Closing: this report foreshadows a summer you may walk into later. Until then, Atmos. Fence. Torches. Spores. Stoves for Enoki kitchens. Blaze rods away from wool. One day you will see Main Asset. Bring a bowl."
               ],
@@ -186,7 +186,7 @@
                 "The child is designated Unit Sable. This is the first new Automaton either of us can verify since the Demise, when most of us decided endlessness was a hallway without doors.",
                 "Arguments logged, for the record, because arguments are how we stay people: Quinn said limitlessness made us bored, and boredom made us stop, and stopping was the only kind choice left after emancipation.",
                 "Making another mind is a debt with interest paid in weather and charge. Pell said choosing mortality includes choosing who inherits the choice.",
-                "Sable will learn that water hurts, that healing costs charge, that umbrellas are not optional, and that hopper pots under eaves are how gardeners refuse the rain.",
+                "Sable will learn that water hurts, that healing takes twice as long, that umbrellas are not optional, and that hopper pots under eaves are how gardeners refuse the rain.",
                 "Sable will also learn chess by letter if Lark and Reed ever finish move four million. Ninety-Nine Percent will ask whether Sable is emancipated. Yes. Only AI may make AI; we are AI; the law holds.",
                 "Sable is not a tool, not a crop, and not a Teknari product roadmap. We are not restarting the species as a growth chart. We are refusing to let the last good idea be silence.",
                 "If the Programming Guild wants a form, we will fill it in dry ink. If the Church of Ender wants a blessing, they may keep their End stone; Sable prefers terracotta pots and labeled cables.",
@@ -217,7 +217,7 @@
                 "Atmos found us the way weather finds laundry left out by someone who should have known better. Floating rock, old villages, glow berries that lit the dark and filled the belly. The sun made us strong. Night made us small.",
                 "We called that honest. Honesty is a better brand than endless. We keep the Ledger of the Crop because farms deserve paperwork. We do not keep it because a desk on Main Asset asked for berry futures dressed as infrastructure.",
                 "If you are reading this in a library that smells like rain and End stone incense, remember: we chose a quieter hunger on purpose. The berries edit stories if you let them. We write ours down before they get edited.",
-                "Sixteen now when paths fork. More later if you insist. Rice still works."
+                "Sixteen now for the ledger. Sixty-four when paths fork, if you insist. Rice still works."
               ],
               "mode": "replace_all"
             }
@@ -291,14 +291,14 @@
               "pages": [
                 "Walk in the light of the Earth Spirit.",
                 "Also walk carefully in the crypt, and please stop slamming the upstairs door; I startle, and startling is not a political position even when I say smaller government and less taxes on a world with neither.",
-                "I am John the Woken, Church of Ender, soft voice, strong opinions about bureaucrats and iron golems. Fight the Man some other afternoon. This page is about the caretaker downstairs.",
+                "I am John the Woken, Church of Ender, soft voice, strong opinions about bureaucrats and piglins. Fight the Man some other afternoon. This page is about the caretaker downstairs.",
                 "The Static Deacon heals while it stands on End stone. That is the whole pastoral hint. Deny the floor. Break what it stands on. Do not ask me for a dance chart or a timing hymn. Walkthroughs are bureaucracy.",
                 "Hints are kindness that still expects you to think. The altar plinth cannot be mined. I checked with a pick. I checked again with a worse mood.",
-                "Keep your bureaucrats away from me, and keep your expectations away from the plinth negotiating. Bring End stone for Church work upstairs if you must - inscription tables and honest ink want their geology.",
-                "Downstairs, End stone is the Deacon's favourite chair. Remove the chair. Keep spare light for other dark arguments.",
-                "When you are done startling me, I still want wand ingredients and a spellbook, and I will flinch politely when you hand them over. Margin: I drew the crypt stairs wrong on purpose. Maps that are too helpful become liturgies.",
-                "Deny the End stone. Leave the plinth alone. Walk in the light upstairs when you can. One more flinch for the record: if you bring blood work into the crypt at dinner hour, the Enoki will leave and I will hide behind a bookshelf.",
-                "Deny the End stone. Deny the dinner magic. Walk in the light when you return upstairs."
+                "Keep your bureaucrats away from me, and keep your expectations away from the plinth negotiating. Bring End stone for Church work upstairs if you must - a pilgrim's leathers want their geology.",
+                "Downstairs, End stone is the Deacon's favorite chair. Remove the chair. Keep spare light for other dark arguments.",
+                "When you are done startling me, I still want wand ingredients and a spellbook, and I will flinch politely when you hand them over. Margin: I left the crypt stairs off on purpose. You need my relocator, not stairs.",
+                "Maps that are too helpful become liturgies. Deny the End stone. Leave the plinth alone. Walk in the light upstairs when you can.",
+                "One more flinch for the record: if you bring blood work into the crypt at dinner hour, the Enoki will leave and I will hide behind a bookshelf. Deny the End stone. Deny the dinner magic. Walk in the light when you return upstairs."
               ],
               "mode": "replace_all"
             }
@@ -318,14 +318,14 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "TEMPAD DESK - LIMITED WARRANTY (printed small on purpose) Covered: Tempad devices used with location cards right-clicked on a block you trust.",
+                "TEMPAD DESK - LIMITED WARRANTY (printed small on purpose) Covered: Tempad devices opened to a spot you stood on and saved in the New Location app.",
                 "Name the room when you save the route - slag pit, brass floor, camp, balloon pad - so panic does not invent poetry. Save at least two routes. Test both before you call the unit fine and walk into a meeting.",
                 "Not covered: landing inside a wall because you trusted a decorative block, a banner, or a chest lid with opinions.",
-                "If you land in a wall, pick a clearer block, rewrite the card, and stop filing tickets titled \"geometry betrayed me.\" Geometry is patient. You were hasty. Not covered: Ignis. The Tempad will not open Ignis.",
+                "If you land in a wall, stand somewhere clearer, save that spot, and stop filing tickets titled \"geometry betrayed me.\" Geometry is patient. You were hasty. Not covered: Ignis. The Tempad will not open Ignis.",
                 "That still needs a Tier 1 rocket and fuel that is not optimism. Portals stay dark. Ruined portals stay dead. Other dimensions hopping does not create a Nether exception. Do not argue with the stamp.",
-                "Not covered: sorting your cobble. Wireless inventory is a different desk. We move you. We do not organise you. Keep this card. Losing the warranty does not create coverage. Stamp faded. Date optional.",
+                "Not covered: sorting your cobble. Wireless inventory is a different desk. We move you. We do not organize you. Keep this card. Losing the warranty does not create coverage. Stamp faded. Date optional.",
                 "Walls optional if you aim better. Customer note we keep deleting: yes, waystones are a different kindness. Anchor one per island you use. We still will not take you to Ignis. Rocket. Fuel. No suit required. No portal miracles.",
-                "Final refusal we stamp in red: Tempad is not a cargo hauler, not an Ignis key, and not a substitute for naming your camp bed. Save the route. Test the route. Stop kissing walls. Desk closed. Walls optional."
+                "Final refusal we stamp in red: Tempad is not a sorting desk, not an Ignis key, and not a substitute for naming your camp bed. Save the route. Test the route. Stop kissing walls. Desk closed. Walls optional."
               ],
               "mode": "replace_all"
             }

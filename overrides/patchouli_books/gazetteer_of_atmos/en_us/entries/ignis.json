@@ -5,11 +5,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Ignis is the Nether — floating hell-islands, no bedrock ceiling, void between the lava bowls. Vanilla portals do not open. A Tier 1 Ad Astra rocket is the rite of passage. You do not need a space suit.$(br2)Mine ostrum from netherrack on the islands. Do not confuse this world with Cataclysm's Ignis boss in nether fortresses: same name, different apocalypse."
+      "text": "Ignis is the Nether — floating hell-islands, no bedrock ceiling, void between the lava bowls. Vanilla portals do not open. A Tier 1 Ad Astra rocket is the rite of passage. You do not need a space suit.$(br2)Mine ostrum from netherrack on the islands. Do not confuse this world with anything else that borrowed the name: same word, different apocalypse."
     },
     {
       "type": "patchouli:text",
-      "text": "Oil through a fuel refinery is the efficient launch. Camp slurry (coal blocks, lava buckets, and iron) also makes a fuel bucket, but it costs more than a well. Tempad timedoors cannot skip the rocket gate. Blazeborn do not spawn here on first death."
+      "text": "Oil through a fuel refinery makes rocket fuel. Camp slurry (five coal blocks, two lava buckets and two iron ingots) also makes a fuel bucket, at a worse price. A launch empties the tank, and Ignis has no oil or coal, so carry a second launch pad and fuel for the way home. Tempad timedoors cannot skip the rocket gate. Nobody wakes up here on first death, whatever their species."
     }
   ]
 }

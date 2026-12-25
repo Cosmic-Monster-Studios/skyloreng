@@ -1,7 +1,8 @@
 {
-  "name": "For the Shelf Beside the Catechism",
+  "name": "Beside the Catechism",
   "icon": "minecraft:bookshelf",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "If a board circular talks about launching chickens at paradise, file it under other species' hobbies. If John hands you a pamphlet about taxes, read it, build the table anyway, and bring iron. We were lightning without rain. We are still learning soft weather. Walk in the light of the Earth Spirit. Keep the pale stone close."
+      "text": "If a board circular talks about launching chickens at paradise, file it under other species' hobbies. If John hands you a pamphlet about taxes, read it, build the table anyway, and bring copper. We were lightning without rain. We are still learning soft weather. Walk in the light of the Earth Spirit. Keep the pale stone close."
     },
     {
       "type": "patchouli:text",

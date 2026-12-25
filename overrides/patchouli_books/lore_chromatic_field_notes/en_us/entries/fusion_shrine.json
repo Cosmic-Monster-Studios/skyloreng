@@ -2,10 +2,11 @@
   "name": "Fusion Shrine",
   "icon": "minecraft:basalt",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Pedestal crafts are primer. Fusion is the midterm. Build the shrine the notebook diagrams on the floor. Basalt fusion shrine is the workhorse. Calcite is the dressed-up cousin with more quartz and better views. Same function. Different vanity. Vanity is allowed if the diagram still matches."
+      "text": "Pedestal crafts are primer. Fusion is the midterm. Build the shrine the notebook diagrams on the floor. Basalt fusion shrine is the workhorse. Calcite is the dressed-up cousin with a paler face and better views. Same function. Different vanity. Vanity is allowed if the diagram still matches."
     },
     {
       "type": "patchouli:text",

@@ -2,10 +2,11 @@
   "name": "Glow in the Dark",
   "icon": "minecraft:glow_berries",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Glow berries grow in dark places and light their own corner. They fill hunger. They grow in botany pots. The Laevis live on them and keep ledgers of the crop. Crossroads talk will ask for sixteen, then sixty-four, on a road I will not map here. Glow berries are the most argued specimen on Atmos. Dark growth. Self light. Pot culture. Hunger fill. Laevis livelihood."
+      "text": "Glow berries grow in dark places and light their own corner. They fill hunger. They grow in botany pots. The Laevis live on them and keep ledgers of the crop. A ledger will ask for sixteen, and a road I will not map here for sixty-four. Glow berries are the most argued specimen on Atmos. Dark growth. Self light. Pot culture. Hunger fill. Laevis livelihood."
     },
     {
       "type": "patchouli:text",

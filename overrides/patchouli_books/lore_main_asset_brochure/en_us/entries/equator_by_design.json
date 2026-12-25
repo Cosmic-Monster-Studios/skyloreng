@@ -2,6 +2,7 @@
   "name": "Equator by Design",
   "icon": "minecraft:sunflower",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

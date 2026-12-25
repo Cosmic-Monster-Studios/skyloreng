@@ -2,14 +2,15 @@
   "name": "The Inscription Table",
   "icon": "irons_spellbooks:inscription_table",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Spells are not hammered together like fence posts. John binds ink to paper at the inscription table. Build one. Place it where your hands stop shaking. Bring a spellbook. Bring a scroll. Slot what the Church has printed into what you can carry. The table is furniture with theology. Treat it like a bed on Atmos: sacred because it decides what continues."
+      "text": "Spells are not hammered together like fence posts. John binds scrolls into books at the inscription table. Build one. Place it where your hands stop shaking. Bring a spellbook. Bring a scroll. Slot what the Church has printed into what you can carry. The table is furniture with theology. Treat it like a bed on Atmos: sacred because it decides what continues."
     },
     {
       "type": "patchouli:text",
-      "text": "Students who try to skip the table invent tragedies that look like inventiveness. The Church has seen both. We prefer the table. Margin for the startled: speak softly near John. He is soft-spoken and easily startled, with political opinions on a world that has no government to offend. Bring him an iron spellbook anyway. Potential frightens him more than error."
+      "text": "Students who try to skip the table invent tragedies that look like inventiveness. The Church has seen both. We prefer the table. Margin for the startled: speak softly near John. He is soft-spoken and easily startled, with political opinions on a world that has no government to offend. Bring him a copper spellbook anyway. Potential frightens him more than error."
     }
   ]
 }

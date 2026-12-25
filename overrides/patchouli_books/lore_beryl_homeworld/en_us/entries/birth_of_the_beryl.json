@@ -2,6 +2,7 @@
   "name": "Birth of the Beryl",
   "icon": "minecraft:end_crystal",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

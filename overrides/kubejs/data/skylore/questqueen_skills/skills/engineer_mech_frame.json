@@ -1,7 +1,7 @@
 {
   "class": "skylore:engineer",
   "name": "Mech Frame",
-  "description": "Unlocks the Mech Frame power. Trial: Case File: Overhead, in Noven's Engineering.",
+  "description": "Unlocks the Mech Frame power. Trial: Case File: Overhead, in Smoke and Steel.",
   "icon": "skylore:questqueen_skills/skill/engineer_mech_frame",
   "kind": "capstone",
   "col": 2,

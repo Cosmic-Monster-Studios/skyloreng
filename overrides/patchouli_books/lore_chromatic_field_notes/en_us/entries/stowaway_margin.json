@@ -2,6 +2,7 @@
   "name": "Stowaway Margin",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

@@ -1,15 +1,16 @@
 {
-  "name": "Advice That Survives Panic",
+  "name": "Panic-Proof Advice",
   "icon": "minecraft:shield",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "When soft hands panic, they want endings spelled out. I will not. I will repeat usable truths. Carry cures before you need them. Quarantine at the door. Cook meat. Wear the apron. Berries light and feed; they also edit stories - hint only. The Earth Spirit is why you wake. The Calyx is why the drawers refill."
+      "text": "When soft hands panic, they want endings spelled out. I will not. I will repeat usable truths. Carry cures before you need them. Quarantine at the door. Cook meat. Wear armor. Berries light and feed; they also edit stories - hint only. The Earth Spirit is why you wake. The Calyx is why the drawers refill. Keep those agents separate in your head or your head becomes a drawer."
     },
     {
       "type": "patchouli:text",
-      "text": "Keep those agents separate in your head or your head becomes a drawer. Sixteen berries are a count. More later is a temptation. Proto-World is a rumor until it is not. Bosses elsewhere have floors and pylons and queues; hints live in other books. This one closes with names filed, not destinies assigned."
+      "text": "Sixteen berries are a count. More later is a temptation. Proto-World is a rumor until it is not. Bosses elsewhere have floors and pylons and queues; hints live in other books. This one closes with names filed, not destinies assigned."
     }
   ]
 }

@@ -1,19 +1,20 @@
 {
-  "name": "Nether Star Ledger",
-  "icon": "minecraft:nether_star",
+  "name": "Controller Ledger",
+  "icon": "ae2:controller",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "I want a nether star. The Wither drops one if you finish what you start. I am not writing a walkthrough. Walkthroughs are for people who think loneliness can be solved like a puzzle with a neat last page. I am writing a price. Loneliness uses strange currency. Bring the star."
+      "text": "I want a storage controller. You build one if you finish what you start. I am not writing a walkthrough. Walkthroughs are for people who think loneliness can be solved like a puzzle with a neat last page. I am writing a price. Loneliness uses strange currency. Bring the controller."
     },
     {
       "type": "patchouli:text",
-      "text": "I trade tower things and pretend it is commerce because pretending is how dock boys survive becoming hermits without dissolving into pure grumble. Until then, the catalogue still holds: brewing stand first, jar, faucet, cannon pointed away from camp, speaker for grumbling, wind vane on top. Finish the band. Then knock. Knock softer than a cannon."
+      "text": "I build you a way into somewhere nobody should go and pretend it is commerce because pretending is how dock boys survive becoming hermits without dissolving into pure grumble. Until then, the catalog still holds: jar first, faucet, cannon pointed away from camp, speaker for grumbling, wind vane on top. Finish the band. Then knock. Knock softer than a cannon."
     },
     {
       "type": "patchouli:text",
-      "text": "Leave the star on the mat if you are shy. I will still know it is there. Stars are bad at hiding in towers. Towers are bad at pretending they do not want company. Cheers to life. With all due respect, I am against dumb. Vroom vroom, but not at the cannon. Grumble as required. If you cannot bring a star yet, bring stew and a finished brewing stand story."
+      "text": "Keep the controller in your pack if you are shy. I will still know it is there. Controllers are bad at hiding in towers. Towers are bad at pretending they do not want company. Cheers to life. With all due respect, I am against dumb. Vroom vroom, but not at the cannon. Grumble as required. If you cannot bring a controller yet, bring stew and a finished brewing stand story."
     },
     {
       "type": "patchouli:text",

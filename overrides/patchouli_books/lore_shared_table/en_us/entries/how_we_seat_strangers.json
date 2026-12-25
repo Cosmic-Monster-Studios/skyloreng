@@ -2,6 +2,7 @@
   "name": "How We Seat Strangers",
   "icon": "minecraft:oak_stairs",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,11 +14,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Main Asset taught us to heal a planet with spores and demand biomass fuel in return - crops crushed clean. On Atmos we practice the small version: heal a crowd, grow what we burn, restock patience. Glide training pairs belong after dessert unless the cloud is already eating a rope. Eight feathers, eight string, sprint, return for seconds."
+      "text": "Main Asset taught us to heal a planet with spores and demand biomass fuel in return - crops crushed clean. On Atmos we practice the small version: heal a crowd, grow what we burn, restock patience. Glide training pairs belong after dessert unless the cloud is already eating a rope. Five sticks, three leather, sprint, return for seconds."
     },
     {
       "type": "patchouli:text",
-      "text": "Retrieval from below Y minus forty returns bodies. The table returns meaning. Do both. Skip neither. Feathers and string after dessert taste like courage with sticky fingers."
+      "text": "Retrieval from below Y minus sixty-four returns bodies. The table returns meaning. Do both. Skip neither. Sticks and leather after dessert taste like courage with sticky fingers."
     }
   ]
 }

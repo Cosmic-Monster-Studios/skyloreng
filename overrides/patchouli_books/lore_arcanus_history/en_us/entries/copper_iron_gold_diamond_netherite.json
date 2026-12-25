@@ -1,11 +1,12 @@
 {
-  "name": "Copper, Iron, Gold, Diamond, Netherite",
+  "name": "Copper to Netherite",
   "icon": "irons_spellbooks:iron_spell_book",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Copper spellbooks are adequate. John uses that word like a stamp. Bind them. Learn. Do not marry them. Iron spellbooks hold more and refuse to fall apart mid-incantation. Bring one to John with an inscription table built and waiting. This is how friendships that look like audits begin."
+      "text": "Copper spellbooks are adequate. John uses that word like a stamp. Bind them. Learn. Do not marry them. Iron spellbooks hold more and refuse to fall apart mid-incantation. Bring a copper one to John with an inscription table built and waiting. This is how friendships that look like audits begin."
     },
     {
       "type": "patchouli:text",

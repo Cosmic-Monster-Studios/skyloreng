@@ -1,7 +1,8 @@
 {
-  "name": "Litany for Stranded Students",
+  "name": "Litany of the Stranded",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",

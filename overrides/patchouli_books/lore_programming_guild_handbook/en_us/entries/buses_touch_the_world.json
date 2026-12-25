@@ -2,6 +2,7 @@
   "name": "Buses Touch the World",
   "icon": "minecraft:hopper",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

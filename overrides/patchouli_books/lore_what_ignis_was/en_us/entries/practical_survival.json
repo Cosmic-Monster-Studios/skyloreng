@@ -2,18 +2,19 @@
   "name": "Practical Survival",
   "icon": "minecraft:potion",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Fire resistance potions before bravado. Carry blocks for bridges you will hate building. Do not trust edges. Ostrum from netherrack. Smelt it. Check fortress and bastion chests for raw lumps when luck is awake. Oil and a refinery for rocket fuel if you are returning with dignity."
+      "text": "Fire resistance before bravado. Blocks for the bridges you will hate building. Do not trust edges. Ostrum from the netherrack; smelt it. Check fortress and bastion chests for raw lumps."
     },
     {
       "type": "patchouli:text",
-      "text": "Camp slurry from coal blocks, lava buckets, and iron if you are returning with debt and a story about how the well survey failed. Go bare-headed. Portals stay dark. The Earth Spirit still owns respawn, which is a comfort that is for you, unlike the Guest's comfort. Keep that distinction in your journal. It will save an argument later when someone calls every warmth a blessing."
+      "text": "Ignis has no coal and no oil. Furnaces there burn lava buckets or blaze rods. Bring your return fuel from home.$(br2)You still wake in your bed when you die there. Whatever keeps you alive reaches that far. Do not mistake it for the Guest's comfort; one returns you, the other kept a people."
     },
     {
       "type": "patchouli:text",
-      "text": "Academy draft ended an older version of this entry with \"see module seven.\" Darwin struck it. See a rocket. See a potion. See a block in your hand. See a cooling-ring that will not form for you because you are a visitor, not a people counting centuries into ash."
+      "text": "Academy draft ended an older version of this entry with \"see module seven.\" Darwin struck it. See a rocket. See a potion. See a block in your hand."
     }
   ]
 }

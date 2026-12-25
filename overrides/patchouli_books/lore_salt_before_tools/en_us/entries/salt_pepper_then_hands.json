@@ -1,19 +1,20 @@
 {
-  "name": "Salt, Pepper, Then Hands",
+  "name": "Salt and Pepper First",
   "icon": "minecraft:sugar",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Salt. Pepper. Then the knife. Then the board. Then the stove. Academy primers reverse this and wonder why cadets burn eggs. Enoki primers begin with the tongue. The order is a constitution. Reverse it and you get Module footnotes that can boil water into loneliness. Rich soil from compost. Botany pots over chests. Rice that simply works. None of this requires a corporation."
+      "text": "Salt. Pepper. Then the knife. Then the board. Then the stove. Academy primers reverse this and wonder why cadets end up with raw eggs. Enoki primers begin with the tongue. The order is a constitution. Reverse it and you get Module footnotes that can boil water into loneliness. Rich soil from compost. Botany pots over chests. Rice that simply works."
     },
     {
       "type": "patchouli:text",
-      "text": "All of it requires attention. When Teknari speak of biomass fuel crushed from crops, Enoki hear an old debt from Main Asset paid in green. Fuel you grow instead of dig. Good. Still pass the salt first. Stove, pot, skillet, board, knife. Feasts sliced for crews."
+      "text": "None of this requires a corporation. All of it requires attention. When Teknari speak of biomass fuel crushed from crops, Enoki hear an old debt from Main Asset paid in green. Fuel you grow instead of dig. Good. Still pass the salt first. Stove, pot, skillet, board, knife. Feasts served for crews."
     },
     {
       "type": "patchouli:text",
-      "text": "Magic schools on Atmos - inscription ink, colour spells, crystal fusion, blood altar rules - are checked out like library books with late fees paid in attention. Enoki prefer the ones that heal a crowd. Fire schools require aim and apology. Keep blaze rods out of the cookery stacks the way you keep water off Automaton floors."
+      "text": "Magic schools on Atmos - inscription ink, color spells, crystal fusion, blood altar rules - are checked out like library books with late fees paid in attention. Enoki prefer the ones that heal a crowd. Fire schools require aim and apology. Keep blaze rods out of the cookery stacks the way you keep water off Automaton floors."
     },
     {
       "type": "patchouli:text",

@@ -2,10 +2,11 @@
   "name": "Pots and Soil",
   "icon": "botanypots:terracotta_botany_pot",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Terracotta pot. Soil. Seed. Harvest the top. Hopper pots over a chest for crews who refuse to babysit every growth tick. Rich soil from compost when island dirt thins. Oak to sixty-four in a pot proves the island's finite trees are a suggestion you can refuse. Hopper pots over chests are Enoki hydroponics with labour politics: the chest works while you cook."
+      "text": "Terracotta pot. Soil. Seed. Harvest the top. Hopper pots over a chest for crews who refuse to babysit every growth tick. Rich soil from compost when island dirt thins. Oak to sixty-four in a pot proves the island's finite trees are a suggestion you can refuse. Hopper pots over chests are Enoki hydroponics with labor politics: the chest works while you cook."
     },
     {
       "type": "patchouli:text",

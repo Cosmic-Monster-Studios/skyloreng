@@ -1,15 +1,16 @@
 {
-  "name": "Butchery and Ordinary Trauma",
+  "name": "Butchery and First Aid",
   "icon": "minecraft:cooked_beef",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Wear the apron when butchering. Skin carefully. Cook the meat. Sponge and rag between carcasses. Cow 12 came back; that does not make raw beef a sacrament. Restock is the farm's habit. Food safety is yours. Bandages wrap what knives and falls open. Pain pills buy attention. Syringes and medkits buy time. None of them replace sleep in a claimed bed."
+      "text": "Wear the apron when butchering. Skin carefully. Cook the meat. Sponge and rag between carcasses. Cow 12 came back; that does not make raw beef a sacrament. Coming back is a habit things have here. Food safety is yours. Bandages wrap what knives and falls open. Pain pills buy attention. Syringes and medkits buy time. None of them replace sleep in a claimed bed."
     },
     {
       "type": "patchouli:text",
-      "text": "On Atmos the bed is the argument you win with death, repeatedly, until you learn not to waste the daylight between returns. I close this book the way I close a kit: counted, dry, and heavier than superstition. Carry cures before you need them. If you remember only one line, make it that one. The Earth Spirit can resurrect you. It will not organize your inventory."
+      "text": "On Atmos the bed is the argument you win with death, repeatedly, until you learn not to waste the daylight between returns. I close this book the way I close a kit: counted, dry, and heavier than superstition. Carry cures before you need them. If you remember only one line, make it that one. Something here will wake you. It will not organize your inventory."
     }
   ]
 }

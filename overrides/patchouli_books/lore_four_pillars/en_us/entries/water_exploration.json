@@ -2,10 +2,11 @@
   "name": "Water - Exploration",
   "icon": "minecraft:water_bucket",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Exploration is how Fortis captains named ships after light and then lost them in cloud. It is ice melted, rain caught, buckets carried, later pumps humming when Meta Industries finally admits thirst is engineering. Walk your island's edge before you claim you know it. Glide before you bridge. Bridging will not cross the cloud sea. A paraglider will."
+      "text": "Exploration is how Fortis captains named ships after light and then lost them in cloud. It is ice melted, rain caught, buckets carried, later pumps humming when Meta Industries finally admits thirst is engineering. Walk your island's edge before you claim you know it. Glide before you bridge. Bridging will not cross the cloud sea. A paraglider will not either. A balloon will."
     },
     {
       "type": "patchouli:text",

@@ -1,11 +1,16 @@
 {
-  "name": "Closing for the Crossroads",
+  "name": "At the Crossroads",
   "icon": "minecraft:end_stone",
   "category": "patchouli:lore_dragon_and_stomach",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two roads. Veiled on purpose. With the Spirit, follow the Dragon into the first draft and end the mother. With the crop, trust the berries' light at your peril and notice your story changing hands. Bring an eye of ender. Bring a nether star. Bring a dragon egg. Bring the humility to stop reading field notes as scripture. Walk carefully. The pencil is steady. The sky is not."
+      "text": "Two roads, veiled on purpose. Both start in the same room: the stronghold's portal room, where the old door waits in its frame and the Spirit speaks through the stone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With the Spirit, offer the star and follow the Dragon into the first draft to end the mother. That road never passes the door. With the crop, trust the berries' light, walk through the door, and notice your story changing hands.$(br2)Bring twelve eyes and spares. Bring the humility to stop reading field notes as scripture."
     }
   ]
 }

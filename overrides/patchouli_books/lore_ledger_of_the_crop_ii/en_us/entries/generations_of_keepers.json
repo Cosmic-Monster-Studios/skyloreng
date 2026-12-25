@@ -1,7 +1,8 @@
 {
-  "name": "Generations of Keepers",
+  "name": "A Line of Keepers",
   "icon": "minecraft:oak_sign",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

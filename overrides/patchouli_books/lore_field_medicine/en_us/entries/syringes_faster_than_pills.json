@@ -1,11 +1,12 @@
 {
-  "name": "Syringes Faster Than Pills",
+  "name": "Syringes Over Pills",
   "icon": "minecraft:arrow",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Syringes act faster than anything swallowed. That is the trade: cost and care in exchange for minutes when minutes are the only currency left. Pills still matter. Pain pills quiet the flinch so you can finish walking home. Bandages are the first rung of ordinary trauma. Medkits are the top of the ordinary shelf."
+      "text": "Syringes act faster than anything you drink. That is the trade: cost and care in exchange for minutes when minutes are the only currency left. Pills still matter. Pain pills quiet the flinch so you can finish walking home. Band-aids are the first rung of ordinary trauma. Medkits are the top of the ordinary shelf."
     },
     {
       "type": "patchouli:text",

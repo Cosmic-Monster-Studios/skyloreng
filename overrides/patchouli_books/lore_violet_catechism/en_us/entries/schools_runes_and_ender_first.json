@@ -1,11 +1,12 @@
 {
-  "name": "Schools, Runes, and Ender First",
+  "name": "Schools, Runes, Ender",
   "icon": "irons_spellbooks:ender_rune",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Runes mark schools. Ender is our color: teleport, recall, portal. Hold an ender rune and learn to arrive quietly. Holy heals and wisps keep groups standing - Enoki understand that ministry. Fire scorches enemies, not kitchens. Lightning chains what melee should not touch. Nature roots and skins and blooms. Blood and eldritch exist and do not belong at dinner."
+      "text": "Runes mark schools. Ender is our color: teleport, recall, portal. Hold an ender rune and learn to arrive quietly. Holy heals and healing circles keep groups standing - Enoki understand that ministry. Fire scorches enemies, not kitchens. Lightning chains what melee should not touch. Nature roots and skins and poisons. Blood and eldritch exist and do not belong at dinner."
     },
     {
       "type": "patchouli:text",

@@ -1,7 +1,8 @@
 {
-  "name": "Choosing to Keep Eating",
+  "name": "Why We Keep Eating",
   "icon": "minecraft:bowl",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

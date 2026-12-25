@@ -2,6 +2,7 @@
   "name": "The Cure Ladder",
   "icon": "minecraft:honey_bottle",
   "category": "patchouli:hunger",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)The clean cure.$() calyxanide - the disease's own off-switch, and the rung every field hand should learn to reach.$(br2)A doctor's version is better: faster, steadier, cheaper to repeat. Better is all it is. No rung of this ladder sits behind a door, and none of it depends on which road you walked."
+      "text": "$(bold)The clean cure.$() calyxanide - the disease's own off-switch, and the rung every field hand should learn to reach.$(br2)A doctor gets more out of a bandage. These two syringes do the same work in any hand. No rung of this ladder sits behind a door, and none of it depends on which road you walked."
     }
   ]
 }

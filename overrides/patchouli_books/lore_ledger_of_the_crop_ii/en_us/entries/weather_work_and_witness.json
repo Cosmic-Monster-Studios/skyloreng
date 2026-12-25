@@ -1,7 +1,8 @@
 {
-  "name": "Weather, Work, and Witness",
+  "name": "Weather, Work, Witness",
   "icon": "minecraft:water_bucket",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,27 +14,15 @@
     },
     {
       "type": "patchouli:text",
-      "text": "If you are soft and reading under torchlight, take sixteen berries for the fork ahead, take cures for the accidents, and take rice for the nights the story gets too bright. Then sleep in a bed you claimed on purpose. The soft astronaut who finds this volume in stone light may want endings. I will not sell them."
+      "text": "If you are soft and reading under torchlight, take sixty-four berries for the fork ahead, take cures for the accidents, and take rice for the nights the story gets too bright. Then sleep in a bed you claimed on purpose. The soft astronaut who finds this volume in stone light may want endings. I will not sell them."
     },
     {
       "type": "patchouli:text",
-      "text": "I will sell counts, weather, and the admission that we kept eating after we knew. Knowing without quitting is not villainy. It is agriculture under a parasite sky. Agriculture needs fences, beds, pots, sixteen berries when a fork appears, cures for accidents, and the humility to cook rice when the vine starts writing your adjectives for you."
+      "text": "I will sell counts, weather, and the admission that we kept eating after we knew. Knowing without quitting is not villainy. It is agriculture under a parasite sky. Agriculture needs fences, beds, pots, sixty-four berries when a fork appears, cures for accidents, and the humility to cook rice when the vine starts writing your adjectives for you."
     },
     {
       "type": "patchouli:text",
-      "text": "Keepers who forget humility become unsigned diaries. I intend to remain named Harrow Vane, tall at noon, small at night, and accurate in ink either way. If Volume III is ever written, let it be by hands that still wash after harvest. If it is not written, let that silence be choice, not sweetness. Choice is the only crop we plant that the farm cannot restock for us. Guard it."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Count it. Eat carefully beside it. The soft astronaut who finds this volume in stone light may want endings. I will not sell them. I will sell counts, weather, and the admission that we kept eating after we knew. Knowing without quitting is not villainy. It is agriculture under a parasite sky."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Agriculture needs fences, beds, pots, sixteen berries when a fork appears, cures for accidents, and the humility to cook rice when the vine starts writing your adjectives for you. Keepers who forget humility become unsigned diaries. I intend to remain named Harrow Vane, tall at noon, small at night, and accurate in ink either way."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "If Volume III is ever written, let it be by hands that still wash after harvest. If it is not written, let that silence be choice, not sweetness. Choice is the only crop we plant that the farm cannot restock for us. Guard it. Count it. Eat carefully beside it."
+      "text": "Keepers who forget humility become unsigned diaries. I intend to remain named Harrow Vane, tall at noon, small at night, and accurate in ink either way. If Volume III is ever written, let it be by hands that still wash after harvest. If it is not written, let that silence be choice, not sweetness. Choice is the only crop we plant that the farm cannot restock for us. Guard it. Count it. Eat carefully beside it."
     }
   ]
 }

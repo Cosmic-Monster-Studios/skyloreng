@@ -2,6 +2,7 @@
   "name": "Switching Off",
   "icon": "minecraft:lever",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

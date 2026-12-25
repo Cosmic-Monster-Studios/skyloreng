@@ -2,6 +2,7 @@
   "name": "Two Roads",
   "icon": "minecraft:ender_eye",
   "category": "patchouli:hunger",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

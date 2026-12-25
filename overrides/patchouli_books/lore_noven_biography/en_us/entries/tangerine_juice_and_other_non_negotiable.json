@@ -1,7 +1,8 @@
 {
-  "name": "Tangerine Juice and Other Non-Negotiables",
+  "name": "Tangerine Juice Policy",
   "icon": "minecraft:orange_tulip",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

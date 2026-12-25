@@ -1,6 +1,6 @@
 {
-  "name": "Camp Defence Manual",
-  "landing_text": "Authorised minimums for camps that intend to hold. Shield first. Guns later. Write the keypad code down. Mark the mines.",
+  "name": "Camp Defense Manual",
+  "landing_text": "Authorized minimums for camps that intend to hold. Shield first. Guns later. Write the keypad code down. Mark the mines.",
   "version": 1,
   "creative_tab": "minecraft:tools_and_utilities",
   "book_texture": "patchouli:textures/gui/book_gray.png",

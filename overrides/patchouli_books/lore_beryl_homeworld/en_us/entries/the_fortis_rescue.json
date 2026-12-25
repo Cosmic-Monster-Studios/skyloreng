@@ -2,6 +2,7 @@
   "name": "The Fortis Rescue",
   "icon": "minecraft:oak_boat",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,14 +2,15 @@
   "name": "Closing Service",
   "icon": "minecraft:bowl",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Torches keep spawns out of camp while you plate. Enoki spores heal nearby allies; regeneration in a crowd is logistics with mycelium. Solo heroes are postponed until the square is lit. Iron across the chest after dark is not a fashion crime. Gold buttons may show beneath. Cyan leather remains Noven's uniform, not a pantry requirement."
+      "text": "Torches keep spawns out of camp while you plate. Enoki spores heal everything living nearby; regeneration in a crowd is logistics with mycelium. Solo heroes are postponed until the square is lit. Iron across the chest after dark is not a fashion crime. Gold buttons may show beneath. Cyan leather remains Noven's uniform, not a pantry requirement."
     },
     {
       "type": "patchouli:text",
-      "text": "Closing inventory: campfire, charcoal, flint knife, cutting board, stove, pot, skillet, crops after the kitchen stands, botany pots, hopper pots over chests, rich soil from compost, butcher apron, saturation honesty, torches, crowd. Cadets who memorise only recipes will still starve for company. Company is on the syllabus. Chef Aurelio, final margin: The farm restocks cows."
+      "text": "Closing inventory: campfire, charcoal, flint knife, cutting board, stove, pot, skillet, crops after the kitchen stands, botany pots, hopper pots over chests, rich soil from compost, butcher apron, saturation honesty, torches, crowd. Cadets who memorize only recipes will still starve for company. Company is on the syllabus. Chef Aurelio, final margin: The farm restocks cows."
     },
     {
       "type": "patchouli:text",

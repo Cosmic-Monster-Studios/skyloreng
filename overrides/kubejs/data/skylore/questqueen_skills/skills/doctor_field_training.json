@@ -1,7 +1,7 @@
 {
   "class": "skylore:doctor",
   "name": "Field Training",
-  "description": "+0.2 armor per point. With Marbled's First Aid: its items heal 3% more per point.",
+  "description": "+0.2 armor per point. With Marbled's First Aid: its items heal you 3% more per point.",
   "icon": "skylore:questqueen_skills/skill/doctor_field_training",
   "kind": "passive",
   "col": 1,

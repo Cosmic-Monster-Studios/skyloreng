@@ -1,11 +1,12 @@
 {
-  "name": "Clumsy Hands, Open Lattice",
+  "name": "Clumsy Hands, Press O",
   "icon": "minecraft:emerald",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Gene-forging gave us resilience and took some fine motor grace as rent. Do not romanticise the clumsiness. Practice. Use a wrench instead of rebuilding a room. Use a forge hammer instead of shouting at bronze. Let Automaton friends handle the channel math if your fingers argue with delicate pins. The near-genocide taught us that strength without diversity is a closed door."
+      "text": "Gene-forging gave us resilience and took some fine motor grace as rent. Do not romanticize the clumsiness. Practice. Use a wrench instead of rebuilding a room. Use a forge hammer instead of shouting at bronze. Let Automaton friends handle the channel math if your fingers argue with delicate pins. The near-genocide taught us that strength without diversity is a closed door."
     },
     {
       "type": "patchouli:text",

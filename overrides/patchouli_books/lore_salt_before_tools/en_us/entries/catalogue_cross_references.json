@@ -1,7 +1,8 @@
 {
-  "name": "Catalogue Cross-References",
+  "name": "Cross-References",
   "icon": "minecraft:book",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",

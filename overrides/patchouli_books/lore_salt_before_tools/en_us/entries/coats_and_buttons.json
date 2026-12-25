@@ -2,6 +2,7 @@
   "name": "Coats and Buttons",
   "icon": "minecraft:gold_nugget",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Columnist Ivo Satin will say this louder and with more darling. Archivists say it once and shelve it beside the salt. Ivo Satin will insist iron is the season's must-have. He is correct and annoying. Archivists prefer correct and annoying to pretty and dead. Aprons remain non-negotiable at the rail. Infection does not care about columns."
+      "text": "Columnist Ivo Satin will say this louder and with more darling. Archivists say it once and shelve it beside the salt. Ivo Satin will insist iron is the season's must-have. He is correct and annoying. Archivists prefer correct and annoying to pretty and dead. Aprons remain non-negotiable at the rail. Stains do not care about columns."
     },
     {
       "type": "patchouli:text",

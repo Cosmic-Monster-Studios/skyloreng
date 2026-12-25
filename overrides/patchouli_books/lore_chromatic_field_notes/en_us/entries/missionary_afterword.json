@@ -2,6 +2,7 @@
   "name": "Missionary Afterword",
   "icon": "minecraft:ender_eye",
   "category": "patchouli:lore_chromatic_field_notes",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,19 +10,19 @@
     },
     {
       "type": "patchouli:text",
-      "text": "A botched Nature's Staff experiment with color magic left them radiant. Mischief with a big heart. Speech in sevens. I tidy. They glitter. If these field notes help one crew break one geode instead of walking past it, the violet hour was well spent. If they help one crew place seven colors without treating indigo as optional, the fox will forgive my ordinary prose."
+      "text": "A botched Nature's Staff experiment with color magic left them radiant. Mischief with a big heart. Speech in sevens. I tidy. They glitter. If these field notes help one crew break one geode instead of walking past it, the violet hour was well spent. If they help one crew bring seven colors without treating indigo as optional, the fox will forgive my ordinary prose."
     },
     {
       "type": "patchouli:text",
-      "text": "Ordinary prose is my offering. Their quotes are the stained glass. Do not remove the glass to make the window easier to catalog. When I close this volume I leave a blank page for crews who will argue with indigo. Argue. Then place the block anyway. The fox does not require you to understand every rotation of ROYGBIV before you begin. Beginning is how rotations become muscle."
+      "text": "Ordinary prose is my offering. Their quotes are the stained glass. Do not remove the glass to make the window easier to catalog. When I close this volume I leave a blank page for crews who will argue with indigo. Argue. Then bring the wool anyway. The fox does not require you to understand every rotation of ROYGBIV before you begin. Beginning is how rotations become muscle."
     },
     {
       "type": "patchouli:text",
-      "text": "Muscle is how Atmos stops looking like a pale draft and starts looking like a spell someone meant. Meaning is a color you notice after the seventh block is down and the jar is full enough to hum. Carry the notebook. Carry a spare torch for the mine where geodes hide like shy fruit. Carry respect for a fox who turned a Nature's Staff accident into a vocation."
+      "text": "Muscle is how Atmos stops looking like a pale draft and starts looking like a spell someone meant. Meaning is a color you notice after the seventh color is handed over and the jar is full enough to hum. Carry the notebook. Carry a spare torch for the mine where geodes hide like shy fruit. Carry respect for a fox who turned a Nature's Staff accident into a vocation."
     },
     {
       "type": "patchouli:text",
-      "text": "Carry cyan, magenta, and yellow without declaring war on the rest of the rainbow. Carry a source jar when spells start drinking. Carry seven blocks when the village can bear beauty. Then write your own margin. I will not tidy that part. That part is yours, and Viridis will judge it in sevens whether you like the verdict or not. Go gently. Color remembers hands."
+      "text": "Carry cyan, magenta, and yellow without declaring war on the rest of the rainbow. Carry a source jar when machines start drinking. Carry seven blocks when the village can bear beauty. Then write your own margin. I will not tidy that part. That part is yours, and Viridis will judge it in sevens whether you like the verdict or not. Go gently. Color remembers hands."
     },
     {
       "type": "patchouli:text",

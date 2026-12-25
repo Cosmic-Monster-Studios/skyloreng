@@ -1,7 +1,8 @@
 {
-  "name": "The Gamer Axe and the Laser",
+  "name": "Gamer Axe and Laser",
   "icon": "minecraft:iron_axe",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",

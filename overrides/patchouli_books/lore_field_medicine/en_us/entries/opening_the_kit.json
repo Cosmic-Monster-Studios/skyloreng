@@ -2,6 +2,7 @@
   "name": "Opening the Kit",
   "icon": "minecraft:honey_bottle",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Extraordinary: Immortuos Calyx, which spreads through spores, scratches, and handling infected carcasses bare-handed. Infection is an accident of the world, not the ending path, not a personality, not a vocation. Treat it like weather that learned biology. Carry cures before you need them. That sentence is the whole profession wearing work boots."
+      "text": "Extraordinary: the one the manual has no page for, which spreads through spores, scratches, and eggs nobody should be eating. Infection is an accident of the world, not a punishment, not a personality, not a vocation. Treat it like weather that learned biology. Carry cures before you need them. That sentence is the whole profession wearing work boots."
     },
     {
       "type": "patchouli:text",

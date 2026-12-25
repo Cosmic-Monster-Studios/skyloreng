@@ -1,11 +1,12 @@
 {
-  "name": "Calyxanide, the Clean Cure",
+  "name": "The Calyxanide Cure",
   "icon": "minecraft:ghast_tear",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Calyxanide is the clean cure. It ends the infection without the hangover of the crude ladder's lower steps. Brew it when you can. Stock it where panicked hands can find it without opening seven unlabeled misc chests. Labeling is medicine. Misc is how nether stars and syringes both vanish. Taken early, calyxanide is a door closing politely."
+      "text": "Calyxanide is the clean cure. It ends the infection without the hangover of the crude ladder's lower steps. Craft it when you can. Stock it where panicked hands can find it without opening seven unlabeled misc chests. Labeling is medicine. Misc is how nether stars and syringes both vanish. Taken early, calyxanide is a door closing politely."
     },
     {
       "type": "patchouli:text",

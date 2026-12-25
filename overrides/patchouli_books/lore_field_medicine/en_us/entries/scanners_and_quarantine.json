@@ -1,7 +1,8 @@
 {
-  "name": "Scanners and Quarantine",
+  "name": "Scan and Quarantine",
   "icon": "minecraft:spyglass",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The third oath in the medical chapter is not poetry: keep the sick in one corner so the house does not become a bloom. Village councils that post notices save more lives than heroes who hug infected strangers for solidarity. Spore mites, drifters, thralls, blooms - names for shapes the farm uses when soft bodies become tools. Tools can be stopped."
+      "text": "This part is not poetry: keep the sick in one corner so the house does not become a bloom. Village councils that post notices save more lives than heroes who hug infected strangers for solidarity. Spore mites, drifters, thralls, blooms - names for what is left when something uses a soft body as a tool. Tools can be stopped."
     },
     {
       "type": "patchouli:text",

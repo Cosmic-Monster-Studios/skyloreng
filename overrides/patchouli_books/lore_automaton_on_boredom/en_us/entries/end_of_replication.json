@@ -2,6 +2,7 @@
   "name": "End of Replication",
   "icon": "minecraft:barrier",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",

@@ -2,6 +2,7 @@
   "name": "Drives and Cells",
   "icon": "minecraft:chest",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

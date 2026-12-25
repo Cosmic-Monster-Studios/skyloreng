@@ -1,6 +1,6 @@
 {
   "name": "Mech Frame",
-  "description": "+8 armor, +4 attack damage and knockback resistance for 15 seconds; fire again for a ground pound that deals 8 damage.",
+  "description": "+8 armor, +4 attack damage and knockback resistance for 15 seconds; fire again to end it with a ground pound that deals 8 damage.",
   "icon": "skylore:questqueen_skills/power/mech_frame",
   "archetype": "transform",
   "params": {

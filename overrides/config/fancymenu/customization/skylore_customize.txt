@@ -7440,7 +7440,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
-  label = Centred
+  label = Centered
   navigatable = true
   widget_active_state_requirement_container_identifier = 46069646-e70a-4d3a-bb00-a3a919f733a4-1797693524618
   [loading_requirement_container_meta:46069646-e70a-4d3a-bb00-a3a919f733a4-1797693524618] = [groups:][instances:]
@@ -7679,7 +7679,7 @@ element {
 
 element {
   interactable = false
-  source = ^^^%n%Centred%n%^^^
+  source = ^^^%n%Centered%n%^^^
   source_mode = direct
   auto_line_wrapping = false
   remove_html_breaks = true

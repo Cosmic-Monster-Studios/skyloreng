@@ -2,6 +2,7 @@
   "name": "Earth - Diversity",
   "icon": "minecraft:oak_sapling",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",

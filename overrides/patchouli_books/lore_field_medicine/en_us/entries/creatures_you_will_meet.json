@@ -1,19 +1,20 @@
 {
-  "name": "Creatures You Will Meet",
+  "name": "Creatures You Meet",
   "icon": "minecraft:spider_eye",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Infected drifters want company and share poorly. Spore mites are small until the ward is not. Thralls are labor after the edit. Blooms are architecture you should not compliment. Deep divers show up where curiosity outran kits. Name them so you can triage. Naming is not conquering. Conquering is distance, light where Amanita is concerned elsewhere, and medicine here."
+      "text": "Infected humans and drifters want company and share poorly. Spore mites are small until the ward is not. Thralls are labor after the edit. Blooms are architecture you should not compliment. Deep divers show up where curiosity outran kits. Name them so you can triage. Naming is not conquering. Conquering is distance, light where Amanita is concerned elsewhere, and medicine here."
     },
     {
       "type": "patchouli:text",
-      "text": "Do not invent a destiny because Cow 12 returned. Restock is farm habit. Your habit is apron, cook, sponge, rag, and a syringe in the pocket that is not the pocket with the berries. Berries are food. Syringes are plot armor that actually works. I teach Academy cadence even on Atmos: observe, isolate, treat, document. Document without turning the patient into scripture."
+      "text": "Do not invent a destiny because Cow 12 returned. Coming back is a habit here. Your habit is apron, cook, sponge, rag, and a syringe in the pocket that is not the pocket with the berries. Berries are food. Syringes are plot armor that actually works. I teach Academy cadence even on Atmos: observe, isolate, treat, document. Document without turning the patient into scripture."
     },
     {
       "type": "patchouli:text",
-      "text": "Scripture is how sweetness spreads in libraries. Anyone can wrap a wound. Anyone can swallow a pill. Anyone can miss a dose because the sunset was pretty. Doctors add tempo, sterile habit, and the social power to make a village enforce a door screen. Craft a brewing stand and the profession tree notices; that is pack truth wearing Academy clothes. Faster, safer, same physics."
+      "text": "Scripture is how sweetness spreads in libraries. Anyone can wrap a wound. Anyone can swallow a pill. Anyone can miss a dose because the sunset was pretty. Doctors add tempo, sterile habit, and the social power to make a village enforce a door screen. Press O, put a point into Doctor and the tree notices; that is pack truth wearing Academy clothes. Faster, safer, same physics."
     },
     {
       "type": "patchouli:text",
@@ -21,7 +22,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The Earth Spirit can return your body to a bed; it will not organize your pockets. I have watched capable crews die of empty kits and wake ashamed, then die the same way again because shame is not a syringe. Put the syringe in the pocket. Put the anti-parasitic beside it. Put calyxanide above pride."
+      "text": "Something here will return your body to a bed; it will not organize your pockets. I have watched capable crews die of empty kits and wake ashamed, then die the same way again because shame is not a syringe. Put the syringe in the pocket. Put the anti-parasitic beside it. Put calyxanide above pride."
     },
     {
       "type": "patchouli:text",
@@ -29,19 +30,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Commentary fills books. Cures fill mornings. I prefer mornings. Pedantry is how I show it. Nail my name under the council notice if it helps compliance. Halvard, xenobiology, stranded, still counting bandages like rosary beads that actually work. Field medicine on Atmos is inventory plus nerve. The Earth Spirit can return your body to a bed; it will not organize your pockets."
+      "text": "Commentary fills books. Cures fill mornings. I prefer mornings. Pedantry is how I show it. Nail my name under the council notice if it helps compliance. Halvard, xenobiology, stranded, still counting bandages like rosary beads that actually work."
     },
     {
       "type": "patchouli:text",
-      "text": "I have watched capable crews die of empty kits and wake ashamed, then die the same way again because shame is not a syringe. Put the syringe in the pocket. Put the anti-parasitic beside it. Put calyxanide above pride. Put the quarantine notice on the door at eye level for tall Laevis and low enough for night-small ones. Put the apron on before the knife. Put the sponge after."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Put the scanner beep before the hug. Put rice on the table when berries make the conversation too bright. If you do only half of this list, do the half that includes cures before need. The rest is commentary. Commentary fills books. Cures fill mornings. I prefer mornings. Pedantry is how I show it. Nail my name under the council notice if it helps compliance."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Halvard, xenobiology, stranded, still counting bandages like rosary beads that actually work. Remember the itch behind the eyes. Remember the hunger that is not yours. Remember that early treatment is cheaper than poetry. Go. Carry the kit. Screen the door. Treat early. Live to argue later."
+      "text": "Remember the itch behind the eyes. Remember the hunger that is not yours. Remember that early treatment is cheaper than poetry. Go. Carry the kit. Screen the door. Treat early. Live to argue later."
     }
   ]
 }

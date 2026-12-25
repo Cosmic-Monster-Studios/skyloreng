@@ -2,10 +2,11 @@
   "name": "How We Teach on Atmos",
   "icon": "minecraft:bell",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Atmos returns the dead to beds and restocks the world like a pantry with a will. That does not make study optional. If anything, Return makes bad habits immortal. Arcanus teaches so that the second life is not identical to the first mistake. Build the table near End stone if you can. Keep a cauldron wet. Keep forge fuel honest. Keep commercials out of the chapel."
+      "text": "Atmos returns the dead to beds and restocks the world like a pantry with a will. That does not make study optional. If anything, Return makes bad habits immortal. Arcanus teaches so that the second life is not identical to the first mistake. Build the table near End stone if you are Beryl. Keep a cauldron inked. Keep the forge paper dry. Keep commercials out of the chapel."
     },
     {
       "type": "patchouli:text",

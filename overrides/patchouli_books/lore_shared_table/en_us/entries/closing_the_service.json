@@ -2,10 +2,11 @@
   "name": "Closing the Service",
   "icon": "minecraft:cake",
   "category": "patchouli:lore_shared_table",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Wash the board. Hang the apron. Invite the Tenebris sibling you are angry at, or write the letter and cook for the living. Avant-garde coats press better after soup. Gold buttons catch torchlight and look like tiny agreements. Cyan is Noven's memo, not our uniform. We close service the way we open it: with we. Spores for the crowd. Soup for the contract. Slice for the feast."
+      "text": "Wash the board. Hang the apron. Invite the Tenebris sibling you are angry at, or write the letter and cook for the living. Avant-garde coats press better after soup. Gold buttons catch torchlight and look like tiny agreements. Cyan is Noven's memo, not our uniform. We close service the way we open it: with we. Spores for the crowd. Soup for the contract. Servings for the feast."
     },
     {
       "type": "patchouli:text",

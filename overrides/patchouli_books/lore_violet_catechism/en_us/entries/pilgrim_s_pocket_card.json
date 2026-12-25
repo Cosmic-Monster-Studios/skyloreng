@@ -2,6 +2,7 @@
   "name": "Pilgrim's Pocket Card",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Keep lightning away from cable runs that Gretchen already yelled about in another binder. Catechism closes without a sales pitch. It opens every time you build the table again on a new island's only flat rock. Light. Stone. Ink. Iron. Again. Final folded mercy: if you die, you will wake. If you wake, build again. If you build again, wet the cauldron before you invent a chant."
+      "text": "Keep lightning away from cable runs that Gretchen already yelled about in another binder. Catechism closes without a sales pitch. It opens every time you build the table again on a new island's only flat rock. Light. Stone. Ink. Iron. Again. Final folded mercy: if you die, you will wake. If you wake, build again. If you build again, ink the cauldron before you invent a chant."
     },
     {
       "type": "patchouli:text",
@@ -33,7 +34,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Then wake in the same bed and build the table again because Atmos forgives death faster than it forgives laziness with reagents. Amen of the Violet Hour: ink wet, stone near, iron ready, voice soft, Dragon named, light walked. Again tomorrow. Carry eight End stone before you argue theology with strangers. Eyes of ender after. Iron book always."
+      "text": "Then wake in the same bed and build the table again because Atmos forgives death faster than it forgives laziness with reagents. Amen of the Violet Hour: ink wet, stone near, iron ready, voice soft, Dragon named, light walked. Again tomorrow. Set down eight End stone before you argue theology with strangers. Eyes of ender after. Iron book always."
     },
     {
       "type": "patchouli:text",

@@ -40,7 +40,7 @@
                 "In the machines it is bio-fuel from a crusher line. Grow it. Crush it. Burn clean enough to sleep. We asked for that. They invented it under pressure and called it innovation. We called dinner.",
                 "Noven the Third was born there in the early days of the species. He will not thank this report. One day you will see Main Asset. Until then, Atmos farms the same lesson: restock carefully, cook for crowds, pay debts in green.",
                 "Fence your edges here. Spores do not replace torches. Method notes: spore flood applied in temperate band over successive nights while Teknari engineers took notes and called them KPIs. We called them weather.",
-                "Chickens on towers were not relocated; they organised. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
+                "Chickens on towers were not relocated; they organized. Horses at mixers were negotiated with sugar and patience. Upper-class tans remained a status symbol. Pale engineers remained the ones who fixed the pumps.",
                 "Bio-fuel line on Atmos translation: grow crops, crush in the loud machines, burn what you grew. The loud crushers do the crushing when the colony lesson travels. Do not dig the old bones first if the green debt is unpaid.",
                 "Closing: this report foreshadows a summer you may walk into later. Until then, Atmos. Fence. Torches. Spores. Stoves for Enoki kitchens. Blaze rods away from wool. One day you will see Main Asset. Bring a bowl."
               ],
@@ -62,15 +62,16 @@
             {
               "function": "minecraft:set_written_book_pages",
               "pages": [
-                "Tasting Notes - Atmos Farm Cycle (provisional, forever) Cow, day-after-restock: §otastes like yesterday's cow.§r Of course it does. The farm returns what you take. Cook it anyway. Raw is how infection writes its name in your mouth.",
+                "Tasting Notes - Atmos Farm Cycle (provisional, forever) Cow, day-after-restock: §otastes like yesterday's cow.§r Of course it does. The farm returns what you take. Cook it anyway. Raw is how hunger writes its name in your mouth.",
                 "We are not interested in that signature. Beef stew: roots and time. Rewards walking away. Skillet eggs: punish walking away. Learn both tempos. Rice: simply works. No marketing. Hand it to cadets who need a win.",
-                "Sweet berries, shaded face: tart apology. Glow berries, dark: light and hunger and a pull I will not season into destiny. Laevis keep the ledger. We keep the pot. Wear the apron when butchering. Skin carefully.",
-                "Infection from carcasses is an accident waiting for bare hands. Cleaver, hook, grate, sponge, rag. Clean station, faster station. Saturation is the quiet half of full; build plates that leave people ready to fence an edge.",
-                "Shepherd's pie and honey glazed ham: place, slice, share. Feast blocks are not backpack jokes. Fire: stove. Always stove for us. Blaze rods elsewhere. Crowd close for spores. Night lit for torches.",
+                "Sweet berries, cold pines: tart apology. Glow berries, dark: light and hunger and a pull I will not season into destiny. Laevis keep the ledger. We keep the pot. Wear the apron when butchering. Skin carefully.",
+                "Infection comes from what still walks and carries it, not from what hangs on the hook. Cleaver, hook, grate, sponge, rag. Clean station, faster station.",
+                "Saturation is the quiet half of full; build plates that leave people ready to fence an edge. Shepherd's pie and honey glazed ham: place, serve, share. Feast blocks are not backpack jokes. Fire: stove. Always stove for us.",
+                "Blaze rods elsewhere. Crowd close for spores. Night lit for torches.",
                 "Final note: if it tastes like yesterday's cow, laugh, cook, invite Umbra even if Umbra refuses daylight, and taste tomorrow when the farm tells the same joke again. We will be ready with salt. Side notes from service:",
-                "Campfire is first heat; stove is Enoki heat. Charcoal bridges both. Wheat near water. Sweet berries on shade. Glow berries in dark and in pots - useful, luminous, politically complicated at potluck.",
-                "Kitchen line: flint knife, cutting board, cooking pot, skillet. Long crop counter after the kitchen gate. Feasts placed and sliced. Saturation is the quiet critic at the end of the plate.",
-                "Butchery: papers, hook, cleaver, skinning knife, apron, sponge, rag. Skin carefully. Cook thoroughly. Yesterday's cow is a joke we earn by surviving the farm's sense of humour. If Umbra reads this: the dark plate is still set.",
+                "Campfire is first heat; stove is Enoki heat. Charcoal bridges both. Wheat near water. Sweet berries in cold pine woods. Glow berries in dark and in pots - useful, luminous, politically complicated at potluck.",
+                "Kitchen line: flint knife, cutting board, cooking pot, skillet. Long crop counter after the kitchen gate. Feasts placed and served. Saturation is the quiet critic at the end of the plate.",
+                "Butchery: papers, hook, cleaver, skinning knife, apron, sponge, rag. Skin carefully. Cook thoroughly. Yesterday's cow is a joke we earn by surviving the farm's sense of humor. If Umbra reads this: the dark plate is still set.",
                 "Strength in darkness is your wine. Light is our bread. Come late. Come angry. Come."
               ],
               "mode": "replace_all"
@@ -126,8 +127,8 @@
                 "Origin note (required by Compliance): the Gamer Axe is where the corporation that became a species started getting ideas. Modular armor came after. Implants came after that.",
                 "If you are holding this receipt, you are holding a footnote with a barcode. Warranty: void on Atmos. Void if used to argue with void edges. Void if the buyer asks me what Atmos is while I am trying to close a timeshare.",
                 "Atmos is not in my territory map. My territory map has beaches, cabanas, and people who still pay deposits.",
-                "Care tip I am allowed to print because Noven's foundry people cleared it: if you want real steel for real work, stop posing with the chromed demo and start in the metallurgic infuser with coal or charcoal on iron.",
-                "That is how steel starts. The axe looks cooler. The infuser pays rent. Thank you for choosing Teknari. For the Good of all Teknari.",
+                "Care tip I am allowed to print because Noven's foundry people cleared it: if you want real steel for real work, stop posing with the chromed demo and start in the steam blast furnace with coke dust on iron dust.",
+                "That is how steel starts. The axe looks cooler. The furnace pays rent. Thank you for choosing Teknari. For the Good of all Teknari.",
                 "Please initial that you were offered the extended polish plan and declined like a person with taste."
               ],
               "mode": "replace_all"
@@ -150,13 +151,14 @@
               "pages": [
                 "MEMO - FROM THE DESK OF NOVEN THE THIRD - READ IT STANDING UP You want access. Everyone wants access. Access is not a vibe. Access is a demonstration. Carry the Block of Massive Mass to me. Yes, it slows you. That is the point.",
                 "If you cannot cross a yard while the universe argues with your ankles, you are not ready for a floor that argues with your schedule. Do not send an intern. Do not roll it on a cart and call the cart innovation. Carry it.",
-                "Put it where I can see it. Watch me file you as a valued asset, which is Teknari for §oyou may now touch the expensive toys§r. After delivery you will craft a configurator and a metallurgic infuser.",
-                "The configurator tells every machine which side takes input and which side gives output, instead of leaving your island to guess. The infuser is where steel starts - coal or charcoal with iron - and where excuses go to die.",
-                "I do not care if your Academy paperwork calls this a hobby. I call it rent. Do not bring me orange juice. I asked for tangerine juice. If you do not know who I am, learn before you knock. If you do know, stop smiling like that.",
-                "Deadlines beat perfect QA. Fix what ships. Burnish what matters. Cyan is not optional if you want to look like you belong on my side of the railing. For the Good of all Teknari. Now move.",
-                "The block is not getting lighter while you reread this. I have made more advancements than most bloodlines make excuses. Do not arrive empty-handed and expect a tour. Do not confuse my beach childhood with softness.",
-                "Main Asset taught me summer. Atmos will teach you deadlines. Bring mass. Bring a configurator after. Bring an infuser that has tasted coal. Bring tangerine or bring nothing to drink. The valued-asset list has room.",
-                "My patience does not."
+                "Put it where I can see it. Watch me file you as a valued asset, which is Teknari for §oyou may now touch the expensive toys§r.",
+                "After delivery you will bring me sixteen steel plates, and then craft a configurator and a metallurgic infuser.",
+                "The configurator tells every machine which side takes input and which side gives output, instead of leaving your island to guess.",
+                "Steel starts in the steam blast furnace - coke dust with iron dust - and the infuser is where excuses go to die. I do not care if your Academy paperwork calls this a hobby. I call it rent. Do not bring me orange juice.",
+                "I asked for tangerine juice. If you do not know who I am, learn before you knock. If you do know, stop smiling like that. Deadlines beat perfect QA. Fix what ships. Burnish what matters.",
+                "Cyan is not optional if you want to look like you belong on my side of the railing. For the Good of all Teknari. Now move. The block is not getting lighter while you reread this.",
+                "I have made more advancements than most bloodlines make excuses. Do not arrive empty-handed and expect a tour. Do not confuse my beach childhood with softness. Main Asset taught me summer. Atmos will teach you deadlines.",
+                "Bring mass. Bring a configurator after. Bring an infuser that has tasted coal. Bring tangerine or bring nothing to drink. The valued-asset list has room. My patience does not."
               ],
               "mode": "replace_all"
             }
@@ -218,12 +220,12 @@
               "pages": [
                 "PURCHASE ORDER - Village Co-op Desk From: Unit Called Margaret, gardener under eaves To: Whoever weaves canvas and has not yet emigrated into a charging pad forever Quantity: four hundred (400) umbrellas.",
                 "Reason: water hurts Automaton chassis. Rain is not a personality test.",
-                "Healing after a soaking costs charge I would rather spend on hopper pots, oak logs, and not arguing with soft guests about \"fresh air.\" Fresh air is how rust writes memoirs on my wrists.",
+                "Healing after a soaking takes twice the time, time I would rather spend on hopper pots, oak logs, and not arguing with soft guests about \"fresh air.\" Fresh air is how rust writes memoirs on my wrists.",
                 "Specification: wide canopy, non-conductive shaft preferred, hook that fits a wrist that does not sweat. Color irrelevant.",
                 "Cyan if the Teknari insist on branding for the Good of all Teknari; I will still call it an umbrella and not a lifestyle accessory.",
                 "Weather-proofing addendum: eaves, awnings, sealed cable runs, and a hard rule that no soft one leaves buckets open where we walk. Fluix work needs water. Controllers do not.",
                 "Keep the two rooms separate or keep a mop, a lid, and an apology already drafted. The Programming Guild handbook agrees; I checked while dripping. Delivery: under the botany roof, not in the open yard.",
-                "If you must leave them outside, stack them dry and ring the bell. I rust. I do not fetch in the rain for theatre. Theatre is what Beryl bake sales do when they chant BUY NOW.",
+                "If you must leave them outside, stack them dry and ring the bell. I rust. I do not fetch in the rain for theater. Theater is what Beryl bake sales do when they chant BUY NOW.",
                 "Payment: favors, glow berries that light a shelf, labeled cables, or one quiet afternoon without anyone dumping a cauldron \"to see what happens.\" Signed, Margaret Margin by Deacon Willa: Church bake sale still owes one umbrella.",
                 "Count it against the four hundred. Stop chanting."
               ],
@@ -248,12 +250,12 @@
                 "Specimen: Cow 12, ear tag restamped by a child who insisted the original cow \"came back wrong\" and then cried when corrected. Location: village butcher pad, Island of the Bent Pine.",
                 "Examiner: Oren Halvard, Academy xenobiology (stranded, still pedantic, apron on before the first sentence). External: no obvious spore mats. Hide intact.",
                 "The child's claim is chronological, not morphological - Cow 12 died Tuesday, grazed Thursday with the same mild contempt cows reserve for paperwork. Atmos restocks.",
-                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut.",
-                "Skin carefully with the skinning knife; careless handling of carcasses is how scratches become case notes and quarantine notices. Cleaver for joints.",
+                "That is the farm's habit, not a sermon and not a reason to skip cooking. Procedure: apron on before the first cut. Skin carefully with the skinning knife; careless cuts are how fingers become case notes. Cleaver for joints.",
                 "Cook the meat thoroughly - hunger is not a sterilization method and raw beef is not a sacrament because the drawer refilled. Sponge and rag on the table between animals.",
                 "Blood grate under the line so the pad does not become a second specimen. Soft guests who \"just want to help\" get gloves or get the door. Findings: ordinary bovine architecture. No thrall structures. No bloom.",
-                "Infection risk here is occupational stupidity, not destiny. Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can brew the clean cure, syringes faster than swallowed pride.",
-                "Disposition: meat to the cooking pot. Hide to the rack with salt. Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
+                "Infection risk at this table: none. On dark paths: occupational stupidity, not destiny.",
+                "Reminder posted beside the council notice: anti-parasitic in the kit, calyxanide if you can craft the clean cure, syringes faster than swallowed pride. Disposition: meat to the cooking pot. Hide to the rack with salt.",
+                "Report filed. The farm will send another cow. Name it 13 and try not to get attached. Attachment is how ledgers get smudged."
               ],
               "mode": "replace_all"
             }
@@ -317,8 +319,8 @@
                 "Feats I want to see on Atmos. Not vibes. Feats. Run Meta Industries' floor first: it is the first floor, and they sell anything to anyone. Smelt bronze until your fingers apologize. Light a boiler. Build a macerator.",
                 "Build a coke oven. Then come to me for the machines worth the name. If a machine ships without QA because a deadline blinked, fix it anyway. I founded a corporation at ten. I finished my list by twenty. You can finish a boiler.",
                 "Bring me the Block of Massive Mass. It slows you. That is the joke and the test. Put it on my desk. Become a valued asset in Teknari terms, which means a line item with legs. Do not ask who I am.",
-                "Do not bring me orange juice when I asked for tangerine. Do invent something cool enough to exist. Modular armor. Implants. A factory that runs while you glide to another island. I will file a report when you deliver the block.",
-                "Try not to read the tone as affection. It is affection. Do not tell Soft Marketing. Noven the Third Dictated, not delayed More feats, dictated while orange juice was wrong again:",
+                "Do not bring me orange juice when I asked for tangerine. Do invent something cool enough to exist. Modular armor. Implants. A factory that runs while you pour juice in the next room.",
+                "I will file a report when you deliver the block. Try not to read the tone as affection. It is affection. Do not tell Soft Marketing. Noven the Third Dictated, not delayed More feats, dictated while orange juice was wrong again:",
                 "Learn the configurator until every side of a casing means something. Run cable so your hands stop being the logistics plan. Invent cool enough to exist. Modular armor. Implants after Neuropozyne, or enjoy regret.",
                 "Submit the Block of Massive Mass without complaining about the slow. Complaining is Soft Marketing's job. Mine is the list. Yours is finishing it. Last line before Soft Marketing edits me: Do not know who I am? Good.",
                 "Know the Block of Massive Mass instead. Know the configurator. Know a factory that runs while you are brave elsewhere. File yourself under done."
@@ -344,11 +346,11 @@
                 "LEDGER - Village stores. Open hours: when I feel like it. Closed hours: when you return tools muddy and surprised. Pickaxe, stone: deposit two cobble.",
                 "Late fee one iron if returned broken or \"lost to weather,\" which usually means the rim. Do not return a story from the void. The void keeps what you drop. That is not my refund policy and it is not a debate.",
                 "Pickaxe, iron: deposit four iron. Sharpen before return. I can tell. So can the next renter's knuckles.",
-                "Configurator (Teknari floor, Noven's annex): deposit goodwill equal to one stack of osmium ingots and one apology if you used it as a hammer.",
-                "It turns a casing's sides to input or output, sets filters, and fixes cables that developed opinions overnight. Late fee is my silence at dinner, which the Enoki notice.",
-                "Forge hammer (Meta Industries floor): deposit bronze plates equal to half a boiler's appetite. Right-click ingots for plates, rods, rings, bolts. Return with all fingers attached. Fingers are not inventory slots.",
-                "Shield: overnight only. Night gets meaner. I will not rent bravery without wood and iron and a promise you own a bed. Clipboard rentals cancelled.",
-                "People fall; clipboards stay in inventory; then they argue the clipboard was always theirs. Fair. Bring your own. Placards are free if you write the truth on the chest.",
+                "Configurator (Teknari floor, Noven's catalog): deposit goodwill equal to one stack of osmium ingots and one apology if you used it as a hammer.",
+                "It turns a casing's sides to input or output, turns the casing itself, and fixes cables that developed opinions overnight. Late fee is my silence at dinner, which the Enoki notice.",
+                "Forge hammer (Meta Industries floor): deposit bronze plates equal to half a boiler's appetite. Right-click it, put ingots in, pick plates, rods, rings, bolts. Return with all fingers attached. Fingers are not inventory slots.",
+                "Shield: overnight only. Night gets meaner. I will not rent bravery without wood and iron and a promise you own a bed. Book and quill rentals canceled.",
+                "People fall; the book stays in their pocket; then they argue it was always theirs. Fair. Bring your own. Signs are free if you write the truth on the chest.",
                 "- Bess, quartermaster, unpaid therapist for missing wrenches and optimistic miners Final line item: forge hammer overdue notices are delivered personally. Bring plates or bring an explanation I have not heard.",
                 "I have heard most of them."
               ],

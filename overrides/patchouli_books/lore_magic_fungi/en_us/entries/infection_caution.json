@@ -2,18 +2,19 @@
   "name": "Infection Caution",
   "icon": "minecraft:spider_eye",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Calyx spreads through spores, scratches, and bare-handed carcass work. That is an accident of the farm, not a sermon. Carry anti-parasitics before you need them. Calyxanide when you can afford clean. Syringes act faster than swallowed cures. Cook meat. Wear the apron. Quarantine at the door. Useful mushrooms and parasitic blooms can share a shelf in a mine. Labeling is love."
+      "text": "Calyx spreads through spores, and through the scratches of whatever already carries it. That is an accident of the farm, not a sermon. Carry anti-parasitics before you need them. Calyxanide when you can afford clean. Syringes act faster than swallowed cures. Cook meat. Wear armor. Quarantine at the door. Useful mushrooms and parasitic blooms can share a shelf in a mine."
     },
     {
       "type": "patchouli:text",
-      "text": "Deep places may show infected humans and divers. Hospitals exist for crews who admit they are crews. Doctors are faster and safer, never different in kind. Ancient cities pull cadets into last pages. Sleep in a bed you trust before you go listening to stone that remembers being a city. Accident of the world is precise language. Infection is not destiny and not a personality."
+      "text": "Labeling is love. Dark places may show infected humans, and cold water may show divers. Hospitals exist for crews who admit they are crews. Doctors are faster and safer, never different in kind. Ancient cities pull cadets into last pages. Sleep in a bed you trust before you go listening to stone that remembers being a city. Accident of the world is precise language."
     },
     {
       "type": "patchouli:text",
-      "text": "It is a scratch, a carcass, a spore in the wrong hour. Cures are cheap early. Pride is expensive always. Carry both humility and syringes. Infection is schedule and scratch, not personality. Carry cures on the same belt as pride's opposite."
+      "text": "Infection is not destiny and not a personality. It is a scratch, a stranger, a spore in the wrong hour. Cures are cheap early. Pride is expensive always. Carry both humility and syringes. Infection is schedule and scratch, not personality. Carry cures on the same belt as pride's opposite."
     }
   ]
 }

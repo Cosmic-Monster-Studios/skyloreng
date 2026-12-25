@@ -2,6 +2,7 @@
   "name": "Channels and Cables",
   "icon": "minecraft:string",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",

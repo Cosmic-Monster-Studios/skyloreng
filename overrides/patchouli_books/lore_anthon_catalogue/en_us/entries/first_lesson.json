@@ -2,26 +2,27 @@
   "name": "First Lesson",
   "icon": "minecraft:brewing_stand",
   "category": "patchouli:lore_anthon_catalogue",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Before jars, before speakers, before anyone asks me for a nether star like I am a vending machine with feelings, craft a brewing stand. That is the first lesson. Potions are honesty you can drink. Gadgets are honesty you can trip over. Both belong in a tower if the tower is going to be more than a lonely vertical hallway. I grew up a dock boy."
+      "text": "Before jars, before speakers, before anyone asked me for gadgets like I am a vending machine with feelings, there was a brewing stand. That was my first lesson. It does not have to be yours: a stand wants a blaze rod, a blaze rod means Ignis, and you will be at my door long before that. Potions are honesty you can drink. Gadgets are honesty you can trip over."
     },
     {
       "type": "patchouli:text",
-      "text": "I wanted fame the way a kettle wants a whistle. I found Atmos instead, and a tower, and a silence that needed jobs. The brewing stand was the first job I gave the silence. Stand, blaze powder, bottles, the usual argument with bubbles."
+      "text": "Both belong in a tower if the tower is going to be more than a lonely vertical hallway. I grew up a dock boy. I wanted fame the way a kettle wants a whistle. I found Atmos instead, and a tower, and a silence that needed jobs. The brewing stand was the first job I gave the silence. Stand, blaze powder, bottles, the usual argument with bubbles. That argument can wait."
     },
     {
       "type": "patchouli:text",
-      "text": "If you cannot finish that argument, you are not ready for my hospitality, and I say that with all due respect, which is my polite way of saying go away until you can boil water on purpose. People want the special witch's brew first. Five hundred seconds of nausea served with a toast. Cheers to life. You will not feel cheerful. Good."
+      "text": "The ladder cannot. If you cannot climb it, you are not ready for my hospitality, and I say that with all due respect, which is my polite way of saying go away until you can climb on purpose. People want the special witch's brew first. Ten seconds of nausea served with a toast. Cheers to life. You will not feel cheerful. Good."
     },
     {
       "type": "patchouli:text",
-      "text": "Cheerful people skip the stand and invent disasters that look like parties. Build the stand. Learn potions the hard way. Sit on the steps until the horizon stops arguing. Then we talk about leftovers and cannons and whether fame was ever a real destination. With all due respect, I am against dumb. Dumb includes skipping the stand because it looks like homework."
+      "text": "Cheerful people sip it and invent disasters that look like parties. Drink it. Learn potions later, the hard way. Sit down until the horizon stops arguing. Then we talk about leftovers and cannons and whether fame was ever a real destination. With all due respect, I am against dumb. Dumb includes never building the stand because it looks like homework."
     },
     {
       "type": "patchouli:text",
-      "text": "Homework keeps you alive long enough to grumble about something better. Grumbling is a skill. Brewing is a skill. Fame is a rumor that does not know how to climb stairs."
+      "text": "Homework keeps you alive long enough to grumble about something better. Grumbling is a skill. Brewing is a skill. Fame is a rumor that does not know how to climb a ladder."
     }
   ]
 }

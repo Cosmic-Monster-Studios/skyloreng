@@ -2,10 +2,11 @@
   "name": "Extended Field Notes",
   "icon": "minecraft:golden_apple",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Say the pillars again when you are angry enough to break a delicate tool: Fire passion, Earth diversity, Water exploration, Wind fellowship. Gene-forging made us about two metres and heavy, hair over most of the body, resilient to disease, clumsy with pins and threads. That clumsiness is rent paid for strength. Pay it without shame."
+      "text": "Say the pillars again when you are angry enough to break a delicate tool: Fire passion, Earth diversity, Water exploration, Wind fellowship. Gene-forging made us about two meters and heavy, hair over most of the body, resilient to disease, clumsy with pins and threads. That clumsiness is rent paid for strength. Pay it without shame."
     },
     {
       "type": "patchouli:text",

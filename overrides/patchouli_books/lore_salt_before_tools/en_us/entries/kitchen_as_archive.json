@@ -2,6 +2,7 @@
   "name": "Kitchen as Archive",
   "icon": "farmersdelight:stove",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Noven will sell modular armour and tangerine grievances. Anthon will sell a belly-rumbling machine and ask for a nether star. None of that replaces salt. None of that replaces the white vest pressed for dinner. Crumbs in returned pamphlets are circulation statistics. Spotless returns mean the reader was afraid of kitchens. Send them back with a voucher for soup."
+      "text": "Noven will sell modular armor and tangerine grievances. Anthon will sell a belly-rumbling machine and ask for a storage controller. None of that replaces salt. None of that replaces the white vest pressed for dinner. Crumbs in returned pamphlets are circulation statistics. Spotless returns mean the reader was afraid of kitchens. Send them back with a voucher for soup."
     },
     {
       "type": "patchouli:text",

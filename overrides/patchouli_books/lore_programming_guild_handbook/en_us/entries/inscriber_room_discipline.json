@@ -1,11 +1,12 @@
 {
-  "name": "Inscriber Room Discipline",
+  "name": "Inscriber Discipline",
   "icon": "minecraft:anvil",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Processors are printed, not wished. Presses arrive from meteorites like rude gifts. Silicon goes in the bottom slot; the printed plate in the middle; a processor comes out if you respected the order and did not invent a fourth religion of slot placement."
+      "text": "Processors are printed, not wished. Presses arrive from meteorites like rude gifts. The printed circuit goes on top, redstone in the middle, printed silicon at the bottom; a processor comes out if you respected the order and did not invent a fourth religion of slot placement."
     },
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Do not carry the bucket through the controller room as a shortcut because the bridge is pretty. Pretty bridges are how Margaret files umbrella invoices against your name. If the network is red after all this virtue, you still forgot power. Virtue does not generate AE. Energy acceptors do. Chargepads are for soft suits and tools later; they are not a personality."
+      "text": "Do not carry the bucket through the controller room as a shortcut because the bridge is pretty. Pretty bridges are how Margaret files umbrella invoices against your name. If the network is dark after all this virtue, you still forgot power. Virtue does not generate AE. Energy acceptors do. Chargepads are for soft suits and tools later; they are not a personality."
     }
   ]
 }

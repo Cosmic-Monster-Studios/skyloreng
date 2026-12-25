@@ -1,7 +1,8 @@
 {
-  "name": "Early Days on Main Asset",
+  "name": "A Main Asset Childhood",
   "icon": "minecraft:sunflower",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

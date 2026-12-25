@@ -1,19 +1,20 @@
 {
-  "name": "Patterns and Autocrafting",
+  "name": "Autocrafting Patterns",
   "icon": "minecraft:crafting_table",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Encode a pattern as if writing a recipe for a colleague who will not ask clarifying questions because clarifying questions cost cycles. Provide the pattern. Attach molecular assembly. Build a crafting CPU from crafting units until the request has room to think without stepping on its own feet. Then ask the terminal for the item as if asking a patient archivist."
+      "text": "Encode a pattern as if writing a recipe for a colleague who will not ask clarifying questions because clarifying questions cost cycles. Provide the pattern. Attach molecular assembly. Build a crafting CPU from crafting storage until the request has room to think without stepping on its own feet. Then ask the terminal for the item as if asking a patient archivist."
     },
     {
       "type": "patchouli:text",
-      "text": "Autocrafting is not magic. Magic is what Beryl do with End stone and what Enoki do with spores. Autocrafting is delayed responsibility with better posture. You still gather the ingredients the island has not yet restocked into your drive."
+      "text": "Autocrafting is not magic. Magic is what Beryl do with End stone and what Enoki do with spores. Autocrafting is delayed responsibility with better posture. You still gather the ingredients into your drive, because the island will not."
     },
     {
       "type": "patchouli:text",
-      "text": "You still keep charge in your own cells if you are Automaton - healing costs you, and so does standing in the rain celebrating a successful craft like a soft person who thinks weather is aesthetic. When a craft fails, read the missing list. Do not kick the CPU. Kicking is a soft ritual with poor yield and excellent warranty voids."
+      "text": "You still keep a meal in your own chassis if you are Automaton - healing costs you, and so does standing in the rain celebrating a successful craft like a soft person who thinks weather is aesthetic. When a craft fails, read the missing list. Do not kick the CPU. Kicking is a soft ritual with poor yield and excellent warranty voids."
     }
   ]
 }

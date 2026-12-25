@@ -2,6 +2,7 @@
   "name": "The Family Argument",
   "icon": "minecraft:sculk_vein",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

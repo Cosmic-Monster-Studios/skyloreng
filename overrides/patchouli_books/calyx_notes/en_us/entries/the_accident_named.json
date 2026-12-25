@@ -2,10 +2,11 @@
   "name": "The Accident, Named",
   "icon": "minecraft:paper",
   "category": "patchouli:hunger",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Two things are true, and only one of them is a rule.$(br2)$(bold)The wound.$() The spore you walked through, the scratch you ignored, the carcass you skinned with bare hands. That is infection. It is an accident of the world - it spreads the way dirt spreads, to anyone, on any road. Caught early, it is cheap to answer."
+      "text": "Two things are true, and only one of them is a rule.$(br2)$(bold)The wound.$() The spore you walked through, the scratch you ignored, the eggs you should not have eaten. That is infection. It is an accident of the world - it spreads the way dirt spreads, to anyone, on any road. Caught early, it is cheap to answer."
     },
     {
       "type": "patchouli:text",

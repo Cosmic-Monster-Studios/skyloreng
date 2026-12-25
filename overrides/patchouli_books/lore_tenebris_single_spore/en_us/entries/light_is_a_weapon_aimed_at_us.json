@@ -1,11 +1,12 @@
 {
-  "name": "Light Is a Weapon Aimed at Us",
+  "name": "Light Is a Weapon",
   "icon": "minecraft:torch",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Do not romanticise our weakness. Light thins us. Darkness feeds us. If you fight one of us who has learned to snuff lamps at half strength, bring spare torches and keep the room honest. Amanita plays that game. Destruction is her sport. I am not her publicist. Laevis fight differently; the sun loves them. At night they shrink. We do not envy their berries."
+      "text": "Do not romanticize our weakness. Light thins us. Darkness feeds us. If you fight one of us who has learned to snuff lamps at half strength, bring spare torches and keep the room honest. Amanita plays that game. Destruction is her sport. I am not her publicist. Laevis fight differently; the sun loves them. At night they shrink. We do not envy their berries."
     },
     {
       "type": "patchouli:text",

@@ -1,7 +1,8 @@
 {
-  "name": "Mistakes We Catalogued",
+  "name": "Mistakes We Cataloged",
   "icon": "minecraft:poisonous_potato",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Mistake six: butchering without an apron and asking Enoki why the coat smells like a ledger of bad decisions. Mistake seven: storing blaze rods beside wool beside balloon fuel because you were efficient. Mistake eight: treating saturation as optional maths. Chef Aurelio on every mistake: Come eat. Bring a torch. Stand close enough for spores if the dark invents teeth."
+      "text": "Mistake six: butchering without an apron and asking Enoki why the coat smells like a ledger of bad decisions. Mistake seven: storing blaze rods beside wool beside balloon fuel because you were efficient. Mistake eight: treating saturation as optional math. Chef Aurelio on every mistake: Come eat. Bring a torch. Stand close enough for spores if the dark invents teeth."
     },
     {
       "type": "patchouli:text",

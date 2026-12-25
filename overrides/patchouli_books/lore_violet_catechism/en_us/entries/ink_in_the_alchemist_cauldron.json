@@ -1,11 +1,12 @@
 {
-  "name": "Ink in the Alchemist Cauldron",
+  "name": "Ink in the Cauldron",
   "icon": "irons_spellbooks:alchemist_cauldron",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Common ink is farmed from cobwebs, amethyst, and whatever the islands restock when they feel generous. You will spend it constantly. Farm more than pride allows. Promote ink in an alchemist cauldron - water, ingredients, time - not in a crafting grid that pretends promotion is a recipe button. Uncommon follows common. Rare follows patience. John drinks tea, not cauldron water."
+      "text": "Common ink is scarce: John gives a little, and the islands keep some in their chests when they feel generous. You will spend it constantly. Farm more than pride allows. Promote ink in an alchemist cauldron - four bottles, one ingot, time, no water - not in a crafting grid that pretends promotion is a recipe button. Uncommon follows common. Rare follows patience. John drinks tea, not cauldron water."
     },
     {
       "type": "patchouli:text",

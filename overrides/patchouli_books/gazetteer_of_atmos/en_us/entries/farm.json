@@ -1,11 +1,11 @@
 {
-  "name": "A Farming Planet",
+  "name": "The Shelves",
   "icon": "minecraft:wheat",
   "category": "patchouli:place",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The islands are not geography. They are inventory. The Calyx parks biomes, beasts, and cities in a gravity well strong enough to hold air and too weak to finish the job.$(br2)Things appear from nowhere because they are being restocked. Villages are old because the farm has been running since before your species learned fire — or because the farmer likes vintage."
+      "text": "The islands are not geography. They are inventory. Biomes, beasts and cities sit side by side in a gravity well strong enough to hold air and too weak to finish the job.$(br2)Things appear from nowhere, and nobody has ever seen the delivery. Some of the villages are older than fire. Somebody likes vintage."
     },
     {
       "type": "patchouli:text",

@@ -1,7 +1,8 @@
 {
-  "name": "On Beds, Return, and Why We Still Cast",
+  "name": "Beds and the Return",
   "icon": "minecraft:red_bed",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

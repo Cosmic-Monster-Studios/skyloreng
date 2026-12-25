@@ -2,22 +2,27 @@
   "name": "Skydock Ladder",
   "icon": "minecraft:compass",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Skydock begins with a scout dock. Wire, iron, and one compass you will never see again. That compass goes into the dock like a vow. Helm next, or the hull has opinions without steering. Ballast low in the hull so the ship stops showing you its belly. Lift cells from wool, string, and phantom membrane - the only recipe on Atmos that begins by apologising to a ghost."
+      "text": "Skydock begins with a scout dock. Redstone, iron, and one compass you will never see again. That compass goes into the dock like a vow. Helm next, or the hull has opinions without steering. Ballast only once there is lift to spare, or the ship never leaves the dock."
     },
     {
       "type": "patchouli:text",
-      "text": "One lift cell will not lift a hull. Four will not lift a loaded one without honesty about cargo. Brass engine after the cells make sense. Then brig for hauling consequence. Then cruiser, which wants diamonds and gold blocks and a requisition office that has stopped answering letters."
+      "text": "Lift cells from wool, string, and phantom membrane - the only recipe on Atmos that begins by apologizing to a ghost. One lift cell will not lift a hull. Four will not lift a loaded one without honesty about cargo. Steam engine after the cells make sense. Then brig for hauling consequence."
     },
     {
       "type": "patchouli:text",
-      "text": "Then dreadnought, which wants a nether star and the kind of permit you earn by surviving a Wither rather than filling a form in triplicate. Cadet Solace: $(italic)They took my compass. I named the dock anyway. Names help when the cloud looks the same in every direction and the bed is thirty islands behind your courage.$() Compound engines and mooring clamps argue with rumour."
+      "text": "Then cruiser, which wants diamonds and gold blocks and a requisition office that has stopped answering letters. Then dreadnought, which wants two nether stars and the kind of permit you earn by surviving the Wither twice rather than filling a form in triplicate. Cadet Solace: $(italic)They took my compass. I named the dock anyway.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "Unmoored ships are rumours with hulls. Turbine engines want blaze rods and diamonds and sound expensive because they are. Signal flags tell other ships something without shouting across four hundred metres of nothing. On Atmos, shouting across four hundred metres of nothing is how you invent echoes that are not beacons."
+      "text": "$(italic)Names help when the cloud looks the same in every direction and the bed is thirty islands behind your courage.$() Medium steam engines and mooring clamps argue with rumor. Unmoored ships are rumors with hulls. Turbine engines want blaze rods and diamonds and sound expensive because they are."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Signal flags tell other ships something without shouting across four hundred meters of nothing. On Atmos, shouting across four hundred meters of nothing is how you invent echoes that are not beacons."
     }
   ]
 }

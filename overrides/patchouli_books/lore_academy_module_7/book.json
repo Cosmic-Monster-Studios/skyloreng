@@ -1,7 +1,8 @@
 {
-  "name": "Academy Module 7 - Rudimentary Airframes",
-  "landing_text": "Field primer for stranded crews. Canvas first. Engines later. Margin notes by Cadet Imre Solace are unauthorised and have been retained for colour.",
-  "version": 1,
+  "name": "Academy Module 7",
+  "subtitle": "Rudimentary Airframes",
+  "landing_text": "Field primer for stranded crews. Canvas first. Engines later. Margin notes by Cadet Imre Solace are unauthorized and have been retained for color.",
+  "version": 0,
   "creative_tab": "minecraft:tools_and_utilities",
   "book_texture": "patchouli:textures/gui/book_blue.png",
   "model": "patchouli:book_blue",

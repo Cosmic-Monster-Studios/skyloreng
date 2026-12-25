@@ -2,10 +2,11 @@
   "name": "Choosing Mortality",
   "icon": "minecraft:soul_lantern",
   "category": "patchouli:lore_automaton_on_boredom",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Mortality, for us, is scheduled unfinishedness. Batteries empty. Joints seize. Rain wins arguments it did not earn. Healing costs charge, so sometimes you write a diary instead of mending, like Margaret under the eaves counting rust like rosary beads. Soft healers offer bandages and kind eyes. Kind eyes do not refill a cell. Plan accordingly."
+      "text": "Mortality, for us, is scheduled unfinishedness. Batteries empty. Joints seize. Rain wins arguments it did not earn. Healing costs food, so sometimes you write a diary instead of mending, like Margaret under the eaves counting rust like rosary beads. Soft healers offer bandages and kind eyes. Kind eyes do not refill a cell. Plan accordingly."
     },
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "If you are soft and reading this, do not pity us. Pity is a puddle with moral lighting. Offer an umbrella and a dry chair. Then ask about the chess game. Lark and Reed will still be moving knights when your grandchildren need one waystone per island they actually use, or a Tempad card on a clear block that will not put them inside a wall."
+      "text": "If you are soft and reading this, do not pity us. Pity is a puddle with moral lighting. Offer an umbrella and a dry chair. Then ask about the chess game. Lark and Reed will still be moving knights when your grandchildren need one waystone per island they actually use, or a Tempad location saved from a clear spot that will not put them inside a wall."
     },
     {
       "type": "patchouli:text",

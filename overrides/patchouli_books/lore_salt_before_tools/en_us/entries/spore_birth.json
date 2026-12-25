@@ -2,6 +2,7 @@
   "name": "Spore Birth",
   "icon": "minecraft:red_mushroom",
   "category": "patchouli:lore_salt_before_tools",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "When Academy forms ask for a single author, Enoki sign we and watch clerks invent new rubber stamps. This is not obstruction. This is biology with stationery. They found salt and pepper before tools. Seasoning before lever. Flavour before forge. This is not metaphor in their kitchens. It is chronology you can taste. Magic over machines is preference with history attached."
+      "text": "When Academy forms ask for a single author, Enoki sign we and watch clerks invent new rubber stamps. This is not obstruction. This is biology with stationery. They found salt and pepper before tools. Seasoning before lever. Flavor before forge. This is not metaphor in their kitchens. It is chronology you can taste. Magic over machines is preference with history attached."
     },
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Archivists keep screams in acid-free folders. Chefs keep them in recipes that refuse open flame. Plural grief needs plural care. One burn travels the mycelium like rumour."
+      "text": "Archivists keep screams in acid-free folders. Chefs keep them in recipes that refuse open flame. Plural grief needs plural care. One burn travels the mycelium like rumor."
     }
   ]
 }

@@ -1,7 +1,8 @@
 {
-  "name": "Closing Inventory, Spoken",
-  "icon": "minecraft:speaker",
+  "name": "Closing Checklist, Aloud",
+  "icon": "supplementaries:speaker_block",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",

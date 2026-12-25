@@ -1,7 +1,8 @@
 {
-  "name": "Public Relations Against the Grain",
+  "name": "Sanding Noven's Edges",
   "icon": "minecraft:cyan_dye",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",

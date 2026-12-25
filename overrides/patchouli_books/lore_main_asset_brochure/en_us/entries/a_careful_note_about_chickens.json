@@ -1,7 +1,8 @@
 {
-  "name": "A Careful Note About Chickens",
+  "name": "A Note About Chickens",
   "icon": "minecraft:egg",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The Bureau does not endorse building a civilization out of poultry, but we do endorse collecting feathers if you later need a paraglider on some colder rock, and we do endorse cooking eggs in a skillet like a person with standards instead of eating them raw on a ledge like a dare. If a chicken society elects a mayor, do not photograph the inauguration without consent."
+      "text": "The Bureau does not endorse building a civilization out of poultry, but we do endorse collecting feathers if you later need arrows on some colder rock, and we do endorse cooking eggs in a skillet like a person with standards instead of eating them raw on a ledge like a dare. If a chicken society elects a mayor, do not photograph the inauguration without consent."
     },
     {
       "type": "patchouli:text",

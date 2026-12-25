@@ -1,7 +1,8 @@
 {
-  "name": "Atmos, Ambition, and the Checklist Problem",
+  "name": "Atmos and Ambition",
   "icon": "minecraft:compass",
   "category": "patchouli:lore_noven_biography",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
@@ -17,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "After the gift comes access: a configurator that tells every machine which side takes input, a metallurgic infuser that turns coal and iron into the beginning of steel, and a floor of humming things that look like hobbies until they look like rent."
+      "text": "After the gift comes a rival's factory, then access: a configurator that tells every machine which side takes input, a metallurgic infuser that turns coal and iron into steel dust, and a floor of humming things that look like hobbies until they look like rent."
     }
   ]
 }

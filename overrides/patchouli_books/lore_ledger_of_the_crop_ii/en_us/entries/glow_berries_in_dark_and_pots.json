@@ -1,7 +1,8 @@
 {
-  "name": "Glow Berries in Dark and Pots",
+  "name": "Glow Berries in Pots",
   "icon": "minecraft:flower_pot",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "We did not leave useful pots. Plant more than you boast about. Boasting attracts Teknari desks with futures contracts. Futures contracts dress hunger as infrastructure. Initial the margin $(italic)endless is a sales word$() and keep the vine off their ticker. Sixteen berries is a number that appears when paths fork. Sixty-four is a louder number later."
+      "text": "We did not leave useful pots. Plant more than you boast about. Boasting attracts Teknari desks with futures contracts. Futures contracts dress hunger as infrastructure. Initial the margin $(italic)endless is a sales word$() and keep the vine off their ticker. Sixteen berries is the number that fills a ledger. Sixty-four is the louder number, when paths fork."
     },
     {
       "type": "patchouli:text",

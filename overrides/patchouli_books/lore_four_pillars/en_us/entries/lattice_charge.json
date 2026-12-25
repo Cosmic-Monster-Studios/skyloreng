@@ -2,58 +2,11 @@
   "name": "Lattice Charge",
   "icon": "minecraft:experience_bottle",
   "category": "patchouli:lore_four_pillars",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle"
-    },
-    {
-      "type": "patchouli:text",
-      "text": "The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Two metres and heavy, still learning to ask. ### Lattice Charge | minecraft:experience_bottle The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Let fellowship be the fence and the shared kettle. Two metres and heavy, still learning to ask."
+      "text": "The lattice does not make you less Fortis. It makes you less dead. Spend points on what your clumsy hands cannot fake. Let passion be torches. Let diversity be the outcast with a spare bed. Let exploration be the rim walked before the boast. Let fellowship be the fence and the shared kettle. Two meters and heavy, still learning to ask."
     }
   ]
 }

@@ -2,6 +2,7 @@
   "name": "Peoples on the Farm",
   "icon": "minecraft:player_head",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 9,
   "pages": [
     {
       "type": "patchouli:text",
@@ -25,23 +26,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Soft panic wants one villain and one altar. Atmos offers drawers, beds, and choices. File accordingly. When you have filed enough, go outside, fence an edge, plant a sapling, and carry two syringes. Taxonomy that does not change a pack is decoration. I am trying not to decorate."
+      "text": "Soft panic wants one villain and one altar. Atmos offers drawers, beds, and choices. File accordingly. When you have filed enough, go outside, fence an edge, plant a sapling, and carry two syringes. Taxonomy that does not change a pack is decoration. I am trying not to decorate. I am trying to keep you yourself long enough to decide what to do with a world that restocks around your doubts."
     },
     {
       "type": "patchouli:text",
-      "text": "I am trying to keep you yourself long enough to decide what to do with a world that restocks around your doubts. A last dry paragraph for the librarian who shelved this beside Church tracts and Automaton handbooks: do not merge the catalogs. Church tracts speak of Eden and End stone caretakers who heal on holy floors."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Automaton handbooks speak of channels, queues, and water that hurts. Laevis ledgers speak of restock and ration. My taxonomy speaks of a farm older than all three voices. The berry edits stories; the Spirit returns sleepers; the accident infects the careless. Those are three mechanisms. Soft panic wants one villain and one altar. Atmos offers drawers, beds, and choices."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "File accordingly. When you have filed enough, go outside, fence an edge, plant a sapling, and carry two syringes. Taxonomy that does not change a pack is decoration. I am trying not to decorate. I am trying to keep you yourself long enough to decide what to do with a world that restocks around your doubts. Islands as inventory. Gravity well. Restock."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Bait with good public relations. Wake because of the Earth Spirit. File it. Then act. Separate the columns. Guard the choice. Count the berries. Wake on purpose."
+      "text": "Islands as inventory. Gravity well. Restock. Glow berries as bait with good public relations. Wake because of the Earth Spirit. File it. Then act. Separate the columns. Guard the choice. Count the berries. Wake on purpose."
     }
   ]
 }

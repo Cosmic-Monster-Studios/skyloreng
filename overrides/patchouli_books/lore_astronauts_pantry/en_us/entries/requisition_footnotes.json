@@ -2,14 +2,15 @@
   "name": "Requisition Footnotes",
   "icon": "minecraft:map",
   "category": "patchouli:lore_astronauts_pantry",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Nutrition Office footnotes are where truth hides after the neat chapters end. Footnote one: islands with no sheep still owe you wool somehow, which means salvage chests, trading, or a glide you did not want. Footnote two: rain cauldrons are legal water even when instruments insist Atmos should be dry vacuum."
+      "text": "Nutrition Office footnotes are where truth hides after the neat chapters end. Footnote one: islands with no sheep still owe you wool somehow, which means salvage chests, trading, or string from spiders you did not want to meet. Footnote two: rain cauldrons are legal water even when instruments insist Atmos should be dry vacuum."
     },
     {
       "type": "patchouli:text",
-      "text": "Footnote three: sweet berries on shaded faces are not a dessert course; they are the first proof the island wants you mildly alive. Footnote four: when Enoki arrive mid-inventory, stop counting and start plating. Counts resume after bowls. Footnote five: saturation readouts feel like cheating until the night invents teeth and you realise maths was mercy."
+      "text": "Footnote three: sweet berries in the pine woods are not a dessert course; they are the first proof the island wants you mildly alive. Footnote four: when Enoki arrive mid-inventory, stop counting and start plating. Counts resume after bowls. Footnote five: saturation readouts feel like cheating until the night invents teeth and you realize math was mercy."
     },
     {
       "type": "patchouli:text",

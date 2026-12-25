@@ -1,11 +1,12 @@
 {
-  "name": "Enrichment, Crushing, Smelting, Compression",
+  "name": "The Ore Line",
   "icon": "mekanism:enrichment_chamber",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The ore line is a dance with four famous partners. The enrichment chamber doubles your ore's manners: raw rock in, two piles of product out. On a floating island where veins are finite until they mysteriously are not, doubling is not greed. Doubling is rent. The crusher turns ingots to dust and stone to sand, and it pairs with enrichment when a recipe wants both grit and grace."
+      "text": "The ore line is a dance with four famous partners. The enrichment chamber doubles your ore's manners: ore block in, two piles of product out. On a floating island where veins are finite and stay finite, doubling is not greed. Doubling is rent. The crusher turns ingots to dust and stone to sand, and it pairs with enrichment when a recipe wants both grit and grace."
     },
     {
       "type": "patchouli:text",
@@ -13,7 +14,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "The osmium compressor asks for dusts plus osmium and returns extra ingots with the smugness of a machine that knows you need it. Osmium appears on islands for a reason. The reason is this paragraph becoming your weekend. Cable them. Power them. Label them with placards if you like sleeping through the night without wondering which box hums."
+      "text": "The osmium compressor asks for glowstone or refined obsidian dust plus osmium and returns refined ingots with the smugness of a machine that knows you need it. Osmium appears on islands for a reason. The reason is this paragraph becoming your weekend. Cable them. Power them. Label them with signs if you like sleeping through the night without wondering which box hums."
     }
   ]
 }

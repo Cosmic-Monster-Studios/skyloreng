@@ -1,7 +1,8 @@
 {
-  "name": "The World That Outran Time",
+  "name": "The World Outran Time",
   "icon": "minecraft:clock",
   "category": "patchouli:lore_beryl_homeworld",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

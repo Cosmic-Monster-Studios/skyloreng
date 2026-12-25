@@ -2,6 +2,7 @@
   "name": "What We Confess",
   "icon": "minecraft:ender_eye",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

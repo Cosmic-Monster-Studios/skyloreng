@@ -2,18 +2,15 @@
   "name": "Floating Bowls",
   "icon": "minecraft:lava_bucket",
   "category": "patchouli:lore_what_ignis_was",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "There is no polite geology for a lava bowl hanging over nothing. Academy drafts used to draw cross-sections with confident arrows. Darwin draws a circle and writes \"do not step here\" in three languages and one rude gesture taught by a Fortis dockworker who survived by distrusting pretty edges. The bowls are work. They are also a dare. Heat rises. Footing lies."
+      "text": "There is no polite geology for a lava bowl hanging over nothing. Academy drafts drew cross-sections with confident arrows. Darwin draws a circle and writes \"do not step here\" in three languages.$(br2)The bowls are the leftovers of a planet. Heat rises. Footing lies."
     },
     {
       "type": "patchouli:text",
-      "text": "A bridge of placed blocks is uglier than a legend and longer-lived than a daredevil. Bring more blocks than pride. Bring a friend who likes counting. Counting keeps funerals theoretical. Theoretical funerals are the only kind worth preferring. I have watched crews photograph the void under a bowl like tourists. The void does not care."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Atmos taught the same lesson with cloud seas and missing axes. Ignis teaches it faster. Learn it on Atmos if you can. Learning it mid-air over lava is a teaching method I do not endorse in any module."
+      "text": "A bridge of placed blocks is uglier than a legend and longer-lived than a daredevil. Bring more blocks than pride. Bring a friend who likes counting.$(br2)Atmos taught the same lesson with cloud seas. Ignis teaches it faster, and its void keeps what you drop."
     }
   ]
 }

@@ -2,22 +2,23 @@
   "name": "Opening Brief",
   "icon": "minecraft:writable_book",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Module 7 assumes you are alive, alone, and short of authorised hangars. The Academy does not apologise for the tone. Survival is paperwork conducted at altitude, and altitude on Atmos begins as a drop you must refuse to take by accident. Begin with canvas and heat. Do not requisition an engine until you can rise and descend on purpose. Rope bridges are not aircraft."
+      "text": "Module 7 assumes you are alive, alone, and short of authorized hangars. The Academy does not apologize for the tone. Survival is paperwork conducted at altitude, and altitude on Atmos begins as a drop you must refuse to take by accident. Begin with canvas and heat. Do not requisition an engine until you can rise and descend on purpose. Rope bridges are not aircraft."
     },
     {
       "type": "patchouli:text",
-      "text": "They are honesty between islands that would otherwise become obituaries written in open air. A bad jump will kill you. Retrieval will return your body to the last bed. Retrieval will not return your dignity or your axe. Cadet Solace, margin: *They mean the cloud sea will eat your bridging. I tried three times. Bring feathers. Bring string."
+      "text": "They are honesty between islands that would otherwise become obituaries written in open air. A bad jump will cost you. Retrieval will return your body to the last ground you stood on. Retrieval will not return your dignity or anything you dropped. Cadet Solace, margin: $(italic)They mean the cloud sea will eat your bridging. I tried three times. Bring leather and sticks. Bring string.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "Bring the willingness to sprint off a ledge while swearing.* Colour of the envelope is irrelevant at this stage. White wool is acceptable. Shears first. Sheep if the island restocks them. Salvage chests if it does not. Keep a flint and steel even when your fuel is leather and coal."
+      "text": "$(italic)Bring the willingness to sprint off a ledge while swearing.$() Color of the envelope is irrelevant at this stage. White wool is acceptable. Shears first. Sheep if the island restocks them. Salvage chests if it does not. Keep a flint and steel even when your fuel is leather and coal."
     },
     {
       "type": "patchouli:text",
-      "text": "Fire discipline is not optional when your house is cloth and your neighbours are Enoki who treat open flame as a personal insult with medical consequences. Walk the rim of every island before you fly from it. Fence the working edge. The void keeps what you drop. Module 7 does not operate a lost-and-found beneath the cloud sea, no matter how many forms you file in the wind."
+      "text": "Fire discipline is not optional when your house is cloth and your neighbors are Enoki who treat open flame as a personal insult with medical consequences. Walk the rim of every island before you fly from it. Fence the working edge. The void keeps what you drop. Module 7 does not operate a lost-and-found beneath the cloud sea, no matter how many forms you file in the wind."
     }
   ]
 }

@@ -2,14 +2,15 @@
   "name": "Beams, Codes, Sentries",
   "icon": "minecraft:redstone",
   "category": "patchouli:lore_camp_defense_manual",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Craft a laser block and pair two to make a beam. Crossing the beam trips your security. Unpaired lasers are expensive jewellery. Craft a keypad and put a code on a door. Write the code down. The Annex will not recover a password from your optimism. Crews that share a code verbally and never write it will eventually siege themselves."
+      "text": "Pair two laser blocks within five blocks of each other to draw a beam. Fit one with a redstone module and crossing the beam trips your security. One laser block is expensive jewelry.$(br2)Fit a keypad to a door. Write the code down. The Annex will not recover a password from your optimism."
     },
     {
       "type": "patchouli:text",
-      "text": "Craft a sentry, arm it, and set who it should ignore. It covers the perimeter while you are inside burning toast. Trophy systems and Protecto units exist for problems sentries shrug at. Read the manual for the recipes. This page is a warning, not a forgery of the manual."
+      "text": "Sentries are another matter. A gun that thinks is ordnance, and the Annex licenses turrets much later, with the rest of the automatic weapons. The trophy system is built around a sentry, so it waits too. Until then, the camp holds because you do."
     }
   ]
 }

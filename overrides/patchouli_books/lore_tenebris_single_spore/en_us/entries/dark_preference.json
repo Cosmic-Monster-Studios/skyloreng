@@ -2,78 +2,11 @@
   "name": "Dark Preference",
   "icon": "minecraft:black_candle",
   "category": "patchouli:lore_tenebris_single_spore",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Prefer the dark that has rules. Prefer the altar that has a guide. Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the altar that has a guide. Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice. ### Dark Preference | minecraft:black_candle Prefer the dark that has rules. Prefer the altar that has a guide."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Prefer the orb you wear before the diamond draws from neighbours. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice."
+      "text": "Prefer the dark that has rules. Prefer the altar that has a guide. Prefer the orb you carry before the diamond draws from neighbors. Prefer spare light when fighting those of us who snuff lamps. Prefer leaving dinner tables intact. Contempt without procedure is just noise in a pretty voice."
     }
   ]
 }

@@ -2,6 +2,7 @@
   "name": "Restock Behavior",
   "icon": "minecraft:diamond_ore",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

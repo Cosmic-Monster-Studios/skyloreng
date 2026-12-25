@@ -2,6 +2,7 @@
   "name": "Islands as Inventory",
   "icon": "minecraft:grass_block",
   "category": "patchouli:lore_calyx_taxonomy",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",

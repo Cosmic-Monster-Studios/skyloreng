@@ -2,14 +2,15 @@
   "name": "Blaze Rod Caution",
   "icon": "minecraft:blaze_rod",
   "category": "patchouli:lore_academy_module_7",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Keep blaze rods away from lift cells. Wool is flammable. The Academy has lost more envelopes to clever storage than to weather, which is a sentence Flight Office resents and Safety Office loves. Cadet Solace: *I stored rods next to wool once. Once. The Enoki smelled the smoke from two islands over and arrived with opinions, water, and a lecture about stoves."
+      "text": "Keep blaze rods away from lift cells. Wool is flammable. The Academy has lost more envelopes to clever storage than to weather, which is a sentence Flight Office resents and Safety Office loves. Cadet Solace: $(italic)I stored rods next to wool once. Once. The Enoki smelled the smoke from two islands over and arrived with opinions, water, and a lecture about stoves.$()"
     },
     {
       "type": "patchouli:text",
-      "text": "Pell Lichen still will not look at my left eyebrow.* Fire schools and kitchen fires are separate chapters. Do not combine them because you are efficient. Efficiency is how islands learn about holes. Enoki cook on stoves; open flame is their weakness written as heat. If your airframe pad shares a shelf with their kitchen, put stone between the hobbies."
+      "text": "$(italic)Pell Lichen still will not look at my left eyebrow.$() Fire schools and kitchen fires are separate chapters. Do not combine them because you are efficient. Efficiency is how islands learn about holes. Enoki cook on stoves; open flame is their weakness written as heat. If your airframe pad shares a shelf with their kitchen, put stone between the hobbies."
     },
     {
       "type": "patchouli:text",

@@ -2,18 +2,15 @@
   "name": "Bastion Quiet",
   "icon": "minecraft:gold_nugget",
   "category": "patchouli:lore_pyrrhim_tablets",
+  "sortnum": 4,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Bastion chests are sparse in a way that feels deliberate, like a house cleaned after a funeral by someone who disliked the deceased and loved the shelves. I have translated inventory lists that are mostly empty brackets. Emptiness is data. The Pyrrhim knew how to count what was gone."
+      "text": "Bastion chests are sparse in a way that feels deliberate, like a house emptied before an evacuation that never left. I have translated inventory lists that are mostly empty brackets. Emptiness is data. The Pyrrhim knew how to count what was gone."
     },
     {
       "type": "patchouli:text",
-      "text": "Sometimes, in fortress or bastion storage, you find raw ostrum wrapped as if a quartermaster still worked the shift. Smelt it. Do not worship it. It is metal. It is also a kindness the inventory makes after the people who wrote inventories are gone. Academy students want the kindness to be a quest. It is a probability. Probabilities keep you humble."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "I include bastions here because tourists photograph gold and miss the soot plaque two blocks left. Photograph the plaque. Leave the gold if your pack is honest. Or take the gold and write a better note than I did. I am tired of being the only one who mentions the plaque."
+      "text": "Sometimes, in fortress or bastion storage, you find raw ostrum wrapped as if a quartermaster still worked the shift. Smelt it. Do not worship it. It is metal.$(br2)Tourists photograph the gold and miss the soot plaque two blocks left. Photograph the plaque."
     }
   ]
 }

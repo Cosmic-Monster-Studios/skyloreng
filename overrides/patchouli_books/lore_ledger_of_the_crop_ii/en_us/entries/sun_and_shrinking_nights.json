@@ -1,7 +1,8 @@
 {
-  "name": "Sun and Shrinking Nights",
+  "name": "Tall Days, Small Nights",
   "icon": "minecraft:clock",
   "category": "patchouli:lore_ledger_of_the_crop_ii",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "I have watched soft ones try to \"fix\" us with lamps and lectures. Lamps help the room. Lectures help the lecturer. We remain Laevis: empowered by sun, diminished by night, stubborn about both. Stubbornness is agricultural. Crops do not apologize for seasons. If you travel island to island, set one waystone on each island you actually use."
+      "text": "I have watched soft ones try to \"fix\" us with lamps and lectures. Lamps help the room. Lectures help the lecturer. We remain Laevis: empowered by sun, diminished by night, stubborn about both. Stubbornness is agricultural. Crops do not apologize for seasons. If you travel island to island, set one waystone on each island you actually use, once Anthon's routes open."
     },
     {
       "type": "patchouli:text",

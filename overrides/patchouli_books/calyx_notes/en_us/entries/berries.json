@@ -1,7 +1,8 @@
 {
-  "name": "Infinite Light, Infinite Leash",
+  "name": "The Infinite Leash",
   "icon": "minecraft:glow_berries",
   "category": "patchouli:hunger",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:text",

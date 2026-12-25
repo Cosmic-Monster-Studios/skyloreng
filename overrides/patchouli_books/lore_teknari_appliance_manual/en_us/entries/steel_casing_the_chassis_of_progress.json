@@ -1,7 +1,8 @@
 {
-  "name": "Steel Casing - The Chassis of Progress",
+  "name": "Steel Casing",
   "icon": "mekanism:steel_casing",
   "category": "patchouli:lore_teknari_appliance_manual",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Future-you will open a crate at midnight and whisper thank you to past-you in cyan. Do not use casing as furniture unless you are making a point at a mixer. Do not throw casing into the void to test retrieval. Retrieval returns people. It does not always return your shopping list. Showroom script: \"Feel the heft. Feel the future."
+      "text": "Future-you will open a crate at midnight and whisper thank you to past-you in cyan. Do not use casing as furniture unless you are making a point at a mixer. Do not throw casing into the void to test retrieval. Retrieval returns people and their pockets. It never returns the merchandise they threw. Showroom script: \"Feel the heft. Feel the future."
     },
     {
       "type": "patchouli:text",

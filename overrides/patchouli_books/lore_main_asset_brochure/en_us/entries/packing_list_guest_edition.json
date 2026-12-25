@@ -1,7 +1,8 @@
 {
-  "name": "Packing List - Guest Edition",
+  "name": "Guest Packing List",
   "icon": "minecraft:leather_chestplate",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 5,
   "pages": [
     {
       "type": "patchouli:text",

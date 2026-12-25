@@ -1,11 +1,12 @@
 {
-  "name": "The Itch and the Hunger",
+  "name": "The Itch, the Hunger",
   "icon": "minecraft:ender_eye",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "It starts small: an itch behind the eyes, a hunger that is not yours. Patients describe it as wanting a meal they can see through. Some laugh. Laughing patients still need treatment. The Calyx does not kill fast; it kills eventually, and it spreads to those who stand too close while being noble about it. Do not wait for a dramatic stage to believe the early one."
+      "text": "It starts small: an itch behind the eyes, a hunger that is not yours. Patients describe it as wanting a meal they can see through. Some laugh. Laughing patients still need treatment. It does not kill fast; it kills eventually, and it spreads to those who stand too close while being noble about it. Do not wait for a dramatic stage to believe the early one."
     },
     {
       "type": "patchouli:text",

@@ -2,14 +2,15 @@
   "name": "Arcanus as Practice",
   "icon": "irons_spellbooks:inscription_table",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Arcanus is not a storefront. Arcanus is inscription, ink promotion, scroll forging, and books that climb a metal ladder without pretending the ladder is a personality. The inscription table binds scroll to spellbook. The alchemist cauldron promotes ink through water, reagents, and patience. The scroll forge prints school and ink onto paper the table can respect."
+      "text": "Arcanus is not a storefront. Arcanus is inscription, ink promotion, scroll forging, and books that climb a metal ladder without pretending the ladder is a personality. The inscription table binds scroll to spellbook. The alchemist cauldron promotes ink through four bottles, one ingot, and patience. The scroll forge prints school and ink onto paper the table can respect."
     },
     {
       "type": "patchouli:text",
-      "text": "Skip any one and you invent a superstition that looks like innovation until it drops you through a cloud. John the Woken teaches this sequence while advocating smaller government on a planet with no government. Listen to the sequence. Smile gently at the politics. Bring iron."
+      "text": "Skip any one and you invent a superstition that looks like innovation until it drops you through a cloud. John the Woken teaches this sequence while advocating smaller government on a planet with no government. Listen to the sequence. Smile gently at the politics. Bring copper."
     }
   ]
 }

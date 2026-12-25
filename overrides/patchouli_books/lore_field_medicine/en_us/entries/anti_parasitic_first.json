@@ -2,6 +2,7 @@
   "name": "Anti-Parasitic First",
   "icon": "minecraft:glass_bottle",
   "category": "patchouli:lore_field_medicine",
+  "sortnum": 2,
   "pages": [
     {
       "type": "patchouli:text",
@@ -9,7 +10,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Debts are preferable to blooms. Do not skip the rung because you heard a cleaner name whispered by someone who had time to brew. Post the village notice: infected drifters and spore mites are occupational hazards of damp paths, not proof that the world is ending this afternoon. Accidents love afternoon light. So do false sermons."
+      "text": "Debts are preferable to blooms. Do not skip the rung because you heard a cleaner name whispered by someone who had honey to spare. Post the village notice: infected humans are occupational hazards of dark paths, not proof that the world is ending this afternoon. Accidents love afternoon light. So do false sermons."
     }
   ]
 }

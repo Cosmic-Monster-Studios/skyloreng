@@ -1,7 +1,8 @@
 {
-  "name": "Crafting CPU and Discipline",
+  "name": "Crafting CPU Discipline",
   "icon": "minecraft:furnace",
   "category": "patchouli:lore_programming_guild_handbook",
+  "sortnum": 7,
   "pages": [
     {
       "type": "patchouli:text",

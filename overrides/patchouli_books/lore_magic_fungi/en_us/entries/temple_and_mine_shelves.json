@@ -1,11 +1,12 @@
 {
-  "name": "Temple and Mine Shelves",
+  "name": "Temple and Mine Finds",
   "icon": "minecraft:chest",
   "category": "patchouli:lore_magic_fungi",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Temple chests and mine crates restock with the farm's sense of humour. Useful fungi beside cursed blooms. Glow berries beside ink. Labelled gloves are a love language. Magic fungi light corners. They do not replace a sheet. Second exercise: carry cures before the itch. Skin a carcass with an apron. Wash. Then handle a red cap with gloves."
+      "text": "Temple chests and mine crates are stocked with the farm's sense of humor. Useful fungi beside cursed blooms. Glow berries beside ink. Labeled gloves are a love language. Magic fungi light corners. They do not replace a sheet. Second exercise: carry cures before the itch. Skin a carcass with an apron. Wash. Then handle a red cap with gloves."
     },
     {
       "type": "patchouli:text",

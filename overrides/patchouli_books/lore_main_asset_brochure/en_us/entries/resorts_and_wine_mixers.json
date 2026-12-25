@@ -1,7 +1,8 @@
 {
-  "name": "Resorts and Wine Mixers",
+  "name": "Resort Wine Mixers",
   "icon": "minecraft:glass_bottle",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",

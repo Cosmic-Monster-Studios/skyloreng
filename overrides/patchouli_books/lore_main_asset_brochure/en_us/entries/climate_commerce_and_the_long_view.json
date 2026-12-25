@@ -1,7 +1,8 @@
 {
-  "name": "Climate, Commerce, and the Long View",
+  "name": "The Long View",
   "icon": "minecraft:clock",
   "category": "patchouli:lore_main_asset_brochure",
+  "sortnum": 6,
   "pages": [
     {
       "type": "patchouli:text",

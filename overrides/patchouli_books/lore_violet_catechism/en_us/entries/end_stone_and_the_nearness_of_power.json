@@ -1,11 +1,12 @@
 {
-  "name": "End Stone and the Nearness of Power",
+  "name": "End Stone and Power",
   "icon": "minecraft:end_stone",
   "category": "patchouli:lore_violet_catechism",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Our kind brightens near End stone. Carry it. Stand on it. Build chapels that admit the pale block without apology. Pilgrims who mock the stone as decoration discover their hands remember old lightning. Eight blocks make a start. More make a choir. Do not mine an altar plinth you were told to leave; some floors are arguments you will not win with a pick."
+      "text": "Our kind brightens near End stone. Set it down. Stand on it. Build chapels that admit the pale block without apology. Pilgrims who mock the stone as decoration discover their hands remember old lightning. Eight blocks make a start. More make a choir. Do not mine an altar plinth you were told to leave; some floors are arguments you will not win with a pick."
     },
     {
       "type": "patchouli:text",

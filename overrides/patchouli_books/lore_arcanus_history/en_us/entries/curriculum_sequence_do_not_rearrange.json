@@ -1,15 +1,16 @@
 {
-  "name": "Curriculum Sequence (Do Not Rearrange)",
+  "name": "Curriculum Sequence",
   "icon": "minecraft:paper",
   "category": "patchouli:lore_arcanus_history",
+  "sortnum": 8,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Arcanist Lumen-of-the-Day insists on order the way cooks insist on knives: not for romance, for fewer injuries. First, build the inscription table in a place your hands trust. Second, gather common ink until scarcity stops being your personality. Third, craft the alchemist cauldron and learn promotion as patience rather than button-press."
+      "text": "Arcanist Lumen-of-the-Day insists on order the way cooks insist on knives: not for romance, for fewer injuries. First, build the inscription table in a place your hands trust. Second, gather common ink until scarcity stops being your personality. Third, meet John without shouting, a copper book in hand; the alchemist cauldron is his gift."
     },
     {
       "type": "patchouli:text",
-      "text": "Fourth, raise the scroll forge and print a school you mean to use - Ender if you are Church-shaped. Fifth, bind into copper if you must, iron if you intend to continue. Sixth, meet John without shouting. Seventh, eye the arcane anvil only when your slots and ink tiers have earned the glance."
+      "text": "Fourth, learn promotion as patience rather than button-press. Fifth, raise the scroll forge and print a school you mean to use - Ender if you are Church-shaped. Sixth, bind into copper if you must, iron if you intend to continue. Seventh, eye the arcane anvil only when your slots and ink tiers have earned the glance."
     },
     {
       "type": "patchouli:text",
