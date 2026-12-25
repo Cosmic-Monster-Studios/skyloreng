@@ -35,6 +35,11 @@ const ORIGIN_SYNC = {
 		stage: 'laevis',
 		advancement: 'skylore:origins/laevis',
 		greeting: Text.yellow('The corporation is a rumor behind you. The berries are not. Sunlight makes you large. Night makes you a secret. Ask who wrote that recipe.')
+	},
+	'skylore:human': {
+		stage: 'human',
+		advancement: 'skylore:origins/human',
+		greeting: Text.white('Nobody forged you, grew you or assembled you. The manifest lists a crew of seven. You were the eighth. Nobody noticed. There are not many humans left, so try to keep this one.')
 	}
 }
 

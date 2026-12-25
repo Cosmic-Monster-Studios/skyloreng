@@ -137,3 +137,6 @@
 		"skylore:automaton_overclock" = true
 		"skylore:automaton_water_rust" = true
 		"skylore:automaton_wet_joints" = true
+
+	[origins."skylore:human"]
+		enabled = true

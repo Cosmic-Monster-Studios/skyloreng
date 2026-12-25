@@ -1,0 +1,20 @@
+{
+  "name": "Human",
+  "icon": "minecraft:player_head",
+  "category": "patchouli:peoples",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Human",
+      "text": "The original, and a little boring. No grafts, no spores, no crystal, no glow. Most of the other peoples started from a human, copied one, or watched one on television."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They built the Automaton and set them free. They also cast out the gene-forged, who became the Fortis and in time took Earth over. The humans who refused gene-craft were saved by crystals found deep under Earth, but only just."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "They are rare now. A human on Atmos has ten hearts, two hands and no tailor: none of the fitted armor was ever cut for them. The farm restocks them like everyone else and has never once asked for more."
+    }
+  ]
+}

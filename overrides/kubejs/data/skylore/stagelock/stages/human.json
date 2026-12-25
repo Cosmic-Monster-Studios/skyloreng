@@ -1,0 +1,6 @@
+{
+  "id": "human",
+  "display_name": "Species: Human",
+  "icon": "minecraft:book",
+  "requires": []
+}
