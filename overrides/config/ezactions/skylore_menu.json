@@ -261,6 +261,19 @@
             }
           },
           {
+            "id": "skylore_build_gadgets",
+            "title": "Build Gadgets",
+            "note": "Building Gadgets settings",
+            "icon": "minecraft:piston",
+            "locked": true,
+            "action": {
+              "type": "KEY",
+              "name": "key.buildinggadgets2.settings_menu",
+              "toggle": false,
+              "mode": "AUTO"
+            }
+          },
+          {
             "id": "skylore_admin_creative",
             "title": "Creative",
             "note": "Requires permission",

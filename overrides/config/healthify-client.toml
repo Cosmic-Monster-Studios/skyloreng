@@ -1,0 +1,185 @@
+[general]
+	#When health bars are shown: ALWAYS, WHEN_DAMAGED, LOOKING_AT or LOOKING_AT_OR_DAMAGED
+	#Allowed Values: ALWAYS, WHEN_DAMAGED, LOOKING_AT, LOOKING_AT_OR_DAMAGED
+	showMode = "LOOKING_AT"
+	#Bars are only shown for mobs within this many blocks
+	# Default: 16.0
+	# Range: 1.0 ~ 256.0
+	maxDistance = 16.0
+	#LOOKING_AT modes: how many seconds a bar stays after you look away from a mob (looking at another mob switches instantly)
+	# Default: 0.0
+	# Range: 0.0 ~ 60.0
+	lookLingerSeconds = 0.0
+	#Hide bars for mobs you can't see (behind walls)
+	requireLineOfSight = true
+	#Draw bars on top of blocks so walls and ceilings never cut into them
+	drawOnTop = true
+	#Overall size of the bar, name and text (1.0 = name tag size)
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	scale = 1.0
+	#Bars stop shrinking past this many blocks, so far-away bars stay readable (0 = off, bars shrink with distance like normal)
+	# Default: 0.0
+	# Range: 0.0 ~ 256.0
+	keepSizeBeyond = 0.0
+	#Gap in blocks between the top of the mob and the bottom of the bar
+	# Default: 0.15
+	# Range: -5.0 ~ 5.0
+	heightAboveMob = 0.15
+
+[mobs]
+	#Show bars on hostile mobs (zombies, skeletons, creepers...)
+	showOnHostile = true
+	#Show bars on neutral mobs that only fight back when provoked (wolves, iron golems, bees, polar bears...)
+	showOnNeutral = true
+	#Show bars on passive mobs (cows, pigs, villagers, fish...)
+	showOnPassive = false
+	#Show bars on other players
+	showOnPlayers = false
+	#Mobs that never get a bar or damage numbers. Each entry is one of:
+	#  an entity id, e.g. "minecraft:bat"
+	#  every mob from a mod, e.g. "alexsmobs:*"
+	#  an entity type tag, e.g. "#minecraft:raiders"
+	blacklist = []
+
+[bar]
+	#Health bar theme: a file name (without .json) from config/healthify/themes.
+	#Themes set the bar's colours and shape, text colours and damage number colours.
+	#Easiest to pick in game from the Healthify config screen.
+	theme = "skylore"
+	#Show the bar itself
+	showBar = true
+	#Bar width in pixels
+	# Default: 110
+	# Range: 20 ~ 400
+	barWidth = 110
+	#Bar X offset
+	# Default: 0
+	# Range: -500 ~ 500
+	barX = 0
+	#Bar Y offset
+	# Default: 0
+	# Range: -500 ~ 500
+	barY = 0
+	#When a mob is hit, the lost health flashes in the trail colour and then drains away
+	damageTrail = true
+
+[name]
+	#Show the mob's name
+	showName = true
+	#Name X offset
+	# Default: 0
+	# Range: -500 ~ 500
+	nameX = 0
+	#Name Y offset
+	# Default: 0
+	# Range: -500 ~ 500
+	nameY = 0
+	#Hide the vanilla name tag on mobs that have a Healthify bar (the bar shows the name instead)
+	hideVanillaNameTags = true
+
+[healthText]
+	#Show the health numbers
+	showHealthText = true
+	#CURRENT_AND_MAX = 9/10, CURRENT = 9, PERCENT = 90%
+	#Allowed Values: CURRENT_AND_MAX, CURRENT, PERCENT
+	healthFormat = "CURRENT_AND_MAX"
+	#Size of the health numbers compared to the name
+	# Default: 0.75
+	# Range: 0.25 ~ 3.0
+	healthTextScale = 0.75
+	#Health text X offset
+	# Default: 0
+	# Range: -500 ~ 500
+	healthTextX = 0
+	#Health text Y offset
+	# Default: 0
+	# Range: -500 ~ 500
+	healthTextY = 0
+
+[level]
+	#Show mob levels. Levels come from a supported mod (see Mod Support), nothing shows without one.
+	showLevel = true
+	#Where the level goes: BEFORE_NAME, AFTER_NAME, ABOVE_NAME, LEFT_OF_BAR, RIGHT_OF_BAR, INSIDE_BAR_LEFT, INSIDE_BAR_RIGHT
+	#Allowed Values: BEFORE_NAME, AFTER_NAME, ABOVE_NAME, LEFT_OF_BAR, RIGHT_OF_BAR, INSIDE_BAR_LEFT, INSIDE_BAR_RIGHT
+	levelPosition = "BEFORE_NAME"
+	#Level X offset (added on top of levelPosition)
+	# Default: 0
+	# Range: -500 ~ 500
+	levelX = 0
+	#Level Y offset (added on top of levelPosition)
+	# Default: 0
+	# Range: -500 ~ 500
+	levelY = 0
+	#Level text; %s is replaced by the level number
+	levelFormat = "Lv. %s"
+	#DIFFICULTY = the colour the level mod uses, CUSTOM = levelCustomColor
+	#Allowed Values: DIFFICULTY, CUSTOM
+	levelColorMode = "DIFFICULTY"
+	#Level colour when levelColorMode is CUSTOM (hex, e.g. #FFD700)
+	levelCustomColor = "#FFD700"
+
+[damageNumbers]
+	#RPG-style floating numbers when mobs take damage
+	damageNumbers = true
+	#Also show green numbers when mobs heal
+	showHealNumbers = true
+	#How long each number stays on screen, in seconds
+	# Default: 1.0
+	# Range: 0.2 ~ 5.0
+	damageNumberSeconds = 1.0
+	#Size of the numbers (1.0 = name tag size)
+	# Default: 0.8
+	# Range: 0.1 ~ 5.0
+	damageNumberScale = 0.8
+	#Dark outline around the numbers
+	damageNumberOutline = true
+	#Outline thickness in pixels
+	# Default: 1
+	# Range: 1 ~ 2
+	damageNumberOutlineThickness = 1
+	#Decimal places on damage numbers (0 = 7, 1 = 6.6, 2 = 6.57)
+	# Default: 1
+	# Range: 0 ~ 2
+	damageNumberDecimals = 1
+	#Add an exclamation mark to big hits and killing blows, like 12!
+	exclaimBigHits = true
+	#Show a small word above big hits and killing blows, like Crit! or Slain! (themes can set their own words)
+	hitWords = true
+	#A hit counts as big (bigger, orange number) when it takes at least this share of the mob's max health (0.25 = 25%)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	bigHitThreshold = 0.25
+
+[modSupport.dynamicDifficulty]
+	#Show Dynamic Difficulty levels (does nothing if that mod isn't installed)
+	showLevel = true
+
+[modSupport.dungeonDifficulty]
+	#Show the Dungeon Difficulty area and level under the bar, like Dungeon 5 (needs Dungeon Difficulty and Dynamic Difficulty)
+	showDifficulty = true
+
+[modSupport.l2Hostility]
+	#Show L2 Hostility levels when Dynamic Difficulty doesn't give one (does nothing if L2 Hostility isn't installed)
+	showLevel = true
+	#Show the mob's traits under the bar
+	showTraits = true
+	#Show traits as icons; off shows their names instead
+	traitIcons = true
+	#Size of the trait icons in bar pixels
+	# Default: 8
+	# Range: 4 ~ 24
+	traitIconSize = 8
+	#Turn off L2 Hostility's own level and trait text above mobs, so it isn't shown twice
+	hideOwnOverheadText = true
+
+[modSupport.champions]
+	#How a champion's rank is shown: STARS above the name (one per tier), NAME before it (like Elite), BOTH or OFF (does nothing if Champions isn't installed)
+	#Allowed Values: STARS, NAME, BOTH, OFF
+	rankStyle = "STARS"
+	#Colour a champion's name in its rank colour (off keeps names white, the stars still show the colour)
+	colorName = false
+	#Show a champion's affixes above its name
+	showAffixes = true
+	#Hide Champions' own health bar at the top of the screen, so it isn't shown twice
+	hideOwnHud = true

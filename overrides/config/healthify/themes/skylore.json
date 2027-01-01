@@ -1,0 +1,29 @@
+{
+  "name": "Skylore",
+  "author": "Cosmic Monster Studios",
+  "bar": {
+    "height": 10,
+    "ends": "square",
+    "shading": false,
+    "fill": "#8447FF",
+    "empty": "#16181B",
+    "frame": "#4B515B",
+    "outline": "#0C0D0F",
+    "inner": "#0C0D0F",
+    "damageTrail": "#FFB2E6",
+    "lowHealthFill": "#FF7AA8",
+    "lowHealth": 0.25
+  },
+  "text": {
+    "name": "#F1F2F4",
+    "health": "#F1F2F4",
+    "shadow": true
+  },
+  "damageNumbers": {
+    "damage": "#F1F2F4",
+    "bigHit": "#FFB2E6",
+    "kill": "#FF4D6D",
+    "heal": "#8CFFDA",
+    "outline": "#0C0D0F"
+  }
+}
