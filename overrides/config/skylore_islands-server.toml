@@ -53,6 +53,20 @@
 	# Default: 10000
 	# Range: 500 ~ 1000000
 	maxDistance = 10000
+	#Allow the title cutscene (/skylore_islands title <player>): a pull back from the player with the title card. Off by default; packs turn it on.
+	titleCutscene = false
+	#Let players hold Space to skip the title cutscene.
+	titleCutsceneSkippable = true
+
+	[crash_islands.hud_hint]
+		#After the crash wake-up, once SIGNAL LOST has faded, show a title, chime and action-bar hint once per player. Off by default; packs turn it on.
+		enabled = true
+		#Title line.
+		title = "AR LINK RESTORED"
+		#Subtitle line; empty for none.
+		subtitle = "Press ` to open your HUD"
+		#Action-bar line; empty for none.
+		actionBar = "` opens the AR Menu: quests, map, gear"
 
 [gameplay]
 	#Whether falling into the void below islands automatically rescues the player. Off by default; packs turn it on.
@@ -77,3 +91,75 @@
 	# Default: 60
 	# Range: 0 ~ 100000
 	mushroomIslandChance = 60
+	#One in this many large regular Overworld islands is a volcano with a crater lava lake. 0 disables volcanoes. Applies to newly generated chunks.
+	# Default: 30
+	# Range: 0 ~ 100000
+	volcanoChance = 30
+	#One in this many large regular Overworld islands is shattered: broken into pieces with ore in the cracks. 0 disables shattered islands. Applies to newly generated chunks.
+	# Default: 48
+	# Range: 0 ~ 100000
+	shatteredChance = 48
+	#One in this many regular Overworld islands with room for one is a spire: a tall rock column with a cache on top. 0 disables spire islands. Applies to newly generated chunks.
+	# Default: 14
+	# Range: 0 ~ 100000
+	spireChance = 14
+	#One in this many regular Overworld islands is a geode: a basalt dome around an amethyst chamber. 0 disables geode islands. Applies to newly generated chunks.
+	# Default: 42
+	# Range: 0 ~ 100000
+	geodeChance = 42
+	#One in this many regular Overworld islands is frozen: snow and ice over a cold biome. 0 disables frozen islands. Applies to newly generated chunks.
+	# Default: 52
+	# Range: 0 ~ 100000
+	frozenChance = 52
+	#One in this many regular Overworld islands with room for one is capsized: tilted into a long slope that ends in a banded cliff with an ore seam. 0 disables capsized islands. Applies to newly generated chunks.
+	# Default: 16
+	# Range: 0 ~ 100000
+	capsizedChance = 16
+	#One in this many regular Overworld islands is a honeycomb: tunnelled through with bee nests and a cache inside. 0 disables honeycomb islands. Applies to newly generated chunks.
+	# Default: 21
+	# Range: 0 ~ 100000
+	honeycombChance = 21
+	#One in this many large regular Overworld islands is a fossil: a giant skeleton with suspicious gravel to dig. 0 disables fossil islands. Applies to newly generated chunks.
+	# Default: 22
+	# Range: 0 ~ 100000
+	fossilChance = 22
+	#One in this many regular Overworld islands with room for one is rooted: a giant tree with roots hanging under the island and a cache in its hollow. 0 disables rooted islands. Applies to newly generated chunks.
+	# Default: 22
+	# Range: 0 ~ 100000
+	rootedChance = 22
+	#One in this many large regular Overworld islands with room for one is a cascade: a lake spilling down a cliff into a pool, with a cave behind the fall. 0 disables cascade islands. Applies to newly generated chunks.
+	# Default: 28
+	# Range: 0 ~ 100000
+	cascadeChance = 28
+	#One in this many regular Overworld islands with room for one is a mesa: a flat-topped table of banded terracotta with a slot canyon climbing to the top and a cache halfway up. 0 disables mesa islands. Applies to newly generated chunks.
+	# Default: 43
+	# Range: 0 ~ 100000
+	mesaChance = 43
+	#One in this many regular Overworld islands with room for one is a toadstool: a wide mushroom cap on a narrow stalk, its underside lit with shroomlight. 0 disables toadstool islands. Applies to newly generated chunks.
+	# Default: 22
+	# Range: 0 ~ 100000
+	toadstoolChance = 22
+	#One in this many regular Overworld islands with room for one is a stormcap: a scorched horn crowned with a copper spire and a lightning rod. 0 disables stormcap islands. Applies to newly generated chunks.
+	# Default: 29
+	# Range: 0 ~ 100000
+	stormcapChance = 29
+	#One in this many large regular Overworld islands with room for one is an archway: split in two by a gap, with a stone arch spanning it and a cache on the crown. 0 disables archway islands. Applies to newly generated chunks.
+	# Default: 38
+	# Range: 0 ~ 100000
+	archwayChance = 38
+	#One in this many large regular Overworld islands with room for one is a cenote: a wide pit open to the sky in the middle, with a pool and a garden of moss, dripleaf and spore blossoms at its foot. 0 disables cenote islands. Applies to newly generated chunks.
+	# Default: 42
+	# Range: 0 ~ 100000
+	cenoteChance = 42
+	#One in this many large regular Overworld islands with room for one is a paddy: its top cut into flooded terraces round a summit pond, with clay beds, sugar cane and lily pads. 0 disables paddy islands. Applies to newly generated chunks.
+	# Default: 28
+	# Range: 0 ~ 100000
+	paddyChance = 28
+	#One in this many large regular Overworld islands with room for one is an atoll: a ring round a hole straight through it, a lagoon on its crest spilling into a pool on a ledge in the hole, with sea pickles, coral and a cache. 0 disables atoll islands. Applies to newly generated chunks.
+	# Default: 26
+	# Range: 0 ~ 100000
+	atollChance = 26
+	#One in this many mid-sized regular Overworld islands with room for one is chained: a thin island tethered by huge chains to anchor rocks hanging under it, with a cache on the lowest anchor. 0 disables chained islands. Applies to newly generated chunks.
+	# Default: 15
+	# Range: 0 ~ 100000
+	chainedChance = 15
