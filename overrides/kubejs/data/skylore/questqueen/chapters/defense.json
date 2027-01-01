@@ -67,7 +67,7 @@
     {
       "id": "armory_clearance",
       "title": "Armory Clearance",
-      "description": "**Clearance.** Craft a piece of {item:minecraft:iron_chestplate} iron armor: any piece counts.\n\n---\nThe manual will not sign off a firearm for anyone still fighting in a shirt. You are dressed for the next fight now, so the Academy quartermaster (you, signing for yourself, since nobody else is here to do it) approves the {#C4A35A}Armory Clearance{/#}.\n\nThe paperwork is a page you write and countersign alone. It still counts.\n\n**Now craftable:** Gun Smith Table, and SecurityCraft's {item:securitycraft:mine} mines, claymores, bouncing betties, tasers and cage traps.\n\n**Later:** Ignis Ascent opens once the galaxy is charted (Star Chart) and you have steel machines.",
+      "description": "**Clearance.** Craft a piece of {item:minecraft:iron_chestplate} iron armor: any piece counts.\n\n---\nThe manual will not sign off a firearm for anyone still fighting in a shirt. You are dressed for the next fight now, so the Academy quartermaster (you, signing for yourself, since nobody else is here to do it) approves the {#C4A35A}Armory Clearance{/#}.\n\nThe paperwork is a page you write and countersign alone. It still counts.\n\n**Now craftable:** the {item:spacegats:gat_o_matic} Gat-O-Matic, and SecurityCraft's {item:securitycraft:mine} mines, claymores, bouncing betties, tasers and cage traps.\n\n**Later:** Ignis Ascent opens once the galaxy is charted (Star Chart) and you have steel machines.",
       "icon": {
         "item": "minecraft:iron_chestplate"
       },
@@ -98,22 +98,23 @@
     },
     {
       "id": "gunsmith_table",
-      "title": "Gun Smith Table",
-      "description": "*Optional.* Set down a {item:tacz:gun_smith_table} Gun Smith Table.\n\n---\nBuild your own guns at it. The table is legal now. Ammunition is still a moral position.\n\n## Recipe (crafting table)\n- Top: 3 logs\n- Middle: iron ingot, {item:minecraft:iron_block} block of iron, iron ingot\n- Bottom: iron ingot, empty, iron ingot\n\nThat is 13 iron in all. Spend it knowing your island's ore does not grow back.\n\n## Ammunition\n- It has a table of its own, the Ammo Assembly Table: 2 copper ingots on top, an iron ingot and an ammo box below.\n- The ammo box: 7 planks in a ring, an iron ingot in the top middle, nothing in the center.",
+      "title": "Gat-O-Matic",
+      "description": "*Optional.* Set down a {item:spacegats:gat_o_matic} Gat-O-Matic.\n\n---\nA vending machine for ray guns. The machine is legal now. Its catalog is still a moral position.\n\n## Recipe (crafting table)\n- Top: 3 iron ingots\n- Middle: redstone, a block of {item:minecraft:glass} glass, redstone\n- Bottom: 3 iron ingots\n\nIt stands two blocks tall. Spend the iron knowing your island's ore does not grow back.\n\n## What to buy first\n- {item:spacegats:pew_pew} Pew Pew: 4 iron, 4 copper and 2 redstone. Weak, light and yours.\n- It runs on an {item:spacegats:energy_cell} Energy Cell: 2 iron, a glass pane and 4 redstone. This entry pays you two.\n\n## Cells come back\n- An empty cell is not rubbish. Put it in a {item:spacegats:charging_dock} Charging Dock with redstone: 4 fill an Energy Cell. Glowstone dust fills the Hi-Energy Cells of the Photon Peacemaker you crashed with.\n- The dock: redstone on top; copper, iron, copper in the middle; the same again below.\n\nThe heavy gats wear a padlock until CLEARANCE: Ordnance (Act IV).",
       "icon": {
-        "item": "tacz:gun_smith_table"
+        "item": "spacegats:gat_o_matic"
       },
       "tasks": [
         {
           "type": "advancement",
-          "advancement": "skylore:logged/gun_smith_table_placed",
-          "icon": "tacz:gun_smith_table"
+          "advancement": "skylore:logged/gat_o_matic_placed",
+          "icon": "spacegats:gat_o_matic"
         }
       ],
       "rewards": [
         {
-          "type": "command",
-          "command": "give @s tacz:ammo[minecraft:custom_data={AmmoId:\"tacz:9mm\"}] 32"
+          "type": "item",
+          "item": "spacegats:energy_cell",
+          "count": 2
         },
         {
           "type": "loot",

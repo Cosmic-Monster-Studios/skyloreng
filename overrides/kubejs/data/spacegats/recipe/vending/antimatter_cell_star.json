@@ -1,0 +1,28 @@
+{
+  "type": "spacegats:vending",
+  "tab": "cells",
+  "result": {
+    "id": "spacegats:antimatter_cell",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": {
+        "tag": "c:ingots/iron"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "tag": "c:glass_panes"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      },
+      "count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "class": "skylore:captain",
   "name": "Broadside",
-  "description": "Barrage Call fires 4 more shots and each deals 25% more damage. Trial: Mount It, in Ordnance.",
+  "description": "Barrage Call fires 4 more shots and each deals 25% more damage. Trial: Point It Away, in Ordnance.",
   "icon": "skylore:questqueen_skills/skill/captain_broadside",
   "kind": "capstone",
   "col": 2,

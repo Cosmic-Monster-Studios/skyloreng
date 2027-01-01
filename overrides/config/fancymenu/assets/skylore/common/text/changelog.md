@@ -4,7 +4,7 @@ Existing worlds will not carry over this update. Start a new world.
 
 - Act II is rebuilt around two factory floors. Meta Industries is the first floor: it sells anything to anyone, and you climb it from bronze and steam through steel to electricity and the assembly line. Noven's Teknari machines (Mekanism) open once you have run that floor, and his Engineering License still asks you to prove it with a real blast furnace and real aluminum.
 - Create and everything built on it is gone, including the airship add-ons. Skydock and Immersive Aircraft carry flight now.
-- Ordnance is built on turrets from Timeless and Classics Zero, and they unlock with a Steel Casing once Act IV is open.
+- Ordnance is built on the heavy gats of Space Gats, and they unlock with a Steel Casing once Act IV is open.
 - Food comes from Farmer's Delight and five add-ons (Fruits, My Nether's, Ocean's, Rustic and Corn Delight). Croptopia and Pam's HarvestCraft are removed.
 - The Ad Astra planets have real ground, and a rocket landing on Ignis puts you down on the nearest island.
 - Quest rewards give raw materials only: no steel, circuits or energy tablets, so nothing skips a clearance. Ignis Ascent says plainly that iron does not count as steel.
@@ -13,10 +13,12 @@ Existing worlds will not carry over this update. Start a new world.
 
 ## Pack
 
-- Guns: TaCZ moves from the unofficial NeoForge port (1.1.8 hotfix-r7) to the official Timeless and Classics Zero 1.2.0 hotfix2, the version the pack's turrets, Space Gats and KubeJS add-ons already run on.
+- Space Gats is now a mod of its own, and Timeless and Classics Zero, its turrets and its add-ons are gone. Guns, ammunition and turrets from them disappear from existing worlds. 34 energy gats come out of the Gat-O-Matic vending machine and run on cells you charge again in a dock, with fuel or with power.
+- CLEARANCE: Armory opens the Gat-O-Matic. CLEARANCE: Ordnance opens the heavy gats, and the Ordnance chapter is rebuilt around them: Sentry Gentry, a dock on shore power, Rail Mary and the Hole Puncher. The Broadside trial now ends with Point It Away.
+- The black box holds a loaded Photon Peacemaker and 2 Hi-Energy Cells. Cells and now and then a gizmo turn up in dungeon chests, and cyber mobs drop cells.
+- An Antimatter Cell can also be made and charged with a nether star, so you don't have to walk the Calyx path for dragon's breath.
 - Menus follow your act: the title, menus and Customize show a scene for each act (an industrial island, a chapel under an eclipse, a data network, a ringed planet). A new mod-loading screen (Drippy Loading Screen) shows the crash site, the logo and the real progress, and an act chip in the top-left of the game (Spiffy HUD) shows your act, goal, day and time for the first 30 seconds after you join a world; switch it off in Customize. Bug reports from the Hub and the pause menu go to the Skylore issues page.
 - New look for the menus (FancyMenu): a graphite title screen with your character on the crash island, styled loading, pause and death screens, a Customize screen (colors, backdrop, ambience, layout, music and click sounds), a Skylore Hub (what's new, your keybinds, credits, Discord), an act card when a new act opens, biome and dimension toasts, and a short intro. FancyMenu, Konkrete and Melody are added (client only).
-- Black box: the crash-site black box now also holds a Photon Peacemaker (loaded) and 24–30 Hi-Energy Cells, on top of the existing survival supplies.
 - Starting inventory is now empty. Removed the Yas Queen + energy-cell login kit, and turned off Block Pack's first-join Guide Book and Workbench.
 - Default keybinds now follow the dev instance. Added bindings for Curios (`;`), FTB map (`F4`), Iron's spell wheel (`Right Shift`), Cyberware menu (`Page Up`), plane dismount (`Right Alt`) and plane mouse control (`Page Down`, off the AR menu key).
 - Progression moved from ProgressiveStages to StageLock: stage files, origin stage sync, `crash_survivor` start stage.

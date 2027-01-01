@@ -2,7 +2,7 @@
   "type": "stagelock:item",
   "requires": "firearms_license",
   "items": [
-    "tacz:gun_smith_table",
+    "spacegats:gat_o_matic",
     "securitycraft:mine",
     "securitycraft:bouncing_betty",
     "securitycraft:claymore",

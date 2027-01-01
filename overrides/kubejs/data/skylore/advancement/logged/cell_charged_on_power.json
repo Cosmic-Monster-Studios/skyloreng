@@ -1,0 +1,18 @@
+{
+  "parent": "skylore:logged/root",
+  "display": {
+    "icon": {
+      "id": "spacegats:charging_dock"
+    },
+    "title": "Charge a cell on power",
+    "description": "Watch a cell fill in a Charging Dock that has energy and no fuel.",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -221,17 +221,12 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tacz:modern_kinetic_gun",
+          "name": "spacegats:photon_peacemaker",
           "functions": [
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_data": {
-                  "GunId": "spacegats:photon_peacemaker",
-                  "GunFireMode": "SEMI",
-                  "GunCurrentAmmoCount": 6,
-                  "HasBulletInBarrel": 1
-                }
+                "spacegats:charge": 6
               }
             }
           ]
@@ -243,23 +238,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tacz:ammo",
+          "name": "spacegats:hi_energy_cell",
           "functions": [
             {
               "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 24,
-                "max": 30
-              }
-            },
-            {
-              "function": "minecraft:set_components",
-              "components": {
-                "minecraft:custom_data": {
-                  "AmmoId": "spacegats:hi_energy_cell"
-                }
-              }
+              "count": 2
             }
           ]
         }

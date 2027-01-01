@@ -1,0 +1,8 @@
+{
+  "values": {
+    "minecraft:nether_star": {
+      "cell": "spacegats:antimatter_cell",
+      "charge": 1000
+    }
+  }
+}

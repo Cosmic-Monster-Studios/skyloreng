@@ -1,6 +1,6 @@
 {
   "id": "ordnance_turrets",
-  "display_name": "Ordnance: Turret Emplacements",
+  "display_name": "Ordnance: Heavy Weapons",
   "icon": "minecraft:book",
   "requires": [
     "teknari_engineering"

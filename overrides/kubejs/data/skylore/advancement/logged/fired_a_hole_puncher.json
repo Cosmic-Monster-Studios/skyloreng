@@ -2,10 +2,10 @@
   "parent": "skylore:logged/root",
   "display": {
     "icon": {
-      "id": "tacz_turrets:ultimate_turret"
+      "id": "spacegats:hole_puncher"
     },
-    "title": "Arm an Ultimate Turret",
-    "description": "Set it down, right-click it, and put a gun in the left slot.",
+    "title": "Fire a Hole Puncher",
+    "description": "One shot counts.",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": true

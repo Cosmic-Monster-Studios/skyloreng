@@ -1,16 +1,20 @@
-// Space Gats energy cells in dungeon chests, and as rare drops from cyber mobs.
+// Space Gats cells and gizmos in dungeon chests, and cells as rare drops from cyber mobs.
 //
-// Space Gats ammo is one item, tacz:ammo, told apart by custom_data AmmoId. Global loot
-// modifiers apply to Lootr chests too. Each cell rolls on its own: cheaper cells are common,
-// dark matter is rare. Chance values are per chest opened (per kill for the mob drops).
+// Cells come full and can be charged again, so one is worth a lot more than a handful of rounds: counts stay small.
+// Global loot modifiers apply to Lootr chests too. Each cell rolls on its own. Chances are per chest opened (per kill
+// for the mob drops). Ooze Cells do not drop from cyber mobs.
 
 var SPACE_GATS_CELLS = [
-	{ id: 'spacegats:energy_cell', chest: 0.12, chestCount: [4, 12], mob: 0.05 },
-	{ id: 'spacegats:hi_energy_cell', chest: 0.08, chestCount: [3, 8], mob: 0.03 },
-	{ id: 'spacegats:plasma_cell', chest: 0.06, chestCount: [2, 4], mob: 0.02 },
-	{ id: 'spacegats:gamma_cell', chest: 0.06, chestCount: [8, 24], mob: 0.02 },
-	{ id: 'spacegats:dark_matter_cell', chest: 0.02, chestCount: [1, 3], mob: 0.008 }
+	{ id: 'spacegats:energy_cell', chest: 0.12, chestCount: [1, 2], mob: 0.05 },
+	{ id: 'spacegats:hi_energy_cell', chest: 0.08, chestCount: [1, 2], mob: 0.03 },
+	{ id: 'spacegats:plasma_cell', chest: 0.06, chestCount: [1, 1], mob: 0.02 },
+	{ id: 'spacegats:gamma_cell', chest: 0.06, chestCount: [1, 1], mob: 0.02 },
+	{ id: 'spacegats:ooze_cell', chest: 0.04, chestCount: [1, 1], mob: 0 },
+	{ id: 'spacegats:dark_matter_cell', chest: 0.02, chestCount: [1, 1], mob: 0.008 }
 ]
+
+// One gizmo out of the table skylore:chests/common_gizmo.
+var COMMON_GIZMO_CHANCE = 0.04
 
 // Dungeon-style chests: vanilla dungeons and ruins plus the structure mods in the pack.
 // Village houses and plain shipwreck supplies are left alone.
@@ -23,10 +27,6 @@ var CYBER_MOBS = [
 	'cyber_ware_port:cyber_wither_skeleton'
 ]
 
-function cellStack(id, count) {
-	return Item.of('tacz:ammo[minecraft:custom_data={AmmoId:"' + id + '"}]', count)
-}
-
 LootJS.modifiers(event => {
 	for (var i = 0; i < SPACE_GATS_CELLS.length; i++) {
 		var cell = SPACE_GATS_CELLS[i]
@@ -34,14 +34,20 @@ LootJS.modifiers(event => {
 			event
 				.addTableModifier(DUNGEON_CHESTS)
 				.randomChance(cell.chest)
-				.addLoot(LootEntry.of(cellStack(cell.id, 1)).setCount([cell.chestCount[0], cell.chestCount[1]]))
-			event
-				.addEntityModifier(CYBER_MOBS)
-				.randomChance(cell.mob)
-				.addLoot(LootEntry.of(cellStack(cell.id, 1)).setCount([1, 3]))
+				.addLoot(LootEntry.of(cell.id).setCount([cell.chestCount[0], cell.chestCount[1]]))
+			if (cell.mob > 0) {
+				event
+					.addEntityModifier(CYBER_MOBS)
+					.randomChance(cell.mob)
+					.addLoot(LootEntry.of(cell.id))
+			}
 		} catch (err) {
 			console.warn('[Skylore] space_gats_ammo_loot: ' + cell.id + ' failed: ' + err)
 		}
 	}
+	event
+		.addTableModifier(DUNGEON_CHESTS)
+		.randomChance(COMMON_GIZMO_CHANCE)
+		.addLoot(LootEntry.reference('skylore:chests/common_gizmo'))
 	console.info('[Skylore] space_gats_ammo_loot: ' + SPACE_GATS_CELLS.length + ' cells into dungeon chests and cyber mob drops')
 })

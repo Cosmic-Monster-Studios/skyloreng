@@ -22,7 +22,11 @@
 // - *_running, qio_online   a Mekanism machine at work while its window is open
 // - chemical_generator_burning, wind_generator_turning, advanced_solar_shining   a generator that is making power or has some
 // - turbine_finished, fission_reactor_finished, fusion_reactor_finished   these have no window until they are whole
-// - armed_an_ultimate_turret           the turret window is open and there is a gun in it
+// - cell_charged_on_power              a cell filled up in a Charging Dock that has energy and no fuel
+//
+// Sentry Gentry knows whose he is when he comes into the world.
+//
+// - sentry_gentry_deployed
 //
 // A dock fits a ship's parts by itself, so parts also count when they are on the ship the player is standing on.
 //
@@ -42,6 +46,7 @@
 // - cast_from_a_scroll     an Iron's Spells spell cast from a scroll, once the player has set down a Scroll Forge
 // - walked_through_a_door  the player entered a Tempad door
 // - scanned_with_<module>  a scan went out with that Scannable module in the scanner's top row
+// - fired_a_hole_puncher   Space Gats' own event for a shot
 
 function deedGrant(player, name) {
 	if (typeof global.grantAdvancement !== 'function') return false
@@ -76,8 +81,8 @@ function deedPot(event) {
 PlayerEvents.inventoryClosed('botanypots:basic_pot_menu', deedPot)
 PlayerEvents.inventoryClosed('botanypots:hopper_pot_menu', deedPot)
 
-// Mekanism machines and TACZ turrets hand out their machine through the open window. Two looks a second, and none at all
-// while no window is open.
+// Mekanism machines hand out their machine through the open window. Two looks a second, and none at all while no window
+// is open.
 var DEED_RUNNING = {
 	'mekanism:crusher': 'crusher_running',
 	'mekanism:osmium_compressor': 'osmium_compressor_running',
@@ -95,6 +100,28 @@ var DEED_RUNNING = {
 
 var DEED_WHOLE = [[/^mekanismgenerators:turbine_/, 'turbine_finished'], [/^mekanismgenerators:fission_reactor_/, 'fission_reactor_finished'], [/^mekanismgenerators:fusion_reactor_/, 'fusion_reactor_finished']]
 
+// Slots 0 to 3 of the Charging Dock hold cells and slot 4 the fuel. A new cell is full, so the same look must have seen one
+// that was not. The cell's own name is kept until then, so a full one of another kind does not count for it.
+var deedCharging = {}
+function deedDock(player, menu) {
+	if (!menu.getSlot(4).getItem().isEmpty()) {
+		delete deedCharging[player.uuid]
+		return
+	}
+	var was = deedCharging[player.uuid]
+	if (!was || was.menu !== menu.containerId) was = deedCharging[player.uuid] = { menu: menu.containerId, low: {} }
+	for (var i = 0; i < 4; i++) {
+		var cell = menu.getSlot(i).getItem()
+		if (cell.isEmpty()) {
+			delete was.low[i]
+		} else if (cell.has('spacegats:cell')) {
+			if (menu.energy() > 0) was.low[i] = String(cell.id)
+		} else if (was.low[i] === String(cell.id)) {
+			deedGrant(player, 'cell_charged_on_power')
+		}
+	}
+}
+
 function deedWindow(player) {
 	var menu = player.containerMenu
 	if (menu === player.inventoryMenu) return
@@ -111,9 +138,8 @@ function deedWindow(player) {
 		var factory = /^mekanism:(advanced|elite)_\w+_factory$/.exec(id)
 		if (factory) deedGrant(player, factory[1] + '_factory_running')
 		else if (DEED_RUNNING[id]) deedGrant(player, DEED_RUNNING[id])
-	} else if (menu.getTurret) {
-		var turret = menu.getTurret()
-		if (turret && String(turret.getTurretType().name()) === 'ULTIMATE' && !turret.getMainHandItem().isEmpty()) deedGrant(player, 'armed_an_ultimate_turret')
+	} else if (/\.DockMenu@/.test(String(menu))) {
+		deedDock(player, menu)
 	} else {
 		deedAboardWindow(player, menu)
 	}
@@ -349,6 +375,15 @@ deedEvent('normal', 'earth.terrarium.tempad.api.event.TimedoorEvent$Enter', func
 	if (deedPlayer(event.getTeleportee())) deedGrant(event.getTeleportee(), 'walked_through_a_door')
 })
 
+EntityEvents.spawned('spacegats:sentry_gentry', function (event) {
+	var owner = event.entity.getOwner()
+	if (deedPlayer(owner)) deedGrant(owner, 'sentry_gentry_deployed')
+})
+
+deedEvent('normal', 'com.spacegats.event.GatFire', function (event) {
+	if (deedPlayer(event.getShooter()) && String(event.getGunItemStack().id) === 'spacegats:hole_puncher') deedGrant(event.getShooter(), 'fired_a_hole_puncher')
+})
+
 var DeedScanner = null
 try {
 	DeedScanner = Java.loadClass('li.cil.scannable.common.inventory.ScannerContainer')
@@ -365,4 +400,4 @@ deedEvent('normal', 'net.neoforged.neoforge.event.entity.living.LivingEntityUseI
 	}
 })
 
-console.info('[Skylore] deed_proofs: butchery, implants (cyberware=' + (DeedCyberware !== null) + '), scanner (' + (DeedScanner !== null) + '), ships (' + (DeedShips !== null) + '), ' + deedEventsHeard + ' of 5 mod events')
+console.info('[Skylore] deed_proofs: butchery, implants (cyberware=' + (DeedCyberware !== null) + '), scanner (' + (DeedScanner !== null) + '), ships (' + (DeedShips !== null) + '), ' + deedEventsHeard + ' of 6 mod events')

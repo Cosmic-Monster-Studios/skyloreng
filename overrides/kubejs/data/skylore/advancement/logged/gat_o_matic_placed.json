@@ -2,16 +2,16 @@
   "parent": "skylore:logged/root",
   "display": {
     "icon": {
-      "id": "tacz:gun_smith_table"
+      "id": "spacegats:gat_o_matic"
     },
-    "title": "Set down a Gun Smith Table",
+    "title": "Set down a Gat-O-Matic",
     "description": "Place it once.",
     "show_toast": false,
     "announce_to_chat": false,
     "hidden": true
   },
   "criteria": {
-    "gun_smith_table": {
+    "gat_o_matic": {
       "trigger": "minecraft:location",
       "conditions": {
         "player": [
@@ -24,7 +24,7 @@
                 "stats": [
                   {
                     "type": "minecraft:used",
-                    "stat": "tacz:gun_smith_table",
+                    "stat": "spacegats:gat_o_matic",
                     "value": {
                       "min": 1
                     }
